@@ -37,6 +37,11 @@ classification:
 related_formalizations:
   - id: "https://github.com/leanprover-community/mathlib4"
     relationship: "builds-on"
+  - id: "https://github.com/ianshil/G4iSLT"
+    name: "G4iSLT (Coq formalization by Ian Shillito, Iris van der Giessen, Rajeev Goré, and Rosalie Iemhoff)"
+    relationship: "independent"
+    url: "https://github.com/ianshil/G4iSLT"
+    note: "Authors' original Coq 8.16.1 formalization (browsable at https://ianshil.github.io/G4iSLT/) accompanying arXiv:2309.00486 (TABLEAUX 2023); this Lean 4 package is an independent AI-generated formalization from the paper."
 
 automation:
   methods:

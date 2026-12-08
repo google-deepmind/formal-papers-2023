@@ -51,3 +51,7 @@ This formalization covers all definitions, rule systems, lemmas, worked examples
 - `Papers/arxiv_2309_00486/CutElimination.lean`: Section 5 and Appendix (additive cut admissibility Theorem 2 and cut-elimination Theorem 3).
 - `Papers/arxiv_2309_00486/HilbertSoundness.lean`: Sections 2.2 and 2.4 ($\mathsf{G4iSLt}$ proofs of $\mathsf{iSLH}$ axioms $A_1$–$A_{11}$ and direct syntactic soundness of $\mathsf{G4iSLt}$ in $\mathsf{iSLH}$).
 - `Papers/arxiv_2309_00486/Completeness.lean`: Section 2.4 (strong completeness Theorem 1(1), equivalence Theorem 1 between $\mathsf{iSLH}$ and $\mathsf{G4iSLt}$, and intended-domain non-vacuity results).
+
+## Related formalizations
+
+- **G4iSLT (Coq formalization by Ian Shillito, Iris van der Giessen, Rajeev Goré, and Rosalie Iemhoff)** ([https://github.com/ianshil/G4iSLT](https://github.com/ianshil/G4iSLT)) — Authors' original Coq 8.16.1 formalization (browsable at https://ianshil.github.io/G4iSLT/) accompanying arXiv:2309.00486 (TABLEAUX 2023); this Lean 4 package is an independent AI-generated formalization from the paper.

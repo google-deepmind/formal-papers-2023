@@ -53,7 +53,7 @@ The statement of Theorem 2.2 itself is false for $t = 2$:
 - Public disproof theorem: `Papers.arxiv_2301_02285.not_embedding_regular_sequences_into_injective_modules` (`Refutation.lean`).
 - Public joint non-vacuity theorem: `Papers.arxiv_2301_02285.embedding_regular_sequences_hypotheses_nonvacuous` (`Refutation.lean`).
 - Valid $t = 1$ special case: When $t = 1$ there are no coordinates $j' \neq i$, so the induction step succeeds; both the $P$-primary kernel lemma from `Main.tex:253-260` and the valid $t = 1$ special cases of Theorem 2.2, Corollary 2.3, and Theorem 1.1 are proved unconditionally in `PrincipalEmbedding.lean` (`embedding_regular_element_into_injective_modules` and `swanson_theorem_for_regular_element`).
-- Downstream claims not formalized: Corollary 2.3 (, `Main.tex:238-245`) and Theorem 1.1 (, `Main.tex:118-125`) for general $t \ge 2$ rely directly on Theorem 2.2 (`Main.tex:248`) and are omitted rather than wrapped conditionally on a refuted hypothesis.
+- Downstream claims not formalized: In the original paper, the proofs of Corollary 2.3 (`Main.tex:238-245`) and Theorem 1.1 (`Main.tex:118-125`) for general $t \ge 2$ rely directly on Theorem 2.2 (`Main.tex:248`), so they are omitted rather than wrapped conditionally on a refuted hypothesis.
 
 ## Source & Attribution
 
