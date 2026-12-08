@@ -22,7 +22,7 @@ Formalization in Lean 4 (`v4.36.0`) of Antoine Legat and Julien M. Hendrickx, *"
 
 ## Module Overview
 
-The umbrella module `Papers.arxiv_2309_14892` ([`Papers/arxiv_2309_14892.lean`](Papers/arxiv_2309_14892/)) re-exports eight modules:
+The umbrella module `Papers.arxiv_2309_14892` ([`Papers/arxiv_2309_14892/`](Papers/arxiv_2309_14892/)) re-exports eight modules:
 
 | Module | Sections / Labels | Key Declarations |
 | :--- | :--- | :--- |

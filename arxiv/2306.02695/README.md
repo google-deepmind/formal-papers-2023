@@ -39,4 +39,4 @@ In Section 1, Eq. `(\ref{treinta})` (dimension-sum expansion of the zero-point-l
 
 ## Verification
 
-Root export module: [`Papers/arxiv_2306_02695.lean`](Papers/arxiv_2306_02695/). All modules build cleanly under Lean `v4.36.0` with zero `sorry`s under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) and pass `runLinter`, `module-system`, and static hygiene checks.
+Package modules: [`Papers/arxiv_2306_02695/`](Papers/arxiv_2306_02695/). All modules build cleanly under Lean `v4.36.0` with zero `sorry`s under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) and pass `runLinter`, `module-system`, and static hygiene checks.

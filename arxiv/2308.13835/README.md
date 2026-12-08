@@ -62,7 +62,7 @@ The notes below record mathematical discrepancies and minor typographical issues
 - **Source**: https://arxiv.org/abs/2308.13835 (`arXiv:2308.13835v1`, submitted 2023-08-26; arXiv cs.LG (2023); compiled LaTeX entrypoint `Canconical_Hamiltonian_Lifting_Stable.tex` with `\input{numerics_section}`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2308_13835.lean` and `Papers/arxiv_2308_13835/*.lean`) and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2308_13835/` and `Papers/arxiv_2308_13835/*.lean`) and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 

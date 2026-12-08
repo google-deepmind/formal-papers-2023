@@ -55,7 +55,7 @@ such that:
 
 ### Paper Modules (`Papers.arxiv_2304_03102`)
 
-- [Papers/arxiv_2304_03102.lean](Papers/arxiv_2304_03102/) — Root module exporting all paper modules.
+- [Papers/arxiv_2304_03102/](Papers/arxiv_2304_03102/) — Root module exporting all paper modules.
 - [Model.lean](Papers/arxiv_2304_03102/Model.lean) — Tree degree/ball bounds (`countable_of_boundedTree`, `infinite_of_degree_ge_three`, `dMin`, `card_ballFinset_two_le`), `bernoulliField`, `removeIsolated`, `secondLayerSpace`, `secondLayerMeasure`, alternating ground states `groundState0`/`groundState1`, `omegaStar`, `constrainedFirstLayerMeasure`, and `constrainedPartition`.
 - [SmallPKernels.lean](Papers/arxiv_2304_03102/SmallPKernels.lean) — Threshold `p1Threshold`, tree-ball/cylinder-event lemmas, and finite-volume conditional kernels `approxVolKernel`.
 - [SmallPSiteKernel.lean](Papers/arxiv_2304_03102/SmallPSiteKernel.lean) — Decoupled conditioning measure `baseCondMeasure` and four-branch single-site kernel `baseSiteKernel` with Dobrushin contraction and site-DLR identity.

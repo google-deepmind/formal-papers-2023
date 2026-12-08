@@ -15,7 +15,7 @@ and applications from:
 - **Copyright Notice**: Copyright © 2023 Seth Brown, Saumya Sinha, and Andrew J. Schaefer (retained under the Creative Commons license; `arXiv:2304.03765v4`, `2023-04-07`).
 - **License**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode)).
 - **Disclaimer of Warranties**: The original work and this adaptation are provided on an "as-is" basis without warranties of any kind (see Section 5 of the CC BY 4.0 legal code at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Adaptation / Modification Notice**: These Lean 4 modules (`Papers/arxiv_2304_03765.lean` and `Papers/arxiv_2304_03765/*.lean`) and companion documentation (`README.md`) constitute an AI-generated Lean 4 formalization adapted from the source preprint (with the Lean 4 code licensed under Apache-2.0), including verified repairs and formal counterexamples for three statement discrepancies documented under `## Formalization Notes` below.
+- **Adaptation / Modification Notice**: These Lean 4 modules (`Papers/arxiv_2304_03765/` and `Papers/arxiv_2304_03765/*.lean`) and companion documentation (`README.md`) constitute an AI-generated Lean 4 formalization adapted from the source preprint (with the Lean 4 code licensed under Apache-2.0), including verified repairs and formal counterexamples for three statement discrepancies documented under `## Formalization Notes` below.
 - **Non-Endorsement Notice**: No endorsement by the original authors or arXiv is implied.
 
 ## Scope & Source Coverage
@@ -39,7 +39,7 @@ and applications from:
 | [`InventoryWitnesses.lean`](Papers/arxiv_2304_03765/InventoryWitnesses.lean) | Sec. 3.2 (ll. 458, 462) | `sampleInventoryDesign` witness, Section 3.2 Item 1 state/order penalty sign-reversal and Item 2 uncoupled-dual counterexamples, and joint-hypothesis witnesses for coupled dual suppression |
 | [`Queue.lean`](Papers/arxiv_2304_03765/Queue.lean) | Sec. 3.3 | `QueueDesign`, `QueueState`, `MulticlassQueueModel`, server-operating/service-reward/overflow affine decomposition (`immediateCost_eq_queueAssignmentImmediateCost`), convex server-excess penalty (`augmentedQueueCost`), bilevel equivalence, concavity/continuity, and witnesses |
 | [`Witnesses.lean`](Papers/arxiv_2304_03765/Witnesses.lean) | Secs. 2, 2.1, 2.2 | Non-degenerate mixed-integer witness evaluations (`sampleMixedIntProgram` at `sampleFeasiblePoint = (3 / 2, 1)`) across design, two-stage, bilevel, and Big-$M$ MIP formulations |
-| [`../arxiv-2304.03765.lean`](Papers/arxiv_2304_03765/) | Umbrella | Re-exports all eleven modules above |
+| [`Papers/arxiv_2304_03765/`](Papers/arxiv_2304_03765/) | Umbrella | Re-exports all eleven modules above |
 
 ## Key Formalized Results
 

@@ -37,7 +37,7 @@ All compiled results from Sections 1–2 of `main.tex` are formalized:
 
 ## Module Map
 
-- [`Papers/arxiv_2310_00181.lean`](Papers/arxiv_2310_00181/): top-level umbrella re-exporting all paper modules.
+- [`Papers/arxiv_2310_00181/`](Papers/arxiv_2310_00181/): top-level umbrella re-exporting all paper modules.
 - [`Basic.lean`](Papers/arxiv_2310_00181/Basic.lean): core definitions, Proposition 2.1 (`propm`), Proposition 2.2 (`h_m` properties), Lemma 2.3 counterexamples and repairs, Remark bounds.
 - [`PGroupClassification.lean`](Papers/arxiv_2310_00181/PGroupClassification.lean): Theorem 2.4, Corollary 2.5 ($D_8$ among non-cyclic $p$-groups), Proposition 2.6 ($D_8$ among dihedral groups), product constructions, $\mathrm{SL}(2, 3) \times C_{7^7}$.
 - [`LowValues.lean`](Papers/arxiv_2310_00181/LowValues.lean): $h_m = 1$, Theorem 2.7 ($h_m = 2$), Theorem 2.8 ($h_m \le 2$ and minimum $4/3$).

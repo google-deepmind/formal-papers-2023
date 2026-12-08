@@ -77,7 +77,7 @@ This directory formalizes the definitions, preliminary operator-algebraic result
 equivalence theorems, and all four main permanence theorems of `arXiv:2310.12548v1`
 (`main.tex`) inside `namespace Papers.arxiv_2310_12548`, proved
 under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) via the umbrella module
-`Papers/arxiv_2310_12548.lean`.
+`Papers/arxiv_2310_12548/`.
 
 Let $\Omega$ be a class of (not necessarily unital) $C^*$-algebras, and let $\mathrm{gTA}\Omega$
 denote the class of simple $C^*$-algebras that can be tracially approximated in the generalized

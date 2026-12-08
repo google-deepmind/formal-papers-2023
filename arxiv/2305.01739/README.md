@@ -180,7 +180,7 @@ in Lean 4 under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound
 
 ### Paper Modules (`Papers.arxiv_2305_01739.*`)
 
-- [`Papers/arxiv_2305_01739.lean`](Papers/arxiv_2305_01739/): root export module importing all nine
+- [`Papers/arxiv_2305_01739/`](Papers/arxiv_2305_01739/): root export module importing all nine
   paper leaves.
 - [`GradedParamRing.lean`](Papers/arxiv_2305_01739/GradedParamRing.lean): parameter exponent map `paramExpMap` (Eq. (19)),
   row-sum positivity, `m`-polynomials `IsMPoly` (Definition 2), `ℤ^n`-graded ring

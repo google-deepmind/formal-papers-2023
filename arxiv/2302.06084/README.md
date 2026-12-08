@@ -30,7 +30,7 @@ All declarations live in `namespace Papers.arxiv_2302_06084`, built directly on 
 - [`Papers/arxiv_2302_06084/AmplitudeEstimation.lean`](Papers/arxiv_2302_06084/AmplitudeEstimation.lean): unconditional proof of Brassard–Høyer–Mosca–Tapp quantum amplitude estimation (`aeProgram`, `amplitudeEstimation_correct`, `amplitudeEstimation_theorem`) via QFT phase estimation on the Grover iterate.
 - [`Papers/arxiv_2302_06084/Algorithm.lean`](Papers/arxiv_2302_06084/Algorithm.lean): copying unitary `copyUnitary`, `\tilde{U}_p` (`tildeUnitary`), Lemma 1 (`lemma_one`), Algorithm 1's state-preparation unitary (`alg1Unitary`), state decomposition (`alg1_state_decomp`), projection norm `‖p - q‖₂² / 4` (`alg1_proj_norm_sq`), compiled circuit (`compileAE`), and `algorithm1`.
 - [`Papers/arxiv_2302_06084/MainResults.lean`](Papers/arxiv_2302_06084/MainResults.lean): Theorem 1 (`theorem_one_of_steps`, `theorem_one`), Corollary 1 (`corollary_one`), Corollary 2 (`corollary_two`), and concrete intended-domain non-vacuity witness (`main_results_nonvacuous`).
-- [`Papers/arxiv_2302_06084.lean`](Papers/arxiv_2302_06084/): public root module exporting all five submodules.
+- [`Papers/arxiv_2302_06084/`](Papers/arxiv_2302_06084/): public root module exporting all five submodules.
 
 ## Main Results Correspondence
 

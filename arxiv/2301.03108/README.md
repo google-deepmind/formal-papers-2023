@@ -25,7 +25,7 @@ Scope notes relative to the informal preprint:
 
 ## Module Map
 
-- [`Papers/arxiv-2301.03108.lean`](Papers/arxiv_2301_03108/): Root entrypoint exporting all six submodules.
+- [`Papers/arxiv_2301_03108/`](Papers/arxiv_2301_03108/): Root entrypoint exporting all six submodules.
 - [`Defs.lean`](Papers/arxiv_2301_03108/Defs.lean): Canonical (`CanonicalNCAlgebra`), Lie-type (`lieCoord`), and $R$-matrix (`RMatrixAlgebra`, `flipRMatrix`, `qTensor`, `heckeRMatrix`, `heckeOperator`) noncommutative spaces; polynomial and analytic Moyal/$q$-star operators; Jackson derivative series (`partialJacksonDeriv`, `jacksonSeriesDeriv`); scalar field Lagrangians; and `qQuadraticOperator` / `qStringLength`.
 - [`NoncommutativeSpaces.lean`](Papers/arxiv_2301_03108/NoncommutativeSpaces.lean): Section 2 — classical limits and Weyl algebra map for `CanonicalNCAlgebra`; 2D Euclidean smearing locus decomposition (`canonicalSmearedLocus_eq_union`), exact separation $\sqrt{2k}$ (`infDist_euclideanLinePos_neg`), and linear-in-$k$ disproof (`not_exists_linear_sep_constant`); Lie-type universal enveloping algebra properties and the `DeformedHeisenberg` rigidity counterexample (`not_nonempty_deformedHeisenberg_zero_lieEquiv`); and Hecke quantum plane isomorphism (`RMatrixAlgebra.quantumPlaneAlgEquiv`).
 - [`StarProducts.lean`](Papers/arxiv_2301_03108/StarProducts.lean): Section 3 (algebraic) — polynomial Moyal associativity (`moyalStarPoly_assoc`) and `CanonicalNCAlgebra` homomorphism into `MoyalPolyAlgebra` (`canonicalNCToMoyalPoly`); exact nested commutator identities (`nested_comm_identity`, `rMatrix_nested_comm`); and polynomial $q$-star commutator discrepancy (`qStarPoly_hecke_comm_diff`) and non-associativity (`qStarPoly_hecke_nonassoc`).

@@ -113,7 +113,7 @@ Mansoor Davoodi, Ana Batista, Abhishek Senapati, and Justin M. Calabrese,
   [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
 - **Warranty Disclaimer**: Provided as-is without warranties of any kind (see CC BY 4.0 Legal Code,
   Section 5).
-- **Modifications / Adaptation**: This repository (`Papers/arxiv_2301_03382.lean`,
+- **Modifications / Adaptation**: This repository (`Papers/arxiv_2301_03382/`,
   `Papers/arxiv_2301_03382/*.lean`, `Papers/arxiv_2301_03382/README.md`, and
   `## Formalization Notes`) is an AI-generated Lean 4 formalization adapted from the
   original LaTeX source preprint, formalized under Apache-2.0.

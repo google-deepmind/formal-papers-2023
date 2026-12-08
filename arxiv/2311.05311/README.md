@@ -189,7 +189,7 @@ The following minor formatting slips in the compiled TeX are adjusted silently i
 * **Disclaimer of Warranties**: The source work and this adaptation are provided on an "as-is"
   basis without warranties or representations of any kind (see Section 5 of the CC BY 4.0 legal
   code).
-* **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2311_05311.lean`,
+* **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2311_05311/`,
   the modules under `Papers/arxiv_2311_05311/`, and the accompanying `README.md`)
   is an AI-generated adaptation translated from `SubS23.tex`
   (compiled lines `1–506`, stopping strictly at `\end{document}`), with minor sign, update,
@@ -241,7 +241,7 @@ summary containing no further mathematical statements.
 
 | Module / File | Source Mapping (`SubS23.tex`) | Summary |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2311_05311.lean` | Umbrella (`lines 1–506`) | Re-exports all paper modules with full attribution and scope |
+| `Papers/arxiv_2311_05311/` | Umbrella (`lines 1–506`) | Re-exports all paper modules with full attribution and scope |
 | [`OptimalityAndNewton.lean`](Papers/arxiv_2311_05311/OptimalityAndNewton.lean) | Sec. 1 `(1.1)`–`(1.5)`, Sec. 2 Thm. 2.1, `(2.1)`–`(2.4)`, Alg. 1 | First-order optimality, Taylor quadratic model, exact Newton step, and Sec. 1–2 discrepancy witnesses |
 | [`NewtonGSOR.lean`](Papers/arxiv_2311_05311/NewtonGSOR.lean) | Sec. 2 `(2.5)`–`(2.7)`, `H_k = T_m - E_m - F_m`, Alg. 2 | Banded inner GJ/GGS/GSOR schemes, convergence & descent proofs, repaired Alg. 2, and Alg. 2 discrepancy witnesses |
 | [`NumericalExperiments.lean`](Papers/arxiv_2311_05311/NumericalExperiments.lean) | Sec. 3 Examples 3.1–3.2 | `LIARWHD` & `DIAG-AUP1` calculus, SPD bandings, non-diagonal-dominance, GSOR convergence, and non-convexity |

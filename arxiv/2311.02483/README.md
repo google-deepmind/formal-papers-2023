@@ -71,7 +71,7 @@ counterexamples and the intended distributivity law in `## Formalization Notes`.
 
 ## Module Map
 
-- `Papers/arxiv_2311_02483.lean`: top-level umbrella re-exporting all modules of the formalization.
+- `Papers/arxiv_2311_02483/`: top-level umbrella re-exporting all modules of the formalization.
 - `Papers/arxiv_2311_02483/Defs.lean`: bundled subalgebras (`QWSubalgebra`) of a quantum-Wajsberg
   algebra, the commutation relation `Commutes` ($x \mathcal{C} y$), the commutative center set
   `centerSet` ($\mathcal{Z}(X)$), quasi-linearity `IsQuasiLinear`, and the OML-center set

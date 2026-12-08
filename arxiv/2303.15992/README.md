@@ -81,7 +81,7 @@ In the proofs of Theorem 7 (line 857) and Theorem 3(i) (line 1298), `main.tex` r
 
 ## Scope
 
-Every definition, lemma, proposition, theorem, corollary, and mathematical remark in the compiled source (`arXiv:2303.15992`) is formalized in Lean 4 inside `namespace Papers.arxiv_2303_15992` and exported by `Papers/arxiv_2303_15992.lean`.
+Every definition, lemma, proposition, theorem, corollary, and mathematical remark in the compiled source (`arXiv:2303.15992`) is formalized in Lean 4 inside `namespace Papers.arxiv_2303_15992` and exported by `Papers/arxiv_2303_15992/`.
 
 - **Canonical Prerequisites**: Paper-independent continued-fraction and circle-rotation background is proved under standard Lean axioms in `PaperLib/Algebra/GeneralisedGaussKuzmin/{ModuloState,SkewProductBV,SkewSpectralGap,KestenMixing,DiamondVaaler,KhintchineLevy}.lean` and `PaperLib/Dynamics/Circle/{DenjoyKoksma,SmoothDerivBirkhoff}.lean`, building on upstream `Mathlib`, `TauCeti`, `PaperLib.Dynamics.Circle.{Ostrowski,OstrowskiBirkhoff,ConvergentError}`, `PaperLib.Dynamics.LinearDynamics.UpperDensity.Basic`, and `PaperLib.Algebra.ContinuedFractions.BorelBernstein`.
 - **Formalization Notes & Statement Discrepancies**: Five statement discrepancies in `arXiv:2303.15992` (normalized vs. unnormalized Kronecker discrepancy in Corollary 2, orbit-avoidance shift in Proposition 1.5, tail-sum vs. prefix-sum jump weights and translation invariance in Lemma 3.1/Theorems 7–8, even-`k` parity indicator in Lemma 3.6, and marginal congruence weight in Lemma 3.10) are documented with formal counterexamples and sharp amended theorems in `## Formalization Notes`. All divergent Khintchine upper-density theorems hold unconditionally for every monotone positive `ψ` with `∑ 1 / ψ(k + 1) = ∞`.

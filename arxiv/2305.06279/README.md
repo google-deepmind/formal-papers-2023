@@ -6,7 +6,7 @@ Lean 4 formalization of Yuanming Shi, Shuhao Xia, Yong Zhou, Yijie Mao, Chunxiao
 
 ## Modules
 
-- [`Papers/arxiv_2305_06279.lean`](Papers/arxiv_2305_06279/): Root umbrella importing all formalization modules below.
+- [`Papers/arxiv_2305_06279/`](Papers/arxiv_2305_06279/): Root umbrella importing all formalization modules below.
 - [`Defs.lean`](Papers/arxiv_2305_06279/Defs.lean): Section II.A — block parameter space `BlockParam`, additive local predictions `aggPrediction`, composite empirical risk `ermObjective`/`compositeErmObjective`, partial gradients `partialGrad`, full-batch gradient descent `gdStep`/`gdTrajectory` (Algorithm 1), and positive-diagonal covariance predicates `IsPosDiag`.
 - [`CloudRAN.lean`](Papers/arxiv_2305_06279/CloudRAN.lean): Section II.B — stacked RRH coordinates, uplink AirComp channel and quantization model, downlink broadcast and quantization model, exact Gaussian effective noise laws (`hasLaw_effectiveUplinkNoise`, `hasLaw_effectiveDownlinkNoise`), transmit power formulas, and Fischer capacity inequalities.
 - [`ZeroForcing.lean`](Papers/arxiv_2305_06279/ZeroForcing.lean): Section III.A — uplink zero-forcing precoding `zfUplinkScalar` and power control `zfPowerControlFactor`, downlink zero-forcing combining `zfDownlinkScalar`, first-order Taylor linearization (`linearizedAuxEstimate`), $C^2$ remainder and bias bounds (`abs_integral_auxEstimate_sub_le`), and Lemma 1 analysis.

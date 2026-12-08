@@ -15,7 +15,7 @@ Lean 4 formalization of **Sakshi Arya** and **Bharath K. Sriperumbudur**, *Kerne
 
 ## Module Structure
 
-Root export module: [`Papers/arxiv_2306_17329.lean`](Papers/arxiv_2306_17329/) (`Papers.arxiv_2306_17329`).
+Package modules: [`Papers/arxiv_2306_17329/`](Papers/arxiv_2306_17329/) (`Papers.arxiv_2306_17329`).
 
 | Module | Contents & Source Mapping |
 | :--- | :--- |

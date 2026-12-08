@@ -124,7 +124,7 @@ its proof do not hold without additional hypotheses:
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2307_04108.lean` | Top-level re-export module for `Papers.arxiv_2307_04108`. |
+| `Papers/arxiv_2307_04108/` | Top-level re-export module for `Papers.arxiv_2307_04108`. |
 | `Papers/arxiv_2307_04108/Defs.lean` | `LinearFisherMarket`, `IsMarketEquilibrium` (Definition 1), bang-per-buck KKT characterization, First Welfare Theorem (`IsParetoEfficient`), Shapley–Shubik trading post mechanism, `associatedUtility` ($\tilde{u}_i$), `logPriceUtility` ($u'_i$), `potentialPhi` ($\Phi$), `IsGeneric` (Definition 3), `bidGraph`, `prdStep`, `prdTrajectory`, `IsTLive`, and `stableSet`. |
 | `Papers/arxiv_2307_04108/SubsetUpdates.lean` | KL divergences (`InformationTheory.discreteKLDiv` and `bidKLDiv`), linear-Bregman identity (Lemma 9), unconditional price-to-bid KL contraction and sharp equality characterization (Lemma 10), variational uniqueness of `prdStep` (Lemma 11), and strict potential increase of subset PRD updates (Lemma 1). |
 | `Papers/arxiv_2307_04108/AssociatedGame.lean` | Exact potential property (Theorem 3), strategy-space convexity and compactness, strict and quantitative strong concavity (Lemma 3), first-order variational characterizations (Lemma 4), and simplex weight equalization (Lemma 5). |

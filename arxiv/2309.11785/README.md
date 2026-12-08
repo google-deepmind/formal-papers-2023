@@ -12,7 +12,7 @@ All definitions, lemmas, claims, theorems, and worked examples in the compiled s
 
 ## Module Map
 
-- `Papers/arxiv_2309_11785.lean` — Umbrella module re-exporting all submodules.
+- `Papers/arxiv_2309_11785/` — Umbrella module re-exporting all submodules.
 - `Papers/arxiv_2309_11785/Defs.lean` — Core definitions and structural lemmas:
   - Graph cut ratio `graphCutRatio`, graph Cheeger constant `graphCheegerConst` (**Definition 2.1**),
     Hoory–Linial–Wigderson edge-expansion constant `hlwExpansionConst` (using the standard

@@ -25,7 +25,7 @@ arguments and are not re-formalized here.
 
 ## Module Map
 
-- `Papers/arxiv_2304_11645.lean`: Public umbrella re-exporting all submodules.
+- `Papers/arxiv_2304_11645/`: Public umbrella re-exporting all submodules.
 - `Papers/arxiv_2304_11645/Defs.lean`: Core definitions (`LinearForestFree`,
   `CliqueLinearForestFree`, `exCliqueLinearForest`, `strongShift`, `IsKStable`, `IsKClosed`,
   `kClosure`), APIs, edge-count preservation under shifting and strong-shifting (`main.tex:148,

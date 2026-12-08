@@ -46,7 +46,7 @@ $d = 1$ is handled cleanly by splitting the `d = 1` case in `cor_elemSymmPolyCub
   - `PaperLib.Analysis.BooleanFunction.BohnenblustHille` — discrete Bohnenblust–Hille
     inequality on $(\mathrm{Fin}\,n \to \mathrm{Bool}) \to \mathbb{R}$ and Kahane–Salem–Zygmund
     exponent optimality.
-- **Layer 4 (`Papers/arxiv_2311_09021/` & `Papers/arxiv_2311_09021.lean`)**:
+- **Layer 4 (`Papers/arxiv_2311_09021/` & `Papers/arxiv_2311_09021/`)**:
   - `Defs.lean`: Walsh spectral band/low/tail/mid subspaces, `cubeELpNorm`, `cubeLpLinearEquiv`,
     `tailInfDist`, unified Hahn–Banach tail-distance attainment and duality, `momentCompConst`,
     `fourierVec`, `elemSymmPolyCube`, and `Fin 3 → Bool` witnesses.

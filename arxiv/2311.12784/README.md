@@ -142,7 +142,7 @@ exact-divisibility case (`4.5 * log (1 / δ)` integer groups of equal size `b`, 
 
 ## Module Map
 
-Root umbrella: [`Papers/arxiv_2311_12784.lean`](Papers/arxiv_2311_12784/) (`Papers.arxiv_2311_12784`).
+Package modules: [`Papers/arxiv_2311_12784/`](Papers/arxiv_2311_12784/) (`Papers.arxiv_2311_12784`).
 
 | Module | Contents & Source Correspondence |
 |:--- |:--- |

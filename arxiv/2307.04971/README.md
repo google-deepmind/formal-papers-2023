@@ -59,7 +59,7 @@ All formalizable mathematical statements in Sections 1–3 of `Hua-DiscHardyCoun
 
 ## Module Structure
 
-- [`Papers/arxiv-2307.04971.lean`](Papers/arxiv_2307_04971/): umbrella module re-exporting both submodules under `namespace Papers.arxiv_2307_04971`.
+- [`Papers/arxiv_2307_04971/`](Papers/arxiv_2307_04971/): umbrella module re-exporting both submodules under `namespace Papers.arxiv_2307_04971`.
 - [`ChangeOfVariable.lean`](Papers/arxiv_2307_04971/ChangeOfVariable.lean):
   - **Cesàro means**: `cesaroMean`, `cesaroMean_add`, `cesaroMean_smul`, `norm_cesaroMean_le`.
   - **Counting sets (`J_m(s)` and `I_m(s)`)**: `covPrefixSet`, `covIndexSet`, `card_covPrefixSet_lt`, `covIndexSet_eq_sdiff`, `card_covIndexSet_eq_sub`, `card_covIndexSet_le_ceil_inv`.

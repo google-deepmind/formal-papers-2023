@@ -37,4 +37,4 @@ The formalization covers all mathematical models, propositions, and theorems in 
 | `Papers/arxiv_2308_11477/Separation.lean` | Section 3.3 (Model (8)) | `IsSeparationFeasible`, `separationObjective`, `rowToSeparation_isFeasible`, `realizeUnlabeledRow`, `isSeparationFeasible_realizable`, `separationObjective_le_one_of_isMasterNewFeasible` |
 | `Papers/arxiv_2308_11477/Subproblem.lean` | Sections 2 & 3.1 (Models (2), (3)) | `weightedReducedCost`, `subOldObjective`, `IsSubOldFeasible`, `subNewObjective`, `IsSubNewFeasible`, `exists_isSubNewFeasible_of_path`, `exists_path_weightedReducedCost_ge_of_isSubNewFeasible`, `forall_subNewObjective_le_zero_iff` |
 | `Papers/arxiv_2308_11477/Preprocessing.lean` | Sections 4.1 & 4.2 | `IsReachableNode`, `RowEquivalentOnReachable`, `isReachableNode_iff_of_rowEquivalentOnReachable`, `followsPath_iff_of_rowEquivalentOnReachable`, `mergeWeight`, `weightedMasterObjective_merge_eq`, `weightedReducedCost_merge_eq` |
-| `Papers/arxiv_2308_11477.lean` | All | Public umbrella module re-exporting all five modules |
+| `Papers/arxiv_2308_11477/` | All | Public umbrella module re-exporting all five modules |

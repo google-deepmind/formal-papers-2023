@@ -23,7 +23,7 @@ Lean 4 formalization of Ryu Sasaki's *Rahman polynomials*, proving the construct
 
 | Module | Contents |
 | :--- | :--- |
-| [`../arxiv_2310_17853.lean`](Papers/arxiv_2310_17853/) | Umbrella module re-exporting all formalization leaves |
+| [`Papers/arxiv_2310_17853/`](Papers/arxiv_2310_17853/) | Umbrella module re-exporting all formalization leaves |
 | [`Defs.lean`](Papers/arxiv_2310_17853/Defs.lean) | Markov chain predicates (reusing `ProbabilityTheory.IsProbDist` and `Matrix.colStochastic`), simplex lattice $\mathcal{X}$, binomial/multinomial weights (bridged to `TauCeti.Probability.multinomialWeightReal`), kernels $K_n^{(1)}, K_n^{(2)}$, reversible weights $\bm{\eta}^{(1)}, \bm{\eta}^{(2)}$ |
 | [`PolynomialDefs.lean`](Papers/arxiv_2310_17853/PolynomialDefs.lean) | Aomoto--Gelfand hypergeometric polynomials $P_{\bm{m}}(\bm{x}; \bm{u})$, `MvPolynomial` lift, Mizukawa generating function $G(\bm{x}; \bm{u}, \bm{t})$, characteristic matrices $F^{(1)}, F^{(2)}$, system parameters $u^{(1)}, u^{(2)}$, multiplicative spectrum $\mathcal{E}(\bm{m})$ |
 | [`ReversibleMarkov.lean`](Papers/arxiv_2310_17853/ReversibleMarkov.lean) | Section 2.1 reversible Markov spectral theory (Proposition 2.1, Remark 2.2, Theorem 2.3), kernel conservation of probability, $K_n^{(1)}$ positivity, $K_n^{(2)}$ sharp positivity / primitivity, odds correspondence, detailed balance |

@@ -90,7 +90,7 @@ For a fixed integer $m \ge 1$ and $\theta = 1 / \sqrt{m}$, every $x \in [0, \the
 2. **Jarník-type dimension bounds (Section 4)**: Mass-distribution lower bound criterion, cylinder-covering upper bound criterion, explicit two-sided bounds on $\dim_H(E_M)$, $\dim_H(E) = 1$ for bounded-digit irrationals $E = \bigcup_{M \ge m} E_M$, and strict improvement over Jarník's regular continued fraction bounds (`(3.6)`).
 3. **Extreme-value exceptional sets (Section 5)**: Full Hausdorff dimension $\dim_H(E(0)) = 1$, inclusion $E_M(\eta, k_0) \subseteq E(\eta)$, admissible cylinder and fundamental-interval intersection decompositions (`(5.2)`), multi-index continuant deletion and admissible cylinder diameter lower bounds, separation gap bounds, local $\frac{1}{1+\varepsilon}$-Hölder continuity and dimension preservation of the square-index collapsing map $f$, and the main theorem $\dim_H(E(\eta)) = 1$ for all $\eta \ge 0$.
 
-All definitions, lemmas, theorems, and local instances are scoped inside `namespace Papers.arxiv_2309_12662` and re-exported by [`Papers/arxiv_2309_12662.lean`](Papers/arxiv_2309_12662/). Boundary and threshold clarifications observed during formalization are documented with explicit Lean counterexamples and amended statements in `## Formalization Notes`.
+All definitions, lemmas, theorems, and local instances are scoped inside `namespace Papers.arxiv_2309_12662` and re-exported by [`Papers/arxiv_2309_12662/`](Papers/arxiv_2309_12662/). Boundary and threshold clarifications observed during formalization are documented with explicit Lean counterexamples and amended statements in `## Formalization Notes`.
 
 ---
 

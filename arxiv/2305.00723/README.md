@@ -62,7 +62,7 @@ conservation/dissipation properties underlying those experiments are formalized.
 
 ## Module Map
 
-- `Papers.arxiv_2305_00723` (`Papers/arxiv_2305_00723.lean`): root umbrella re-exporting all
+- `Papers.arxiv_2305_00723` (`Papers/arxiv_2305_00723/`): root umbrella re-exporting all
   eleven paper submodules.
 - `Papers.arxiv_2305_00723.Defs` (`Papers/arxiv_2305_00723/Defs.lean`): ResNet updates,
   substepped integrators, rollout losses, semi-discrete quadratic PDE right-hand sides (via

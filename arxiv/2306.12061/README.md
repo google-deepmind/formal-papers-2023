@@ -5,7 +5,7 @@
 **Title**: *On the accumulation points of non-periodic orbits of a difference equation of fourth order*  
 **Authors**: Antonio Linero Bas, Víctor Mañosa, and Daniel Nieves Roldán  
 **Source**: `LinManNiev-2023.tex`  
-**Umbrella module**: `Papers/arxiv_2306_12061.lean` (`'Papers.arxiv_2306_12061'`)
+**Package modules**: `Papers/arxiv_2306_12061/` (`'Papers.arxiv_2306_12061'`)
 
 ## Source & Attribution
 

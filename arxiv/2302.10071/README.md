@@ -88,7 +88,7 @@ The notes below record mathematical discrepancies found while formalizing the co
 | §4 `R_T = 0` theorem (Theorem 10) | [`TiltedKites.lean`](Papers/arxiv_2302_10071/TiltedKites.lean) | `equal_angles_of_tiltedRT_eq_zero`, `tiltedRT_eq_zero_of_ad_eq_bc`, `tiltedRT_ad_eq_bc_kite_counterexample`, `thm_RT_eq_zero_nondegenerate`, `thm_RT_eq_zero_degenerate`, `tiltedRT_nondegenerate_witness` |
 | §4 Reflection theorem (`R_T(A,B,C',D) = 0 ↔ P_T Q_T = 0`, Theorem 11) | [`TiltedKites.lean`](Papers/arxiv_2302_10071/TiltedKites.lean) | `tiltedRTPts_sub_tiltedPT_mul_tiltedQT`, `tiltedRTPts_reflection_bd`, `tiltedKTPts_reflection_bd`, `tiltedRT_reflection_iff` |
 | §5 Symmetric `K₁, R₁` & Gröbner `K_G, Q_G, R_G` | [`Polynomials.lean`](Papers/arxiv_2302_10071/Polynomials.lean), [`TiltedKites.lean`](Papers/arxiv_2302_10071/TiltedKites.lean) | `symK1`, `symR1`, `groebnerKG`, `groebnerQG`, `groebnerRG`, `sym_identity1`..`sym_identity_sum_sq`, `groebner_identity`, `groebner_identity_fin_two` |
-| Umbrella re-export | [`../arxiv_2302_10071.lean`](Papers/arxiv_2302_10071/) | Re-exports all four submodules |
+| Umbrella re-export | [`Papers/arxiv_2302_10071/`](Papers/arxiv_2302_10071/) | Re-exports all four submodules |
 
 ## Building
 

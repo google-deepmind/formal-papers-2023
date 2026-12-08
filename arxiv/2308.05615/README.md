@@ -49,7 +49,7 @@ All counterexamples below are verified in Lean 4 under standard Lean axioms (`pr
 
 ## Module Map
 
-Root import module: [Papers/arxiv_2308_05615.lean](Papers/arxiv_2308_05615/)
+Package modules: [Papers/arxiv_2308_05615/](Papers/arxiv_2308_05615/)
 
 | Module | Source Section | Key Declarations |
 |:--- |:--- |:--- |

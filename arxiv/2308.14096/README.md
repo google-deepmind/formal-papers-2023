@@ -84,7 +84,7 @@ Reusable paper-independent theory in `PaperLib/`:
 | [`ExtensionalModifiedRealizability.lean`](Papers/arxiv_2308_14096/ExtensionalModifiedRealizability.lean) | Structural quasi-implicativity of `PER(P)`, `ExtMRPred`, `extMREquivModification`, `extMRTripos`, `isNucleus_meet`, domain-restriction nucleus `k` | `{triposT}`, `{PERtrip}`, `{domnucl}`(iii) |
 | [`DeVriesTripos.lean`](Papers/arxiv_2308_14096/DeVriesTripos.lean) | `DeVriesPred`, `deVriesIndexedPreorder`, commuting nuclei (`{domnucl}`(i)–(iv)), shift nucleus `j`, `deVriesShiftArrowAlgebra` (`B^{jk}`), `deVriesEquivShiftArrowAlgebra`, `deVriesTripos` | `{meestripos}`, `{domnucl}`, `{arrowalgfordevries}` |
 
-Root export: [`../arxiv-2308.14096.lean`](Papers/arxiv_2308_14096/) (`public import`s all 16 paper
+Root export: [`Papers/arxiv_2308_14096/`](Papers/arxiv_2308_14096/) (`public import`s all 16 paper
 modules).
 
 ## Source-to-Lean Correspondence

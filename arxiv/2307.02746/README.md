@@ -34,7 +34,7 @@ During formalization of `main.tex` (`arXiv:2307.02746v1`), six typographical or 
 
 | File | Paper Coverage | Key Declarations |
 | --- | --- | --- |
-| `Papers/arxiv_2307_02746.lean` | Umbrella re-export | Imports all paper modules |
+| `Papers/arxiv_2307_02746/` | Umbrella re-export | Imports all paper modules |
 | `Papers/arxiv_2307_02746/StarlikeHalfCoeffs.lean` | Lemma 1.1, Eq. (1.7), Eqs. (2.2)–(2.8), rotational reduction | `lem_liberaZlotkiewicz_four`, `starlikeHalfCaratheodory`, `invTaylorCoeff_two_of_isStarlikeOfOrder_half`..`five`, `taylorHankelDet_localInvZero_three_one_eq_caratheodory_poly`, `taylorHankelDet_three_one_eq_caratheodory_poly`, `exists_conj_unit_isStarlikeOfOrder_half_coeff_one_nonneg` |
 | `Papers/arxiv_2307_02746/CuboidOptimization.lean` | Parameterization Eq. (2.9), triangle bound Eq. (2.10), closed-cuboid Cases 1–4 | `hankelInvPoly_eq_param`, `hankelDirPoly_eq_param`, `cuboidMajorant`, `norm_hankelInvPoly_le_cuboidMajorant`, `norm_hankelDirPoly_le_cuboidMajorant`, `cuboidMajorant_le_1024`, `cuboidBoundInv_edge_x_one_le`, `cuboidMajorant_edge_c_zero_y_zero_le`, `cuboidMajorant_zero_zero_one` |
 | `Papers/arxiv_2307_02746/MainResult.lean` | Extremal Eq. (2.1), Theorem 2.1, Questions 1.1–1.2, Remark 2.1(i)–(ii), Marx–Strohhäcker convex corollary, source formula comparison witnesses | `extremalCubeRoot`, `isStarlikeOfOrder_half_extremalCubeRoot`, `theorem_2_1_bound`, `theorem_2_1_invFunOn_bound`, `theorem_2_1_sharp`, `isGreatest_norm_hankelInv_isStarlikeOfOrder_half`, `sSup_norm_hankelInv_isStarlikeOfOrder_half`, `norm_taylorHankelDet_three_one_le_one_ninth_of_isStarlikeOfOrder_half`, `sSup_norm_hankelInv_eq_sSup_norm_hankel`, `norm_taylorHankelDet_localInvZero_le_one_ninth_of_isConvexAnalytic` |

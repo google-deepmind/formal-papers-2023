@@ -68,7 +68,7 @@ unconditionally under standard Lean axioms.
 
 ### Paper Modules (`namespace Papers.arxiv_2303_08776`)
 
-- `Papers/arxiv_2303_08776.lean`: top-level umbrella module.
+- `Papers/arxiv_2303_08776/`: top-level umbrella module.
 - `Papers/arxiv_2303_08776/SystemListColoring.lean`:
   - Section 1 (`main.tex:88–96`): `chromaticNumber_cycleMatroid_eq_arboricity`,
     `isGreatest_ceil_div_rk_chromaticNumber`, `chromaticNumber_eq_sSup_ceil_div_rk`,

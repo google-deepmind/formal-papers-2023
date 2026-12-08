@@ -16,7 +16,7 @@
 
 This directory contains a complete, `sorry`-free Lean 4 formalization of every compiled definition, lemma, proposition, theorem, corollary, and main example in `ffschur.tex` (Sections 2–5 and Appendix A), proved entirely under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with zero custom axioms.
 
-All declarations live strictly inside `namespace Papers.arxiv_2301_12110` and are re-exported by [`Papers/arxiv_2301_12110.lean`](Papers/arxiv_2301_12110/). The formalization builds directly on canonical shared carriers:
+All declarations live strictly inside `namespace Papers.arxiv_2301_12110` under [`Papers/arxiv_2301_12110/`](Papers/arxiv_2301_12110/). The formalization builds directly on canonical shared carriers:
 - `YoungDiagram` (`Mathlib.Combinatorics.Young.YoungDiagram`),
 - `YoungDiagram.shiftedBetaSet` and `Abacus.IsMayaSet` (`PaperLib.Combinatorics.Young.Abacus`),
 - `YoungDiagram.frobeniusArm`, `YoungDiagram.frobeniusLeg`, `YoungDiagram.durfee` (`PaperLib.Combinatorics.Young.FrobeniusSymbol`),

@@ -40,7 +40,7 @@ The formalization establishes:
 - `Papers/arxiv_2307_08832/ResponseTree.lean`: inductive `ResponseTree`, `ResponseTree.IsValid`, `TreeDecomposition`, constructive `exists_treeDecomposition`, `TreeDecomposition.edge_partition`, `optCost`, `onCost`, root-to-leaf path distance `LeafPath.length`, `leafDist`, `serverLeafDist`, `rootOnlineServerLeafDist`, `weightedTreeCost`, and `levelRequests`.
 - `Papers/arxiv_2307_08832/UpperBound.lean`: Lemmas `lm:edge-bound`, `lm:ld-bound`, `lm:recursive-formula`, `lm:bounded-tree` (`lemma 5`), `lm:ai=1 case`, the server-splitting reduction, and Theorem `thm:comp. general k`.
 - `Papers/arxiv_2307_08832/LowerBound.lean`: real-line lower-bound family `lowerBoundInstance`, uniqueness of `lowerBoundGreedy`, exact costs, Theorem `thm:kweak_lowerbound`, and non-degenerate intended-domain witnesses (`nonvacuity_upper_bound`, `nonvacuity_branching_responseTree_and_cycle`).
-- `Papers/arxiv_2307_08832.lean`: top-level module importing all components above.
+- `Papers/arxiv_2307_08832/`: top-level module importing all components above.
 
 ## Correspondence with Source Paper
 

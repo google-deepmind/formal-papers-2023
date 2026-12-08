@@ -33,7 +33,7 @@ proofs are outside the scope of proved theorems.
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2308_06837.lean` | Top-level umbrella importing all modules below. |
+| `Papers/arxiv_2308_06837/` | Top-level umbrella importing all modules below. |
 | `Papers/arxiv_2308_06837/Basic.lean` | Definitions of verbally closed, algebraically closed (`TauCeti.GroupAlgGeom.GX`/`V`), strongly verbally closed groups; pure (`p`-pure) and isolated subgroups; prime-power purity criterion; commuting subgroup products, direct factors, direct-factor heredity of strong verbal closedness, and infinite decomposability. |
 | `Papers/arxiv_2308_06837/FunctionLemma.lean` | Schanuel's theorem (`[Sch74]`), explicit construction of `S = (ℤ/p^kℤ)^m \ p(ℤ/p^kℤ)^m` and low-degree zero-constant-term polynomial subgroup `F`, the Function Lemma, and the sharp constant-term power bound `k ≤ p^(k - 1)`. |
 | `Papers/arxiv_2308_06837/SemidirectConstruction.lean` | Semidirect product `(S → H) ⋊ F`, diagonal embedding, free-group exponent-sum reduction via Nielsen transvections, the Verbal-closedness lemma, and the Algebraic-non-closedness lemma. |

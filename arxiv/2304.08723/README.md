@@ -80,7 +80,7 @@ This formalization covers all mathematical definitions, algebraic identities, va
 
 ## Module Map
 
-Root umbrella module: `Papers/arxiv_2304_08723.lean`.
+Root umbrella module: `Papers/arxiv_2304_08723/`.
 
 | Module | Source Coverage | Key Formalized Results |
 |:--- |:--- |:--- |

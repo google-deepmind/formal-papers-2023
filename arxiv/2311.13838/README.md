@@ -195,7 +195,7 @@ vector spaces `(E : Type*) [NormedAddCommGroup E] [NormedSpace ℝ E]` with cont
 | `Papers/arxiv_2311_13838/DualAccuracy.lean` | §8 | Primal-dual gap bounds `methodSGM3_primal_dual_gap` / `methodSGM4_primal_dual_gap`, Example 4 `example4_noSlater`, Theorem 6 `methodSGM3_dual_rate` / `methodSGM4_dual_rate`, Slater bounds `methodSGM3_slater_dual_rate` / `methodSGM4_slater_dual_rate` |
 | `Papers/arxiv_2311_13838/UnboundedBregman.lean` | §9 (Part 1) | `IsIncreasingNonnegSeq`, `IsMethodSGM5Traj`, `IsFirstArgBregmanConvex`, Example 5 simplex KL convexity `isFirstArgBregmanConvex_posSimplex_negEntropy`, Lemma 6 `bregmanDiffSeq_succ_le`, `bregman_sum_le` |
 | `Papers/arxiv_2311_13838/UnboundedFeasible.lean` | §9 (Part 2) | `unboundedApproxDual`, `restrictedDualFunc`, Theorem 7 (`unboundedActiveObjSet_nonempty_and_pos`, `bestTestObjVal_sub_restrictedDualFunc_le`, `bestTestObjVal_sub_sInf_feasible_le`), `sqrtGammaSeq` schedule, unconstrained Euclidean update `sgm5_univ_quadProx_sqrtGammaSeq_step` |
-| `Papers/arxiv_2311_13838.lean` | All | Top-level umbrella module exporting `Papers.arxiv_2311_13838` |
+| `Papers/arxiv_2311_13838/` | All | Top-level umbrella module exporting `Papers.arxiv_2311_13838` |
 
 ## Verification
 

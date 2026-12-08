@@ -33,7 +33,7 @@ Four statement discrepancies in `arXiv:2311.07411v3`—the entropy-regularizatio
 
 ### Paper Modules (`Papers/arxiv_2311_07411/`)
 
-- [`Papers/arxiv_2311_07411.lean`](Papers/arxiv_2311_07411/): root module re-exporting all modules below.
+- [`Papers/arxiv_2311_07411/`](Papers/arxiv_2311_07411/): root module re-exporting all modules below.
 - [`Defs.lean`](Papers/arxiv_2311_07411/Defs.lean): optimal parameter set (`optimalParamSet`), warm-start exploration (`IsWarmStart`, Assumption 1), stochastic policy gradient iterates (`spgIterate`), zero-mean Markov noise (`IsMarkovZeroMeanNoise`, Assumption 2), conditional LMGF (`condLMGF`), sub-Gaussian noise (`IsSubGaussianNoise`, Assumption 3), Lipschitz conditional LMGF (`IsLipschitzCondLMGF`, Assumption 4), and `Fin 2 × Fin 2` Rademacher witness.
 - [`SmoothnessAndMGF.lean`](Papers/arxiv_2311_07411/SmoothnessAndMGF.lean): Lemma 1 (`exists_smooth_mdpRegCostValue_softmax`), gradient-norm suboptimality bound, and conditional norm-squared MGF bound (`condNormSqMGF_le_exp_of_isSubGaussianNoise`).
 - [`PolyakLojasiewicz.lean`](Papers/arxiv_2311_07411/PolyakLojasiewicz.lean): Lemma 2 (`softmaxPlConst_pl_ineq_of_warmStart`) and high-probability uniform PL trajectory floor (`exists_pos_softmaxPlConst_spgIterate_prob_ge`, `exists_pos_softmaxPlConst_spgIterate_prob_ge_of_sched`) via Doob's $L^2$ maximal inequality.

@@ -85,7 +85,7 @@ The notes below record three mathematical discrepancies identified while formali
 
 | Module | Contents |
 |:--- |:--- |
-| [`Papers/arxiv_2302_10726.lean`](Papers/arxiv_2302_10726/) | Root umbrella re-exporting all 12 paper modules |
+| [`Papers/arxiv_2302_10726/`](Papers/arxiv_2302_10726/) | Root umbrella re-exporting all 12 paper modules |
 | [`Defs.lean`](Papers/arxiv_2302_10726/Defs.lean) | Seminorms, risks, `IsERM`, `IsPopMinimizer`, `HasLocalNormCondition`, `StrongConvexLipCondition`, multiplier processes |
 | [`Covering.lean`](Papers/arxiv_2302_10726/Covering.lean) | Spectral square-root pseudoinverse identities and `lem:covering` |
 | [`Properties.lean`](Papers/arxiv_2302_10726/Properties.lean) | `prof:exp-concavity`, continuity, ERM localization, `prop:boundedness` |

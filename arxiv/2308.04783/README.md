@@ -34,7 +34,7 @@ All sound definitions, conformal transformation identities, Theorem 1 (Gover & N
 
 ### Paper-Specific Modules (`Papers/arxiv_2308_04783/`)
 
-- `Papers/arxiv_2308_04783.lean`: Top-level umbrella re-exporting all paper modules.
+- `Papers/arxiv_2308_04783/`: Top-level umbrella re-exporting all paper modules.
 - `Papers/arxiv_2308_04783/Defs.lean`: Section 2 conformal relations (Eqs. 1–10), Definitions 1–2 (`MetricConcomitant` with `metricConcomitant_weylScalar`, `IsConformallyCovariantWeight`, `IsConformallyCovariantWeightOn`, Eq. 11), `eq_36a_weyl_cov_weight_neg_two`, and canonical recalls + local isometry / local conformality predicates.
 - `Papers/arxiv_2308_04783/ConformalEinstein.lean`: Section 3 identities (Eqs. 12, 14–17, 19, 23), Theorem 1 (Eq. 13, `theorem_1_ideal_einstein`, `theorem_1_ideal_einstein_at`, `theorem_1_goverNurowskiTensor_conformalInvariance`), and witnesses (`witness_theorem_1_positive`, `witness_theorem_1_negative`, `witness_theorem_1_kerrNUT`).
 - `Papers/arxiv_2308_04783/PetrovKerrPhysical.lean`: Section 4 concomitants (Eqs. 24–28, 30, 34–35), Theorem 2 (Eqs. 29–30, `theorem_2_petrov_type_D_at`, `theorem_2_petrov_type_D`, positive/negative witnesses), necessity for physical Kerr and Kerr–NUT (`kerr_satisfies_theorem_3_conditions`, `kerrNUT_satisfies_remark_1_conditions`), unconditional refutations (`refute_theorem_3_kerr_local`, `refute_remark_1_kerr_nut`), and standing non-vacuity (`nonvacuity_theorem_3_standing`).

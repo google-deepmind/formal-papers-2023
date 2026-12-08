@@ -37,7 +37,7 @@ The formalization establishes every step of the paper's variational derivation o
 | Section 3, distributional test identities (`\eqref{ultima}`) | [`Papers/arxiv_2304_15007/TestIdentities.lean`](Papers/arxiv_2304_15007/TestIdentities.lean) | `physicalMinimizer_secondDeriv_test_identity`, `physicalMinimizer_test_identity` |
 | Section 3, weak-$*$ second-derivative convergence | [`Papers/arxiv_2304_15007/SecondDerivConvergence.lean`](Papers/arxiv_2304_15007/SecondDerivConvergence.lean) | `physicalMinimizer_secondDeriv_eLpNorm_top_le_inv_mul`, `tendsto_integral_inner_secondDeriv` |
 | Section 1 & Section 3, Theorem 1.1 | [`Papers/arxiv_2304_15007/MainTheorem.lean`](Papers/arxiv_2304_15007/MainTheorem.lean) | `tendstoWeakStarW2InfOn_physicalMinimizer`, `newton_second_law_variational_limit`, `newton_second_law_variational_limit_nonempty_witness` |
-| Root export module | [`Papers/arxiv_2304_15007.lean`](Papers/arxiv_2304_15007/) | Imports and re-exports all modules above |
+| Root export module | [`Papers/arxiv_2304_15007/`](Papers/arxiv_2304_15007/) | Imports and re-exports all modules above |
 
 Reusable half-line Sobolev and interval smooth-approximation foundations are factored into `PaperLib/Analysis/Sobolev/ExpWeightMeasure.lean`, `PaperLib/Analysis/Sobolev/HalfLineW21/Basic.lean`, `PaperLib/Analysis/Sobolev/HalfLineW21/Calculus.lean`, and `PaperLib/Analysis/Sobolev/IntervalSmoothApprox.lean`.
 
@@ -53,5 +53,5 @@ None.
 - **Source:** [arXiv:2304.15007v1](https://arxiv.org/abs/2304.15007) (`arXiv:2304.15007v1`); published in *Advances in Continuous and Discrete Models* (2023), 20:2023, DOI: [10.1186/s13662-023-03766-4](https://doi.org/10.1186/s13662-023-03766-4)
 - **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties:** In accordance with Section 5 of the CC BY 4.0 license, the original work and this formalization are provided as-is without warranties of any kind.
-- **Adaptation Notice:** The Lean 4 formalization files (`Papers/arxiv_2304_15007.lean` and `Papers/arxiv_2304_15007/*.lean`) and `README.md` are an AI-generated formalization adapted from the source paper above.
+- **Adaptation Notice:** The Lean 4 formalization files (`Papers/arxiv_2304_15007/` and `Papers/arxiv_2304_15007/*.lean`) and `README.md` are an AI-generated formalization adapted from the source paper above.
 - **Non-Endorsement:** Neither Edoardo Mainini nor Danilo Percivale has reviewed or endorsed this Lean 4 formalization.

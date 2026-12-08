@@ -44,7 +44,7 @@ explicit `ℤ₅`-symmetric base covers for `k ∈ {23, ..., 41, 53}` using pure
 | `Papers/arxiv_2306_07574/FurtherStability.lean` | §3.2 | Section 3.2 Claim (`cyclic_bad_or_switchable_dichotomy`), Theorem 3.1 (`further_stability`, `further_stability_affine`), and tightness example for part (a) (`tight_example_gt_one`). |
 | `Papers/arxiv_2306_07574/SixDimCovers.lean` | §1.2, §4.1, App. A | `harmonic_six`, kernel-decidable weighted cover verifier, Appendix A Table 2 (`appendixACover20`, `almostCoverMin_six_twenty`), 17 verified base covers, and Theorem 1.5 (`almostCoverMin_six_eq`). |
 | `Papers/arxiv_2306_07574/LowerBoundImprovement.lean` | §4.1–§4.2 | Weight-`1`-only criterion for `Q⁶` (`six_dim_tight_cover_all_weight_one`), slack identity (`cover_card_sub_harmonic_mul`, eq. (5)), Theorem 4.1 (`ceil_harmonic_mul_add_one_le_almostCoverMin`, `eventually_infinite_strict_lower_bound`), and Section 4.2 Remark (`strict_lower_bound_of_modEq_neg_r`). |
-| `Papers/arxiv_2306_07574.lean` | — | Umbrella module re-exporting all submodules above. |
+| `Papers/arxiv_2306_07574/` | — | Umbrella module re-exporting all submodules above. |
 
 ## Paper-to-Lean Correspondence
 

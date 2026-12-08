@@ -21,7 +21,7 @@ where $I(f, r)$ is an odd polynomial of degree at most $2\lfloor n/2\rfloor + 1$
 
 | Module | Contents |
 | :--- | :--- |
-| [`Papers/arxiv-2307.09599.lean`](Papers/arxiv_2307_09599/) | Top-level public re-export module |
+| [`Papers/arxiv_2307_09599/`](Papers/arxiv_2307_09599/) | Top-level public re-export module |
 | [`Defs.lean`](Papers/arxiv_2307_09599/Defs.lean) | Filippov piecewise-smooth vector field, Sotomayor–Teixeira regularization $\varphi_w$, crossing region $\Sigma^c$, periodic orbits, limit cycles, center-circle bifurcation, polar transformation, and $F_0(r)$ |
 | [`AveragedPoly.lean`](Papers/arxiv_2307_09599/AveragedPoly.lean) | Trigonometric integral formulas, polynomial representation of $F_0(r)$, Descartes' rule of signs (Theorem 4), and constructive realization of $\lfloor n/2\rfloor + \lfloor m/2\rfloor + 1$ simple positive zeros |
 | [`Example.lean`](Papers/arxiv_2307_09599/Example.lean) | Section 4 worked example ($n = 4, m = 2$): linear system for $a_0, a_2, a_4, b_0$, exact roots $r = 1, 2, 3, 4$, nonvanishing derivatives, and stability sign profile |

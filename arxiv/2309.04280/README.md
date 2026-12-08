@@ -60,7 +60,7 @@ Three minor statement/diagram discrepancies in `arXiv:2309.04280v1`—the omitte
 
 | File | Paper Sections & Results (`rough.tex`) |
 |:--- |:--- |
-| `Papers/arxiv_2309_04280.lean` | Umbrella module re-exporting all formalization submodules. |
+| `Papers/arxiv_2309_04280/` | Umbrella module re-exporting all formalization submodules. |
 | `Papers/arxiv_2309_04280/Defs.lean` | §§2–4 definitions: Conditions `(D)`, `(ID)`, `(C)`; finite-range preservation (Lemma 2.2); induced crisp quasiorders $R(F)$ and $\varrho(G)$ (Definition 3.1, Proposition 3.2, Corollary 3.3, Proposition 3.4); factor-set equivalences and partial orders. |
 | `Papers/arxiv_2309_04280/EquivalenceClasses.lean` | §4 factor-poset structure: equivalence classes, comparison of $R(F)$ and $\varrho(G)$, and maximal equivalence classes (Lemma 4.1, Corollary 4.2, Proposition 4.3, Corollary 4.4, Propositions 4.5–4.6, Corollaries 4.7–4.8). |
 | `Papers/arxiv_2309_04280/ErrataCounterexamples.lean` | §2 & §4 formalization notes: compiling counterexamples showing that Condition `(ID)` as literally stated requires left-continuity of $\odot$ in the $S$-implicator disjunct and reflexivity of $\theta$ (Propositions 3.2 and 7.2). |

@@ -29,7 +29,7 @@ A Euclidean triangle is *equable* if its perimeter equals its area. While the fi
 
 All declarations live inside `namespace Papers.arxiv_2309_04476`:
 
-- `Papers/arxiv_2309_04476.lean`: Public umbrella module re-exporting `EisensteinLattice` and `Classification`.
+- `Papers/arxiv_2309_04476/`: Public umbrella module re-exporting `EisensteinLattice` and `Classification`.
 - `Papers/arxiv_2309_04476/EisensteinLattice.lean`:
   - Defines $\omega = -\frac{1}{2} + i\frac{\sqrt{3}}{2}$ (`eisensteinOmega`), the embedding `eisensteinComplexLift` from `AlternatingSignMatrix.EisensteinInt` into $\mathbb{C}$, the Eisenstein lattice `eisensteinLattice : Submodule ℤ ℂ`, and its $\mathbb{R}$-basis `eisensteinRealBasis`.
   - Proves the squared-norm formula $|a_1 + a_2 \omega|^2 = a_1^2 - a_1 a_2 + a_2^2 \in \mathbb{N}$ (`normSq_int_add_int_mul_omega`, `dist_sq_mem_eisensteinLattice_isNat`) and the triangle area formula $\mathrm{Area}(A, B, 0) = \frac{\sqrt{3}}{4}|a_1 b_2 - a_2 b_1|$ (`triangle_volume_eisenstein`, `triangle_signed_volume_eisenstein`).

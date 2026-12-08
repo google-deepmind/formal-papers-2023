@@ -24,7 +24,7 @@ solution bounds from `CslibFrontier`, together with `Mathlib`.
 
 ## Module Overview
 
-Top-level entry point: `Papers/arxiv_2311_04031.lean` (`Papers.arxiv_2311_04031`).
+Top-level entry point: `Papers/arxiv_2311_04031/` (`Papers.arxiv_2311_04031`).
 
 | Module | Contents |
 | :--- | :--- |

@@ -20,7 +20,7 @@ SHA-256 primitives from `CslibFrontier` and `Mathlib`.
 ## Overview & Module Map
 
 All declarations live inside `namespace Papers.arxiv_2306_03321` and are re-exported by
-`Papers/arxiv_2306_03321.lean`.
+`Papers/arxiv_2306_03321/`.
 
 | Module | Paper Coverage (`main.tex`) | Key Formalized Results |
 | :--- | :--- | :--- |

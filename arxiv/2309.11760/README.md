@@ -100,7 +100,7 @@ standing assumptions together with the amended statement.
 - **Source**: https://arxiv.org/abs/2309.11760 (`arXiv:2309.11760v1`, submitted 20 September 2023)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), https://creativecommons.org/licenses/by/4.0/ (legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The original preprint is licensed without warranties of any kind, as set forth in Section 5 of the CC BY 4.0 legal code (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2309_11760.lean` and `Papers/arxiv_2309_11760/` together with `README.md` constitute an AI-generated formalization adapted from `arXiv:2309.11760v1`, translating the mathematical definitions, lemmas, theorems, corollaries, and proofs into machine-checked Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2309_11760/` and `Papers/arxiv_2309_11760/` together with `README.md` constitute an AI-generated formalization adapted from `arXiv:2309.11760v1`, translating the mathematical definitions, lemmas, theorems, corollaries, and proofs into machine-checked Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 
@@ -131,6 +131,6 @@ Given $\alpha \in (0, 1]$, a function $f \in \mathcal{A}$ belongs to the strongl
 | Section 1 (Introduction) & Section 2 (Lemmas 2.1–2.3) | `PaperLib/Analysis/UnivalentFunctions/{LiberaZlotkiewicz,QuadraticDiscMax,LogarithmicHankel,StronglyStarlike}.lean`, `Papers/arxiv_2309_11760/Preliminaries.lean` | Higher-order logarithmic / inverse-logarithmic / Hankel identities, rotational covariance, $\mathcal{K}_\alpha$ and $\mathcal{S}^*_\alpha$ univalence & Carathéodory power representations, Carathéodory bound, third-order Libera–Złotkiewicz parameterization, Choi–Kim–Sugawa quadratic disc maximization, and statement-discrepancy counterexamples |
 | Section 3, Theorem 3.1 & Corollary 3.2 | `Papers/arxiv_2309_11760/StronglyConvexBound.lean` | Sharp bound and extremal attainment for $|H_{2,1}(F_{f^{-1}} / 2)|$ on $\mathcal{K}_\alpha$ ($\alpha \in (0, 1]$), $(0, 1/3]$ Cayley-kernel witness comparison, and sharp $1 / 33$ bounds on $\mathcal{K}$ |
 | Section 3, Theorem 3.3 & Corollary 3.4 | `Papers/arxiv_2309_11760/StronglyStarlikeBound.lean` | Unique quartic root $\alpha' \in (0, 1)$, sharp three-regime bound and extremal attainment for $|H_{2,1}(F_{f^{-1}} / 2)|$ on $\mathcal{S}^*_\alpha$ ($\alpha \in (0, 1]$), and sharp $13 / 12$ bound on $\mathcal{S}^*$ |
-| Umbrella export | `Papers/arxiv_2309_11760.lean` | Top-level re-export of all paper modules |
+| Umbrella export | `Papers/arxiv_2309_11760/` | Top-level re-export of all paper modules |
 
 See `## Formalization Notes` for formalization notes on four typographical / proof-step discrepancies in `arXiv:2309.11760v1`.

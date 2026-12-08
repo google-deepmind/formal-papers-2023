@@ -12,7 +12,7 @@ All formal mathematical definitions, observations, claims, propositions, algorit
 
 | Module | Contents |
 | --- | --- |
-| `Papers/arxiv_2301_04090.lean` | Package umbrella re-exporting all submodules |
+| `Papers/arxiv_2301_04090/` | Package umbrella re-exporting all submodules |
 | `Papers/arxiv_2301_04090/Defs.lean` | Abstract and encoded `(Bool, Thresh)`-SyDS definitions (undirected, progressive, directed), monotonicity (Observation 5.1), greatest fixed point existence characterization, and polynomial-time executable transitions |
 | `Papers/arxiv_2301_04090/InapproxAbstract.lean` | Abstract bipartite reduction `inapproxSyDS` from `VertexCover`, Claims 3.1.1 and 3.1.2, and the `n^{1 - ε}` gap inequality |
 | `Papers/arxiv_2301_04090/InapproxReduction.lean` | Graph-connecting gadget `connectSimpleGraph` and exact isomorphism between `mvcToSyDS` and `inapproxSyDS` |

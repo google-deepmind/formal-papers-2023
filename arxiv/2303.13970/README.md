@@ -20,7 +20,7 @@ Every definition, remark, example, and theorem in `main.tex` (`arXiv:2303.13970v
 
 ## Module Map
 
-- [Papers/arxiv_2303_13970.lean](Papers/arxiv_2303_13970/): Root module re-exporting all formalization files in `namespace Papers.arxiv_2303_13970`.
+- [Papers/arxiv_2303_13970/](Papers/arxiv_2303_13970/): Root module re-exporting all formalization files in `namespace Papers.arxiv_2303_13970`.
 - [Papers/arxiv_2303_13970/Defs.lean](Papers/arxiv_2303_13970/Defs.lean): Preliminaries and core definitions (Definitions 2.13, 2.15–2.16, and 2.19–2.20, Definitions 3.1–3.4, Remarks 3.1 and 3.3), topological characterizations in `ProbabilisticNorm.ifnsTopology`, and special-case equivalences at $r = 0$, $\mathcal{I}_2 = \mathcal{I}_2^0$, and $\mathcal{I}_2 = \mathcal{I}_2^\delta$.
 - [Papers/arxiv_2303_13970/RoughLimitSet.lean](Papers/arxiv_2303_13970/RoughLimitSet.lean): Example 3.1, Remark 3.2, and Theorems 3.1–3.6 ($\mathcal{I}_2$-boundedness, algebraic closure, topological closedness, convexity, approximation by $\mathcal{I}_2$-convergent sequences, and diameter bounds for rough $\mathcal{I}_2$-limit sets), together with counterexamples and sharp repairs for Example 3.1, Remark 3.2(b), Theorem 3.1, and Theorem 3.2.
 - [Papers/arxiv_2303_13970/ClusterPoints.lean](Papers/arxiv_2303_13970/ClusterPoints.lean): Theorems 3.7–3.13 on ordinary and rough $\mathcal{I}_2$-cluster sets and their relation to rough $\mathcal{I}_2$-limit sets, including counterexamples and sharp repairs for Theorems 3.9, 3.10, 3.11(2), and 3.12, and the coincidence $\Gamma_{(x_{mn})}^r(\mathcal{I}_2^{(\mu,\nu)}) = \mathcal{I}_2^{(\mu,\nu)}\text{-}LIM_{x_{mn}}^r$ for $\mathcal{I}_2$-convergent double sequences (Theorem 3.13).

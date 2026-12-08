@@ -33,7 +33,7 @@ Formalization in Lean 4 of Samuel Goodman's preprint *"On Power Sums and the Kum
 | [KummerCongruences.lean](Papers/arxiv_2305_05522/KummerCongruences.lean) | Intro; "The proof of the congruences" | `kummer_case_one_step`, `kummer_case_one`, `kummer_case_two_base`, `kummer_case_three_branch`, `kummer_ge_a`, `voronoi_kubota_leopoldt_kummer_congruence`, `kummer_congruence_classical` |
 | [CosetBalancedness.lean](Papers/arxiv_2305_05522/CosetBalancedness.lean) | Section "Theorem 3" (Cases 1–2) | `residueMultiset_map_val_eq_sum`, `residueMultiset_card`, `isJBalanced_card_dvd`, `residueMultiset_not_isJBalanced_succ`, `cosetResidueMultiset_isJBalanced_of_lt`, `residueMultiset_isJBalanced_of_lt`, `cosetResidueMultiset_not_one_balanced_of_eq`, `residueMultiset_not_one_balanced_of_eq` |
 | [StabilizerClassification.lean](Papers/arxiv_2305_05522/StabilizerClassification.lean) | Section "Theorem 3" | `pow_dParam_eq_one_of_coprime_mem_stabilizer`, `theorem3_stabilizer_iff`, `theorem3_stabilizer_eq`, `theorem3_stabilizer_card`, `theorem3_stabilizer_card_witness_lt`, `theorem3_stabilizer_card_witness_eq` |
-| [../arxiv-2305.05522.lean](Papers/arxiv_2305_05522/) | Full paper root export | Re-exports all ten submodules above |
+| [Papers/arxiv_2305_05522/](Papers/arxiv_2305_05522/) | Full paper root export | Re-exports all ten submodules above |
 
 ## Canonical Upstream Carriers Reused
 

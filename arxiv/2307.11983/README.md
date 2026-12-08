@@ -69,7 +69,7 @@ All of the paper's definitions, theorems, corollaries, and remarks (Definitions 
 
 ### Paper Modules (`namespace Papers.arxiv_2307_11983`)
 
-- **`Papers/arxiv_2307_11983.lean`**: Top-level paper export module.
+- **`Papers/arxiv_2307_11983/`**: Top-level paper export module.
 - **`Papers/arxiv_2307_11983/Defs.lean`**: Definitions of `matchingGraph`, `IsFamilyFree`, `familyGeneralizedExtremalNumber`, `familyExtremalNumber`, `IsCovering`, `IsIndepCovering`, `coveringFamily` ($\mathcal{F}[p]$, Definition 1, `main.tex:113–115`), `minIndepCovering` ($p(F)$, Definition 2, `main.tex:117–119`), `minIndepCovering_eq_sInf_colorClass` (`main.tex:122`), `joinEmptyGraph` ($G(n, s, H)$), `IsBalancedTree`, and `IsBalancedForest`.
 - **`Papers/arxiv_2307_11983/GeneralTheorem.lean`**: Proof of Theorem 4 (`main.tex:123–129` and Section 3, `main.tex:201–256`):
   - `theorem7_tutteBerge`: Theorem 7 (`main.tex:211–217`), Tutte–Berge characterization of $M_{s+1}$-free graphs.

@@ -60,7 +60,7 @@ The notes below record compiled-source statement, boundary-condition, and typogr
 - **Source**: https://arxiv.org/abs/2303.04434 (`arXiv:2303.04434v1`); arXiv math.NA (2023)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2303_04434.lean` and `Papers/arxiv_2303_04434/*.lean`) and companion documentation (`Papers/arxiv_2303_04434/README.md`) are an AI-generated mathematical formalization adapted from `arXiv:2303.04434v1` by translating and formalizing its mathematical definitions, analytical derivations, and theorem statements in Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2303_04434/` and `Papers/arxiv_2303_04434/*.lean`) and companion documentation (`Papers/arxiv_2303_04434/README.md`) are an AI-generated mathematical formalization adapted from `arXiv:2303.04434v1` by translating and formalizing its mathematical definitions, analytical derivations, and theorem statements in Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Overview and Mathematical Scope
 

@@ -104,7 +104,7 @@ standard Lean axioms.
 
 ## Module Map
 
-- [`Papers/arxiv-2309.13502.lean`](Papers/arxiv_2309_13502/): Root umbrella importing all nine modules below.
+- [`Papers/arxiv_2309_13502/`](Papers/arxiv_2309_13502/): Root umbrella importing all nine modules below.
 - [`Potential.lean`](Papers/arxiv_2309_13502/Potential.lean): Matrix-vector helpers (`matVec`), extended upper-bound helpers (`untopZero`), symmetric-Jacobian and strictly monotone operator classes (`HasSymmetricJacobian`, `IsStrictlyMonotonePhi`, `phiInv`), and the Poincaré radial potential `radialPotentialPhi` with gradient, strict-convexity, separable, and affine specializations.
 - [`Defs.lean`](Papers/arxiv_2309_13502/Defs.lean): Core `BilevelSPEProblem` structure (closed convex relaxation `closedLeaderSet`, integer-index sets, linear lower-level constraints, extended-real upper bounds), variational inequality equivalence `(2) ↔ (4)` (`isFollowerVISol_iff_isMinOn`), primal uniqueness (`eq_y_of_isFollowerVISol`), follower Lagrangian and dual function, KKT and SOS1 predicates, equilibrium-price selection model, optimistic bilevel program `bilevelOptVal`, KKT formulation `kktOptVal`, duality formulation `dualOptVal`, and continuous relaxations `kktRelaxOptVal` and `dualRelaxOptVal`.
 - [`FollowerKKT.lean`](Papers/arxiv_2309_13502/FollowerKKT.lean): Follower Lagrangian weak duality, four-term complementarity slack identity, and Abadie–Farkas polyhedral KKT necessity and sufficiency for the follower VI and dual optimality.

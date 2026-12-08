@@ -34,7 +34,7 @@ cryptographic and quantum query carriers directly:
 
 ### Modules
 
-- [`Papers/arxiv_2310_02924.lean`](Papers/arxiv_2310_02924/) — top-level export module.
+- [`Papers/arxiv_2310_02924/`](Papers/arxiv_2310_02924/) — top-level export module.
 - [`Papers/arxiv_2310_02924/Defs.lean`](Papers/arxiv_2310_02924/Defs.lean) — characteristic-2 binary-polynomial mask
   arithmetic (`gfCoeff`, `gfMask`, `natToGF2Poly`), canonical `BitString n ≃+ AdjoinRoot p` bridge,
   concrete finite field `AdjoinRoot gf32Poly` (`𝔽₃₂ = 𝔽₂[X] / (X⁵ + X² + 1)`) with bijective Gold

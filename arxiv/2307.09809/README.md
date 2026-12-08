@@ -75,7 +75,7 @@ Those Monte Carlo simulation counts and external code screenshot are numerical/s
 
 All declarations in `Papers/arxiv_2307_09809/` live inside `namespace Papers.arxiv_2307_09809` and reuse the canonical shared carriers `PaperLib.NumericalAnalysis.LinearAlgebra.Splitting`, `PaperLib.Analysis.Complex.UnitDiskStability`, and `PaperLib.Analysis.Complex.BilharzStability.{Basic,HurwitzMatrix}`:
 
-- [`Papers/arxiv_2307_09809.lean`](Papers/arxiv_2307_09809/) — root export module importing all five paper leaves.
+- [`Papers/arxiv_2307_09809/`](Papers/arxiv_2307_09809/) — root export module importing all five paper leaves.
 - [`Papers/arxiv_2307_09809/Criteria.lean`](Papers/arxiv_2307_09809/Criteria.lean) — additive decomposition `A = L + D + R`, trajectory convergence predicates (`ConvergesJacobi`, `ConvergesGaussSeidel`), spectral-radius and characteristic-pencil polynomial equivalences (`jacobiDetPoly`, `gaussSeidelDetPoly`), real Schur-stability bridges, Gauss–Seidel last-row degree reduction (`gaussSeidelReducedPoly`), and qualitative `2 × 2` / `3 × 3` convergence/divergence witnesses.
 - [`Papers/arxiv_2307_09809/TwoUnknowns.lean`](Papers/arxiv_2307_09809/TwoUnknowns.lean) — Section 3 analysis of `2 × 2` complex and real linear systems, polar Vieta parametrization, and proof of `ConvergesJacobi A ↔ ConvergesGaussSeidel A`.
 - [`Papers/arxiv_2307_09809/ThreeUnknownsJacobi.lean`](Papers/arxiv_2307_09809/ThreeUnknownsJacobi.lean) — Section 4.1 analysis of `3 × 3` Jacobi systems, depressed cubic reduction `(p, q)`, complex Vieta boundary components, real convergence region `-q - 1 < p ∧ q - 1 < p ∧ p < -q ^ 2 + 1`, matrix realizability and parametric line intersection, plus formalization notes counterexamples.

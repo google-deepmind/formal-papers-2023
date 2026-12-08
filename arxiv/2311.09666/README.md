@@ -31,7 +31,7 @@ entirely under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`
 
 ## Module Structure
 
-Umbrella export: [`Papers/arxiv_2311_09666.lean`](Papers/arxiv_2311_09666/).
+Umbrella export: [`Papers/arxiv_2311_09666/`](Papers/arxiv_2311_09666/).
 
 | Module | Paper Section(s) | Main Contents |
 | --- | --- | --- |

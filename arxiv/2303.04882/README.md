@@ -12,7 +12,7 @@ Lean 4 formalization of J. S. C. Prentice's paper deriving a first-order ordinar
 - **Source**: https://arxiv.org/abs/2303.04882 (`arXiv:2303.04882v1` / `arXiv:2303.04882v1`, submitted 2023-03-08; published in *Far East Journal of Mathematical Sciences*, vol. 143, no. 5, 2026, pp. 1623–1633, DOI: `10.17654/0972087126094`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), https://creativecommons.org/licenses/by/4.0/ (full legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided without warranties of any kind, as set forth in Section 5 of CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: This directory (`Papers/arxiv_2303_04882/`, `Papers/arxiv_2303_04882.lean`, and `README.md`) is an AI-generated Lean 4 formalization adapted from the source preprint. Mathematical definitions, statements, derivations, and analytical bounds have been translated into machine-checked Lean 4 declarations and proofs. No endorsement by or affiliation with the original author or copyright holder is implied.
+- **Modifications / Adaptation Notice**: This directory (`Papers/arxiv_2303_04882/`, `Papers/arxiv_2303_04882/`, and `README.md`) is an AI-generated Lean 4 formalization adapted from the source preprint. Mathematical definitions, statements, derivations, and analytical bounds have been translated into machine-checked Lean 4 declarations and proofs. No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Scope & Formalization Notes
 

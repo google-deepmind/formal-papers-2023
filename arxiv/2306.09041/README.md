@@ -12,7 +12,7 @@ Lean 4 formalization of the mathematical model and dynamical analysis in `arXiv:
 - **Source**: [https://arxiv.org/abs/2306.09041](https://arxiv.org/abs/2306.09041) (`arXiv:2306.09041v1`, math.DS, 2023-06-15)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original work and this adapted formalization are provided as-is without warranties of any kind (see Section 5 of CC BY 4.0 at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_09041.lean`, `Papers/arxiv_2306_09041/*.lean`) and this `README.md` are an AI-generated formalization adapted from the source preprint `arXiv:2306.09041v1`, translating its definitions, theorems, and stability arguments into Lean 4 and documenting verified formalization notes and counterexamples below. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_09041/`, `Papers/arxiv_2306_09041/*.lean`) and this `README.md` are an AI-generated formalization adapted from the source preprint `arXiv:2306.09041v1`, translating its definitions, theorems, and stability arguments into Lean 4 and documenting verified formalization notes and counterexamples below. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope & Module Overview
 

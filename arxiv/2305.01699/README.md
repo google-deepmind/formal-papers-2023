@@ -36,7 +36,7 @@ Notes on minor typographical and proof-step discrepancies encountered while form
 
 ## Scope & Modules
 
-All declarations live inside `namespace Papers.arxiv_2305_01699` and are exported through [`Papers/arxiv_2305_01699.lean`](Papers/arxiv_2305_01699/):
+All declarations live inside `namespace Papers.arxiv_2305_01699` under [`Papers/arxiv_2305_01699/`](Papers/arxiv_2305_01699/):
 
 - **[`Basic.lean`](Papers/arxiv_2305_01699/Basic.lean)** (`Degree1.tex:159–202`): Degree-one Vandermonde matrices `vdmMatrix` and determinants `vdmDet`, fundamental Lagrange polynomials `lagrangePoly`, Lebesgue functions `lebesgueFunction` and constants `lebesgueConstant`, Fekete sets `IsFeketeSet` (Definition 1) and Fejér sets `IsFejerSet` (Definition 2), the theorem `IsFejerSet.isFeketeSet` that every Fejér set is a Fekete set (proved via Hadamard's determinant inequality), the uniform upper bound `IsFejerSet.lebesgueConstant_le_sqrt` ($\Lambda_1(X; K) \le \sqrt{d + 1}$), and the unitary Vandermonde sum-of-squares identity.
 - **[`Simplex.lean`](Papers/arxiv_2305_01699/Simplex.lean)** (`Degree1.tex:205–211`, Section 1): Non-degeneracy of the vertex Vandermonde determinant for any $d$-simplex `Affine.Simplex ℝ (EuclideanSpace ℝ (Fin d)) d`, identification of the degree-one Lagrange polynomials with barycentric coordinates, Fekete optimality of the simplex vertices `isFeketeSet_simplex`, and dimension-independent Lebesgue constant `lebesgueConstant_simplex_eq_one` ($\Lambda_1(X; K) = 1$).

@@ -215,7 +215,7 @@ zero hypothesis modifications (`Papers.arxiv_2310_09801.exists_coprime_maxPartia
     (`moshchevitin_murphy_shkredov_prod_pow_mul_pow_two_pow_eventually`,
     `moshchevitin_murphy_shkredov_prod_pow_mul_pow_two_pow`, and
     `moshchevitin_murphy_shkredov_pow_two_pow`).
-- `Papers/arxiv_2310_09801.lean`: top-level umbrella module.
+- `Papers/arxiv_2310_09801/`: top-level umbrella module.
 
 ## Source Correspondence Summary
 

@@ -31,7 +31,7 @@ Lean 4 formalization of Juan Vidal Alegría and Fredrik Rusek, *"Trade-Offs in D
 | [`HybridCombining.lean`](Papers/arxiv_2309_04297/HybridCombining.lean) | Section IV-B, Appendix C | `combiningA3_faceSplit_iff_groups`, `ab3SchurStep`, `ab3InductiveReduction`, `ab3W1Inv`, `ab3WiInv`, `ab3FinalRed_solved_by_pinv`, `prop_Ab3`, `prop_Ab3_of_waxJ_eq_zero`, `prop_Ab3_witness` |
 | [`EuclideanConstruction.lean`](Papers/arxiv_2309_04297/EuclideanConstruction.lean) | Section IV-C | `euclidQuotients`, `waxNQ`, `evalContFrac`, `waxQtot`, `waxQtot_eq_div`, `alg1Tail`, `tildeAB4`, `combiningA4`, `onesCount_alg1Tail_eq`, `fig_euler_alg1Tail_eq`, `erratum_alg1_sparsity_formula`, `alg1ColSwap`, `isValidWAXCombining_combiningA4_centralized`, `isValidWAXCombining_combiningA4_fullyDecentralized`, `conjectureAb4`, `conjectureAb4_of_contFrac_length_le_two` |
 | [`DecentralizedExamples.lean`](Papers/arxiv_2309_04297/DecentralizedExamples.lean) | Section V, Section VI | `decentralized_assembly_A1`, `decentralized_assembly_A2`, `decentralized_assembly_A3`, `table1_prop3_panel_conservation`, `table1_prop4_panel_conservation`, `table1_prop5_true_panel_conservation`, `erratum_table1_row3_passive_count`, `minTp`, `example1_matrices_eq`, `example1_tradeoff_bounds`, `example2_bullet1`, `example2_bullet2_corrected`, `erratum_example2_bullet2` |
-| [`../arxiv-2309.04297.lean`](Papers/arxiv_2309_04297/) | Umbrella | Re-exports all six leaf modules |
+| [`Papers/arxiv_2309_04297/`](Papers/arxiv_2309_04297/) | Umbrella | Re-exports all six leaf modules |
 
 ## Building and Checking
 

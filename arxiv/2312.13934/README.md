@@ -24,7 +24,7 @@ Note on zero-based indexing: Lean `Fin m` and `ℕ` indices start at `0`, corres
 
 | Module | Source Coverage | Key Results & Witnesses |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2312_13934.lean` | Paper root | Exports all 16 modules in `Papers.arxiv_2312_13934` |
+| `Papers/arxiv_2312_13934/` | Paper root | Exports all 16 modules in `Papers.arxiv_2312_13934` |
 | `Defs.lean` | §1 | `WeightedLp`, `WeightedC0`, `chi`, `par`, `chiPow`, `parPow`, `backwardShiftFun`, `mkBackwardShiftCLMLp`, `mkBackwardShiftCLMC0` |
 | `SubdigraphInheritance.lean` | §5 | `subdigraph_backwardShift_inheritance_{lp,c0}`, semiconjugacy and product-map criteria |
 | `LatticeGraphs.lean` | §2 (`\label{rty}`, `\eqref{bdd}`) | `rootedStripDigraph` ($G_m$), `unrootedStripDigraph` ($\tilde{G}_m$), `rootedQuarterDigraph` ($G_\infty$), `unrootedHalfDigraph` ($\tilde{G}_\infty$), boundedness equivalences |

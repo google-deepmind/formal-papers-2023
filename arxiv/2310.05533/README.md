@@ -75,7 +75,7 @@ The notes below record mathematical discrepancies found in the compiled LaTeX so
 
 ## Module Map
 
-All declarations live in `namespace Papers.arxiv_2310_05533` and are re-exported by [Papers/arxiv_2310_05533.lean](Papers/arxiv_2310_05533/):
+All declarations live in `namespace Papers.arxiv_2310_05533` under [Papers/arxiv_2310_05533/](Papers/arxiv_2310_05533/):
 
 1. [PainleveV.lean](Papers/arxiv_2310_05533/PainleveV.lean) — **Sections 1–2**: Standard fifth Painlevé equation $P_V(\alpha, \beta, \gamma, \delta)$ (`IsPainleveVOn`), modified Painlevé V (`IsModifiedPainleveVOn`), hyperbolic and trigonometric forms (`IsHyperbolicPainleveVOn`, `IsTrigPainleveVOn`), complex holomorphic counterparts, discrete $w \leftrightarrow 1/w$ and $\theta \leftrightarrow \pi - \theta$ symmetries, seed trajectory $w \equiv -1$, and $\delta \to 0$ / $\gamma \to 0$ degeneration limits.
 2. [LagrangeTop.lean](Papers/arxiv_2310_05533/LagrangeTop.lean) — **Section 3**: Symmetric rigid body (`lagrangeRotKinetic`, `rotKineticEnergyTwo_bodyAngularVel_eulerZXZ`), time-dependent harmonic potential $U(z, t) = g(t) z + \frac{1}{2}\omega(t) z^2$, Legendre transform and inverse velocities, canonical Hamiltonian `lagrangeTopHam`, round-metric reduction `lagrangeTopRoundHam`, effective 1-DOF potential `lagrangeTopEffPot`, cyclic momentum and energy conservation, $S^1$ rotational symmetry, circular trajectories, and sleeping-top pole bounds.

@@ -8,7 +8,7 @@ Lean 4 formalization of:
 - **Authors**: Malte Henkel and Stoimen Stoimenov
 - **Preprint / Journal**: [`arXiv:2305.18155v2`](https://arxiv.org/abs/2305.18155) (`cond-mat.stat-mech`, `hep-th`, `math-ph`, `math.MP`), published in *Nuclear Physics B* **997**, 116379 (2023), DOI [`10.1016/j.nuclphysb.2023.116379`](https://doi.org/10.1016/j.nuclphysb.2023.116379)
 
-All Lean declarations in `Papers/arxiv_2305_18155/` live strictly inside `namespace Papers.arxiv_2305_18155` and are re-exported by [`Papers/arxiv_2305_18155.lean`](Papers/arxiv_2305_18155/).
+All Lean declarations in `Papers/arxiv_2305_18155/` live strictly inside `namespace Papers.arxiv_2305_18155` under [`Papers/arxiv_2305_18155/`](Papers/arxiv_2305_18155/).
 
 ## Source & Attribution
 

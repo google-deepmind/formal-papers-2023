@@ -53,7 +53,7 @@ All theorems in this formalization are proved unconditionally under standard Lea
 
 | Module | Source Section | Key Declarations |
 | --- | --- | --- |
-| [`Papers/arxiv_2310_18915.lean`](Papers/arxiv_2310_18915/) | Umbrella export | Exports all modules of the formalization |
+| [`Papers/arxiv_2310_18915/`](Papers/arxiv_2310_18915/) | Umbrella export | Exports all modules of the formalization |
 | [`PrescribedTime.lean`](Papers/arxiv_2310_18915/PrescribedTime.lean) | II-A (Definitions 1–2, Lemma 1) | `prescribedTimeScale`, `IsPrescribedTimeStable`, `prescribedTimeStable_of_deriv_eq`, `prescribedTimeStable_of_deriv_le_scale'` |
 | [`WeightedGraph.lean`](Papers/arxiv_2310_18915/WeightedGraph.lean) | II-B (Assumption 1, Lemmas 2–4) | `IsConnectedUndirectedGraph`, `secondWeightedLapEigenvalue_pos`, `weightedVecLap`, `loewner_completeLaplacian_le_card_smul_outLaplacian`, `secondWeightedLapEigenvalue_mul_sum_norm_sub_mean_sq_le` |
 | [`ConvexProblem.lean`](Papers/arxiv_2310_18915/ConvexProblem.lean) | II-C, II-D (Lemma 5, Eqs. (4)–(5), Assumption 2) | `Optimization.hessianMatrix`, `strongConvexOn_tfae_of_contDiff`, `invGradient`, `LocalObjectiveAssumptions`, `globalMinimizer`, `bregmanSum` |

@@ -73,7 +73,7 @@ Three indexing and quadrature discrepancies appear when deriving the discrete KK
 
 | Module | Source sections | Key formalized results |
 |:--- |:--- |:--- |
-| [`../arxiv-2302.02778.lean`](Papers/arxiv_2302_02778/) | All | Root export re-exporting all nine paper modules |
+| [`Papers/arxiv_2302_02778/`](Papers/arxiv_2302_02778/) | All | Root export re-exporting all nine paper modules |
 | [`DiscreteAdjoint.lean`](Papers/arxiv_2302_02778/DiscreteAdjoint.lean) | Sec. 1–2, eqs. (2)–(7) | `discreteLagrangian`, `implicit_objective_hasFDerivAt`, `IsLagrangianStationary`, `adjoint_reduced_hasFDerivAt`, `reduced_hasFDerivAt_zero_of_stationary` |
 | [`ParticleEnsemble.lean`](Papers/arxiv_2302_02778/ParticleEnsemble.lean) | Sec. 2, eqs. (8)–(10) | `ParticleTrajectory`, `ensembleResidual`, `euclideanAdjoint`, `blockBidiagForwardSolve`, `blockBidiagBackwardSolve`, `inner_blockBidiagForward_eq_inner_blockBidiagBackward` |
 | [`AdjointWitness.lean`](Papers/arxiv_2302_02778/AdjointWitness.lean) | Sec. 2 | `particleIndexEquiv`, `flattenStatesCLE`, `witness_particle_adjoint_stationary` ($P=2, T=3, d=2$ coupled witness) |

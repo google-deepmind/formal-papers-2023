@@ -45,7 +45,7 @@ All notes below refer to the compiled LaTeX source of Ljubiša Stanković, Milo�
 
 ## Module Map
 
-- [`Papers/arxiv-2311.01073.lean`](Papers/arxiv_2311_01073/): Top-level umbrella module re-exporting all formalization modules.
+- [`Papers/arxiv_2311_01073/`](Papers/arxiv_2311_01073/): Top-level umbrella module re-exporting all formalization modules.
 - [`Papers/arxiv-2311.01073/Defs.lean`](Papers/arxiv_2311_01073/Defs.lean):
   - Polynomial graph shift filter `graphSystemOutput`, GFT/IGFT transforms `gft`, `igft`, and spectral transfer filter `spectralFilter` (Section 2, Eqs. (2)–(5)).
   - Unilaterally connected DAGs `IsConnectedDAG`, canonical Hamiltonian-ordered DAGs `IsCanonicalConnectedDAG`, directed path and cycle graphs `pathDigraph`, `cycleDigraph`, and eigenvalue total variation `totalVariationEigenvalue` (Sections 3–4).

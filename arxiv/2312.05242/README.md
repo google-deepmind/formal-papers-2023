@@ -51,4 +51,4 @@ All declarations live in `namespace Papers.arxiv_2312_05242`.
 | Section 2: Theorem 1, Parts 1 & 2 (lines 51–58, 251–301) | `Papers/arxiv_2312_05242/ComponentIso.lean` | `nonempty_hypergraphIso_of_componentIso`, `exists_hypergraphIso_mapSet_eq_of_componentIso`, `iso_and_mapSet_of_componentIso` |
 | Section 2: Corollary 1.1 on `Γ_∞` (lines 26–31, 303–308) | `Papers/arxiv_2312_05242/InfiniteFibCube.lean` | `natRayHypergraph`, `infiniteFibCube`, `isStrongIndep_toHypergraph_iff`, `isAsymmetric_natRayGraph`, `natRayHypergraph_iso_eq_refl`, `isAsymmetric_connectedComponent_infiniteFibCube`, `eq_of_nonempty_iso_connectedComponent_infiniteFibCube`, `infiniteFibCube_components_asymmetric_and_nonisomorphic` |
 | Non-vacuity & sharpness witnesses | `Papers/arxiv_2312_05242/InfiniteFibCube.lean` | `exists_distinct_connectedComponents_infiniteFibCube`, `sharpness_isolatedVertex_not_induced` |
-| Umbrella export | `Papers/arxiv_2312_05242.lean` | Re-exports all four modules |
+| Umbrella export | `Papers/arxiv_2312_05242/` | Re-exports all four modules |

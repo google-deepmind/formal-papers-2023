@@ -42,13 +42,13 @@ This formalization covers all definitions, propositions, theorems, corollaries, 
 - **Open conjectures**: The paper's three open conjectures—Conjecture 1 (`BinaryShuffleAntiSquareConjecture`), Conjecture 2 (`TernaryDihedralConjecture`), and Conjecture 3 (`LinearCoveringConjecture`)—are formalized as explicit `Prop` definitions accompanied by proved equivalences (such as $s_{2n} = 0$ for all $n \ge 12$) and conditional implications (such as $m_3(n) \le 2n$ and $m_3(n) \le \lfloor \frac{3}{2}n \rfloor + 1$ under `TernaryDihedralConjecture`).
 - **Final remarks**: Section 3 of the preprint (*Final remarks*, discussing open directions on Gauss codes, DNA sequencing digraphs, and circle graphs) poses open questions without theorem statements.
 
-All paper declarations live inside `namespace Papers.arxiv_2308_13882` and are re-exported by `Papers/arxiv_2308_13882.lean`.
+All paper declarations live inside `namespace Papers.arxiv_2308_13882` under `Papers/arxiv_2308_13882/`.
 
 ## Module Structure
 
 | Module | Paper Section | Key Declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2308_13882.lean` | Umbrella export | Re-exports all modules in `Papers.arxiv_2308_13882` |
+| `Papers/arxiv_2308_13882/` | Umbrella export | Re-exports all modules in `Papers.arxiv_2308_13882` |
 | `Papers/arxiv_2308_13882/Defs.lean` | Section 2.1 | `IsSquareWord`, `IsShuffleOf`, `IsShuffleSquare`, `isShuffleSquareBool`, `instDecidableIsShuffleSquare`, `sublist_attic_mathematics`, `isInfix_thema_mathematics`, `isSquareWord_hotshots`, `isShuffleSquare_tuteurer` |
 | `Papers/arxiv_2308_13882/PermSquares.lean` | Section 2.1 | `permuteWord`, `ArePermSimilar`, `IsPermSquare`, `IsShufflePermSquare`, `exists_isShufflePermSquare_of_forall_even_count`, `permuteWord_sword`, `arePermSimilar_braze_zebra` |
 | `Papers/arxiv_2308_13882/CyclicShuffleSquares.lean` | Section 2.2 (Theorem 2, Proposition 1) | `IsCyclicPerm`, `exists_cyclic_isShufflePermSquare`, `exists_cyclic_shift_isShuffleSquare_of_count_true_le_four`, `exists_cyclic_perm_isShuffleSquare_of_count_true_le_four` |

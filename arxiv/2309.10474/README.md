@@ -29,7 +29,7 @@ Every compiled definition, conjecture statement, lemma, proposition, theorem, an
 - `Papers/arxiv_2309_10474/QuadraticElements.lean`: Sections 2–3 (Lemma 2.5, Lemma 3.1, Lemma 3.2, Corollary 3.3, Theorem 3.4, Theorem 3.5, and the metabelian theorem).
 - `Papers/arxiv_2309_10474/SmallOrderMaximalClass.lean`: Section 4 small-order cases (Theorem 4.7 for $|G| = p^6$, Theorem 4.8 for $|G| = p^7$, Lemma 4.9, and Theorem 4.10 for $|G| = p^8$).
 - `Papers/arxiv_2309_10474/MainTheorem.lean`: Theorem 4.6 ($n \ge \max\{2p - 6, p + 2\}$), Main Theorem 1.3, the $p \le 7$ corollary, and concrete maximal-class witness instances.
-- `Papers/arxiv_2309_10474.lean`: public umbrella exporting all three paper modules.
+- `Papers/arxiv_2309_10474/`: public umbrella exporting all three paper modules.
 
 ## Correspondence with `main.tex`
 

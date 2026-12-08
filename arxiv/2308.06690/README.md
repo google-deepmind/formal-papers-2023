@@ -186,7 +186,7 @@ Propositions 1 and 3.
 - **Disclaimer of Warranties**: The original work and this adaptation are provided "as-is" without
   representations or warranties of any kind, as set forth in Section 5 of CC BY 4.0.
 - **Modification / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2308_06690/`,
-  `Papers/arxiv_2308_06690.lean`, and `README.md` are an AI-generated formalization adapted from
+  `Papers/arxiv_2308_06690/`, and `README.md` are an AI-generated formalization adapted from
   the source preprint `arXiv:2308.06690v1`.
 - **Non-Endorsement**: Nothing in this formalization constitutes or implies endorsement by the
   original authors or licensors.

@@ -22,7 +22,7 @@ Every mathematical definition (Definitions 1–11), Example 1, Propositions 1–
 `VerPQE` verification algorithms (including shortened plugging clauses `PlugCls` and the exact
 `|H| + |G|` SAT-check complexity bound in the removable-only case of Subsection 3.3), and the
 Section 5 background theorem on variable boundary points and resolution proofs are formalized
-inside `namespace Papers.arxiv_2303_14928` and re-exported by `Papers/arxiv_2303_14928.lean`.
+inside `namespace Papers.arxiv_2303_14928` and re-exported by `Papers/arxiv_2303_14928/`.
 Section 4 reports empirical Minisat timing tables on HWMCC-13 circuits and random formulas and
 contains no additional mathematical theorems beyond the invariance of `Y`-unremovable boundary
 points proved in `isUnremovableBoundaryPoint_union_iff`.
@@ -56,7 +56,7 @@ The formalization builds directly on canonical `CslibFrontier` propositional log
 - `Papers/arxiv_2303_14928/Examples.lean`: Example 1 (`exmp:pqe_exmp`), unconditional
   joint-hypothesis non-vacuity witnesses, removable-only `|H| + |G|` witness, hypothesis-sharpness
   witnesses for Proposition 2, and Section 5 witness.
-- `Papers/arxiv_2303_14928.lean`: root re-export module.
+- `Papers/arxiv_2303_14928/`: root re-export module.
 
 ## Source-to-Lean Correspondence
 

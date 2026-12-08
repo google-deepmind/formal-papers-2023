@@ -88,7 +88,7 @@ All theorems and lemmas in `Papers.arxiv_2308_03452` are proved under **standard
 
 ## Module Structure & Section Mapping
 
-All declarations reside in `namespace Papers.arxiv_2308_03452` and are exported by `Papers/arxiv_2308_03452.lean`:
+All declarations reside in `namespace Papers.arxiv_2308_03452` under `Papers/arxiv_2308_03452/`:
 
 | Module | Paper Sections | Principal Formalized Content |
 |:--- |:--- |:--- |

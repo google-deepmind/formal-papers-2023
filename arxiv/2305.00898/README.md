@@ -38,7 +38,7 @@ Five claims in the source preprint contain mathematical discrepancies, all docum
 
 | Module | Contents |
 | :--- | :--- |
-| [`Papers/arxiv_2305_00898.lean`](Papers/arxiv_2305_00898/) | Top-level export of all four submodules. |
+| [`Papers/arxiv_2305_00898/`](Papers/arxiv_2305_00898/) | Top-level export of all four submodules. |
 | [`Papers/arxiv_2305_00898/Defs.lean`](Papers/arxiv_2305_00898/Defs.lean) | Section 2 definitions (`BanachOp`, `TensorBanachOp`, commuting tuples, products, sums, left/right multiplication operators, `multiLeftMul`, `multiRightMul`, `elemOp`, `isoDelta`, `symDelta`, `IsMIsometric`, `IsStrictMIsometric`, `IsMSymmetric`, `IsStrictMSymmetric`, `IsTupleLeftInvertible`, `IsTupleInvertible`), multinomial and introductory properties, and minimal strict-order extraction (`IsMIsometric.exists_isStrictMIsometric`, `IsMSymmetric.exists_isStrictMSymmetric`). |
 | [`Papers/arxiv_2305_00898/ProductStrictness.lean`](Papers/arxiv_2305_00898/ProductStrictness.lean) | Section 3: Lemma 3.1, Remark 3.2, Theorems 3.3 and 3.4 (forward `(ii) ∧ (iii) → (i)` directions, sharp strictness repairs, and infinite-dimensional counterexamples). |
 | [`Papers/arxiv_2305_00898/ProductExamples.lean`](Papers/arxiv_2305_00898/ProductExamples.lean) | Section 3: Theorem 3.5, Remark 3.6 (commuting-product reading, strictness preservation of tensor products, and tensor-product counterexample), Theorem 3.7 (sharp repair of Equations (4)–(5), left-invertible criterion, infinite-dimensional counterexample to literal Equations (4)–(5), parts (ii) and (iii) with concrete non-vacuity witnesses on $\ell^2(\mathbb{N}, \mathbb{C}) \times \ell^2(\mathbb{N}, \mathbb{C})$). |

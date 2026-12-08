@@ -110,7 +110,7 @@ corollaries, theoretical remarks, and proofs in Sections 1–6 of `arXiv:2302.01
 ## Section-to-Module Mapping
 
 All declarations reside in `namespace Papers.arxiv_2302_01831` and are re-exported by the
-umbrella module `Papers/arxiv_2302_01831.lean`.
+umbrella module `Papers/arxiv_2302_01831/`.
 
 | Paper section (`arXiv:2302.01831`, `Revision_ArXiv.tex`) | Lean module | Main declarations |
 |:--- |:--- |:--- |

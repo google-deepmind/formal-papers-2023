@@ -22,7 +22,7 @@ This formalization covers all compiled definitions, propositions, lemmas, and ma
 
 ## Module Structure
 
-- `Papers/arxiv-2312.15866.lean` — Top-level module re-exporting all formalization submodules.
+- `Papers/arxiv_2312_15866/` — Top-level module re-exporting all formalization submodules.
 - `Papers/arxiv-2312.15866/Defs.lean` — Core definitions for the canonical 1D Dirac operator $L_{p,q}$, Carathéodory and classical solutions (`IsDiracSol`, `IsClassicalDiracSol`), boundary conditions (`SatisfiesDiracBC`), eigenvalues (`IsDiracEigenvalue`), Prüfer variables (`IsPruferVars`), Euclidean potential norm (`potRadius`), and model block functions (`blockPotential`, `blockPhase`).
 - `Papers/arxiv-2312.15866/DiracODE.lean` — Global existence and uniqueness (`existsUnique_classicalDiracSol`, `existsUnique_classicalDiracSol_at`) for linear canonical Dirac ODEs with continuous real potentials.
 - `Papers/arxiv-2312.15866/Prufer.lean` — Equivalence between $(u, v) \in L^2 \oplus L^2$ and $R \in L^2$ (`memLp_pair_iff_memLp_radius`, `proposition_2_1`), Prüfer differential equations (`prufer_hasDerivAt_dirac`, `prufer_polar_potential_eq`), logarithmic radius lower bound (`diracSol_log_radius_ge_neg_integral`), and global Prüfer angular ODE existence/uniqueness (`existsUnique_pruferAngle_at`, `pruferVars_of_classicalDiracSol_at`).

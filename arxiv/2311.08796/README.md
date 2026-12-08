@@ -50,7 +50,7 @@ All notes below refer to the compiled LaTeX source `main.tex` of Nina Gantert, F
 
 ### Paper Formalization (`Papers/arxiv_2311_08796/`)
 
-Exported by [`Papers/arxiv_2311_08796.lean`](Papers/arxiv_2311_08796/) in `namespace Papers.arxiv_2311_08796`:
+Exported by [`Papers/arxiv_2311_08796/`](Papers/arxiv_2311_08796/) in `namespace Papers.arxiv_2311_08796`:
 
 - **Two Walkers on $P_3 = \{-1, 0, 1\}$ (`Segment/`)**:
   - `Segment/Model.lean` — linear edge weights (`segmentWeight`), left-edge proportion `leftProportion` ($N_n$), filtrations (`segmentHistory`, `proportionFiltration`, `proportionSubfiltration`), and `IsAlternatingSegmentERRW`.

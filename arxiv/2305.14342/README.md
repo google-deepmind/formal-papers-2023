@@ -54,7 +54,7 @@ All mathematical definitions, diagonal Hessian estimator identities, mirror-ODE 
 
 ## Module Map
 
-- `Papers/arxiv_2305_14342.lean`: top-level umbrella module re-exporting all formalization leaves.
+- `Papers/arxiv_2305_14342/`: top-level umbrella module re-exporting all formalization leaves.
 - `Papers/arxiv_2305_14342/Defs.lean`: core definitions, canonical-carrier structures (`HasSophiaMinPD`, `HasHessianMultLipschitz`, `IsEigenDecomp`, `IsSophiaConvexTrajectory`), Sophia and SignGD step operators, Hutchinson and GNB estimators, and `@[simp]` evaluation lemmas.
 - `Papers/arxiv_2305_14342/Estimators.lean`: clipping rescaling (`clipScalar_rescaling`, `sophiaAlgStep_eq_rescaled`), SignSGD fallback (`sophiaAlgStep_neg_hessian_fallback`, `sophiaAlgStep_neg_hessian_eq_signGDStep`), Hutchinson unbiasedness (`hutchinsonEst_unbiased`, `hutchinsonGradVecEst_unbiased`), Gauss–Newton decomposition (`gaussNewton_decomposition`), softmax Bartlett identities and mini-batch GNB unbiasedness (`gnbEstBatch_unbiased`), and squared-loss / Gaussian NLL GNB identities (`gnb_squaredLoss_gaussian_unbiased`, `gnb_gaussianNLL_unbiased`).
 - `Papers/arxiv_2305_14342/ExponentialFamily.lean`: GNB non-negativity and preconditioned descent (`gnbEstSingle_nonneg`, `gnbEstBatch_nonneg`, `sophiaAlgStep_descent_inner_pos`), natural exponential-family Bartlett and GNB identities via `Measure.tilted` (`bartlett_first_identity_oneParamTilted`, `bartlett_second_identity_oneParamTilted`, `gnb_oneParamTilted_unbiased`, `bartlett_first_identity_tilted`, `bartlett_second_identity_tilted`, `gnb_expFamilyMeasure_unbiased`), and evaluation speedup criteria (`eval_speedup_imp_sInf_le`, `freezeAfterSteps_speedup`).

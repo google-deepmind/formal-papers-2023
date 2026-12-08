@@ -117,7 +117,7 @@ $2$-approximation ($2 b(G) - 1 \le 2.75\, b(G)$).
 
 ## Module Structure
 
-- `Papers/arxiv_2307_08505.lean`: Public entry point exporting all 19 submodules.
+- `Papers/arxiv_2307_08505/`: Public entry point exporting all 19 submodules.
 - `Papers/arxiv_2307_08505/Defs.lean`: Core definitions (`IsCactus`, directed graph burning,
   `IsPolytree`, `IsSingleRootedTree`), Lemma 5, Corollary 1, and in-degree-zero lower bound.
 - `Papers/arxiv_2307_08505/CactusBlocks.lean`: Block–cut tree and cycle-block geometry of cacti.

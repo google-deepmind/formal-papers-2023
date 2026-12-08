@@ -173,7 +173,7 @@ standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
 ## Overview & Scope
 
-This directory contains a complete Lean 4 formalization of Sections 2–6 of *Homogeneous isosceles-free spaces* (`arXiv:2305.03163`, `main.tex`), organized inside `namespace Papers.arxiv_2305_03163` and exported via [Papers/arxiv_2305_03163.lean](Papers/arxiv_2305_03163/).
+This directory contains a complete Lean 4 formalization of Sections 2–6 of *Homogeneous isosceles-free spaces* (`arXiv:2305.03163`, `main.tex`), organized inside `namespace Papers.arxiv_2305_03163` and exported via [Papers/arxiv_2305_03163/](Papers/arxiv_2305_03163/).
 
 All definitions, constructions, lemmas, propositions, theorems, corollaries, diagrams, and concrete examples across Sections 2–6 are formalized and verified under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero external axioms and zero `sorry`s. Five localized statement discrepancies in `arXiv:2305.03163` are recorded with compiling counterexamples and sharpened hypotheses in `## Formalization Notes`, along with a scope clarification for Section 3 bisectors in non-strictly-convex Banach spaces (`IsoscelesFreePolish.lean`).
 

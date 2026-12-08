@@ -5,7 +5,7 @@
 **Title:** *Neural networks for the approximation of Euler's elastica*
 **Authors:** Elena Celledoni, Ergys Çokaj, Andrea Leone, Sigrid Leyendecker, Davide Murari, Brynjulf Owren, Rodrigo T. Sato Martín de Almagro, and Martina Stavole (2023)
 **Source:** [arXiv:2312.00644](https://arxiv.org/abs/2312.00644) (`arXiv:2312.00644v2`)
-**Umbrella module:** `Papers.arxiv_2312_00644` (`Papers/arxiv_2312_00644.lean`)
+**Umbrella module:** `Papers.arxiv_2312_00644` (`Papers/arxiv_2312_00644/`)
 
 ## Formalization Notes
 
@@ -111,7 +111,7 @@ $L = 3.3$).
 - **Copyright**: Copyright © 2023 Elena Celledoni, Ergys Çokaj, Andrea Leone, Sigrid Leyendecker, Davide Murari, Brynjulf Owren, Rodrigo T. Sato Martín de Almagro, and Martina Stavole (retained by the original author(s) / copyright holder(s) under CC BY 4.0).
 - **Source Paper License**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original preprint is provided under CC BY 4.0 subject to its disclaimer of warranties and limitation of liability (Section 5 of [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2312_00644.lean` and `Papers/arxiv_2312_00644/**/*.lean`) and accompanying `README.md` is an AI-generated formalization adapted from the source preprint: mathematical definitions, variational derivations, discretizations, neural network architectures, quadrature operators, and structural properties were translated into Lean 4 declarations with machine-checked proofs (and notational discrepancies recorded in `## Formalization Notes`). Nothing in this formalization implies endorsement by, or affiliation with, the original authors or copyright holders.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2312_00644/` and `Papers/arxiv_2312_00644/**/*.lean`) and accompanying `README.md` is an AI-generated formalization adapted from the source preprint: mathematical definitions, variational derivations, discretizations, neural network architectures, quadrature operators, and structural properties were translated into Lean 4 declarations with machine-checked proofs (and notational discrepancies recorded in `## Formalization Notes`). Nothing in this formalization implies endorsement by, or affiliation with, the original authors or copyright holders.
 
 ## Overview & Mathematical Scope
 
@@ -150,7 +150,7 @@ lake exe axioms --module 'Papers.arxiv_2312_00644'
 | `Papers/arxiv_2312_00644/SpaceDiscretization.lean` | Vector-valued cubic Hermite interpolation, piecewise-linear endpoint curvature approximations $(\mathbf{q}''_k)^-$ and $(\mathbf{q}''_{k+1})^+$ with inter-panel discontinuity witness, cubic polynomial exactness, explicit $O(h^2)$ Taylor consistency bounds for $C^4$ curves, trapezoidal discrete augmented Lagrangian and discrete action, partial Fréchet derivatives $D_1, \dots, D_6$, Discrete Hamilton's Principle (`iff`), necessity for local minimizers, and straight-line plus explicit curved 3-node discrete elastica equilibria. |
 | `Papers/arxiv_2312_00644/DiscreteNetwork.lean` | Feedforward layer composition, `MLP` layers, empirical MSE loss, gradient-descent directional decrease, admissible `Adam` configurations, the Appendix A multiplicative architecture `MULT` (`MultNet`, $C^\infty$ smoothness under $\tanh$, uniform hidden bound $\lvert H_{j,r}\rvert \le 3$, parameter counts on Tables 7 and 9, and bilinear expressivity separation over linear-activation `ANN`s), stride-4 shift difference matrix $G = S^4 - I$, symmetric positive definiteness of $W = I + \gamma G^\top G$ for $\gamma \ge 0$ (with $\gamma < 0$ counterexample), boundary-appending post-processing with zero endpoint error, and weighted discrete MSE loss. |
 | `Papers/arxiv_2312_00644/ContinuousNetwork.lean` | Spatial derivative operator $\mathcal{D}$, continuous `MultNet` curve realizations, normality-penalized jet loss and zero-loss characterizations, boundary angle extraction, angular tangent reconstruction $\tau_{\boldsymbol{\rho}}^{\mathrm{c}}$ with exact unit norm $\lVert \tau_{\boldsymbol{\rho}}^{\mathrm{c}}(\mathbf{x})(s) \rVert_2 = 1$ and $\gamma$-invariance, exact integral and composite 3-point Gauss–Legendre curve reconstructions ($\mathcal{I}_K : C^\infty \to C^\infty$, left-endpoint exactness, degree-5 polynomial exactness, and uniform $\frac{1}{360} M_6 L (L/K)^6$ error bound), Gaussian boundary-clamping (`thetaNoBC`, `thetaWithBC`) with expressivity invariance and $< 2^{-1000}$ decay at $L = 3.3$, and end-to-end curved circular-elastica synthesis. |
-| `Papers/arxiv_2312_00644.lean` | Root umbrella re-exporting all four submodules. |
+| `Papers/arxiv_2312_00644/` | Root umbrella re-exporting all four submodules. |
 | `## Formalization Notes` | Documentation of two minor notational discrepancies in `arXiv:2312.00644v2` (line 290 grid formula and line 427 projection dimensions) and a formalization note on the Gaussian boundary-condition residual (line 523). |
 
 ## Source-to-Lean Correspondence (`arXiv:2312.00644v2`)

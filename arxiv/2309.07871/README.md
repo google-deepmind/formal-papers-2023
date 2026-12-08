@@ -64,7 +64,7 @@ zero `sorry`s.
 - **Disclaimer of Warranties**: The original paper and this adaptation are provided without
   warranties of any kind (see Section 5 of CC BY 4.0 at
   <https://creativecommons.org/licenses/by/4.0/legalcode>).
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv-2309.07871.lean`
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2309_07871/`
   and `Papers/arxiv-2309.07871/*.lean`) and its accompanying documentation (`README.md`,
   `## Formalization Notes`) are an AI-generated formalization adapted from the source preprint, translating and
   formalizing the mathematical statements and proofs into Lean 4. No endorsement by or affiliation

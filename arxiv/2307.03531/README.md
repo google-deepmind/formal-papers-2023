@@ -21,7 +21,7 @@ This directory contains a complete, `sorry`-free Lean 4 formalization of every m
 
 ## Module Map
 
-- `Papers/arxiv_2307_03531.lean`: root re-export module for the entire formalization.
+- `Papers/arxiv_2307_03531/`: root re-export module for the entire formalization.
 - `Papers/arxiv_2307_03531/Defs.lean`: ground sets `groundSet n`, Cross-Sperner pairs `IsCrossSpernerPair`, intersection families `interFamily`, extremal function `maxInterCard`, type-$(X, Y)$ families (`typeLeft`, `typeRight`, `IsOfType`), balanced lower bound `balanced_mul_le_maxInterCard`, and common intersections `familyInter`.
 - `Papers/arxiv_2307_03531/DownSetWeight.lean`: binary popcount `bitCount`, colexicographic weight sums `colexSum`, down-set predicate `IsDownSet`, and down-set weight upper bounds.
 - `Papers/arxiv_2307_03531/OddLargeArith.lean`: rational arithmetic bounds for the odd-$n$ large-$d$ binary-weight cases (`d ≥ 8`, `d = 7` with `c ≥ 16`, and `d ≥ 9` with `m ≥ 4`).

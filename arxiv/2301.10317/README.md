@@ -16,7 +16,7 @@ Lean 4 formalization of Aleksandrs Belovs, *"A Direct Reduction from the Polynom
 
 ## Overview & Module Structure
 
-All declarations live in `namespace Papers.arxiv_2301_10317` and are exported through [`Papers/arxiv_2301_10317.lean`](Papers/arxiv_2301_10317/):
+All declarations live in `namespace Papers.arxiv_2301_10317` under [`Papers/arxiv_2301_10317/`](Papers/arxiv_2301_10317/):
 
 - [`Preliminaries.lean`](Papers/arxiv_2301_10317/Preliminaries.lean): Section 2 (`sec:prelim`) partial assignments, finite measures and probability distributions, amplitude vectors `δ_μ`, Gram-preserving isometry (`lem:isometry`), coordinate-masking norm bound (`prp:trick`), fidelity inequality (`eqn:tau`), and unconditional proofs of the worst-case negative-weight adversary bound (`thm:adv`) and distributional adversary bound (`thm:advDistrib`) for `Cslib.Quantum.runValue` and `Cslib.Quantum.run`.
 - [`DualPolynomials.lean`](Papers/arxiv_2301_10317/DualPolynomials.lean): Section 2 (`sec:prelim`) and Appendix A (`app:LP`) dual polynomials, equivalence of Fourier and assignment orthogonality (`eqn:dual2`), LP duality for total functions (`thm:dualTotal`) and partial Boolean functions (`thm:dualPartial`), Beals et al.'s polynomial method (`defn:approx`, `thm:approx`), and Proof 1 of Theorem 1 (`thm:identically`).

@@ -47,7 +47,7 @@ All references below are to `semi.tex` in `arXiv:2303.17265v1` (Sanjiv Kumar Bar
 
 ## Scope & Structure
 
-All declarations live inside `namespace Papers.arxiv_2303_17265` and are re-exported by [`Papers/arxiv_2303_17265.lean`](Papers/arxiv_2303_17265/):
+All declarations live inside `namespace Papers.arxiv_2303_17265` under [`Papers/arxiv_2303_17265/`](Papers/arxiv_2303_17265/):
 
 - **[`Papers/arxiv_2303_17265/Defs.lean`](Papers/arxiv_2303_17265/Defs.lean)** — Population balance operators, kernels, moments, solution concepts, and Section 2 DJM operator bridge (`semi.tex` Sections 1–2):
   - Breakage and coagulation kernels: `IsAdmissibleBreakage`, `binaryBreakageKernel`, `isAdmissibleBreakage_binaryBreakageKernel`, `powerLawBreakageKernel`, `isAdmissibleBreakage_powerLawBreakageKernel`, `IsSymmetricKernel`, `constAggregationKernel`, `isSymmetricKernel_constAggregationKernel`.

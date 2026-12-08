@@ -30,7 +30,7 @@ All declarations live inside `namespace Papers.arxiv_2307_09722` on arbitrary fi
 10. [`Papers/arxiv_2307_09722/MultiSwitchStability.lean`](Papers/arxiv_2307_09722/MultiSwitchStability.lean) — Multi-switch shooting map `multiShootingMap` and general $(M + 1)$-mode switch-point BVP stability (`lemma_multi_s_stability`).
 11. [`Papers/arxiv_2307_09722/MultiSwitchDerivativePairing.lean`](Papers/arxiv_2307_09722/MultiSwitchDerivativePairing.lean) — Segment-wise costate pairing conservation, nominal-segment quadratic remainder induction, and two-mode switch window jump estimates.
 12. [`Papers/arxiv_2307_09722/MultiSwitchDerivative.lean`](Papers/arxiv_2307_09722/MultiSwitchDerivative.lean) — General $(M + 1)$-mode objective derivative (`hasDerivAt_multi_objective_of_localized_branch`, `theorem_multi_switch_point_derivative`), proving $\frac{\partial}{\partial s_j} C(\mathbf{x}(T)) = H_j(\mathbf{x}(s_j), \mathbf{p}(s_j), s_j) - H_{j+1}(\mathbf{x}(s_j), \mathbf{p}(s_j), s_j)$ for every interior switch point.
-13. [`Papers/arxiv_2307_09722.lean`](Papers/arxiv_2307_09722/) — Umbrella module re-exporting all formalization components.
+13. [`Papers/arxiv_2307_09722/`](Papers/arxiv_2307_09722/) — Umbrella module re-exporting all formalization components.
 
 ## Mathematical Scope
 

@@ -99,7 +99,7 @@ versions in [`Errata.lean`](Papers/arxiv_2309_14501/Errata.lean).
 | [`Termination.lean`](Papers/arxiv_2309_14501/Termination.lean) | Section 5: Lemma 5.1 | `fibOrder_iterate_mul_of_coprime`, `hasFiniteFixedPointOrder_mul_of_coprime` |
 | [`Termination.lean`](Papers/arxiv_2309_14501/Termination.lean) | Section 5: Theorem 1.5 | `hasFiniteFixedPointOrder_of_pos`, `exists_isFibFixedPoint_iterate`, `exists_eq_five_pow_or_twelve_mul_iterate` |
 | [`Errata.lean`](Papers/arxiv_2309_14501/Errata.lean) | Counterexamples & repairs for Lemmas 3.1, 3.2, 4.1, Proof of Thm 1.3, Appendix Item 2 | `erratum_lemma3_1_counterexample`, `erratum_lemma3_2_counterexample`, `erratum_lemma4_1_counterexample`, `erratum_appendix_item2_counterexample` |
-| [`../arxiv_2309_14501.lean`](Papers/arxiv_2309_14501/) | Top-level umbrella export | Re-exports all six submodules |
+| [`Papers/arxiv_2309_14501/`](Papers/arxiv_2309_14501/) | Top-level umbrella export | Re-exports all six submodules |
 
 ## Building & Checking
 

@@ -25,7 +25,7 @@ This formalization covers the compiled mathematical definitions, lemmas, proposi
 
 ## Module Map
 
-Root umbrella: [`Papers/arxiv_2301_00197.lean`](Papers/arxiv_2301_00197/)
+Package modules: [`Papers/arxiv_2301_00197/`](Papers/arxiv_2301_00197/)
 
 | Module | Sections / Source References | Summary of Contents |
 | :--- | :--- | :--- |

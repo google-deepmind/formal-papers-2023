@@ -26,7 +26,7 @@ Lean 4 formalization of the mathematical definitions, theorems, conjectures, and
 
 ## Module Map
 
-All declarations live in `namespace Papers.arxiv_2306_06159` and are re-exported by [`Papers/arxiv-2306.06159.lean`](Papers/arxiv_2306_06159/).
+All declarations live in `namespace Papers.arxiv_2306_06159` under [`Papers/arxiv_2306_06159/`](Papers/arxiv_2306_06159/).
 
 | Module | Coverage in `arXiv:2306.06159v2` | Key Declarations |
 | :--- | :--- | :--- |

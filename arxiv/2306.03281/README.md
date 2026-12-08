@@ -32,7 +32,7 @@ Lean 4 formalization under standard Lean axioms of D. Alves, J. Lelis, D. Marque
 
 ## Module Structure
 
-Umbrella: [`Papers.arxiv_2306_03281`](Papers/arxiv_2306_03281/) (`Papers/arxiv_2306_03281.lean`).
+Umbrella: [`Papers.arxiv_2306_03281`](Papers/arxiv_2306_03281/) (`Papers/arxiv_2306_03281/`).
 
 | Module | Contents & Main Declarations | Source Anchor |
 | :--- | :--- | :--- |

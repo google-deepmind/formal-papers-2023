@@ -52,7 +52,7 @@ One minor boundary note is recorded in `## Formalization Notes`: Theorem 1.1 qua
 | `Papers/arxiv_2312_09973/Bijection.lean` | Canonical subpartition extraction $\lambda = \mu + o$ (`divisibleSubpartition`, `indivisibleSubpartition`), conjugate multiplicity differences (`count_conjugate_parts`), and the direct constructive bijection `schlosserSmootEquiv` establishing `card_partSetA_eq_card_partSetB`. |
 | `Papers/arxiv_2312_09973/SmootYang.lean` | Constructive bijections `smootYangEquiv` and `andrewsDeutschEquiv` establishing `smoot_yang_equinumerosity` ($d \ge 1$) and `andrews_deutsch_equinumerosity`, plus pointwise stabilization `schlosserSmootEquiv_eq_smootYangEquiv_of_lt` when $n < m$. |
 | `Papers/arxiv_2312_09973/WorkedExamples.lean` | Complete formal verification of both worked examples (`schlosserSmootEquiv_example1` at $n = 123, k = 7, d = 3, m = 4$ and `schlosserSmootEquiv_example2` at $n = 189, k = 4, d = 3, m = 7$) together with all intermediate subpartitions (`example1_subpartitions`, `example2_subpartitions`). |
-| `Papers/arxiv_2312_09973.lean` | Top-level umbrella module exporting all declarations of `Papers.arxiv_2312_09973`. |
+| `Papers/arxiv_2312_09973/` | Top-level umbrella module exporting all declarations of `Papers.arxiv_2312_09973`. |
 
 ## Source Correspondence (`main.tex`)
 

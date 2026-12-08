@@ -74,7 +74,7 @@ Algorithm*, `arXiv:2301.03175v1`.
   kind, as set forth in Section 5 (Disclaimer of Warranties and Limitation of Liability) of
   `CC BY 4.0` (`https://creativecommons.org/licenses/by/4.0/legalcode`).
 - **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2301_03175/`,
-  `Papers/arxiv_2301_03175.lean`, and the accompanying `README.md` files constitute
+  `Papers/arxiv_2301_03175/`, and the accompanying `README.md` files constitute
   an AI-generated formalization adapted from `arXiv:2301.03175v1`, translating the paper's
   definitions, statements, performance-estimation reformulations, analytical dual multipliers, and
   proofs into machine-checked Lean 4. No endorsement by, or affiliation with, the original authors
@@ -130,7 +130,7 @@ $f(x) = \sqrt{B} R |x| / \sum_{i=1}^N \alpha_i$ started at $x_0 = -R / \sqrt{B}$
 | Section 3.2 & Section 4 Lagrangian reduction | `Papers/arxiv_2301_03175/LagrangeMultipliers.lean` | `stepSum`, `IsSeparator`, `separator`, `existsUnique_isSeparator`, `multInit`–`multFinal`, `lagrangian_rhs_eq_inv_sq_sub_lagrangianA3`, `norm_sub_div_sq_le_inv_stepSum_sq_sub_lagrangianA3` |
 | Section 4 SOS certificate (Cases (i)–(iii), unit-radius bound) | `Papers/arxiv_2301_03175/SumOfSquares.lean` | `lagrangianA3_eq_norm_sq_one`, `lagrangianA3_eq_sos_sep_one`, `lagrangianA3_eq_sos_sep_mid`, `lagrangianA3_eq_sos_sep_last`, `lagrangianA3_nonneg`, `unit_radius_subgradient_norm_le`, `exists_unit_radius_subgradient_norm_eq_of_norm_eq_one` |
 | Section 1.1 & Section 4 main bounds (, , , $B$-weighted corollary) | `Papers/arxiv_2301_03175/SubgradientRate.lean` | `subgradient_norm_le_div_stepSum`, `ppa_subgradient_mem_and_norm_le`, `exists_subgradient_norm_le_ppa`, `ppa_weighted_subgradient_mem_and_norm_le`, `exists_weighted_subgradient_norm_le_ppa`, `ppaIter_weighted_subgradient_norm_eq_fin_one`, `exists_ppaIter_weighted_subgradient_norm_eq`, `exists_fin_two_nondiag_ppa_witness` |
-| Umbrella export | `Papers/arxiv_2301_03175.lean` | Publicly re-exports all seven modules above |
+| Umbrella export | `Papers/arxiv_2301_03175/` | Publicly re-exports all seven modules above |
 
 See `## Formalization Notes` for formalization notes on two minor typographical
 discrepancies in `arXiv:2301.03175v1`.

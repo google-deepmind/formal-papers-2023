@@ -64,7 +64,7 @@ Several identities in `main.tex` omit sharp convergence or parameter-domain hypo
 
 ## Module and Declaration Map
 
-- [`Papers/arxiv_2308_15013.lean`](Papers/arxiv_2308_15013/): root module re-exporting the submodules below.
+- [`Papers/arxiv_2308_15013/`](Papers/arxiv_2308_15013/): root module re-exporting the submodules below.
 - [`Defs.lean`](Papers/arxiv_2308_15013/Defs.lean):
   - Degenerate rising factorials and binomial coefficients (`eq. (7)`, `main.tex:350`, `main.tex:382`) built on canonical `PaperLib` `degenerateDescFactorial`: `degenRising`, `degenRising_eq_ascPochhammer`, `degenRising_eq_degenerateDescFactorial`, `degenRising_eq_degenerateDescFactorial_neg`, `degenBinom`, `degenBinom_one_eq_ringChoose`.
   - Normalized coefficients and special functions: `degenCoeff`, `degenCoeff_eq_prod_one_sub`, `degenCoeff_eq_neg_one_pow_mul_ringChoose`, `degenCoeff_eq_ringChoose`, `degenLog` (`main.tex:98`), `degenPolylog` (`eq. (9)`), `degenHarmonic` (`eq. (11)`), `degenHigherHarmonic` (`eq. (14)`), `degenZeta` (`eq. (12)`), `polylogMoment` (`eq. (16)`), `degenHarmonicProd` (`eq. (40)`), `degenHurwitzZeta` (`main.tex:365`).

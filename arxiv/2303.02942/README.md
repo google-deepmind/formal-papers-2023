@@ -65,7 +65,7 @@ than formal mathematical proofs, and Sections 1 and 7 are prose introduction and
 | Section 4 | [`Papers/arxiv_2303_02942/ModifiedRallyModel.lean`](Papers/arxiv_2303_02942/ModifiedRallyModel.lean), [`Papers/arxiv_2303_02942/ModifiedRally.lean`](Papers/arxiv_2303_02942/ModifiedRally.lean) | `ModifiedRallyState`, `mrQ`, `mrS`, `mrMatrix_*`, `isAbsorbingBlock_mr`, `not_isAbsorbingBlock_mr_zero_zero`, `mrAdvantage`, `thm_windiff_mr` |
 | Section 5 | [`Papers/arxiv_2303_02942/HybridRallyModel.lean`](Papers/arxiv_2303_02942/HybridRallyModel.lean), [`Papers/arxiv_2303_02942/HybridRally.lean`](Papers/arxiv_2303_02942/HybridRally.lean) | `HybridRallyState`, `hrQ`, `hrS`, `hrMatrix_*`, `isAbsorbingBlock_hr`, `not_isAbsorbingBlock_hr_zero_zero`, `hrAdvantage`, `thm_windiff_hr`, `card_hybridRallyState_twentyOne` |
 | Section 6 (`P`, `P*`, `E`, `E*`, `SD`, `SD*`) | [`Papers/arxiv_2303_02942/Comparison.lean`](Papers/arxiv_2303_02942/Comparison.lean) | `sideOutWinProbCoinToss`, `mrWinProbCoinToss`, `sideOutMeanDurCoinToss`, `mrMeanDurCoinToss`, `sideOutSDDurCoinToss`, `mrSDDurCoinToss`, `section6_comparison_formulas`, `section6_sanity_checks` |
-| Package umbrella | [`Papers/arxiv_2303_02942.lean`](Papers/arxiv_2303_02942/) | Publicly re-exports all nine modules via the top-level chain |
+| Package umbrella | [`Papers/arxiv_2303_02942/`](Papers/arxiv_2303_02942/) | Publicly re-exports all nine modules via the top-level chain |
 
 ## Formalization Notes
 

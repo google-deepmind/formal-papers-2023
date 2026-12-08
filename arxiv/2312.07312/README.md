@@ -36,7 +36,7 @@ model of gravity* ([arXiv:2312.07312v1](https://arxiv.org/abs/2312.07312)).
 
 | File | Sections / Content |
 | :--- | :--- |
-| [../arxiv_2312_07312.lean](Papers/arxiv_2312_07312/) | Root import umbrella re-exporting all modules in `Papers.arxiv_2312_07312` |
+| [Papers/arxiv_2312_07312/](Papers/arxiv_2312_07312/) | Root import umbrella re-exporting all modules in `Papers.arxiv_2312_07312` |
 | [Setup.lean](Papers/arxiv_2312_07312/Setup.lean) | §2 irreducible connection decomposition (Eq. (1)), 4D Levi-Civita symbols, Codazzi tensor `S` (Eq. (10)), and general inclusions `M_(i) ⊆ M_(ii) ⊆ M_(iii)` |
 | [CosmologicalAnsatz.lean](Papers/arxiv_2312_07312/CosmologicalAnsatz.lean) | §2 & Appendix A coordinate-free cosmological product connection on `ℝ × Σ`, Ricci curvature, `isoHomogBilin`, FRW metric, and global witnesses (`ℝ × ℝ³`, `ℝ × S³`, `ℝ × ℍ³`) |
 | [PolarChart.lean](Papers/arxiv_2312_07312/PolarChart.lean) | §2 spherical-polar chart `(t, r, θ, φ)`, spatial Christoffel/Ricci components, polar `S`-tensor identities, and Note 1 (Eq. (16)) |

@@ -58,7 +58,7 @@ counterexamples and sharp repairs:
 
 | Module | Contents |
 | :--- | :--- |
-| [`Papers/arxiv_2304_07371.lean`](Papers/arxiv_2304_07371/) | Umbrella module re-exporting all formalization submodules. |
+| [`Papers/arxiv_2304_07371/`](Papers/arxiv_2304_07371/) | Umbrella module re-exporting all formalization submodules. |
 | [`Papers/arxiv_2304_07371/Defs.lean`](Papers/arxiv_2304_07371/Defs.lean) | Characteristic frequencies ($\omega_c, \lambda, \lambda_c, \Lambda$), dissipation kernel $K(t)$, spectral density $\rho(\nu)$, Laplace transforms, Green's function $G(t)$, localized mode $(G_0, \omega_*)$, response functionals $q_e, q_{ne}, q$, steady amplitude $A$, transient $\varphi$, and `SatisfiesAveragedGLE`. |
 | [`Papers/arxiv_2304_07371/Prelims.lean`](Papers/arxiv_2304_07371/Prelims.lean) | Dimensionless frequency comparisons, piecewise spectral density evaluations, localized-mode positivity and cutoff inequalities, and response decompositions. |
 | [`Papers/arxiv_2304_07371/KernelAndGreen.lean`](Papers/arxiv_2304_07371/KernelAndGreen.lean) | Bessel and Poisson cosine representations of $K(t)$, global maximum $|K(t)| \le K(0)$, $O(t^{-3/2})$ decay, special closed forms of $G(t)$ at $\omega = \omega_0 / 2$ and $\omega = \omega_c$, and Riemann–Lebesgue decay $G_e(t) \to 0$. |

@@ -71,7 +71,7 @@ The headline **global** $\mathbb{C}^2$ meromorphic continuation claims in **Prop
 
 ## Module Map
 
-All declarations live in `namespace Papers.arxiv_2309_05861` and are exported by [Papers/arxiv_2309_05861.lean](Papers/arxiv_2309_05861/):
+All declarations live in `namespace Papers.arxiv_2309_05861` under [Papers/arxiv_2309_05861/](Papers/arxiv_2309_05861/):
 
 - `BinaryForms.lean` — Degree-$d$ binary forms `BinaryForm`, positive integral forms `integralPosForms`, unipotent subgroup `gammaInf`, $\mathrm{SL}_2(\mathbb{Z})$ action, fundamental domain (`exists_gammaInf_smul_coeff_bounds`), Lemma 1.1 (`invI2_smul_gammaInf`), and `zetaBinaryForm` with odd-degree vanishing.
 - `ModularSquares.lean` — Congruence counts `countQuadCongruence`, `countSqMod`, explicit odd modular inverse `oddModInv`, Proposition 2.1 (`countSqMod` multiplicativity and prime-power formulas), and upper bound `countQuadCongruence_le`.

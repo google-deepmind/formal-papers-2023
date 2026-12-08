@@ -139,7 +139,7 @@ asymptotic scaling bounds are proved **under standard Lean axioms** (`propext`, 
 
 ## Module Map
 
-- [Papers/arxiv_2310_05013.lean](Papers/arxiv_2310_05013/) — root export importing all 12 modules.
+- [Papers/arxiv_2310_05013/](Papers/arxiv_2310_05013/) — root export importing all 12 modules.
 - [Combinatorics.lean](Papers/arxiv_2310_05013/Combinatorics.lean) — recursive capacities $N_m^{(\ell)}$, $F_m^{(\ell)}$,
   gate counts $K_m^{(\ell)}$, $G_m^{(\ell)}$, and amended threshold $\ell \ge m$.
 - [QuantumGates.lean](Papers/arxiv_2310_05013/QuantumGates.lean) — multi-qubit registers, `NOT`/`CNOT`/`MCX`/`Z`/`MCZ`/`H`,

@@ -37,7 +37,7 @@ A few implicit non-degeneracy side-conditions are made explicit in the Lean stat
 
 | Source Section | Lean Module | Key Declarations |
 |:--- |:--- |:--- |
-| Root export | `Papers/arxiv_2310_13317.lean` | Re-exports all modules in `Papers.arxiv_2310_13317` |
+| Root export | `Papers/arxiv_2310_13317/` | Re-exports all modules in `Papers.arxiv_2310_13317` |
 | Sections 1 & 2 | `Papers/arxiv_2310_13317/Defs.lean` | `IsSumTwoSq`, `IsSumTwoNonzeroSq`, `not_isSumTwoSq_of_mod_four_eq_three`, `xNum`, `yNum`, `linear_system_identities`, `det_ansatz1`, `det_ansatz2` |
 | Section 2 (Theorem 1) | `Papers/arxiv_2310_13317/ArbitraryDiffs.lean` | `thm1_arbitrary_diffs` |
 | Sections 3.1 & 3.2 (Theorems 2 & 3) | `Papers/arxiv_2310_13317/ConsecutiveAndFourTerm.lean` | `consecTripleN`, `thm2_three_consecutive`, `three_consecutive_nonzero_family1`, `three_consecutive_nonzero_family2`, `fourTermN`, `thm3_four_term`, `thm3_four_term_nonzero`, `thm3_four_term_nonzero_general` |

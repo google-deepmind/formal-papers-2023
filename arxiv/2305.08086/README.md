@@ -22,7 +22,7 @@ Vertices `{1, ..., n}` from the source paper are represented canonically by `0`-
 
 ## Module Map
 
-- [`Papers/arxiv_2305_08086.lean`](Papers/arxiv_2305_08086/): root module exporting the full
+- [`Papers/arxiv_2305_08086/`](Papers/arxiv_2305_08086/): root module exporting the full
   formalization.
 - [`Papers/arxiv_2305_08086/Complex.lean`](Papers/arxiv_2305_08086/Complex.lean): `GraphEdge n`, `graphOfEdgesEquiv`, the
   complex $\mathcal{N}_n$ (`disconnectedGraphComplex`, `disconnectedGraphSimplicialComplex`), and

@@ -48,7 +48,7 @@ The notes below record two off-diagonal index-pair counting discrepancies in The
 
 | Module | Contents |
 |:--- |:--- |
-| [`Papers/arxiv-2312.16181.lean`](Papers/arxiv_2312_16181/) | Top-level umbrella module exporting all paper formalization leaves |
+| [`Papers/arxiv_2312_16181/`](Papers/arxiv_2312_16181/) | Top-level umbrella module exporting all paper formalization leaves |
 | [`Papers/arxiv-2312.16181/Jensen.lean`](Papers/arxiv_2312_16181/Jensen.lean) | Weighted $L^p$ Jensen inequality via Hölder's inequality (`jensen_abs_mul_le`, Lemma 1.1) and quadratic weight specialization (`sq_integral_mul_le_integral_sq_mul`) |
 | [`Papers/arxiv-2312.16181/HeatDerivatives.lean`](Papers/arxiv_2312_16181/HeatDerivatives.lean) | Heat equation representation formula (`heatRep`), positivity (`heatRep_pos`), normalized Gaussian weight (`heatWeight`), and first- through fourth-order spatial derivative identities (`heatRep_deriv_div` through `heatRep_deriv4_offdiag_div`, Lemma 1.2(a)–(f)) |
 | [`Papers/arxiv-2312.16181/GeneralizedLiYau.lean`](Papers/arxiv_2312_16181/GeneralizedLiYau.lean) | Generalized second-order Li-Yau inequality (`generalized_li_yau_inequality`, Theorem 2.1), intermediate integral estimates, and classical Li-Yau corollary $\Delta \log u \ge -n/(2t)$ (`classical_li_yau_laplacian_log`) |

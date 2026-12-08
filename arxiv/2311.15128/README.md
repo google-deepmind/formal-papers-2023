@@ -29,7 +29,7 @@ Lean 4 formalization of Yuchen Liang and Venugopal V. Veeravalli, *Quickest Chan
 
 ## Module Map
 
-- [Papers/arxiv_2311_15128.lean](Papers/arxiv_2311_15128/): Root module importing and exporting all 21 paper modules.
+- [Papers/arxiv_2311_15128/](Papers/arxiv_2311_15128/): Root module importing and exporting all 21 paper modules.
 - [Basic.lean](Papers/arxiv_2311_15128/Basic.lean): Observation spaces, prefix filtrations, i.i.d. and change-point sequence measures, shift maps, KL divergence, `InformationTheory.IsProbDensity` bridge, and `erealLogRatio`.
 - [Metrics.lean](Papers/arxiv_2311_15128/Metrics.lean): Extended-nonnegative conditional expectation `condExpENNReal`, Lorden's `wadd`, `falseAlarmRate`, `falseAlarmClass`, `minimaxWADD`, and `Asymptotics.IsEquivalent` helpers.
 - [Estimators.lean](Papers/arxiv_2311_15128/Estimators.lean): Leave-one-out (`looEstimate`) and sliding-window (`windowEstimate`) estimators, `klLoss`, `looKLLoss`, `mise`, and polynomial convergence predicates.

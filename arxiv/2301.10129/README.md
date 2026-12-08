@@ -17,7 +17,7 @@ Lean 4 formalization of István Tomon, *Coloring lines and Delaunay graphs with 
 
 ## Module Map
 
-- [`Papers/arxiv_2301_10129.lean`](Papers/arxiv_2301_10129/): Umbrella module re-exporting all
+- [`Papers/arxiv_2301_10129/`](Papers/arxiv_2301_10129/): Umbrella module re-exporting all
   ten submodules.
 - [`Defs.lean`](Papers/arxiv_2301_10129/Defs.lean): Affine and projective line intersection graphs
   (`lineIntersectionGraph`, `projLineIntersectionGraph`), closed axis-parallel boxes (`AxisBox`,

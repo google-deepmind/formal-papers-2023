@@ -65,7 +65,7 @@ $PT(\mathrm{Bool})$.
 - **Disclaimer of Warranties**: The original work and this adaptation are provided "as-is" and
   without warranties or representations of any kind, as set forth in Section 5 of `CC BY 4.0`.
 - **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2305_08064/`, together
-  with `Papers/arxiv_2305_08064.lean`, and `README.md`, constitute an AI-generated
+  with `Papers/arxiv_2305_08064/`, and `README.md`, constitute an AI-generated
   formalization in Lean 4 adapted from the preprint `arXiv:2305.08064v2`.
 - **Non-Endorsement**: Nothing in this formalization implies any endorsement by, or affiliation
   with, the original author.
@@ -119,4 +119,4 @@ All declarations in the modules below live inside `namespace Papers.arxiv_2305_0
 | `Papers/arxiv_2305_08064/LeftExtension.lean` | Section 4 intro, Subsection 4.1 | `IsLMU`, `IsRMU`, `leftPseudoproduct` ($\otimes_l$), `rightPseudoproduct` ($\otimes_r$), `leftExtensionBiunary` (${\mathcal S}(C)$), `IsTC4L` & `IsTC4R` and equivalence with `IsTC4` (Proposition 4.5), extension laws (Lemma 4.6, Proposition 4.7, Corollary 4.8), three-element non-associative example `notAssocBiactionCategory` (Example 4.9), general ESN 1-isomorphism `catSemigroupLeftMatchUpCatIso` in `Cat.{u, u + 1}` (Theorem 4.10), and generic full-subcategory restriction `restrictESNCatIso` |
 | `Papers/arxiv_2305_08064/SemiLocalisable.lean` | Section 1, Subsections 4.1–4.2 | Associativity and `(LMU)` from `(TC3)`, `(TC4L)`, and `(TC5a)` (Theorem 4.11), restricted ESN 1-isomorphisms `leftSemiLocalisableESNCatIso` (Theorem 4.11), `leftRestrictionWithRangeESNCatIso` (Corollary 4.12), `localisableTranscriptionESNCatIso` (FitzGerald–Kinyon), and `ehresmannBiactionESNCatIso` (Lawson), plus comparison of ${\mathcal C}(Rel^d(X))$ and ${\mathcal C}(Rel(X))$ (`relDemonicObjectFreeIso`, `demonicRel_leftAct_eq_rel_leftAct`, `exists_demonicRel_rightAct_ne_rel_rightAct`) |
 | `Papers/arxiv_2305_08064/MatchUpESN.lean` | Subsections 4.3, 4.4 | Coincidence of $\otimes_l$, $\otimes_r$, and symmetric triple product under `(TC4)` (Proposition 4.13), `pseudoproduct`, `(TC7)` and `(TC7')` characterizations of associativity (Proposition 4.17, Lemma 4.19), `(SMU)` and two-factor pseudoproduct (Propositions 4.22–4.24), and ESN 1-isomorphisms `matchUpESNCatIso` (Theorem 4.16), `matchUpTC7ESNCatIso` (Corollary 4.18), `matchUpTC7PrimeESNCatIso` (Corollary 4.20), `drcESNCatIso`, and `strongMatchUpESNCatIso` (Theorem 4.25) |
-| `Papers/arxiv_2305_08064.lean` | All sections | Top-level umbrella module exporting the formalization |
+| `Papers/arxiv_2305_08064/` | All sections | Top-level umbrella module exporting the formalization |

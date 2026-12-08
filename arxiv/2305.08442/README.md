@@ -32,7 +32,7 @@ The main theorems of Michael Krivelevich, *"Crowns in pseudo-random graphs and H
 - **Source**: https://arxiv.org/abs/2305.08442 (`arXiv:2305.08442v1`, posted 15 May 2023)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — canonical summary https://creativecommons.org/licenses/by/4.0/, full legal code https://creativecommons.org/licenses/by/4.0/legalcode
 - **Disclaimer of Warranties**: The original paper is licensed without warranties of any kind, as set forth in Section 5 of CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2305_08442/`, `Papers/arxiv_2305_08442.lean`, and `README.md` constitute an AI-generated formalization adapted from `arXiv:2305.08442v1`, translating its definitions, lemmas, theorems, and proofs into machine-checked Lean 4. No endorsement by or affiliation with the original author or copyright holder is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2305_08442/`, `Papers/arxiv_2305_08442/`, and `README.md` constitute an AI-generated formalization adapted from `arXiv:2305.08442v1`, translating its definitions, lemmas, theorems, and proofs into machine-checked Lean 4. No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Mathematical Scope
 

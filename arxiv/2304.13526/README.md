@@ -24,7 +24,7 @@ This package formalizes 100% of the numbered definitions, examples, theorems, an
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2304_13526.lean` | Root umbrella module re-exporting all six leaf submodules |
+| `Papers/arxiv_2304_13526/` | Root umbrella module re-exporting all six leaf submodules |
 | `Papers/arxiv_2304_13526/Defs.lean` | Hyperideal expansions, absorption & $\delta$-zero predicates, product hyperrings, and `Subhyperring` |
 | `Papers/arxiv_2304_13526/BasicProperties.lean` | Examples 2.2, 2.3, 2.11; Theorems 2.4, 2.6, 2.7, 2.12–2.15; Corollary 2.5 |
 | `Papers/arxiv_2304_13526/StronglyAndZero.lean` | Strong absorption, $\delta$-zeros, annihilation & nilpotency (Theorems 2.18, 2.19, 2.21, 2.23, 2.25–2.27, 2.29, 2.30, 2.33; Corollaries 2.31, 2.32) |

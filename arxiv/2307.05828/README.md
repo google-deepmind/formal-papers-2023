@@ -207,7 +207,7 @@ All probabilistic, information-theoretic, and piecewise-linear objects are model
 
 ## Module Layout & Source Correspondence
 
-Umbrella export: `Papers/arxiv-2307.05828.lean`.
+Umbrella export: `Papers/arxiv_2307_05828/`.
 
 | Module | Lines | Source coverage | Key declarations |
 |:--- | ---: |:--- |:--- |

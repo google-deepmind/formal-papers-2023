@@ -55,7 +55,7 @@ All declarations live inside `namespace Papers.arxiv_2302_03160` and are stated 
 
 | Module | Source Section(s) | Main Contents |
 | :--- | :--- | :--- |
-| `Papers/arxiv-2302.03160.lean` | Sections 2–5 | Root re-export of all public modules |
+| `Papers/arxiv_2302_03160/` | Sections 2–5 | Root re-export of all public modules |
 | `Papers/arxiv-2302.03160/Defs.lean` | Sections 2–3 | `stretchingRel`, `dotProductMap`, `stretchingMap`, `stretchingMapInf`, `vecStretchingMap`, `vecStretchingMapInf`, `convMul`, `convAction`, `adjointTensor`, `restrictedStretchingMap`, `hyperdet`, `permOp` |
 | `Papers/arxiv-2302.03160/TensorProductMap.lean` | Section 4 | `rectSet`, `tensorProductMap`, `vecTensorProductMap`, `tensorConvMul`, `tensorHyperdet`, `tensorAdjoint`, `isSimilar_tensorProductMap_tprod`, `permTensorProductMap` |
 | `Papers/arxiv-2302.03160/Rectangular.lean` | Section 5 | `isSimilar_restrictedStretchingMap_tpMap`, `universalTensorMap`, `averagingOp`, `normalizedAveragingOp`, `exA_*`–`exD_*` |

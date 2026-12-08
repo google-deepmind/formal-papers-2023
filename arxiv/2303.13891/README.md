@@ -33,7 +33,7 @@ Shared symbolic-dynamics and BHS definitions (`prependSymbol`, `agreementLength`
 
 | Module | Paper Section | Key Declarations |
 | :--- | :--- | :--- |
-| `Papers/arxiv_2303_13891.lean` | Root re-export | Re-exports all modules below |
+| `Papers/arxiv_2303_13891/` | Root re-export | Re-exports all modules below |
 | `Papers/arxiv_2303_13891/BlockCoupling.lean` | §2.1–2.2 | `blockWeight`, `blockExtensionMeasure`, `maxBlockCoupling`, `hellingerAffinitySum_sq_div_two_le_maxBlockCoupling_diagonal`, `lem_dtv_exists_lower_bound`, `lem_dtv` (Lemma 3) |
 | `Papers/arxiv_2303_13891/AssociatedMarkovChain.lean` | §2.1, §2.3 | `breakingState`, `stepLen`, `yStepMeasure`, `yKernel`, `yChainLaw`, `returnTime`, `excursionLen`, `not_integrable_excursionLen`, `prop_limsupY_frequently`, `prop_limsupY` (Proposition 4) |
 | `Papers/arxiv_2303_13891/ErgodicDecomposition.lean` | §2.4 | `exists_isDoeblinMeasure`, `isCompact_doeblinProbMeasures`, `ergodic_of_mem_extremePoints_doeblinProbMeasures`, `exists_ergodic_isDoeblinMeasure_ne_of_ne`, `ae_tendsto_birkhoffAverage_markovChainLaw` |

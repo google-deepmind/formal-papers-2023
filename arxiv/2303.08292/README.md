@@ -137,7 +137,7 @@ results in `## Formalization Notes`.
 
 ## Module Map
 
-- [`Papers/arxiv_2303_08292.lean`](Papers/arxiv_2303_08292/): Root umbrella module re-exporting all six formalization modules.
+- [`Papers/arxiv_2303_08292/`](Papers/arxiv_2303_08292/): Root umbrella module re-exporting all six formalization modules.
 - [`Papers/arxiv_2303_08292/AbelTransform.lean`](Papers/arxiv_2303_08292/AbelTransform.lean): Sections 1, 2.1, 2.2, 3.1, and 3.2 — continuous half-ray and full-chord Abel transforms, bridge to `MeasureTheory.abelRadonProjection`, Table 1 closed forms, spherical cross-section identity, 3D cone-beam geometry, and parallel-beam onion-peeling matrix with trivial kernel.
 - [`Papers/arxiv_2303_08292/DiscreteOperators.lean`](Papers/arxiv_2303_08292/DiscreteOperators.lean): Section 2 — 2D forward-difference gradient with reflecting boundary conditions, adjoint, discrete Laplacian $\triangle = -\nabla^T \nabla$, box projection and Fréchet normal cone, soft-thresholding shrinkage, and TV and $L_1/L_2$ variational objectives.
 - [`Papers/arxiv_2303_08292/AdmmAlgorithms.lean`](Papers/arxiv_2303_08292/AdmmAlgorithms.lean): Sections 2.2 and 3 — inner ADMM linear systems, Algorithm 1 inner and outer updates, Cardano cubic root scaling $\tau^{(k)}$ and global $\mathbf{h}$-subproblem optimality, and Algorithm 2 fixed-point optimality.

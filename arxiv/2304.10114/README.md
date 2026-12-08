@@ -27,7 +27,7 @@ This formalization covers all definitions, examples, lemmas, propositions, theor
 
 | Source Section | Lean Module | Key Declarations |
 | --- | --- | --- |
-| Root export | `Papers/arxiv_2304_10114.lean` | Re-exports `Basic`, `PartialCubes`, `FibonacciCubes`, `LucasCubes`, `LucasFive` |
+| Root export | `Papers/arxiv_2304_10114/` | Re-exports `Basic`, `PartialCubes`, `FibonacciCubes`, `LucasCubes`, `LucasFive` |
 | Section 2 | `Papers/arxiv_2304_10114/Basic.lean` | `IsGeneralPositionSet`, `generalPositionNum`, `IsEdgeGeneralPositionSet`, `IsMaximalEdgeGeneralPositionSet`, `edgeGeneralPositionNum`, `DjokovicWinkler`, `IsIsometricEmbedding`, `IsPartialCube`, `coordThetaClass`, `hosoya_fib_ineq` |
 | Section 3 | `Papers/arxiv_2304_10114/PartialCubes.lean` | `isEdgeGeneralPositionSet_coordThetaClass_union`, `not_djokovicWinkler_of_ne_isBlock`, `isEdgeGeneralPositionSet_iUnion_leafBlock_theta`, `examplePartialCube12`, `edgeGeneralPositionNum_examplePartialCube12` |
 | Section 4 (`\label{sec:Fibonacci-Lucas}`, $\Gamma_n$) | `Papers/arxiv_2304_10114/FibonacciCubes.lean` | `isIsometricEmbedding_fibonacciCube`, `ncard_coordThetaClass_fibonacciCube`, `max_ncard_coordThetaClass_add_fibonacciCube`, `isMaximalEdgeGeneralPositionSet_fibonacciCube_endpoints`, `two_mul_fib_le_edgeGeneralPositionNum_fibonacciCube`, `edgeGeneralPositionNum_fibonacciCube_five`, `edgeGeneralPositionNum_fibonacciCube_eq_of_le_five`, `FibonacciCubeEdgeGeneralPositionConjecture` |
@@ -41,5 +41,5 @@ This formalization covers all definitions, examples, lemmas, propositions, theor
 - **Source**: https://arxiv.org/abs/2304.10114 (`arXiv:2304.10114v1`, 2023-04-20, `math.CO`)
 - **Copyright**: Copyright © 2023 Sandi Klavžar and Elif Tan (retained under CC BY 4.0)
 - **License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), https://creativecommons.org/licenses/by/4.0/ (legal code: https://creativecommons.org/licenses/by/4.0/legalcode), provided without warranties pursuant to Section 5 of CC BY 4.0
-- **Adaptation Notice**: The Lean 4 files (`Papers/arxiv_2304_10114.lean` and `Papers/arxiv_2304_10114/*.lean`) and documentation (`Papers/arxiv_2304_10114/README.md`) are an AI-generated formalization adapted from the source preprint.
+- **Adaptation Notice**: The Lean 4 files (`Papers/arxiv_2304_10114/` and `Papers/arxiv_2304_10114/*.lean`) and documentation (`Papers/arxiv_2304_10114/README.md`) are an AI-generated formalization adapted from the source preprint.
 - **Non-Endorsement**: No endorsement of this formalization by the original authors or by arXiv is implied.

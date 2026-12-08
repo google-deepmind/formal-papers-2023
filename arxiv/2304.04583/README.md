@@ -62,7 +62,7 @@ The notes below record four mathematical statement discrepancies identified whil
 
 ## Module Map
 
-- `Papers/arxiv-2304.04583.lean`: Root export module importing all paper components.
+- `Papers/arxiv_2304_04583/`: Root export module importing all paper components.
 - `Papers/arxiv-2304.04583/Defs.lean`: Alphabet $\Sigma = \{1, \dots, \sigma\}$, fixed-length word sets $\Sigma^n$, $k$-subsequence universality $\mathcal{U}(n, k, \sigma)$ (Definition 1), arches (Definition 2), greedy arch factorisation (Definition 3, Theorem 1), universal subsequence indices, free symbol counts, factor distinct-symbol counts $\Delta(w, i, j)$ (Lemma 1), Figure 1 arch-factorisation examples, and the repaired suffix-counting recurrence `countSuffixesDP`.
 - `Papers/arxiv-2304.04583/Counting.lean`: Exact combinatorial counts for $0$-subsequence universal words, non-$1$-universal words (repaired Lemma 2), $1$-subsequence universal words (Corollary 1), length-$n$ arches (Corollary 2), prefix-conditioned suffix sets $\mathcal{S}(v)$ (Lemma 3), and $|\mathcal{U}(n, k, \sigma)| = \mathrm{CS}(0, n - k\sigma, k) = \sigma\,\mathrm{CS}(1, n - k\sigma, k)$ (Theorem 2).
 - `Papers/arxiv-2304.04583/WordRAM.lean`: Word-size bit-width bound $O(n \log \sigma)$ (`clog_wordSizeBound_le`), structured imperative statement combinators over `TauCeti.WordRAM`, Section 4 arch-prefix universality characterizations, and the $O(1)$-step streaming arch transition gadget `archStepStmt`.

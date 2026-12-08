@@ -156,7 +156,7 @@ axiomatized theorems.
 
 ## Module Inventory
 
-- `Papers/arxiv_2305_03775.lean`: Umbrella export (`Papers.arxiv_2305_03775`).
+- `Papers/arxiv_2305_03775/`: Umbrella export (`Papers.arxiv_2305_03775`).
 - `Papers/arxiv_2305_03775/Defs.lean`: ULA spherical-wave geometry, multi-path near-field
   channels, hybrid SWIPT signal model, and optimization problems `(P1)`, `(P1.1)`, `(P1.2)`,
   `(P1.3)`/`(P1.4)` (`Optimization.SeparableHermitianSDP`).

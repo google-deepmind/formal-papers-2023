@@ -5,7 +5,7 @@
 **Title:** *Extreme values of Dirichlet polynomials with multiplicative coefficients*
 **Authors:** Max Wenqiang Xu and Daodao Yang
 **Source:** `main.tex`
-**Lean Umbrella:** [`Papers/arxiv_2303_06739.lean`](Papers/arxiv_2303_06739/) (`Papers.arxiv_2303_06739`)
+**Lean Umbrella:** [`Papers/arxiv_2303_06739/`](Papers/arxiv_2303_06739/) (`Papers.arxiv_2303_06739`)
 
 ## Source & Attribution
 
@@ -15,7 +15,7 @@
 - **Copyright**: Copyright © 2023 Max Wenqiang Xu, Daodao Yang (retained by the original author(s) / copyright holder(s) under CC BY 4.0).
 - **Source Paper License**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original preprint is provided under CC BY 4.0 subject to its disclaimer of warranties and limitation of liability (Section 5 of [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2303_06739.lean` and `Papers/arxiv_2303_06739/**/*.lean`) and accompanying `README.md` (`## Formalization Notes`) are a modified, adapted work generated autonomously by AI from the source preprint: informal definitions, lemmas, and theorems were translated into Lean 4 declarations with machine-checked proofs. Nothing in this formalization implies endorsement by, or affiliation with, the original authors or copyright holders.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2303_06739/` and `Papers/arxiv_2303_06739/**/*.lean`) and accompanying `README.md` (`## Formalization Notes`) are a modified, adapted work generated autonomously by AI from the source preprint: informal definitions, lemmas, and theorems were translated into Lean 4 declarations with machine-checked proofs. Nothing in this formalization implies endorsement by, or affiliation with, the original authors or copyright holders.
 
 ## Module Architecture
 

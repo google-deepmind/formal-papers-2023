@@ -64,7 +64,7 @@ Routine mathematical conventions in the text (nonemptiness of process sets on li
 - **Source**: https://arxiv.org/abs/2306.16888 (`arXiv:2306.16888v1`, `math.LO`, submitted 29 June 2023)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — https://creativecommons.org/licenses/by/4.0/ (legal code: https://creativecommons.org/licenses/by/4.0/legalcode).
 - **Disclaimer of Warranties**: Pursuant to Section 5 of `CC BY 4.0` (https://creativecommons.org/licenses/by/4.0/legalcode), the original work is provided as-is and as-available, without warranties or representations of any kind.
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_16888.lean` and `Papers/arxiv_2306_16888/*.lean`) and companion documentation (`README.md`) constitute an AI-generated mathematical formalization adapted and modified from the source preprint `arXiv:2306.16888v1`.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_16888/` and `Papers/arxiv_2306_16888/*.lean`) and companion documentation (`README.md`) constitute an AI-generated mathematical formalization adapted and modified from the source preprint `arXiv:2306.16888v1`.
 - **Non-Endorsement**: No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Mathematical Scope

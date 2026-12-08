@@ -91,7 +91,7 @@ zero additional axioms and zero `sorry`s.
 ## Module Structure
 
 All paper-specific declarations live inside `namespace Papers.arxiv_2311_11180` and are exported
-by [`Papers/arxiv_2311_11180.lean`](Papers/arxiv_2311_11180/):
+by [`Papers/arxiv_2311_11180/`](Papers/arxiv_2311_11180/):
 
 | Module | Paper Section(s) | Main Contents |
 |:--- |:--- |:--- |

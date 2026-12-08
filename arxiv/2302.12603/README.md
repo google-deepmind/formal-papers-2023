@@ -184,7 +184,7 @@ subsets `S : Set E` (`IsOpen S`), without finite-dimensionality or separability 
 ## Module Architecture
 
 All declarations live in `namespace Papers.arxiv_2302_12603` and are re-exported by
-`Papers/arxiv-2302.12603.lean`:
+`Papers/arxiv_2302_12603/`:
 
 | Module | Contents & Source Correspondence (`main.tex`) |
 |:--- |:--- |

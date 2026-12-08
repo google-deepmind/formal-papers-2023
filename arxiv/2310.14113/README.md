@@ -22,7 +22,7 @@ counterexamples to literal statements are formalized and verified under standard
 ## Scope & Module Layout
 
 Every declaration lives in `namespace Papers.arxiv_2310_14113` and is exported through
-[Papers/arxiv_2310_14113.lean](Papers/arxiv_2310_14113/), reusing canonical upstream carriers
+[Papers/arxiv_2310_14113/](Papers/arxiv_2310_14113/), reusing canonical upstream carriers
 `Digraph` (`Mathlib.Combinatorics.Digraph.Basic`), `ProbabilityTheory.binomial`
 (`Mathlib.Probability.Distributions.Binomial`), and `Cslib.DecisionTree`
 (`CslibFrontier.Computability.DecisionTree.Basic`).

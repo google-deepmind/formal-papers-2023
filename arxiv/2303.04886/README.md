@@ -59,7 +59,7 @@ All definitions, preliminary lemmas, main theorems, and corollaries of the compi
 
 ### Paper Modules (`Papers/arxiv_2303_04886/`)
 
-- [`Papers/arxiv_2303_04886.lean`](Papers/arxiv_2303_04886/): Top-level module re-exporting all paper formalization files.
+- [`Papers/arxiv_2303_04886/`](Papers/arxiv_2303_04886/): Top-level module re-exporting all paper formalization files.
 - [`Defs.lean`](Papers/arxiv_2303_04886/Defs.lean): Finite group classes ($\mathcal{F}$, $\mathcal{N}$, $\mathcal{A}$, $\mathcal{P}$), average-order ratio sets $O_{\mathcal{C}}$ and their reciprocals, universe-transfer lemmas, 1-indexed primes $p_n$, and elementary abelian prime-product families $\prod_{n \in I} C_{p_n}^m$.
 - [`PrelimLemmas.lean`](Papers/arxiv_2303_04886/PrelimLemmas.lean): Lemma 2.1 (density of finite subsums of divergent positive null sequences in $[0, \infty)$, including tail-restricted subsums) and Lemma 2.3(i)–(iv) (coprime multiplicativity of $o(-)$, divergence of $\sum 1/p_n$, limit comparison test, and preservation of equal closures under continuous maps).
 - [`AbelianDensity.lean`](Papers/arxiv_2303_04886/AbelianDensity.lean): Exact single-prime ratio formula for $o(C_p^m)/o(C_p^{m-1})$, amended Claims 2.5 and 2.6 at $m = 2$, sequence extraction for Claim 2.7, formal refutation of Claims 2.5 and 2.6 for all $m \ge 3$, Corollary 2.2 (with its intermediate-class remark), and Corollary 2.4.

@@ -46,7 +46,7 @@ All notes below concern the compiled LaTeX source `main.tex` (`arXiv:2307.07241v
 - **Source Preprint**: [arXiv:2307.07241](https://arxiv.org/abs/2307.07241) (formalized version: `arXiv:2307.07241v2`, updated 2024-01-11; originally submitted 2023-07-14)
 - **Source License**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The source work and this adaptation are provided "as is" without warranties of any kind (see Section 5 of CC BY 4.0).
-- **Modification / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2307_07241.lean`, the modules under `Papers/arxiv_2307_07241/`, and `README.md`) is an AI-generated adapted work derived from the source preprint.
+- **Modification / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2307_07241/`, the modules under `Papers/arxiv_2307_07241/`, and `README.md`) is an AI-generated adapted work derived from the source preprint.
 - **Non-Endorsement Notice**: Nothing in this formalization implies endorsement by the original authors or copyright holders.
 
 ## Scope & Overview
@@ -68,7 +68,7 @@ Two small proof-step discrepancies in Section 2 of `arXiv:2307.07241v2` (`(3/8) 
 | [InternalNodes.lean](Papers/arxiv_2307_07241/InternalNodes.lean) | Exponential upper tail on $\lvert i_T \rvert$ via direct `ℝ≥0∞` MGF induction | `internalNodeTailParam`, `internalNodeTriggerBound`, `two_le_of_Ioi_eq_zero_of_one_lt_offspringMean`, `gwTreeMeasure_real_exists_le_numInternal_le`, `gwTreeMeasure_real_numInternal_ge_le` | Section 2, Lemma 2.1 |
 | [BernsteinTail.lean](Papers/arxiv_2307_07241/BernsteinTail.lean) | Conditional Bernstein tail bound via FKG conditional moments and Bennett's inequality | `gwTreeMeasure_real_martingale_ge_and_numInternal_lt_le`, `cond_gwTreeMeasure_martingale_ge_five_mul_le` | Section 2, Lemma 2.2 |
 | [MainTheorem.lean](Papers/arxiv_2307_07241/MainTheorem.lean) | Universal right tail upper bound (`c₁ = 2` and large-`x` `c₁ = 1`), arbitrary-space transfer, non-vacuity, formalization notes witnesses | `universalRightTailRate`, `gwTreeMeasure_real_martingale_ge_five_mul_le`, `gwTreeMeasure_real_martingaleExtended_ge_le`, `gwTreeMeasure_real_martingaleExtended_ge_le_of_large`, `tail_GWBall_canonical`, `ae_tendsto_of_gwProcess_rec`, `tail_GWBall`, `exists_nontrivial_tail_GWBall_witness` | Section 1 (Theorem 1.1, equation (2), Remark 1.3) & Section 2 |
-| [../arxiv_2307_07241.lean](Papers/arxiv_2307_07241/) | Umbrella module re-exporting all five submodules | Re-exports all public declarations above | Sections 1–2 |
+| [Papers/arxiv_2307_07241/](Papers/arxiv_2307_07241/) | Umbrella module re-exporting all five submodules | Re-exports all public declarations above | Sections 1–2 |
 
 ## Source Notes
 

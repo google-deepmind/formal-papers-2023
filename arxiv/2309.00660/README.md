@@ -92,7 +92,7 @@ See `## Formalization Notes` and `Papers/arxiv_2309_00660/Errata.lean` for forma
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2309_00660.lean` | Top-level umbrella re-exporting all modules of the formalization |
+| `Papers/arxiv_2309_00660/` | Top-level umbrella re-exporting all modules of the formalization |
 | `Papers/arxiv_2309_00660/PlanarGeometry.lean` | Planar Euclidean distance, polar angles/frames, wind-slope vector, Rothermel/Trunfio moduli |
 | `Papers/arxiv_2309_00660/BurningProcess.lean` | Section 2.0–2.1 burning distribution, survival $\pi$, hazard rate $\alpha$, exponential law, $\psi^B$ |
 | `Papers/arxiv_2309_00660/BanachFieldSpace.lean` | Banach space $\mathcal{L}^\infty([a, b])$, Carathéodory measurability, Volterra continuity |

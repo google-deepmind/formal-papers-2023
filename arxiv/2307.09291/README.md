@@ -84,7 +84,7 @@ All references below refer to the compiled LaTeX source of Jin and Candès, *"Mo
 
 ## Module Architecture
 
-Root entry point: `Papers/arxiv_2307_09291.lean` (publicly exports all 27 modules below).
+Root entry point: `Papers/arxiv_2307_09291/` (publicly exports all 27 modules below).
 
 | Module | Mathematical Role |
 |:--- |:--- |

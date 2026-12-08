@@ -104,7 +104,7 @@ the paper's main theorems or corollaries:
 
 | Paper section / library home | Lean module | Main contents |
 | :--- | :--- | :--- |
-| Umbrella | `Papers/arxiv_2306_13065.lean` | Re-exports all paper modules under `Papers.arxiv_2306_13065` |
+| Umbrella | `Papers/arxiv_2306_13065/` | Re-exports all paper modules under `Papers.arxiv_2306_13065` |
 | Shared `PaperLib` leaf | `PaperLib/Combinatorics/ParkingFunction/LuckyCar.lean` | Classical lucky cars on rectangular tuples, bridge to `Combinatorics.IsParkingFunction`, Pollak circular-parking proof of the Gessel–Seo generating function |
 | Section 1 (`Quicksort` & Figure 1) | `Papers/arxiv_2306_13065/Quicksort.lean` | Executable `quicksortWith` / `quicksort`, Figure 1 trace, worst-case bound $n(n - 1)/2 = O(n^2)$ |
 | Section 1 (Equations 1–3) & Section 2 (Equation 5) | `Papers/arxiv_2306_13065/QuicksortAnalysis.lean` | Pivot-strategy invariance, uniform expectation $Q_n$, harmonic closed form $O(n \log n)$, $A_n = n! Q_n$, `SatisfiesMainRecurrence` and uniqueness |

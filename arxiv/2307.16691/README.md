@@ -12,7 +12,7 @@ Complete, `sorry`-free Lean 4 (`v4.36.0`) formalization of T. M. A. Fink, *Numbe
 - **Source**: [`https://arxiv.org/abs/2307.16691`](https://arxiv.org/abs/2307.16691) (`arXiv:2307.16691v1`, submitted 2023-07-31; local TeX source `paper6.tex`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0), [`https://creativecommons.org/licenses/by/4.0/`](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The source work is provided without warranties; see Section 5 of CC BY 4.0 at [`https://creativecommons.org/licenses/by/4.0/legalcode`](https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv-2307.16691.lean`, `Papers/arxiv-2307.16691/*.lean`), and `README.md` are an AI-generated formalization adapted from the source preprint, translating and formalizing its mathematical definitions, statements, and proofs in Lean 4. No endorsement by or affiliation with the original author or copyright holder is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2307_16691/`, `Papers/arxiv-2307.16691/*.lean`), and `README.md` are an AI-generated formalization adapted from the source preprint, translating and formalizing its mathematical definitions, statements, and proofs in Lean 4. No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Mathematical Scope
 
@@ -29,7 +29,7 @@ Complete, `sorry`-free Lean 4 (`v4.36.0`) formalization of T. M. A. Fink, *Numbe
 | [`FiniteSums.lean`](Papers/arxiv_2307_16691/FiniteSums.lean) | 1,165 | Theorem 2 finite alternating binomial sums, $\omega = 4$ example, MacMahon's formula, Table 1 ($n = 1 \dots 12$), Figure 1 ($n = 36$), and Section 5 ratio evaluations ($n = 1 \dots 30$) |
 | [`ConjectureOne.lean`](Papers/arxiv_2307_16691/ConjectureOne.lean) | 790 | Combinatorial collapsing identity, unconditional proof of Conjecture 1 (asymmetric and symmetric forms), $\omega = 4$ example, and $2^{\alpha^*(n)} \mid \kappa_0(n)$ divisibility corollaries |
 | [`DirichletAndGenerating.lean`](Papers/arxiv_2307_16691/DirichletAndGenerating.lean) | 1,135 | Dirichlet series for $\tau_i$, $\upsilon_i$, $\kappa_0$, and $K$; squarefree $\mathrm{Li}_{-\omega}(1/2)$ specialization ($\omega = 0 \dots 5$); exponential generating function $e^x / (2 - e^x)$ on $\|x\| < \log 2$ |
-| [`../arxiv-2307.16691.lean`](Papers/arxiv_2307_16691/) | 61 | Umbrella module re-exporting all five modules |
+| [`Papers/arxiv_2307_16691/`](Papers/arxiv_2307_16691/) | 61 | Umbrella module re-exporting all five modules |
 | **Total** | **5,094** | |
 
 ## Source-to-Lean Correspondence

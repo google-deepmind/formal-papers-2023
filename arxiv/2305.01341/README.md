@@ -2,7 +2,7 @@
 
 > This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
 
-Formalization of `arXiv:2305.01341v1` (`TWC.tex`) in Lean 4 inside `namespace Papers.arxiv_2305_01341`, exported via [Papers/arxiv_2305_01341.lean](Papers/arxiv_2305_01341/).
+Formalization of `arXiv:2305.01341v1` (`TWC.tex`) in Lean 4 inside `namespace Papers.arxiv_2305_01341`, exported via [Papers/arxiv_2305_01341/](Papers/arxiv_2305_01341/).
 
 ## Source & Attribution
 
@@ -56,7 +56,7 @@ Four mathematical discrepancies identified in the compiled LaTeX source `TWC.tex
 
 | Module | Sections / Content | Key Declarations |
 | :--- | :--- | :--- |
-| [Papers/arxiv_2305_01341.lean](Papers/arxiv_2305_01341/) | Public umbrella export | Re-exports all 8 submodules inside `Papers.arxiv_2305_01341` |
+| [Papers/arxiv_2305_01341/](Papers/arxiv_2305_01341/) | Public umbrella export | Re-exports all 8 submodules inside `Papers.arxiv_2305_01341` |
 | [Defs.lean](Papers/arxiv_2305_01341/Defs.lean) | Sec. II-A & II-B, eqs. (1)–(13) | `NetworkDimensions`, `NetworkChannels`, `NetworkNoiseAndSic`, `PrecoderMatrices`, `risPhaseMatrix`, `bsReceivedSignal_eq_decomp`, `dlReceivedSignal_eq_decomp`, `ulInterferenceCov_posDef`, `dlInterferenceCov_posDef`, `sumRate`, `ulRate_div_log_two`, `dlRate_div_log_two`, `exists_isOptimalSumRate` |
 | [Wmmse.lean](Papers/arxiv_2305_01341/Wmmse.lean) | Sec. II-B, eqs. (14)–(22) | `DecoderMatrices`, `WeightMatrices`, `ulMseMatrix`, `dlMseMatrix`, `IsZeroMeanUnitCovSignalsAndAwgn`, `IsIndependentProperComplexGaussianSystem`, `ulMseMatrix_eq_integral_of_properComplexGaussian`, `dlMseMatrix_eq_integral_of_properComplexGaussian`, `optDecoders`, `optWeights`, `wmmseObjective_opt_eq_sumRate`, `wmmseObjective_le_sumRate`, `isOptimalSumRate_iff_isOptimalWmmse` |
 | [TpcOptimization.lean](Papers/arxiv_2305_01341/TpcOptimization.lean) | Sec. III, eqs. (23)–(28) | `dlQuadMatrix_posSemidef`, `ulQuadMatrix_posSemidef`, `quad_trace_opt_le_of_mul_eq`, `wmmseObjective_eq_tpcConstTerm_sub_tpcSubproblemObj`, `exists_isOptimalTpc`, `optPrecoderOfDual`, `tpcLagrangian_le_of_stationarity`, `tpcLagrangian_opt_le`, `isOptimalTpc_of_kkt_stationarity`, `isOptimalTpc_of_kkt` |

@@ -63,7 +63,7 @@ Where the literal TeX source contains a mathematical gap or typographical mismat
 
 | Module | Source Section(s) | Key Formalized Results |
 |:--- |:--- |:--- |
-| [Papers/arxiv-2301.04736.lean](Papers/arxiv_2301_04736/) | All | Top-level umbrella re-exporting all submodules |
+| [Papers/arxiv_2301_04736/](Papers/arxiv_2301_04736/) | All | Top-level umbrella re-exporting all submodules |
 | [Defs.lean](Papers/arxiv_2301_04736/Defs.lean) | Section 1 (Definition 1, upper Ahlfors regularity, Remark 1), Section 3 (Lemma 5) | `bvNorm`, `HasL1BVCorrelationDecay`, `measureReal_preimage_iterate_inter_le_of_hasL1BVCorrelationDecay`, `IsUpperAhlforsRegular`, `IsAhlforsRegular`, `HasBallRadiusProperty`, `targetRadius`, `lipschitzWith_targetRadius`, `metricRecurrenceSet`, `twistedRecurrenceSet`, `twistedRecurrenceSetSource`, `IsPiecewiseLipschitz`, `IsPiecewiseMonotone` |
 | [Convergence.lean](Papers/arxiv_2301_04736/Convergence.lean) | Section 3 (Lemma 6, Lemma 7, Lemma 4 convergence part) | `targetOpenRegion`, `isOpen_targetOpenRegion`, `approxTargetIndicator`, `lipschitzWith_approxTargetIndicator`, `tendsto_approxTargetIndicator`, `bvNorm_approxTargetIndicator_slice_le_three`, `abs_measureReal_twistedRecurrenceEvent_sub_le`, `measure_twistedRecurrenceSet_eq_zero_of_lipschitz_monotone` |
 | [Divergence.lean](Papers/arxiv_2301_04736/Divergence.lean) | Section 4 (Lemma 8, Lemma 9 / Chung–Erdős inequality, Lemma 4 divergence part) | `exists_measureReal_twistedRecurrenceEvent_inter_le`, `chungErdos_union_le`, `measure_twistedRecurrenceSet_eq_one_of_lipschitz_monotone` |

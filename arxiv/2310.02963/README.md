@@ -10,7 +10,7 @@ All mathematical definitions, Propositions 1 and 2, Appendix A variational deriv
 
 ## Module Overview
 
-* **`Papers/arxiv_2310_02963.lean`**: Root module re-exporting all five paper modules.
+* **`Papers/arxiv_2310_02963/`**: Root module re-exporting all five paper modules.
 * **`Papers/arxiv_2310_02963/Defs.lean`**:
   * Continuous-time autocorrelation `autocorr`, $L^2$ evenness and Cauchy–Schwarz peak bounds (`autocorr_zero_eq`, `autocorr_zero_nonneg`, `autocorr_neg_eq`, `autocorr_le_zero`), signal-to-noise ratio `signalSNR` (`signalSNR_eq_autocorr_zero`), and distance-rescaled normalized autocorrelation `normalizedAutocorr` (`normalizedAutocorr_autocorr_le_one`) (Section II, Eqs. (1)–(4)).
   * Mean-square bandwidth `meanSquareBandwidth`, root-mean-square bandwidth `rmsBandwidth` (`rmsBandwidth_sq`), range Cramér–Rao bound `rangingCRB`, and linear scaling `rangingCRB_scale_snr` in $\mathrm{SNR}^{-1}$ (Section II, Remark 1, Eq. (5)).

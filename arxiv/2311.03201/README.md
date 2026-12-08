@@ -6,7 +6,7 @@
 - **Title**: *Spatial Process Approximations: Assessing Their Necessity*
 - **Source**: `arXiv:2311.03201v1` (`JRSSB.tex`, submitted 2023-11-06)
 - **License**: Creative Commons Attribution 4.0 International ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
-- **Top-level Lean module**: `Papers.arxiv_2311_03201` (`Papers/arxiv-2311.03201.lean`)
+- **Top-level Lean module**: `Papers.arxiv_2311_03201` (`Papers/arxiv_2311_03201/`)
 - **Axioms**: Standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`)
 
 ## Formalization Notes

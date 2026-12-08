@@ -67,7 +67,7 @@ The notes below record mathematical and typographical discrepancies observed in 
 
 ## Scope
 
-All declarations in [`Papers/arxiv_2302_05235.lean`](Papers/arxiv_2302_05235/) and `Papers/arxiv_2302_05235/` live inside `namespace Papers.arxiv_2302_05235` and are proved under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero custom axioms, megatheorems, or external hypotheses.
+All declarations in [`Papers/arxiv_2302_05235/`](Papers/arxiv_2302_05235/) and `Papers/arxiv_2302_05235/` live inside `namespace Papers.arxiv_2302_05235` and are proved under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero custom axioms, megatheorems, or external hypotheses.
 
 Scope notes:
 - All theoretical results, definitions, step equations, order profiles, analytical ODE/KdV conservation laws, exact soliton solutions, and printed Butcher tableaus in Sections 1–6 and Appendices A–B of `body.tex` (`arXiv:2302.05235`) are formalized, together with compiling counterexamples and repairs documented in `## Formalization Notes`.
@@ -78,7 +78,7 @@ Scope notes:
 
 | File | Paper Coverage & Contents |
 |:--- |:--- |
-| [`Papers/arxiv_2302_05235.lean`](Papers/arxiv_2302_05235/) | Public umbrella re-exporting all nine paper modules. |
+| [`Papers/arxiv_2302_05235/`](Papers/arxiv_2302_05235/) | Public umbrella re-exporting all nine paper modules. |
 | [`Defs.lean`](Papers/arxiv_2302_05235/Defs.lean) | Sections 1–3 & Section 4 setup: ODE IVPs (`IsODEIVP`), conserved quantities (`IsConservedInvariantOn`), RRK updates (`rrkUpdate`, `rrkTime`), MRRK conservation (`HasMRRKConservation`), `ℓ = 1` RRK reduction, linear/affine/space–time preservation, and divided differences (`mrrkDivDiff`, `mrrkDivDiffEuc`). |
 | [`Existence.lean`](Papers/arxiv_2302_05235/Existence.lean) | Section 4 existence lemma: baseline invariant defect `O(Δt^{p+1})` (`invariant_defect_bound_of_order`, `invariant_defect_bigO_of_hasLocalOrderAt`, `explicitStepNonauto_invariant_defect_bigO`), Banach-contraction existence and `closedBall 0 r` uniqueness (`existsUnique_mrrk_conservation`, `existsUnique_mrrk_conservation_of_isUnit_det`), and `Δt → 0` divided-difference limit and Fréchet derivative (`tendsto_mrrkDivDiffEuc_zero`, `hasFDerivAt_mrrkDivDiffLimit_zero`). |
 | [`Obstructions.lean`](Papers/arxiv_2302_05235/Obstructions.lean) | Section 4 obstructions and joint witnesses: spurious `-Pi.single 0 1` root (`spurious_neg_single_zero_conservation`, `not_global_unique_mrrkConservation`), `ℓ ≥ 2` rank-1 collapse (`mrrkDirOp_zero_apply`, `mrrkGradDir_coeff_matrix_eq`, `mrrkGradDir_det_eq_zero_of_two_le`), and joint `ℓ = 1, 2` harmonic-oscillator witnesses (`planarOscillator_joint_witness`, `twoFreqOscillator_joint_witness`). |

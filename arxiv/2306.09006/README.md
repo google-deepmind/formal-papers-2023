@@ -16,7 +16,7 @@ Lean 4 (`v4.36.0`) formalization of *Functional Dependencies with Predicates: Wh
 
 ## Overview & Module Structure
 
-All declarations live inside `namespace Papers.arxiv_2306_09006` and are re-exported by `Papers/arxiv_2306_09006.lean`.
+All declarations live inside `namespace Papers.arxiv_2306_09006` under `Papers/arxiv_2306_09006/`.
 
 | Module | Contents |
 | :--- | :--- |

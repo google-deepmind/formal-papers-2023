@@ -4,7 +4,7 @@
 
 Lean 4 formalization of Gabriel Behrendt, Matthew Longmire, Zachary I. Bell, and Matthew Hale, *Distributed Asynchronous Discrete-Time Feedback Optimization* (`arXiv:2312.00646v1`).
 
-All declarations live in `namespace Papers.arxiv_2312_00646`, are re-exported by `Papers/arxiv_2312_00646.lean`, and are proved completely under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with zero external axioms.
+All declarations live in `namespace Papers.arxiv_2312_00646`, live under `Papers/arxiv_2312_00646/`, and are proved completely under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with zero external axioms.
 
 ## Source & Attribution
 
@@ -38,7 +38,7 @@ Five localized discrepancies, one timestamp-offset detail, and two formalization
 
 | File | Role |
 | :--- | :--- |
-| `Papers/arxiv_2312_00646.lean` | Umbrella re-exporting all 17 modules of `Papers.arxiv_2312_00646` |
+| `Papers/arxiv_2312_00646/` | Umbrella re-exporting all 17 modules of `Papers.arxiv_2312_00646` |
 | `Papers/arxiv_2312_00646/Defs.lean` | Block Euclidean spaces (`PiLp 2`, `WithLp 2`), plant decompositions `colBlock`/`rowBlock`, `FeedbackProblem` (Problem 1), Assumptions 1–3, smoothness constants `Lx`, `Ly`, `Mx`, `My`, `LJ`, `Lt`, `KConst`, `errBoundLam` |
 | `Papers/arxiv_2312_00646/AlgorithmConstants.lean` | Convergence constants (`DConst`–`GConst`, `cConst`, `rhoConst`, `aZero`, `bZero`, `bConst`, `dConst`, `VConst`, `aSeq`, `gammaMax`) and `FeedbackProblem` specializations |
 | `Papers/arxiv_2312_00646/Algorithm.lean` | Assumptions 4–5 (`HasTimescaleSeparation`, `AsyncSchedule`, `IsPartiallyAsynchronous`), Algorithm 1 trajectories (`trueX`, `trueY`, `onboardX`, `onboardY`, `stepX`, `stepY`), metrics (`alphaMetric`, `betaMetric`, `deltaMetric`) |

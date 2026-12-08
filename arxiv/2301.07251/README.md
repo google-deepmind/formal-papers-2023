@@ -21,7 +21,7 @@ axioms.
 ## Overview & Module Structure
 
 Every declaration lives in `namespace Papers.arxiv_2301_07251` and is exported through
-`Papers/arxiv_2301_07251.lean`. Bounded self-adjoint adjacency operators are constructed directly on
+`Papers/arxiv_2301_07251/`. Bounded self-adjoint adjacency operators are constructed directly on
 Mathlib's canonical `ℓ²(V)` space (`lp (fun _ : V ↦ ℂ) 2`), and continuous-time quantum walks
 `e^{-itH}` use `NormedSpace.exp` together with `TauCeti.Analysis.Normed.Operator.Exponential`.
 

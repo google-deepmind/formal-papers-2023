@@ -27,7 +27,7 @@ Lean 4 formalization of *Extracting Error Thresholds through the Framework of Ap
 
 | Module | Main Contents | Source Coverage (`main_PRXQ.tex`) |
 | :--- | :--- | :--- |
-| `Papers/arxiv_2312_16991.lean` | Umbrella module re-exporting all 18 leaves | `arXiv:2312.16991v2` |
+| `Papers/arxiv_2312_16991/` | Umbrella module re-exporting all 18 leaves | `arXiv:2312.16991v2` |
 | `Channel.lean` | `QuantumChannel`, Stinespring dilation, `bellState`, `entanglementFidelity` | Main Text Sec. III, Appendix A |
 | `Defs.lean` | `QECSystem`, `aqecLambdaScalar`, `aqecErrorOp`, `aqecLambdaMatrix`, `aqecTotalMatrix`, `aqecRelativeEntropy`, `binaryQuantumFano` | Main Text Secs. I–II (Eqs. (1)–(5)), Appendix A |
 | `RecoveryBounds.lean` | `Lemma 1` (`S = -I_c + log K`), CPTP monotonicity, `petzRecoveryChannel` lower bound | Main Text Sec. III (Eqs. (9)–(13)), Appendix A |

@@ -92,7 +92,7 @@ experiments without mathematical theorems to prove.
 ## Module Map
 
 All declarations live inside `namespace Papers.arxiv_2301_10580` and are re-exported by
-`Papers/arxiv_2301_10580.lean`:
+`Papers/arxiv_2301_10580/`:
 
 | Module | Main declarations | Source reference |
 |:--- |:--- |:--- |

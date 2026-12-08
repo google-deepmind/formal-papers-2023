@@ -68,7 +68,7 @@ non-standard axioms.
 
 | Paper section | Lean module | Namespace | Highlights |
 | :--- | :--- | :--- | :--- |
-| Umbrella | `Papers/arxiv_2303_03314.lean` | `Papers.arxiv_2303_03314` | Re-exports all modules |
+| Umbrella | `Papers/arxiv_2303_03314/` | `Papers.arxiv_2303_03314` | Re-exports all modules |
 | Sections 2–3 | `Papers/arxiv_2303_03314/EfficiencyModel.lean` | `Papers.arxiv_2303_03314` | `minIterations`, `evalCost`, `physicalTime`, `optimalSections`, `strictMonoOn_physicalTime_of_add_nonpos`, `isMinOn_physicalTime_optimalSections` |
 | Section 3 | `Papers/arxiv_2303_03314/RelativeEfficiency.lean` | `Papers.arxiv_2303_03314` | `relEff`, `physicalTime_three_lt_two`, `exists_isMinOn_nat_physicalTime`, `figure1_figure2_range_bounds`, `table1_sin_cos_witness` |
 | Section 4 (defs) | `Papers/arxiv_2303_03314/BenchmarkFunctions.lean` | `Papers.arxiv_2303_03314` | `benchSinCos` .. `benchLogSqSubSeven`, `benchSinCos_spec` .. `benchLogSqSubSeven_spec` |

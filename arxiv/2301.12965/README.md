@@ -60,7 +60,7 @@ This section records statement discrepancies identified during the Lean 4 formal
 
 | Module | Contents & Main Declarations |
 |:--- |:--- |
-| `Papers/arxiv_2301_12965.lean` | Umbrella re-exporting all 12 leaf modules (`Papers.arxiv_2301_12965`) |
+| `Papers/arxiv_2301_12965/` | Umbrella re-exporting all 12 leaf modules (`Papers.arxiv_2301_12965`) |
 | `Papers/arxiv_2301_12965/Defs.lean` | `QuadIdx`, `FeatureIdx`, `psi`, `xi`, `IsSymTensor`, `tensorEval`, `tensorAction`, `tensorAdjoint` |
 | `Papers/arxiv_2301_12965/Representations.lean` | `tensorToQuadMat`, `quadMatToTensor`, `quadMap`, `packR`, `unpackC`/`A`/`Q`/`B`, `liftT`, `regJ`, `existsUnique_R_quadMap` |
 | `Papers/arxiv_2301_12965/Objectives.lean` | `frobNormSq`, `vecL2Norm`, `vecL1Norm`, `singularValue`, `minSingularValue`, `rowSpaceProj`, `qmfLoss`, `rqmfLoss`, `krqmfLoss`, `IsFeasiblePhi`, `IsLinearFactor`, `projObj`, `surrogateObj`, `gammaMat`, `zetaVec`, `hessOffDiag`, `hessSurrogate`, `IsAltMinSeq`, `centerMat`, `whitenMat`, `IsQMFAlgSeq`, `IsRQMFAlgSeq`, `sensitivity` |

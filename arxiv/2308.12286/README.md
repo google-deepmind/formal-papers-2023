@@ -136,7 +136,7 @@ to Theorem 2.
 
 All declarations live in `namespace Papers.arxiv_2308_12286`:
 
-- `Papers/arxiv_2308_12286.lean` — Root module re-exporting all six submodules below.
+- `Papers/arxiv_2308_12286/` — Root module re-exporting all six submodules below.
 - `Papers/arxiv_2308_12286/Defs.lean` — Local conjugacy (`LocallyConjugate`, equivalence properties,
   complement Sylow conjugacy in `N`), cocycle conjugation (`cocycleConj`, `cohomConj`),
   `J`-invariant cohomology (`invJNonabelian`, `InvJMulCocycle₁`, `invJAbelian`), and the

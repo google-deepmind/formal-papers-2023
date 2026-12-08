@@ -34,7 +34,7 @@ Every compiled definition, lemma, theorem, corollary, remark, and valid computat
 
 ## Module Architecture
 
-Umbrella module: [`Papers/arxiv_2308_07786.lean`](Papers/arxiv_2308_07786/). All formal declarations live in `namespace Papers.arxiv_2308_07786`.
+Package modules: [`Papers/arxiv_2308_07786/`](Papers/arxiv_2308_07786/). All formal declarations live in `namespace Papers.arxiv_2308_07786`.
 
 | Module | Contents & `arXiv:2308.07786v2` Coverage |
 | --- | --- |

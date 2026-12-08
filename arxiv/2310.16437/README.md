@@ -59,7 +59,7 @@ All mathematical statements in Sections 2–3 and Appendices A & D.1 of `arXiv:2
 
 ## Module Map
 
-- [`Papers/arxiv_2310_16437.lean`](Papers/arxiv_2310_16437/): Root umbrella importing all formalization modules.
+- [`Papers/arxiv_2310_16437/`](Papers/arxiv_2310_16437/): Root umbrella importing all formalization modules.
 - [`DirectionalMetrics.lean`](Papers/arxiv_2310_16437/DirectionalMetrics.lean):
   - Planar axis-weighted Euclidean metric $d_{\alpha,\beta}$ (`anisotropicDist2D`, `anisotropicDist2DMetricSpace`, Definition 3.1).
   - Directional scaling operator $S_{\mathbf{u},\alpha}(x) = x + (\alpha - 1)\langle \mathbf{u}, x\rangle \mathbf{u}$ on `EuclideanSpace ℝ (Fin n)`, basis independence across all orthonormal bases with first vector $\mathbf{u}$ (`dirScale_eq_basis_diag`), self-adjointness (`real_inner_dirScale_left`), induced metric $d_{\mathbf{u},\alpha}$ (`dirDist`, `dirDistMetricSpace`, Definition 3.2), and isometry with the scaled point cloud $X_{\mathbf{u},\alpha}$ (`scaledPointCloud`, `isometryEquiv_dirScale_scaledPointCloud`, Definition 3.3).

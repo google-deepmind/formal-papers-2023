@@ -38,7 +38,7 @@ All declarations live inside `namespace Papers.arxiv_2311_18783` and are built o
 
 ## Module Map
 
-- [`Papers/arxiv_2311_18783.lean`](Papers/arxiv_2311_18783/) — Root re-export module.
+- [`Papers/arxiv_2311_18783/`](Papers/arxiv_2311_18783/) — Root re-export module.
 - [`Papers/arxiv_2311_18783/Setup.lean`](Papers/arxiv_2311_18783/Setup.lean) — Section 1 & Section 2 algebraic setup:
   - Discrete positive Maxwell operator $A = K + \gamma M$ (Eq. (1.5)), saddle-point system $\mathcal{K}$ (Eq. (1.3)), and block preconditioner $\mathcal{P}_{M,L}$ (Eq. (1.4)).
   - Subdomain restriction matrices $R_i$, local Dirichlet solvers $A_i = R_i A R_i^T$, and algebraic partition of unity $\sum_i R_i^T D_i R_i = I$ (Eq. (2.2)).

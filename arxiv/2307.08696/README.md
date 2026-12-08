@@ -102,7 +102,7 @@ The notes below record the statement discrepancies identified in Steven Rosenber
 
 ## Scope
 
-All definitions, lemmas, and theorems in [`Papers/arxiv_2307_08696.lean`](Papers/arxiv_2307_08696/) and its five submodules are proved **under standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s and no additional axioms.
+All definitions, lemmas, and theorems in [`Papers/arxiv_2307_08696/`](Papers/arxiv_2307_08696/) and its five submodules are proved **under standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s and no additional axioms.
 
 - **Formalized content**: Every formal construction, lemma, remark, and explicit kernel computation in Sections 1 and 2 of `dxi.tex` (`arXiv:2307.08696v1`):
   - The reproducing kernel Hilbert space $H_s(\mathbb{R}^n)$ for $s > n/2$, point-evaluation functionals $\delta_x$, reproducing elements $d_x \in H_s(\mathbb{R}^n)$, and two-point kernel $d_x(y) = \langle d_x, d_y \rangle_{H_s}$.
@@ -122,7 +122,7 @@ All definitions, lemmas, and theorems in [`Papers/arxiv_2307_08696.lean`](Papers
 | Sec. 2, Lemma 2.1, Remark 2.1, Eq. (2) | [`OneDimAndReduction.lean`](Papers/arxiv_2307_08696/OneDimAndReduction.lean) | `integral_cexp_mul_one_add_sq_pow_contour`, `reproducingKernel_fin1`, `bessel_remark_integral_eq`, `exists_specialOrthogonal_mulVec_eq`, `reproducingKernel_eq_factorization`, `integral_Ioi_one_add_sq_rpow_mul_pow` |
 | Sec. 2, Cases I & II and $s = n + 3$ (repaired Eqs. (3)–(6)) | [`ExplicitKernels.lean`](Papers/arxiv_2307_08696/ExplicitKernels.lean) | `reproducingKernel_euclideanSpace_half_integer`, `radial_integral_odd_dim_nat`, `reproducingKernel_odd_dim_nat`, `radial_integral_even_dim_half_order`, `halfOrderReproducingKernel_even_dim`, `reproducingKernel_odd_dim_add_three`, `halfOrderReproducingKernel_even_dim_add_three` |
 | Sec. 2, lines 453–616 (formal disproofs of `arXiv:2307.08696v1` discrepancies) | [`ErrataCounterexamples.lean`](Papers/arxiv_2307_08696/ErrataCounterexamples.lean) | `erratum1_radial_odd_counterexample`, `erratum2_offdiag_counterexample`, `erratum2_diag_counterexample`, `erratum3_radial_even_counterexample`, `erratum4_half_order_even_counterexample`, `erratum5_caseI_add_three_counterexample`, `erratum5_caseII_add_three_counterexamples` |
-| Umbrella export | [`../arxiv_2307_08696.lean`](Papers/arxiv_2307_08696/) | Exports all five modules under `Papers.arxiv_2307_08696` |
+| Umbrella export | [`Papers/arxiv_2307_08696/`](Papers/arxiv_2307_08696/) | Exports all five modules under `Papers.arxiv_2307_08696` |
 
 ## Formalization Notes in `arXiv:2307.08696v1`
 

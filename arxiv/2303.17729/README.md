@@ -66,7 +66,7 @@ for $H'(q x)$ (`main.tex` line 214) is documented with a compiling counterexampl
 ## Module Map
 
 All paper-specific declarations reside in `namespace Papers.arxiv_2303_17729` and are exported
-by `Papers/arxiv_2303_17729.lean`:
+by `Papers/arxiv_2303_17729/`:
 
 - `Papers/arxiv_2303_17729/BaxterEquations.lean` — Baxter's $TQ$-equation (Eq. (1)),
   auxiliary transfer-matrix polynomial characterization (Eq. (2), `mkTransferPoly_injective`),

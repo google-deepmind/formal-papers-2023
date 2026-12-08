@@ -62,7 +62,7 @@ Five compiled statements in `paper.tex` (`arXiv:2310.06943`) fail literally as s
 
 | File | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2310_06943.lean` | Umbrella re-exporting all seven submodules below. |
+| `Papers/arxiv_2310_06943/` | Umbrella re-exporting all seven submodules below. |
 | `Papers/arxiv_2310_06943/Defs.lean` | Canonical `EuclideanSpace ℝ (Fin 2)` / `(Fin 3)` carriers, `Line3`, `lineDist`, skew-line distance formula, `Cylinder`, `CylinderPacking`, `CirclePacking`, densities (`upperDensity3`, `lowerDensity3`, `HasDensity3`, `transUpperDensity3`, `transLowerDensity3`, and 2D counterparts), `dualCylinder`, `dualCirclePacking`, `latticeDensity`. |
 | `Papers/arxiv_2310_06943/DualDensity.lean` | Rotation-isometry volume identity `volume_cylinder_inter_ball_eq_dual`, Fubini slice representation `ballRatio3_eq_integral_dual`, repaired Lemma 2.3 (`dual_density_bounds`, `hasDensity3_of_hasDensity2`, `upperDensity3_ge_of_wide_annuli`). |
 | `Papers/arxiv_2310_06943/DualDensityErrata.lean` | Counterexample to Corollary 2.6 (`cor_integer_norm_upper_density_refuted`) and counterexample to literal Lemma 2.3 (`dual_circle_packing_density_refuted`). |

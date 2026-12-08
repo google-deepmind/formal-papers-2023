@@ -65,7 +65,7 @@ The notes below record minor discrepancies between the compiled LaTeX source (`p
 
 | Module | Contents |
 |:--- |:--- |
-| [`Papers/arxiv_2305_14939.lean`](Papers/arxiv_2305_14939/) | Top-level entry point re-exporting all submodules. |
+| [`Papers/arxiv_2305_14939/`](Papers/arxiv_2305_14939/) | Top-level entry point re-exporting all submodules. |
 | [`Defs.lean`](Papers/arxiv_2305_14939/Defs.lean) | Probability vectors, transport polytope, Kantorovich optimality, Shannon entropy, primal/dual entropic OT objectives, `(C, γ)`-transforms, KL divergences, `roundMatrix` (Algorithm 2), Sinkhorn (Algorithm 1), and Greenkhorn (Algorithm 3). |
 | [`KantorovichAndPinsker.lean`](Papers/arxiv_2305_14939/KantorovichAndPinsker.lean) | Existence of Kantorovich optimal plans, bridge to `TauCeti.Data.Matrix.Scaling.Basic` (`relEntropy`, `relEntropyDual`, `IsDiagonalScaling`), primal/dual entropic optimality, and Pinsker's inequality. |
 | [`RoundingAndCostBounds.lean`](Papers/arxiv_2305_14939/RoundingAndCostBounds.lean) | Transport polytope membership and `ℓ₁` error of `roundMatrix` (Lemma 2.1), suboptimality bounds for Sinkhorn (Lemma 2.2, Remark 2.3) and Greenkhorn (Lemma 3.1, Remark 3.2). |

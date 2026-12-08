@@ -45,7 +45,7 @@ Lean 4 formalization of Armine Bagyan and Donald Richards, *Complete Asymptotic 
 
 | Module | Contents |
 | :--- | :--- |
-| [`Papers/arxiv_2303_10290.lean`](Papers/arxiv_2303_10290/) | Public barrel importing all nine formalization modules |
+| [`Papers/arxiv_2303_10290/`](Papers/arxiv_2303_10290/) | Public barrel importing all nine formalization modules |
 | [`Defs.lean`](Papers/arxiv_2303_10290/Defs.lean) | Unit sphere `UnitSphere` (`Metric.sphere`), quadratic form `quadForm`, `binghamNormalizingConst`, `binghamPdf`, `binghamMeasure` (with respect to `TauCeti.Probability.uniformSphereMeasure`), `risingFactorial`, `partitionIndexSet`, `zonalPolyOnePart`, `binghamTailRemainder`, `symBasis`, `symMatrixGrad`, `zonalPolyGradOnePart`, `binghamGradTailRemainder`, and constants `gamma1`, `gamma2`, `gamma3` |
 | [`GeneratingFunctions.lean`](Papers/arxiv_2303_10290/GeneratingFunctions.lean) | Complex Cauchy products and exponential monomial power series (`hasFPowerSeriesOnBall_ofScalars_mul`, `hasFPowerSeriesOnBall_exp_monomial`, `hasFPowerSeriesOnBall_fin_prod`), Taylor vanishing order (`exp_log_series_remainder_order`), Pochhammer bridges, partition bijection (`sum_piFinset_dvd_eq_partitionIndexSet`), and ratio-test summability (`summable_pow_div_sqrt_factorial`) |
 | [`PochhammerBounds.lean`](Papers/arxiv_2303_10290/PochhammerBounds.lean) | Frobenius norm bounds, Reznick power-sum ratio inequality (`reznick_power_sum_ratio_le`, `reznick_power_sum_ratio_max_le`), Comtet generating-function identity (`comtet_partition_sum_eq`, Lemma `lem_ak_formula`), rising-factorial convolution, zonal polynomial bound (`abs_zonalPolyOnePart_le`), and ratio inequality (`risingFactorial_half_sqrt_div_le`, Lemma `lem_rem_rk_ineq`) |

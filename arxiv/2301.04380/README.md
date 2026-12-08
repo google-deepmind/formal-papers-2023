@@ -14,7 +14,7 @@ All results in `Papers.arxiv_2301_04380` and its supporting `PaperLib` modules a
 - **Source**: [https://arxiv.org/abs/2301.04380](https://arxiv.org/abs/2301.04380) (`arXiv:2301.04380v1`); published in *Canadian Mathematical Bulletin* (2023), DOI [10.4153/s0008439523000711](https://doi.org/10.4153/s0008439523000711)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The adapted work is provided as-is without warranties of any kind, as set out in Section 5 of `CC BY 4.0` ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: This directory (`Papers/arxiv_2301_04380/`), `Papers/arxiv_2301_04380.lean`, and `README.md` constitute an AI-generated Lean 4 formalization adapted from `arXiv:2301.04380v1`, translating and formalizing the mathematical definitions, statements, and proofs in Lean 4. No endorsement by or affiliation with the original author or copyright holder is implied.
+- **Modifications / Adaptation Notice**: This directory (`Papers/arxiv_2301_04380/`), `Papers/arxiv_2301_04380/`, and `README.md` constitute an AI-generated Lean 4 formalization adapted from `arXiv:2301.04380v1`, translating and formalizing the mathematical definitions, statements, and proofs in Lean 4. No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Scope and Formalized Content
 
@@ -34,7 +34,7 @@ Every definition, construction, lemma, theorem, corollary, and remark in `main.t
 
 ## Module Map
 
-- `Papers/arxiv_2301_04380.lean` — Root export module re-exporting all modules below.
+- `Papers/arxiv_2301_04380/` — Root export module re-exporting all modules below.
 - `Papers/arxiv_2301_04380/SemicrossedL1.lean` — Dynamical pullbacks, twisted $\ell^1$ algebra, faithful orbit and atomic representations.
 - `Papers/arxiv_2301_04380/SemicrossedProduct.lean` — Norm independence, `SemicrossedProduct X φ hφ`, unital compact case, monomials, and Fourier coefficients.
 - `Papers/arxiv_2301_04380/FourierAndIdeals.lean` — Fourier convolution, Cesàro means, admissible set sequences, and associated ideals.

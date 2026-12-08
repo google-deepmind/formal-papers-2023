@@ -14,7 +14,7 @@
 
 ## Overview & Scope
 
-This package formalizes all definitions, lemmas, propositions, theorems, and examples of Giorgia Bellomonte and Camillo Trapani, *Topological aspects of quasi \*-algebras with sufficiently many \*-representations* (`arXiv:2304.05725`, `main.tex`), in Lean 4 (`v4.36.0`). All declarations live in `namespace Papers.arxiv_2304_05725`, reuse canonical `Mathlib` carriers (`LinearPMap`, `Lp`, `Seminorm`, `SeminormFamily`, `WithSeminorms`, `CStarAlgebra`, `ContinuousLinearMap`, `BoundedContinuousFunction`, `AEEqFun`, `UniformSpace.Completion`, `lp (fun _ : ℕ ↦ ℂ) 2`), and are compiled from `Papers/arxiv_2304_05725.lean`.
+This package formalizes all definitions, lemmas, propositions, theorems, and examples of Giorgia Bellomonte and Camillo Trapani, *Topological aspects of quasi \*-algebras with sufficiently many \*-representations* (`arXiv:2304.05725`, `main.tex`), in Lean 4 (`v4.36.0`). All declarations live in `namespace Papers.arxiv_2304_05725`, reuse canonical `Mathlib` carriers (`LinearPMap`, `Lp`, `Seminorm`, `SeminormFamily`, `WithSeminorms`, `CStarAlgebra`, `ContinuousLinearMap`, `BoundedContinuousFunction`, `AEEqFun`, `UniformSpace.Completion`, `lp (fun _ : ℕ ↦ ℂ) 2`), and are compiled from `Papers/arxiv_2304_05725/`.
 
 ## Module Map
 

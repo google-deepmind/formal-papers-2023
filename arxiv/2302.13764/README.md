@@ -28,7 +28,7 @@ and `i ∈ ℕ`)—is formally refuted in Lean 4 at `(p, q, i) = (3, 2, 0)` via 
 ## Module Structure
 
 All paper declarations live in `namespace Papers.arxiv_2302_13764` and are re-exported by
-`Papers/arxiv_2302_13764.lean`. General ordered-ring algebraic circuit foundations live in
+`Papers/arxiv_2302_13764/`. General ordered-ring algebraic circuit foundations live in
 `PaperLib/Computability/Circuit/OrderedRingCircuit.lean` (`namespace PaperLib.OrderedRingCircuit`).
 
 | Module | Paper Section | Key Declarations |

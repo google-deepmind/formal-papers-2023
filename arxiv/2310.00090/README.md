@@ -62,7 +62,7 @@ Note that Table 2 (comparing experimental counts of `4 × 4` Hadamard and circul
 
 | Module | Paper Section | Key Declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2310_00090.lean` | Root export | Re-exports all modules in `Papers.arxiv_2310_00090` |
+| `Papers/arxiv_2310_00090/` | Root export | Re-exports all modules in `Papers.arxiv_2310_00090` |
 | `Papers/arxiv_2310_00090/Defs.lean` | Sections 2 & 5 (Defs 1–7) | `IsMDSMatrix`, `IsNMDS`, `IsNMDSMatrix`, `IsInvolutory`, `rowCirculant_mul`, `ffHadamard`, `ffHadamard_sq`, `ffHadamard_isInvolutory_iff`, `typeICirculantLike`, `typeIICirculantLike`, `isInvolutory_typeIICirculantLike` |
 | `Papers/arxiv_2310_00090/SubmatrixCharacterization.lean` | Sections 2 & 3 | `isMDS_fromCols_one_iff_forall_submatrix_isUnit` (Thm 1), `isMDSMatrix_iff_forall_submatrix_isUnit` (Fact 1), `isNMDSMatrix_iff_forall_submatrix` (Lem 1), `isMDSMatrix_diagonal_mul_diagonal_iff` & `isNMDSMatrix_diagonal_mul_diagonal_iff` (Lem 2), `isInvolutory_mds_conj_diagonal_iff` & `isInvolutory_nmds_conj_diagonal_iff` (Cor 1), `isMDSMatrix_permMatrix_mul_permMatrix_iff` & `isNMDSMatrix_permMatrix_mul_permMatrix_iff` (Lem 3), `ffHadamard_injective_of_isMDSMatrix` (Prop 1) |
 | `Papers/arxiv_2310_00090/HadamardMDS4.lean` | Section 3 & Figure 1 | `isMDSMatrix_ffHadamard4_iff` (Lem 4), `card_ffHadamard4_isMDSMatrix` (Thm 2), `card_ffHadamard4_isInvolutory_isMDSMatrix` (Thm 3), `card_ffHadamard4_not_isInvolutory_isMDSMatrix` (Cor 2), `table1_hadamard_counts_r3` .. `table1_hadamard_counts_r8` (Table 1) |

@@ -108,7 +108,7 @@ All definitions and theorems are stated directly on canonical `Mathlib`, `TauCet
 ## Module Overview
 
 All declarations live in `namespace Papers.arxiv_2301_07580` and are re-exported by
-`Papers/arxiv_2301_07580.lean`:
+`Papers/arxiv_2301_07580/`:
 
 | Module | Contents |
 |:--- |:--- |

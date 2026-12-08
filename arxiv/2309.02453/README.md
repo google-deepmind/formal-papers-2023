@@ -76,7 +76,7 @@ This formalization covers all mathematical content in `27_Kulturel-Konak.tex` (`
 
 | Module | Contents |
 |:--- |:--- |
-| [Papers/arxiv_2309_02453.lean](Papers/arxiv_2309_02453/) | Public umbrella module re-exporting `Model` and `Matheuristic` |
+| [Papers/arxiv_2309_02453/](Papers/arxiv_2309_02453/) | Public umbrella module re-exporting `Model` and `Matheuristic` |
 | [Papers/arxiv_2309_02453/Model.lean](Papers/arxiv_2309_02453/Model.lean) | Section 3 `ZDFLP` MIP instance/variables/objective, Eqs. 4–32, packing/area/I/O/Big-$M$ theorems, and multi-period non-vacuity witness |
 | [Papers/arxiv_2309_02453/Matheuristic.lean](Papers/arxiv_2309_02453/Matheuristic.lean) | Section 4 `ZDFLP(U)`, `U₁`–`U₄`, `MIP-VNS` state/trajectory theorems, Section 5 structural bounds, and Algorithm 2 discrepancy counterexamples |
 | `## Formalization Notes` | Statement discrepancies in Algorithm 2 and formalization notes on neighborhood indices and notation |

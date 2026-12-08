@@ -141,7 +141,7 @@ Five statement discrepancies in the source preprint (in Proposition 3 Eqs. (5)�
 
 | File | Role |
 |:--- |:--- |
-| `Papers/arxiv_2302_12218.lean` | Top-level umbrella importing all modules of the formalization. |
+| `Papers/arxiv_2302_12218/` | Top-level umbrella importing all modules of the formalization. |
 | `Papers/arxiv_2302_12218/Defs.lean` | Uses canonical `ArithmeticFunction.mertens` ($M(x)$), proves `abs_mertens_sub_le`, defines $\mathcal{F}(x)$, $g(u)$, $\mathcal{H}(x)$, $H(x)$, and $\Lambda_2^-$, proves Abel summation $\mathcal{F}(x) = \int_1^x M(y)/y\,dy$, global Lipschitz/boundedness properties, and `continuous_mertensLogAvg`. |
 | `Papers/arxiv_2302_12218/Preliminaries.lean` | Propositions 1–4: Tatuzawa–Iseki identity, Selberg's asymptotic formulas, divisor sum $\sum_{n \le x} \mathcal{F}(x/n) = \log x$, integral bounds for $\mathcal{F}(x/t)$, $g(u)$, and $\mathcal{H}(y)/\sqrt{y}$, and the quadratic integral bound. |
 | `Papers/arxiv_2302_12218/Lemmas.lean` | Eqs. (8), (11), (12), (15), the logarithmic-coordinate smoothing inequality (`lemma1_logCoordMertensAvg_bound`, `lemma1_scaledMertensLogAvg_bound`), the Jacobian identity (`two_mul_integral_abs_mertensLogAvg_mul_log_div_eq`), and Lemma 2 (`lemma2_logCoordMertensAvg_zeroInterval`, `lemma2_scaledMertensLogAvg_zeroInterval`). |

@@ -17,7 +17,7 @@
 This formalization covers all mathematical definitions, equations, and derivations in the compiled
 body of C. V. Sukumar, *Comment on WKB Series Of All Orders* (`arXiv:2302.03515v1`,
 `main.tex`, lines 1–138 up to `\end{document}`), formalized inside
-`namespace Papers.arxiv_2302_03515` and re-exported from [`Papers/arxiv-2302.03515.lean`](Papers/arxiv_2302_03515/).
+`namespace Papers.arxiv_2302_03515` and re-exported from [`Papers/arxiv_2302_03515/`](Papers/arxiv_2302_03515/).
 
 Tacit analytic and index hypotheses from the paper—such as `1 ≤ n` in the rescaled odd-term
 recurrence `(eq:A1)`, analyticity of `Q` on an open neighborhood of the branch cut `[x₁, x₂]` with

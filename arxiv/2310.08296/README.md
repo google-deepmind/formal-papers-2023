@@ -347,7 +347,7 @@ right-hand limit $\lim_{z \to \infty} u(z) = 0$ require $\Upsilon < 0$:
 * **Disclaimer of Warranties**: The original work is provided by its authors "as-is" and without
   representations or warranties of any kind, as set forth in Section 5 of the
   [CC BY 4.0 Legal Code](https://creativecommons.org/licenses/by/4.0/legalcode).
-* **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv-2310.08296.lean` and
+* **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2310_08296/` and
   `Papers/arxiv-2310.08296/`, together with `Papers/arxiv-2310.08296/README.md` and
   `## Formalization Notes`, constitute an AI-generated formalization adapted from the
   `arXiv:2310.08296v2` preprint by translating its mathematical definitions, derivations, theorems,
@@ -524,7 +524,7 @@ explicit wherever derivatives are taken):
 
 | Paper Section / Material | Lean 4 Module |
 |:--- |:--- |
-| Root export module | `Papers/arxiv-2310.08296.lean` |
+| Root export module | `Papers/arxiv_2310_08296/` |
 | Section 1 (PDE/ODE reduction, Kaliappan's Eq. (3)) | `Papers/arxiv-2310.08296/TravellingWaveReduction.lean` |
 | Section 1 (Aronson–Newman model, 5-parameter Liénard ODE bridge) | `Papers/arxiv-2310.08296/ClassicTravellingWaveModels.lean` |
 | Section 2 (Planar vector fields, Lie brackets, fibre-preserving operators) | `Papers/arxiv-2310.08296/PlanarVectorFields.lean` |

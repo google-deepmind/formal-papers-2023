@@ -122,7 +122,7 @@ establish structural analogues for finite Lie rings and finite associative rings
 
 ## Module Map
 
-- **`Papers/arxiv_2307_12633.lean`**: Top-level umbrella importing both paper modules below.
+- **`Papers/arxiv_2307_12633/`**: Top-level umbrella importing both paper modules below.
 - **`Papers/arxiv_2307_12633/CommutingProbability.lean`**:
   - Gustafson's $5/8$ theorem (`gustafson_isMulCommutative_of_five_eighths_lt`) and the `DihedralGroup 4`
     sharpness witness at $\mathrm{cp}(D_4) = 5/8$ (`dihedralGroup_four_ge_five_eighths_not_isMulCommutative`).

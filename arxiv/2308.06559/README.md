@@ -110,7 +110,7 @@ non-vacuity witnesses on concrete finite abelian groups, and compiling counterex
 side-condition clarifications recorded in `## Formalization Notes`.
 
 - **Namespace**: All declarations live inside `namespace Papers.arxiv_2308_06559` and are
-  re-exported by `Papers/arxiv_2308_06559.lean`.
+  re-exported by `Papers/arxiv_2308_06559/`.
 - **Canonical carriers**: Built directly on `Mathlib` (`Subgroup.IsComplement`,
   `Subgroup.IsComplement'`, `CommGroup.primaryComponent`, `IsPGroup`, `IsCyclic`,
   `Monoid.exponent`), `TauCeti` (Krull–Schmidt exchange, local complements, primary component

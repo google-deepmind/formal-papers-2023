@@ -31,7 +31,7 @@ and the uncompiled appendix is excluded) are formalized unconditionally under st
 ## Module Structure
 
 All declarations live in `namespace Papers.arxiv_2310_00995` and are exported via
-`Papers/arxiv_2310_00995.lean`:
+`Papers/arxiv_2310_00995/`:
 
 | Module | Contents |
 | --- | --- |

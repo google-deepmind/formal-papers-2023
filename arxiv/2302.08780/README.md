@@ -40,7 +40,7 @@ Empirical SimVascular CFD data synthesis (2,000 synthetic coronary bifurcations)
 
 ## Module Structure and Reusable `PaperLib` Foundations
 
-- **Umbrella export**: `Papers/arxiv-2302.08780.lean` (`module` re-exporting all six paper modules below).
+- **Umbrella export**: `Papers/arxiv_2302_08780/` (`module` re-exporting all six paper modules below).
 - **Paper modules** (`Papers/arxiv-2302.08780/`):
   - `Defs.lean` (`Papers.arxiv_2302_08780.Defs`): group carriers (`Vec3`, `O3`, `SO3`, `E3`, `SE3`), homomorphisms, `ArteryMesh`, `vertexFeatureTriple`, `ScaleHierarchy`, and `MultiScaleSEGNN`.
   - `SymmetryAndFeatures.lean` (`Papers.arxiv_2302_08780.SymmetryAndFeatures`): group actions, nearest-neighbor equivariance (`kappaMesh`), stacked feature matrix `featureMatrix`, Corollary 1, and `sampleBifurcationMesh`.

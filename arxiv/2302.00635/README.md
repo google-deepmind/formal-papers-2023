@@ -35,7 +35,7 @@ This formalization covers all formal mathematical definitions, algorithmic const
 
 ## Module Structure
 
-All declarations live inside `namespace Papers.arxiv_2302_00635` and are re-exported by `Papers/arxiv_2302_00635.lean`.
+All declarations live inside `namespace Papers.arxiv_2302_00635` under `Papers/arxiv_2302_00635/`.
 
 | Module | Source section (`main.tex`) | Key declarations |
 | :--- | :--- | :--- |

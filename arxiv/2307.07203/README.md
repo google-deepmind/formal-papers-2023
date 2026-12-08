@@ -71,7 +71,7 @@ Lean axioms:
 
 ## Module Map
 
-- `Papers/arxiv_2307_07203.lean` — Root module re-exporting all seven submodules.
+- `Papers/arxiv_2307_07203/` — Root module re-exporting all seven submodules.
 - `Papers/arxiv_2307_07203/ResampledCubature.lean` — Section 2 resampled PI cubature error
   bounds, Jackson compact sets, 2D Gauss--Legendre PI rules, LS-CF weights, and $s$-variate
   convex-body $C^{d,1}(K)$ Taylor remainder bounds.

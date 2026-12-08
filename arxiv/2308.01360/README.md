@@ -96,7 +96,7 @@ All references below are to the compiled LaTeX source
   warranties of any kind (see Section 5 of CC BY 4.0 at
   [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
 - **Modifications / Adaptation Notice**: This Lean 4 formalization (the Lean modules under
-  `Papers/arxiv-2308.01360/` and `Papers/arxiv-2308.01360.lean`, together with `README.md` and
+  `Papers/arxiv-2308.01360/` and `Papers/arxiv_2308_01360/`, together with `README.md` and
   `## Formalization Notes`) is an AI-generated adapted work translating and formalizing the mathematical
   definitions, theorems, examples, and proofs of the source preprint into Lean 4. No endorsement by
   or affiliation with the original authors or copyright holders is implied.
@@ -113,7 +113,7 @@ All references below are to the compiled LaTeX source
   `strictConcaveOn_socfQuad_iff`, `uniqueParams_iff_posDef`) carry `[Nonempty ι]` (matching
   $n \ge 1$, since on `Fin 0` a singleton domain makes `StrictConcaveOn` and `PosDef` hold
   vacuously).
-- **Umbrella module**: [`Papers/arxiv-2308.01360.lean`](Papers/arxiv_2308_01360/)
+- **Package modules**: [`Papers/arxiv_2308_01360/`](Papers/arxiv_2308_01360/)
   (`'Papers.arxiv_2308_01360'`, namespace `Papers.arxiv_2308_01360`).
 - **Formalization notes**: Three minor statement/formula discrepancies in the preprint are documented with
   compiling Lean counterexamples and amended theorems in `## Formalization Notes`.

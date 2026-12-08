@@ -216,4 +216,4 @@ axioms and zero megatheorems):
   independence under single-site deletion, joint $(\lambda_N, \beta_-)$ fixed-point perturbation,
   Theorem 1.2, Examples 1.3 and 1.4, product-Gaussian disorder existence, indefinite-model
   non-vacuity witness, and positive-temperature $\gamma < 0$ counterexample.
-- `Papers/arxiv_2308_09099.lean`: Top-level umbrella module re-exporting all submodules.
+- `Papers/arxiv_2308_09099/`: Top-level umbrella module re-exporting all submodules.

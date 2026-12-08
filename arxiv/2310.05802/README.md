@@ -132,7 +132,7 @@ proved under standard Lean axioms in [`Errata.lean`](Papers/arxiv_2310_05802/Err
   (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)),
   provided without warranties per Section 5 (Disclaimer of Warranties) of CC BY 4.0.
 - **Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2310_05802/` and
-  `Papers/arxiv_2310_05802.lean`, together with this `README.md`, are an
+  `Papers/arxiv_2310_05802/`, together with this `README.md`, are an
   AI-generated formalization adapted from the source preprint.
 - **Non-Endorsement**: Nothing herein implies endorsement by the original author, publisher, or
   licensor.
@@ -183,7 +183,7 @@ proved under standard Lean axioms in [`Errata.lean`](Papers/arxiv_2310_05802/Err
 | Section 4 (`lines 285–351`, ): Order-4 $\gamma$-invariant ($TH_4 = TV_{7,0}$) | [`GammaInvariant.lean`](Papers/arxiv_2310_05802/GammaInvariant.lean) | `Papers.arxiv_2310_05802.gammaWeight`, `gammaSixJ`, `gammaSixJC`, `isBiedenharnElliott_gammaSixJ`, `isTuraevViroSystem_gammaSixJ`, `isTuraevViroSystem_homologicallyTrivial_gammaSixJ`, `isTuraevViroSystem_gammaSixJC_gammaRoot1`, `tv70TableSixJAlg_eq_gammaSixJ`, `racahSixJ_seven_turaevViroRoot_eq_gammaSixJC` |
 | Section 5 (`lines 354–379`, ): $TH_3$–$TH_{11}$ polynomials | [`CubicPolynomial.lean`](Papers/arxiv_2310_05802/CubicPolynomial.lean) | `Papers.arxiv_2310_05802.homologicallyTrivialPoly`, `aeval_quantumInteger_three_homologicallyTrivialPoly`, `map_complex_homologicallyTrivialPoly_eq_prod`, `setOf_quantumInteger_three_eq_range_cos`, `homologicallyTrivialPoly_three` – `homologicallyTrivialPoly_eleven` |
 | Compiled-source discrepancies & counterexamples | [`Errata.lean`](Papers/arxiv_2310_05802/Errata.lean) | `Papers.arxiv_2310_05802.erratum1_epsilon_counterexample`, `erratum1_gamma_counterexample`, `erratum2_delta_not_symm`, `erratum2_delta_ne_racahDelta`, `erratum3_tv70TableSixJ_not_biedenharnElliott_three`, `erratum3_tv70TableSixJ_not_biedenharnElliott_five`, `erratum3_tv70TableSixJ_ne_racahSixJ_three`, `erratum3_tv70TableSixJ_ne_racahSixJ_five`, `erratum3_sqrt_branch_gammaRoot2`, `erratum4_inv_gamma_ne_inv_sqrt`, `erratum4_neg_inv_three_five_ne` |
-| Umbrella export | [`../arxiv-2310.05802.lean`](Papers/arxiv_2310_05802/) | Re-exports all five paper modules |
+| Umbrella export | [`Papers/arxiv_2310_05802/`](Papers/arxiv_2310_05802/) | Re-exports all five paper modules |
 
 ## Verification Commands
 

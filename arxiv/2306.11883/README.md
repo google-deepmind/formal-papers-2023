@@ -141,4 +141,4 @@ for the main Section 2 theorem). See [`## Formalization Notes`](#formalization-n
     self-representativeness witnesses, overlapping-triangle witness (`diamondTailGraph`,
     `witness_tadpole_overlapping_triangles`), and positive edge-costliness witness
     (`isEdgeCostly_top_fin_two`).
-12. Umbrella: [`Papers/arxiv-2306.11883.lean`](Papers/arxiv_2306_11883/).
+12. Umbrella: [`Papers/arxiv_2306_11883/`](Papers/arxiv_2306_11883/).

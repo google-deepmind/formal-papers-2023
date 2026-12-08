@@ -21,13 +21,13 @@ DOI `10.1142/s0219498827502483`), verified under standard Lean axioms (`propext`
 - **Disclaimer of Warranties**: The original work is provided "as-is", without warranties of any
   kind, as set forth in Section 4(b) of the CC0 1.0 Universal legal code.
 - **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2303_09739/` and
-  `Papers/arxiv_2303_09739.lean` together with this `README.md` constitute an AI-generated Lean 4
+  `Papers/arxiv_2303_09739/` together with this `README.md` constitute an AI-generated Lean 4
   formalization adapted from `arXiv:2303.09739v1`. No endorsement by or affiliation with the
   original authors is implied.
 
 ## Module Architecture
 
-- `Papers/arxiv_2303_09739.lean` — Umbrella module re-exporting all formalization modules.
+- `Papers/arxiv_2303_09739/` — Umbrella module re-exporting all formalization modules.
 - `Papers/arxiv_2303_09739/Defs.lean` — Core graph-matrix carriers and definitions: `matrixGraph`,
   normalized adjacency/Laplacian/signless-Laplacian matrices in `G.symmPattern ℝ`,
   `principalSubmatrix`, `symmSpectrum`, `distinctEigenvalueCount`, `IsCluster`, `clusterInsert`,

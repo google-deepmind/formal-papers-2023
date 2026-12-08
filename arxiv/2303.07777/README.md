@@ -27,7 +27,7 @@ Andrea Thevis, *Rational approximations, multidimensional continued fractions an
 
 ## Module Map
 
-- `Papers/arxiv_2303_07777.lean` — Umbrella re-export module.
+- `Papers/arxiv_2303_07777/` — Umbrella re-export module.
 - `Papers/arxiv_2303_07777/Defs.lean` — Shared definitions for Sections 2–7: Gauss matrix cocycle
   `gaussCocycle`, lattice generator matrix `approxLatticeMatrix`, matrix convergence predicates,
   exterior-power compound operators `exteriorPowerMatrix` / `exteriorPowerCLM`, best approximation

@@ -19,7 +19,7 @@ and Youchan Oh, *The boundary of Rauzy fractal and discrete tilings*, `arXiv:230
 
 ## Scope
 
-- All formalized theorems are proved unconditionally in **Lean 4 (`v4.36.0`) with standard axioms** (`propext`, `Classical.choice`, `Quot.sound`), exported through [`Papers/arxiv_2308_10213.lean`](Papers/arxiv_2308_10213/) under `namespace Papers.arxiv_2308_10213`.
+- All formalized theorems are proved unconditionally in **Lean 4 (`v4.36.0`) with standard axioms** (`propext`, `Classical.choice`, `Quot.sound`), exported through [`Papers/arxiv_2308_10213/`](Papers/arxiv_2308_10213/) under `namespace Papers.arxiv_2308_10213`.
 - **Covered**: All formalizable mathematical definitions, lemmas, propositions, and main theorems across Sections 2–5 of `rauzy-fractal.tex` (`arXiv:2308.10213v1`), together with explicit Lean counterexamples and repaired statements for each mathematical discrepancy recorded in [Formalization Notes](#formalization-notes).
 - **Outside formal scope**: Section 1 cites the Pisot conjecture and the pure discrete spectrum conjecture purely as background motivation and proves nothing from them; decimal approximations printed in Tables 1–2 and Section 5 (used for visualization) are replaced by exact algebraic/Perron characterizations; heuristic boundary-rasterization commentary in Section 3 (such as discarding ancestor cells to plot fractal boundaries and visual "estuaries") is informal visualization guidance rather than a formal theorem.
 
@@ -32,7 +32,7 @@ and Youchan Oh, *The boundary of Rauzy fractal and discrete tilings*, `arXiv:230
 | Section 3 (`\label{thm:main-1}`, Figures 3–5): base points `b_n` and `b_i^(j)`, A-layers `V_i` and sublayers `V_i^(j)`, hexagonal cells, Theorem 1 (`R = ⋃_{i ∈ ℤ} V_i`), Section 3 errata | [`ConstructionA.lean`](Papers/arxiv_2308_10213/ConstructionA.lean) | `rauzyU`, `rauzyBasePoint`, `rauzyLayerBase`, `aLayerPart`, `aLayer`, `aChild`, `aCell`, `mem_aLayer_iff_tribonacciLen`, `iUnion_Icc_aLayer_eq`, `aLayer_eq_sdiff`, `aLayer_pairwise_disjoint`, `rauzySet_eq_iUnion_aLayer` |
 | Section 4 (`\label{thm:main-2}`, Figure 6): B-vectors `s_i^(j)`, closed forms & partial sums, B-layers `W_i`, trimmed concatenation of `[a_6]`, sharp sandwiching `V_i ⊂ W_i ⊆ V_i ∪ V_{i+1}^(0)`, Theorem 2 (`R = ⋃_{i ∈ ℤ} W_i`), Section 4 errata | [`ConstructionB.lean`](Papers/arxiv_2308_10213/ConstructionB.lean) | `bVec`, `bVecSum`, `bLayer`, `bChild`, `bCell`, `bCell_eq_aCell`, `tribonacciWord_six_eq_trimmed_concat`, `bMaxLen`, `aLayer_ssubset_bLayer`, `bLayer_subset_aLayer_union_succ_zero`, `rauzySet_eq_iUnion_bLayer` |
 | Section 5 (`\label{sec_discrete_tiling_plane}`, Table 2, `\begin{conj*}`): replicate words, `IsSelfReplicating`, Table 2 witnesses, B-type domains `W`, tiling translates, conjecture & disproof | [`SelfReplicating.lean`](Papers/arxiv_2308_10213/SelfReplicating.lean) | `replicateWord`, `IsSelfReplicating`, `repMatrix`, `isSelfReplicating_of_isPrimitive`, `word0120`–`word2010`, `selfRepS`, `selfRepLayer`, `selfRepDomain`, `tilingVec01`–`tilingVec02`, `tilingTranslate`, `SelfReplicatingDiscreteTilingConjecture`, `tilingTranslate_one_one_zero_eq_zero_zero_one`, `countable_selfRepDomain`, `not_selfReplicatingDiscreteTilingConjecture` |
-| Top-level package export | [`arxiv-2308.10213.lean`](Papers/arxiv_2308_10213/) | Re-exports all five modules above |
+| Top-level package export | [`Papers/arxiv_2308_10213/`](Papers/arxiv_2308_10213/) | Re-exports all five modules above |
 
 ## Typographical Clarifications in `arXiv:2308.10213v1`
 

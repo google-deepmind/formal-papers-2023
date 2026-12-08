@@ -48,7 +48,7 @@ All items below refer to the LaTeX source `final.tex` of Trenton Gerew and Ming 
 - **Source**: https://arxiv.org/abs/2302.06732v1 — formalized version `arXiv:2302.06732v1` (submitted 2023-02-13; LaTeX source `final.tex`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), https://creativecommons.org/licenses/by/4.0/ (full legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The original paper is licensed without warranties or representations of any kind, as set forth in Section 5 of CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules ([`Papers/arxiv_2302_06732.lean`](Papers/arxiv_2302_06732/) and `Papers/arxiv_2302_06732/*.lean`) and companion markdown files ([`README.md`](README.md)) are an AI-generated formalization adapted from `arXiv:2302.06732v1`, translating the preprint's mathematical definitions, differential equations, interaction kernels, and analytical regime statements into machine-checked Lean 4 declarations and proofs. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules ([`Papers/arxiv_2302_06732/`](Papers/arxiv_2302_06732/) and `Papers/arxiv_2302_06732/*.lean`) and companion markdown files ([`README.md`](README.md)) are an AI-generated formalization adapted from `arXiv:2302.06732v1`, translating the preprint's mathematical definitions, differential equations, interaction kernels, and analytical regime statements into machine-checked Lean 4 declarations and proofs. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 
@@ -59,7 +59,7 @@ All items below refer to the LaTeX source `final.tex` of Trenton Gerew and Ming 
 
 ## Section-to-Module Mapping
 
-All declarations reside in `namespace Papers.arxiv_2302_06732` and are re-exported by [`Papers/arxiv_2302_06732.lean`](Papers/arxiv_2302_06732/).
+All declarations reside in `namespace Papers.arxiv_2302_06732` under [`Papers/arxiv_2302_06732/`](Papers/arxiv_2302_06732/).
 
 | Module | Source location (`final.tex`) | Mathematical content & key declarations |
 |:--- |:--- |:--- |

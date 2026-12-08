@@ -20,7 +20,7 @@ Three statement discrepancies in the compiled source text are documented in [For
 
 ## Module Map
 
-- [Papers/arxiv_2302_00645.lean](Papers/arxiv_2302_00645/): root re-export module for the formalization.
+- [Papers/arxiv_2302_00645/](Papers/arxiv_2302_00645/): root re-export module for the formalization.
 - [Defs.lean](Papers/arxiv_2302_00645/Defs.lean): fixed-perimeter partition families (`perimRestrictedParts` = $h_m(n)$, `perimCountRestricted` = $g_m(n)$, `perimOddParts`, `perimDistinctParts`, `perimModEqOne`), adjacent-gap predicates (`HasMinGap`, `HasMaxGap`, `HasMaxGapAndSmallestLt`, `perimMinGap`, `perimMaxGapAndSmallestLt`), conjugation multiplicity duality (`count_conjugate_parts_eq_rowLen_sub`, `countRestricted_conjugate_iff`, `mem_perimCountRestricted_conjugate_iff`), `m`-modular diagrams (`modularDiagramRow`, `modularDiagram`), `m`-regularity condition `(*)` (`IsMRegular`, `isMRegular_iff_toPartition_not_dvd`, `isMRegular_iff_toSigmaPartition_not_dvd`), size-based background theorems (`euler_partition_theorem`, `glaisher_partition_theorem`), and Figures 2–3 witnesses (`modularDiagram_figure2_witness`, `conjugate_figure3_witness`).
 - [CongruenceLemma.lean](Papers/arxiv_2302_00645/CongruenceLemma.lean): modular-diagram bijection: `compModSet`, `compPartsInLastIn`, `collapseModBlocks`, `congruenceEquiv`, `congruence_lemma`, Figure 5 witness `congruence_figure5_witness`, and `n = 0` sharpness `congruence_lemma_sharpness_zero`.
 - [ExampleProposition.lean](Papers/arxiv_2302_00645/ExampleProposition.lean): perimeter-conjugation composition proposition: `hasMaxGapAndSmallestLt_toSigmaPartition_iff`, `compLeLastLt`, `compLenNoConsecOnes`, `examplePropositionEquiv`, `example_proposition`, and `example_proposition_truncation_sharpness`.

@@ -22,7 +22,7 @@ Corollary 4.3) are documented with formal counterexamples and proved adjusted fo
 
 ## Module Map
 
-- [`Papers/arxiv_2307_15750.lean`](Papers/arxiv_2307_15750/): top-level umbrella module.
+- [`Papers/arxiv_2307_15750/`](Papers/arxiv_2307_15750/): top-level umbrella module.
 - [`Defs.lean`](Papers/arxiv_2307_15750/Defs.lean): Lie biderivation bridges, alternative derivation characterization,
   biderivation submodule `BiDer(L)`, basis coordinate bilinear forms, coordinate matrices,
   structure constants, symmetric/skew-symmetric parts, and two-step nilpotent characterization.

@@ -29,7 +29,7 @@ All declarations live inside `namespace Papers.arxiv_2310_07862` and build direc
 - `Papers/arxiv_2310_07862/CubicHighGirth.lean`: self-contained Erdős–Sachs construction of connected $3$-regular high-girth bipartite graphs (`exists_connected_cubic_le_egirth`).
 - `Papers/arxiv_2310_07862/Covering.lean`: covering number `covDirPath`, contiguous intersection (`isInterval_inter_dirPath`), Observation 5 (`obs_cov`), and Lemma 2 (`lem_cover`).
 - `Papers/arxiv_2310_07862/MainTheorem.lean`: parameter bounds (`paramM`, `paramS`, `thresholdK`), Lemma 1 (`lem_main_edist`, `lem_main`), Theorem 1 (`thm_main`), the directed-path counterexamples to Observation 7 (`obs_dir_cover_counterexample`, `exists_obs_dir_cover_counterexample`), and the cubic parity lemma (`not_exists_cubic_of_odd`).
-- `Papers/arxiv_2310_07862.lean`: top-level umbrella re-exporting all six modules.
+- `Papers/arxiv_2310_07862/`: top-level umbrella re-exporting all six modules.
 
 ### Main Results Mapping
 

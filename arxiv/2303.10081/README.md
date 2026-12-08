@@ -26,7 +26,7 @@ This directory contains a complete, `sorry`-free Lean 4 formalization of *Verifi
 
 ### Paper Modules (`Papers/arxiv_2303_10081/`)
 
-- [`Papers/arxiv_2303_10081.lean`](Papers/arxiv_2303_10081/): Top-level public export module importing all five paper modules.
+- [`Papers/arxiv_2303_10081/`](Papers/arxiv_2303_10081/): Top-level public export module importing all five paper modules.
 - [`Formulation.lean`](Papers/arxiv_2303_10081/Formulation.lean): Control-affine uncertain dynamical systems (Eq. (1)), standing assumptions (Assumptions 1–3), robust control barrier functions (Definition 1), Nagumo boundary characterization (`isRobustCBF_iff_forall_zeroLevel_ge_zero`), trajectory forward invariance (`mem_safeSet_of_isRobustCBF`), and the verification and synthesis optimization problems (Problems 1–2).
 - [`Reduction.lean`](Papers/arxiv_2303_10081/Reduction.lean): Lie derivatives along $f$, $g$, and $J$ (Eq. (10)), closed-form worst-case disturbance $V_\epsilon^\star = -M_\epsilon \|L_J b(x,\theta)\|$ (Eq. (13)), KKT reformulation of inner control maximization $V_u^\star$ via Slater's condition and MFCQ (Eqs. (14)–(15)), lifted single-level polynomial optimization problem (Eqs. (16)–(18)), and uniform dual multiplier bounds for polytope, box, and ellipsoid control sets (Proposition 1 and Appendix A).
 - [`Relaxation.lean`](Papers/arxiv_2303_10081/Relaxation.lean): Archimedean ball-bound regularization (Assumption 4), Lasserre moment-SOS relaxation convergence and Curto–Fialkow flat extraction for verification (Theorem 1), and polynomial lower-bound approximation convergence for min-max synthesis (Theorem 2).

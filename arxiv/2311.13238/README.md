@@ -218,7 +218,7 @@ $\tilde\psi(r) = (\max(1, |r|))^{-1} \to 0$), and `cs_asymptotic_flocking_nonvac
 
 ## Module Map
 
-- `Papers/arxiv_2311_13238.lean` — Top-level umbrella module exporting all leaf modules below.
+- `Papers/arxiv_2311_13238/` — Top-level umbrella module exporting all leaf modules below.
 - `Papers/arxiv_2311_13238/Defs.lean` — Switching sequences (`IsSwitchingSeq`, `switchingWeight`),
   influence supremum norm (`influenceSupNorm`), ensemble maximum norm and diameter
   (`ensembleMaxNorm`, `ensembleDiam`), Carathéodory solution predicates and integral

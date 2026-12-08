@@ -77,7 +77,7 @@ Every compiled mathematical definition, construction, lemma, proposition, and th
 
 | Module | Contents & Source Correspondence |
 |:--- |:--- |
-| [`Papers/arxiv-2303.06668.lean`](Papers/arxiv_2303_06668/) | Root export importing all twelve modules below. |
+| [`Papers/arxiv_2303_06668/`](Papers/arxiv_2303_06668/) | Root export importing all twelve modules below. |
 | [`CIStructure.lean`](Papers/arxiv_2303_06668/CIStructure.lean) | Elementary CI-statements `CIStatement`, `ciStatements`, `CIStructure`, `(SG)` (`IsSemiGraphoid`), `(MCI)` (`SatisfiesMCI`), `matroidCI`, minor operations (`delete`, `contract`, `dual`, `disjointSum`, `IsMinor`), and compatibility with matroid operations (Sections 1–2). |
 | [`MatroidCI.lean`](Papers/arxiv_2303_06668/MatroidCI.lean) | Recursive rank reconstruction (`recRank`, `isMatroidRankOn_recRank`, `matroidOfCI`), cryptomorphism bijection (`exists_loopless_matroid_matroidCI_eq_iff`, `existsUnique_loopless_matroid_matroidCI_eq`, `matroidCIBijection`), `exists_ne_matroid_matroidCI_eq`, independent-set recovery `matroid_indep_iff_ciStatements_subset`, `matus_matroidCI_iff`, and CI operation identities (Section 2). |
 | [`DependenceEquiv.lean`](Papers/arxiv_2303_06668/DependenceEquiv.lean) | Circuit characterization `matroidCI_dep_iff_circuits`, Euclidean base polytope `euclideanBasePolytope`, loop/coloop translation invariance (`euclideanBasePolytope_loop_coloop_translate`, `matroidCI_eq_of_loop_coloop_delete_eq`), and 6-way equivalence `matroidCI_dep_tfae_six` (Section 2). |

@@ -38,7 +38,7 @@
 - **Source**: `arXiv:2305.01856v1` ([https://arxiv.org/abs/2305.01856](https://arxiv.org/abs/2305.01856)), published in *Finite Fields and Their Applications* 89 (2023), 102199, DOI [`10.1016/j.ffa.2023.102199`](https://doi.org/10.1016/j.ffa.2023.102199)
 - **License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`, [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/)), legal code at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode), provided as-is without warranties (see CC BY 4.0 Section 5).
 - **Adaptation notice**: This directory contains an AI-generated Lean 4 formalization and documentation adapted from the original preprint/article (the source archive), translating and formalizing the mathematical definitions, proofs, and statements in Lean 4. No endorsement by the original author is implied.
-- **Umbrella module**: `Papers/arxiv_2305_01856.lean` (`Papers.arxiv_2305_01856`)
+- **Package modules**: `Papers/arxiv_2305_01856/` (`Papers.arxiv_2305_01856`)
 
 ## Scope
 

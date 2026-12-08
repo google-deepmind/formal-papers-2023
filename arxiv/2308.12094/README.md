@@ -90,7 +90,7 @@ $X = 2^{m - 1} + \zeta$ and $p = 2^{m - 2} - \zeta$.
 - **Copyright / Public-Domain Dedication**: Dedicated to the public domain by the authors under the CC0 1.0 Universal Public Domain Dedication (no separate copyright reservation line appears in the `arXiv:2308.12094v1` TeX source).
 - **Source Paper License**: CC0 1.0 Universal (CC0 1.0) Public Domain Dedication — [https://creativecommons.org/publicdomain/zero/1.0/](https://creativecommons.org/publicdomain/zero/1.0/) (legal code: [https://creativecommons.org/publicdomain/zero/1.0/legalcode](https://creativecommons.org/publicdomain/zero/1.0/legalcode))
 - **Disclaimer of Warranties**: Pursuant to Section 4(b) of the CC0 1.0 legal code, the original work is provided "as-is", without warranties or conditions of any kind.
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2308_12094.lean` and `Papers/arxiv_2308_12094/*.lean`) together with `README.md` constitute an AI-generated formalization adapted from `arXiv:2308.12094v1`. Two minor statement discrepancies in Section 2 of the preprint are documented and repaired in `## Formalization Notes`. No endorsement by, or affiliation with, the original authors is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2308_12094/` and `Papers/arxiv_2308_12094/*.lean`) together with `README.md` constitute an AI-generated formalization adapted from `arXiv:2308.12094v1`. Two minor statement discrepancies in Section 2 of the preprint are documented and repaired in `## Formalization Notes`. No endorsement by, or affiliation with, the original authors is implied.
 
 ## Scope & Foundational Assumptions
 

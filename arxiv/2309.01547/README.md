@@ -128,7 +128,7 @@ repaired statement under standard Lean axioms (`propext`, `Classical.choice`, `Q
 
 ## Module Map
 
-- `Papers/arxiv_2309_01547.lean`: root umbrella module exporting all submodules below.
+- `Papers/arxiv_2309_01547/`: root umbrella module exporting all submodules below.
 - `Papers/arxiv_2309_01547/PeriodicPointSet.lean`: $\mathbb{Z}^d$-periodic point sets
   `PeriodicPointSet d`, torus projection `toUnitTorus`, fundamental-domain lift `fromUnitTorus`,
   equivalence `periodicPointSetEquivFinsetTorus : PeriodicPointSet d ≃ Finset (UnitAddTorus (Fin d))`,

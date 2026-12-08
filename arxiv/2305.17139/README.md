@@ -124,7 +124,7 @@ examples, lemmas, theorems, and corollaries in Sections 1–5 and Appendices A�
 | Section 2, Ex. 2.5 & Appendix D (Ex. 2.5 sources) | `Papers/arxiv_2305_17139/AltitudeTemperature.lean` | `altitudeTempCausalSpace`, `altitudeTempCausalSpace_obs_map_fst`, `altitudeTempCausalSpace_mean`, `altitudeTempCausalSpace_cov`, `altitudeTempCausalSpace_interveneObs_zero_dirac`, `altitudeTempCausalSpace_isGlobalSource_zero`, `altitudeTempCausalSpace_not_isSourceOn_one_zero` |
 | Sections 4.1–4.2 (Exs. 4.1, 4.2) & Rem. 3.2(iii) | `Papers/arxiv_2305_17139/ConfoundersAndCycles.lean` | `iceCreamSharkCausalSpace`, `iceCreamSharkCausalSpace_not_indepFun`, `riceMarketCausalSpace`, `riceMarketCausalSpace_mutual_active`, `riceMarketCausalSpace_not_reversibility_at_empty`, `riceMarketCausalSpace_not_satisfiesReversibility` |
 | Section 4.3, Ex. 4.4 & Rem. 4.5 | `Papers/arxiv_2305_17139/BrownianMotion.lean` | `HasMaxIntervened`, `brownianSplice`, `brownianCausalSpace`, `brownianCausalSpace_respectsTime`, `brownianCausalSpace_kernel_lt`, `brownianCausalSpace_kernel_gt`, `brownianCausalSpace_active_and_screened_off` |
-| Top-level export | `Papers/arxiv_2305_17139.lean` | Re-exports all twelve modules |
+| Top-level export | `Papers/arxiv_2305_17139/` | Re-exports all twelve modules |
 
 ---
 
@@ -218,7 +218,7 @@ continuity hypothesis.
 - **Disclaimer of Warranties**: Pursuant to Section 5 of CC BY 4.0
   (<https://creativecommons.org/licenses/by/4.0/legalcode>), the source work is provided "as-is"
   and "as-available" without representations or warranties of any kind.
-- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2305_17139.lean` and
+- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2305_17139/` and
   `Papers/arxiv_2305_17139/*.lean`, together with `README.md` (`## Formalization Notes`), are an
   AI-generated formalization adapted from the `arXiv:2305.17139v3` preprint, translating its
   mathematical definitions, examples, remarks, lemmas, theorems, corollaries, and proofs into

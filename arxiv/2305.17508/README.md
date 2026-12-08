@@ -47,7 +47,7 @@ In Section 6 (*Example: The cone over a 2-dimensional complex space form with No
 
 | Module | Source section(s) | Main contents |
 | :--- | :--- | :--- |
-| `Papers/arxiv_2305_17508.lean` | All | Umbrella re-exporting all nine submodules. |
+| `Papers/arxiv_2305_17508/` | All | Umbrella re-exporting all nine submodules. |
 | `Papers/arxiv_2305_17508/Defs.lean` | Sections 1–3, Remark 5.1 | `IsYamabeAlmostSoliton`, `IsYamabeSoliton`, `IsAssociatedYamabeAlmostSolitonPair`, `IsVerticalPotential`, vertical Lie derivative formulas, torqued/concircular/concurrent/recurrent/parallel predicates, `toAssociatedStructure` bridges, `associatedTensorF`, `IsF5Zero`, and metric-trace helpers. |
 | `Papers/arxiv_2305_17508/AssociatedConnection.lean` | Sections 4–5 | General Koszul connection difference (`∇̃ - ∇`), associated fundamental tensor `F̃`, `𝓕₅`/`𝓕₅⁰` closed-Lee-form characterization, and associated curvature, Ricci, and scalar-curvature formulas on `𝓕₅`. |
 | `Papers/arxiv_2305_17508/SasakiLike.lean` | Section 4 | Theorem 4.1 (`g`-soliton non-existence), Lemma 4.2 (`∇̃_x ξ = -φ x`), Theorem 4.3 (`g̃`-soliton non-existence), pair non-existence, and a 3-dimensional Sasaki-like semidirect-product witness. |

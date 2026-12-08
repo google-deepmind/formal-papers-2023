@@ -46,7 +46,7 @@ Lean 4 formalization of Dimitry Leites and Irina Shchepochkina, *"Supertraces on
 
 | Module | Source Section / Labels | Summary |
 | :--- | :--- | :--- |
-| `Papers/arxiv_2302_11857.lean` | — | Top-level entry module re-exporting all 16 paper modules |
+| `Papers/arxiv_2302_11857/` | — | Top-level entry module re-exporting all 16 paper modules |
 | `Papers/arxiv_2302_11857/Queerification.lean` | §1 | Lie traces, supertraces, parity splitting, `Q(A)`, `q(A)`, and Case 1/2/3 bracket tables |
 | `Papers/arxiv_2302_11857/SupertraceGeneralities.lean` | §2 Thm. 2.1 Cases 1–2 | Non-unital and unital Case 1/2 classifications and `q(n)` queertrace uniqueness |
 | `Papers/arxiv_2302_11857/QueerSuperBigrading.lean` | §2 Thm. 2.1 Case 3 | Bigraded supercommutant cells, odd supertrace equivalence, unital specialization, and line 246 counterexample |

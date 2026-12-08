@@ -106,7 +106,7 @@ illustrations in the source paper and are outside the scope of deductive proof f
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2305_09839.lean` | Top-level module importing all formalization components |
+| `Papers/arxiv_2305_09839/` | Top-level module importing all formalization components |
 | `Papers/arxiv_2305_09839/CorrelationCholesky.lean` | Spatial correlation kernel $C^{(\xi)}(r)$, matrix $C_2(\xi, r)$, and Cholesky factor $L(\xi, r)$ |
 | `Papers/arxiv_2305_09839/MultifractalRoughness.lean` | Log-normal scaling exponents $\zeta(p)$ and Kolmogorov roughness $\xi_K(\xi, \gamma)$ |
 | `Papers/arxiv_2305_09839/GaussianChaosOperators.lean` | GMC normalization $Z_\eta$, generators $\mathcal{L}_2^Y$ and $\mathcal{L}_2^*$, and $(\gamma\text{-BVP})$ |

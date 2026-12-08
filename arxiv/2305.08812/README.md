@@ -33,7 +33,7 @@ traces in Section 5.2 (Figures 3--4) are illustrative evaluations outside theore
 
 ## Modules
 
-- `Papers/arxiv_2305_08812.lean`: top-level re-export umbrella.
+- `Papers/arxiv_2305_08812/`: top-level re-export umbrella.
 - `Papers/arxiv_2305_08812/DynamicLogic.lean`: `dL` terms, formulas, hybrid programs with
   `HasDerivWithinAt` ODE semantics, `dLLTS` (`Cslib.LTS`), loop invariant (`LI`) rule, `dRL`
   refinement calculus, safety transfer, and ModelPlex monitor specification soundness.

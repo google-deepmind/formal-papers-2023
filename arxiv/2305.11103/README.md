@@ -110,5 +110,5 @@ All mathematical statements in Sections 3–5 of `invertorarticleJCAM.tex` (up t
 
 ## Verification
 
-- All declarations are inside `namespace Papers.arxiv_2305_11103` and exported via `Papers/arxiv_2305_11103.lean`.
+- All declarations are inside `namespace Papers.arxiv_2305_11103` and exported via `Papers/arxiv_2305_11103/`.
 - Every module compiles with zero `sorry`s and depends solely on standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).

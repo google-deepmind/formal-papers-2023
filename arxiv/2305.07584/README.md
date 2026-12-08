@@ -89,7 +89,7 @@ This formalization covers all mathematical models, analytical propositions, neur
 
 ## Module Map
 
-- [Papers/arxiv_2305_07584.lean](Papers/arxiv_2305_07584/): Root module re-exporting all submodules under `Papers.arxiv_2305_07584`.
+- [Papers/arxiv_2305_07584/](Papers/arxiv_2305_07584/): Root module re-exporting all submodules under `Papers.arxiv_2305_07584`.
 - [CachingModel.lean](Papers/arxiv_2305_07584/CachingModel.lean): Coordinate Hilbert spaces (`CachingRsuSpace`, `CachingMbsSpace`, `CachingJointSpace`), cluster partitions (`clusterRsus`), binary and relaxed capacity feasibility (`IsFeasibleBinaryCache`, `IsFeasibleRelaxedCache`), six-tier retrieval delay (`retrievalDelay`, `retrievalDelayRate`, `retrievalDelayPoly`, Eqs. (1)–(5)), independence expectation factorization (`expectedTransmissionCost_indep`, `expectedCachingCost`, Eqs. (6)–(9)), sigmoid relaxation (`exists_sigmoid_of_feasible_Ioo`), squared-ReLU penalty objective (`reluPosSq`, `penaltyObjective`, Eqs. (21)–(24)), and network feasibility witness (`exists_jointly_feasible_caching_network`).
 - [CachingGradients.lean](Papers/arxiv_2305_07584/CachingGradients.lean): Exact Riesz gradients (`relaxedRsuConstraintGrad`, `relaxedMbsConstraintGrad`, `relaxedCachingCostGrad`, `penaltyObjectiveGrad`) and global `HasGradientAt` proofs (Eq. (26)).
 - [Smoothness.lean](Papers/arxiv_2305_07584/Smoothness.lean): Global Lipschitz constants (`constraintGradLipConst`, `costGradLipConst`) and `TauCeti.HasLipschitzGrad` proofs establishing Proposition 1 (Eq. (27), Appendix A), plus `exists_nontrivial_prop0_caching_network`.

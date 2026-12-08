@@ -55,7 +55,7 @@ All declarations live in `namespace Papers.arxiv_2311_12038` and are proved unde
 
 | Module | Paper Sections | Key Declarations |
 |:--- |:--- |:--- |
-| [Papers/arxiv_2311_12038.lean](Papers/arxiv_2311_12038/) | Root export | Re-exports all modules in `Papers.arxiv_2311_12038` |
+| [Papers/arxiv_2311_12038/](Papers/arxiv_2311_12038/) | Root export | Re-exports all modules in `Papers.arxiv_2311_12038` |
 | [AscendingDescending.lean](Papers/arxiv_2311_12038/AscendingDescending.lean) | Sections 1–2.2 | `descendingStep`, `halvingCount`, `ascendingStep`, `IsValidAscending`, `theorem1_mod_one`, `theorem1_mod_two`, `lemma2_ascending_injective`, `theorem3_six_n_add_one`, `theorem3_six_n_add_five`, `unique_ascending_fixed_point` |
 | [ModularPatterns.lean](Papers/arxiv_2311_12038/ModularPatterns.lean) | Sections 2.3–3.1 | `theorem4_mod_six`, `card_multiple_of_three_first_gen`, `exists_infinite_terminal_predecessors`, `branching_total_sum`, `theorem5_prime_add_one_pow_congr`, `theorem5_odd_prime_sub_one_pow_congr`, `theorem6_mersenne_divisibility`, `theorem7_wagstaff_divisibility`, `theorem8_pow_two_geom_prod`, `theorem8_odd_block_geom_prod`, `theorem9_mod_two_mul_three_pow` |
 | [PrimitiveSequences.lean](Papers/arxiv_2311_12038/PrimitiveSequences.lean) | Sections 3.2–3.3 | `IsAscendingChain`, `lemma10_shifted_ascending_chain`, `lemma10_same_pattern_iff`, `lemma10_descending_pattern`, `primitiveSet`, `mem_primitiveSet_iff_odd`, `card_primitiveSet`, `primitiveSet_one_two_eq` |

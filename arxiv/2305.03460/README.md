@@ -4,7 +4,7 @@
 
 - **Author**: Saveliy V. Skresanov
 - **Source**: `arXiv:2305.03460v1` (`main.tex`); published in *Communications in Algebra* (2024), DOI `10.1080/00927872.2024.2412163`
-- **Umbrella module**: `Papers.arxiv_2305_03460` (`Papers/arxiv_2305_03460.lean`)
+- **Umbrella module**: `Papers.arxiv_2305_03460` (`Papers/arxiv_2305_03460/`)
 
 ## Source & Attribution
 

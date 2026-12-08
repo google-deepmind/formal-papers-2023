@@ -41,7 +41,7 @@ Every disproof in `Papers/arxiv_2309_05415/Refutations.lean` is proved with zero
 
 ## Formalized Results & Module Map
 
-All declarations live in `namespace Papers.arxiv_2309_05415` and are built on the canonical `PaperLib.Algebra.LieSuperalgebra.{Basic,HomQuotient,Heisenberg,FreePresentation}` (`LieSuperalgebra R ℒ`) and `PaperLib.Algebra.Superalgebra.Supercommutator` carriers, re-exported by `Papers/arxiv_2309_05415.lean`.
+All declarations live in `namespace Papers.arxiv_2309_05415` and are built on the canonical `PaperLib.Algebra.LieSuperalgebra.{Basic,HomQuotient,Heisenberg,FreePresentation}` (`LieSuperalgebra R ℒ`) and `PaperLib.Algebra.Superalgebra.Supercommutator` carriers, re-exported by `Papers/arxiv_2309_05415/`.
 
 | Module | Key Declarations | Source Correspondence (`main.tex`, `v2`) |
 |---|---|---|

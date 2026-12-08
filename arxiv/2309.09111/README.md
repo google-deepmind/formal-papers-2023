@@ -57,7 +57,7 @@ All references below are to the compiled text of `main.tex` (`arXiv:2309.09111v2
 - **Source**: `arXiv:2309.09111v2` (2023-11-24), <https://arxiv.org/abs/2309.09111> (`main.tex`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), canonical URL <https://creativecommons.org/licenses/by/4.0/>, legal code <https://creativecommons.org/licenses/by/4.0/legalcode>
 - **Disclaimer of Warranties**: Provided without warranties of any kind (see Section 5 of CC BY 4.0 at <https://creativecommons.org/licenses/by/4.0/legalcode>).
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2309_09111.lean`, `Papers/arxiv_2309_09111/*.lean`, and `Papers/arxiv_2309_09111/README.md`) is an AI-generated formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2309_09111/`, `Papers/arxiv_2309_09111/*.lean`, and `Papers/arxiv_2309_09111/README.md`) is an AI-generated formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 
@@ -85,4 +85,4 @@ Where statements or proof steps in `arXiv:2309.09111v2` require additional hypot
 | §2.2 (Proposition 2.7 Part 1, Remark 2.8) | [`BoundedMeanNonPartitioned.lean`](Papers/arxiv_2309_09111/BoundedMeanNonPartitioned.lean) | `klInfSet_eq_klInfGe_of_integral_lt_sInf`, `two_mul_sq_infDist_le_klInfSet`, `boundedMean_nonPartitioned_arl_and_delay`, `boundedMean_nonPartitioned_delay_isBigO`, `boundedMean_pinsker_nonPartitioned_delay_isBigO` |
 | §2.2 & §4.3 (Proposition 2.7 Part 2, Remark 2.8) | [`BoundedMean.lean`](Papers/arxiv_2309_09111/BoundedMean.lean) | `boundedMean_partitioned_arl_and_delay`, `boundedMean_partitioned_arl_and_delay_interior`, `boundedMean_partitioned_delay_isBigO`, `boundedMean_pinsker_partitioned_delay_isBigO`, `boundedMean_partitioned_boundary_arl_and_delay_of_infDist`, `exists_nontrivial_boundedMean_witness`, §4.3 counterexamples |
 
-Exported from the umbrella module [`Papers/arxiv_2309_09111.lean`](Papers/arxiv_2309_09111/).
+Exported from the umbrella module [`Papers/arxiv_2309_09111/`](Papers/arxiv_2309_09111/).

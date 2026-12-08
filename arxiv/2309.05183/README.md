@@ -56,7 +56,7 @@ type `ι` and holding for all `k l : ℕ` without artificial positivity restrict
 
 ## Module Structure
 
-- `Papers/arxiv_2309_05183.lean` — root entry point re-exporting all modules below.
+- `Papers/arxiv_2309_05183/` — root entry point re-exporting all modules below.
 - `Papers/arxiv_2309_05183/Defs.lean` — marginal gain, equivalence of `TauCeti.IsSubmodular` with
   diminishing returns, two-stage objective `F(S)` and optimum `O`, non-submodularity witness for
   `F`, local-search gains `swapGain`/`localGain`/`repSet`, dummy-item extension `Ω ⊕ Fin l`, and

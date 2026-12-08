@@ -8,7 +8,7 @@ graph"*, `arXiv:2302.00929v1` (`main.tex`).
 ## Scope
 
 Every compiled definition, lemma, theorem, and corollary in `arXiv:2302.00929v1` is formalized
-inside `namespace Papers.arxiv_2302_00929` (exported via `Papers/arxiv_2302_00929.lean`) on
+inside `namespace Papers.arxiv_2302_00929` (exported via `Papers/arxiv_2302_00929/`) on
 canonical shared `Mathlib`, `TauCeti`, and `PaperLib` carriers, with zero `sorry`s and zero
 megatheorem axioms.
 

@@ -59,4 +59,4 @@ This directory formalizes the results of `convolution.tex` (`arXiv:2307.00332v1`
 | Theorem 1: Perron's theorem | `Papers/arxiv_2307_00332/LimitingDistribution.lean` | `perronTheorem` |
 | Theorem 2: uniform limit & invariance | `Papers/arxiv_2307_00332/LimitingDistribution.lean` | `uniformGroupLaw`, `tendsto_distConvMatrix_iff`, `exists_tendsto_distConvMatrix_iff`, `distConvMatrix_tendsto_completeConsensus`, `eq_uniformGroupLaw_of_mconv_eq`, `eq_uniformGroupLaw_of_mconv_fullSupport`, `limiting_distribution_uniform`, `limiting_distribution_probabilityMeasure` |
 | Explicit examples on $S_3$ and $\mathbb{Z}/2\mathbb{Z}$, and index-order remark | `Papers/arxiv_2307_00332/ConvolutionMatrix.lean`, `Papers/arxiv_2307_00332/LimitingDistribution.lean` | `erratum_leftPermMatrix_swap_ne_one`, `witness_symmetric3_iid_walk`, `witness_zmod2_alternating_nonconv` |
-| Top-level re-export | `Papers/arxiv_2307_00332.lean` | Imports `ConvolutionMatrix` and `LimitingDistribution` |
+| Top-level re-export | `Papers/arxiv_2307_00332/` | Imports `ConvolutionMatrix` and `LimitingDistribution` |

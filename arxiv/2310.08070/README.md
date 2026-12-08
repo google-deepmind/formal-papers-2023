@@ -16,7 +16,7 @@ Lean 4 formalization of Xin Lyu, Avishay Tal, Hongxun Wu, and Junzhao Yang, *Tig
 
 ## Overview
 
-All 39 compiled definitions, facts, claims, lemmas, corollaries, and theorems of `arXiv:2310.08070` are formalized unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) inside `namespace Papers.arxiv_2310_08070`, exported via [Papers/arxiv_2310_08070.lean](Papers/arxiv_2310_08070/). The one-pass `LearningBP` interface bridges directly to `Cslib.BranchingPrograms.ReadOnceProgram` (`CslibFrontier.Computability.BranchingProgram.ReadOnce`).
+All 39 compiled definitions, facts, claims, lemmas, corollaries, and theorems of `arXiv:2310.08070` are formalized unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) inside `namespace Papers.arxiv_2310_08070`, exported via [Papers/arxiv_2310_08070/](Papers/arxiv_2310_08070/). The one-pass `LearningBP` interface bridges directly to `Cslib.BranchingPrograms.ReadOnceProgram` (`CslibFrontier.Computability.BranchingProgram.ReadOnce`).
 
 ### Key Headlines
 

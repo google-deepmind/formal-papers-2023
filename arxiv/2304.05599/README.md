@@ -133,7 +133,7 @@ Propositions 1–5, Corollaries 1–2, Remarks 2, 3, and 5, and Appendices A–D
 
 ## Module Map
 
-- `Papers/arxiv_2304_05599.lean` — Root umbrella re-exporting all formalization modules.
+- `Papers/arxiv_2304_05599/` — Root umbrella re-exporting all formalization modules.
 - `Papers/arxiv_2304_05599/Defs.lean` — Core system, $M$-QAM constellation, NOMA SIC, BIMA bit
   interleaving, channel gain measure, KPI, fairness, and complexity definitions.
 - `Papers/arxiv_2304_05599/PowerAllocation.lean` — Square $M$-QAM geometry, Voronoi detectability,

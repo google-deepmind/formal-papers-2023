@@ -27,7 +27,7 @@ Lean 4 formalization of D. V. Alekseevsky and I. M. Shirokov, *Geometry of sacca
 
 ## Module Overview
 
-- [`Papers/arxiv-2306.15074.lean`](Papers/arxiv_2306_15074/): Root umbrella module exporting all declarations in `namespace Papers.arxiv_2306_15074`.
+- [`Papers/arxiv_2306_15074/`](Papers/arxiv_2306_15074/): Root umbrella module exporting all declarations in `namespace Papers.arxiv_2306_15074`.
 - [`Basic.lean`](Papers/arxiv_2306_15074/Basic.lean): Quaternion basis `(1, i, j, k)`, unit quaternion group `S³`, gaze sphere `S²_E`, punctured gaze sphere `S̃²_E = S²_E \ {-i}`, two-fold covering `Ad : S³ → SO(3)`, Hopf bundle `χ : S³ → S²_E` (Definition 1), Listing's sphere `S²_L`, Listing's hemisphere `S⁺_L`, Listing's circle `S¹_L`, Listing's section `σ : S̃²_E → S⁺_L`, and admissible moving frames `f^a` (Definition 2).
 - [`HopfListing.lean`](Papers/arxiv_2306_15074/HopfListing.lean): Orbit image `χ(S³) = S²_E`, homeomorphism and `C^∞` diffeomorphism `χ : S⁺_L ≃ S̃²_E` with `χ(S¹_L) = {-i}` (Proposition 1), canonical geodesics `γ_{p,m}(t) = cos t · p + sin t · m = e^{t v} p` on Listing's sphere, the 1-parameter subgroup case `m = 1`, and gaze circles `S¹_{a,b} = S²_E ∩ Π(A, B, -i)` (Proposition 2).
 - [`Saccades.lean`](Papers/arxiv_2306_15074/Saccades.lean): `A`-Listing's normal `N_A = (i + A)/|i + A|` and Listing plane `L_A = N_A⊥` (Definition 3), the three characterizations of a saccade `Sac(A, B)` (geodesic in `S⁺_L`, gaze curve in `S̃²_E`, and one-parameter rotation curve `R^{t φ}_Ω` in `SO(3)` transporting `f(A)` to `f(B)`), the Law of Half Angle `φ = 2 ∠(N_A, N_B)`, and the span/dual-basis reconstruction of `L_{A₁}` and `N_{A₁}` from consecutive saccade axes (Proposition 3).

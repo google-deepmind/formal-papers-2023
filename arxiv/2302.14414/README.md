@@ -42,7 +42,7 @@ All results in Sections 1, 2, and 3 of `arXiv:2302.14414v1` are formalized insid
 
 | File | Paper Section | Key Declarations |
 | --- | --- | --- |
-| [`Papers/arxiv_2302_14414.lean`](Papers/arxiv_2302_14414/) | Umbrella export | Re-exports all nine modules below |
+| [`Papers/arxiv_2302_14414/`](Papers/arxiv_2302_14414/) | Umbrella export | Re-exports all nine modules below |
 | [`Defs.lean`](Papers/arxiv_2302_14414/Defs.lean) | Section 1 | `HasSSD2P`, `HasTransfiniteSSD2P`, `HasTransfiniteASSD2P`, `IsTransfiniteASQ`, `IsTransfiniteSQ`, `HasTransfiniteSD2P`, `HasTransfiniteASD2P`, `hasTransfiniteSSD2P_aleph0_iff_hasSSD2P` |
 | [`SQCounterexample.lean`](Papers/arxiv_2302_14414/SQCounterexample.lean) | Section 1 (`\label{section: introduction}`, Figure 1) | `sq_aleph0_not_imp_assd2p_aleph0` |
 | [`DirectSums.lean`](Papers/arxiv_2302_14414/DirectSums.lean) | Section 2.1 | `c0_sum_hasTransfiniteSSD2P`, `c0_sum_hasTransfiniteSSD2P_iff`, `lp_infty_sum_hasTransfiniteSSD2P`, `lp_infty_sum_hasTransfiniteSSD2P_iff`, `prod_hasTransfiniteSSD2P_iff`, `example_lp_uniformConvex_and_reflexive`, `example_c0_sum_lp_hasTransfiniteSSD2P`, `example_lp_infty_sum_lp_hasTransfiniteSSD2P` |

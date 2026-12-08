@@ -299,7 +299,7 @@ Line 521 then concludes that in either case the contact set $\mathcal{S}[\tilde{
 - **Source**: https://arxiv.org/abs/2308.14336 (formalized version: `arXiv:2308.14336v1`, submitted 2023-08-28)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`, https://creativecommons.org/licenses/by/4.0/, full legal code at https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Pursuant to Section 5 of the Creative Commons Attribution 4.0 International Public License (https://creativecommons.org/licenses/by/4.0/legalcode), the original work is provided "as-is" and "as-available" without representations or warranties of any kind.
-- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv-2308.14336.lean` and `Papers/arxiv-2308.14336/*.lean`, together with this `README.md`, are an AI-generated formalization adapted and translated from the source preprint `arXiv:2308.14336v1`. Mathematical definitions, optimization formulations, propositions, lemmas, and numerical analyses have been expressed and verified in Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2308_14336/` and `Papers/arxiv-2308.14336/*.lean`, together with this `README.md`, are an AI-generated formalization adapted and translated from the source preprint `arXiv:2308.14336v1`. Mathematical definitions, optimization formulations, propositions, lemmas, and numerical analyses have been expressed and verified in Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 

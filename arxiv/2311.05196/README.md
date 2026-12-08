@@ -27,7 +27,7 @@ Hardware benchmark timings and empirical optimization plots on Fujitsu Digital A
 
 ## Modules
 
-- `Papers/arxiv_2311_05196.lean` — root re-export module (`Papers.arxiv_2311_05196`).
+- `Papers/arxiv_2311_05196/` — root re-export module (`Papers.arxiv_2311_05196`).
 - `Papers/arxiv_2311_05196/IsingQubo.lean` — Ising Hamiltonian, binary/spin conversion, and bidirectional QUBO equivalences.
 - `Papers/arxiv_2311_05196/NumberPartitioning.lean` — number partitioning discrepancy, QUBO identity (Eqs. (2)–(3)), Ising form, and parity lower bound.
 - `Papers/arxiv_2311_05196/Modularity.lean` — weighted modularity (Eq. (4)), sharp bounds, Kronecker QUBO formulation (Eqs. (5)–(7)), 2-community Ising reduction, and exact penalty threshold.

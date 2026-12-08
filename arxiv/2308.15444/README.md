@@ -47,7 +47,7 @@ This formalization covers all definitions, graph constructions, figures, lemmas,
 | `Papers/arxiv_2308_15444/ReductionGraph.lean` | Section 3 (Figure 3, Lemmas 3.1 & 3.2) | 3-CNF reduction graph `reductionGraph Φ`, vertex partitions $V_1, V_2, V_3, \{a, b\}$, Figure 3 witness (`fig3Formula`, `fig3Formula_isSatisfiable`), Lemma 3.1 (`lemma_sep`), Lemma 3.2 (`lemma_sat`), satisfiability equivalence |
 | `Papers/arxiv_2308_15444/ReductionFinGraph.lean` | Section 3 | Isomorphism invariance of inclusion-wise minimal separators, 2-clause padding (`padToTwoClauses`), explicit `Fin`-indexing (`reductionVertEquivFin`), polynomial-time reduction `threeSATToInclMinSepFinGraph` |
 | `Papers/arxiv_2308_15444/Hardness.lean` | Section 3 (Corollary 3.3 & Theorem 3.4) | Connectedness alignment, Corollary 3.3 (`hasInclMinSepAtLeastFourLanguage_isNPComplete`, `inP_hasInclMinSepAtLeastFourLanguage_iff_pEqNP`), input+output vs. input+#sols equivalence (`outputPolyTimeEnumerableOn_inclMinSepBitstrings_of_outputSize`), unrestricted `Turing.FinTM2` and stateful/poly-delay Theorem 3.4 hardness results under `Computability.PEqNP` |
-| `Papers/arxiv_2308_15444.lean` | Umbrella | Public re-export of all paper modules |
+| `Papers/arxiv_2308_15444/` | Umbrella | Public re-export of all paper modules |
 
 ## Formalization Notes
 

@@ -74,7 +74,7 @@ Section 4 of `root.tex` presents empirical simulation plots rather than formal t
 
 ## Module Structure
 
-All modules are re-exported by `Papers/arxiv_2309_04867.lean` (`Papers.arxiv_2309_04867`):
+All modules live under `Papers/arxiv_2309_04867/` (`Papers.arxiv_2309_04867`):
 
 | Module | Mathematical Content |
 |:--- |:--- |

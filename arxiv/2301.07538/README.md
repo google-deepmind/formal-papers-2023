@@ -10,7 +10,7 @@
 - **Copyright**: Copyright © 2023 Rockford Sison, retained under CC BY 4.0.
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ (legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The source preprint is provided "as is", without warranties or conditions of any kind, as set forth in Section 5 of CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv-2301.07538/` and `Papers/arxiv-2301.07538.lean`, together with `README.md`, are an AI-generated mathematical formalization adapted from `arXiv:2301.07538v1`. No endorsement by or affiliation with the original author or copyright holder is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv-2301.07538/` and `Papers/arxiv_2301_07538/`, together with `README.md`, are an AI-generated mathematical formalization adapted from `arXiv:2301.07538v1`. No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Mathematical Scope
 
@@ -198,4 +198,4 @@ All declarations below live in `namespace Papers.arxiv_2301_07538`.
 | §3 Bilinear inner product & stability bounds (lines 239–260) | `Papers/arxiv-2301.07538/Coefficients.lean` | `oscLegendreSeries`, `oscInner_oscLegendreSeries`, `oscInner_oscLegendreSeries_eq_skewDiag`, `oscBasisP_recurrence_inner_eq`, `oscBasisQ_recurrence_inner_eq`, `skewDiag_perturbation_bound`, `skewDiag_perturbation_bound_witness_general`, `max_abs_oscM5_oscM6_le` |
 | §4 Legendre-trigonometric derivative matrix `D` & convention disproofs (lines 262–310) | `Papers/arxiv-2301.07538/DerivativeMatrix.lean` | `oscDerivMatrix`, `hasDerivAt_sum_legendreTrigFun`, `toMatrix_legendreTrigBasis_oscDerivEndo`, `oscDerivMatrix_ne_monomialTrigBasis_deriv`, `toMatrix_monomialTrigBasis_oscDerivEndo_ne_oscDerivMatrix_forall`, `oscDerivMatrix_mulVec_basis_ne_deriv_at_zero`, `oscDerivMatrix_not_upperTriangular` |
 | §4 Change of basis `B`, `B⁻¹DB` & orthonormal differentiation (lines 310–318) | `Papers/arxiv-2301.07538/OrthogonalDerivative.lean` | `oscBasisChangeMatrix`, `oscOrthDerivMatrix`, `toMatrix_oscPairedBasis_oscDerivEndo`, `hasDerivAt_sum_oscPairedFun`, `oscOrthonormalDerivMatrix`, `orthonormal_oscOrthonormalBasis`, `oscOrthDerivMatrix_six_pi_three_joint_witness` |
-| All sections (re-export) | `Papers/arxiv-2301.07538.lean` | Exports all 7 modules above |
+| All sections (re-export) | `Papers/arxiv_2301_07538/` | Exports all 7 modules above |

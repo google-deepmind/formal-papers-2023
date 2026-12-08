@@ -137,7 +137,7 @@ note in the proof of Theorem 3.6.
 
 | Paper Section | Module | Contents |
 |:--- |:--- |:--- |
-| Umbrella | `Papers/arxiv_2307_16493.lean` | Public re-export of all paper modules |
+| Umbrella | `Papers/arxiv_2307_16493/` | Public re-export of all paper modules |
 | Section 2 (Preliminaries) | `Papers/arxiv_2307_16493/Preliminaries.lean` | Soft sets, soft subsets, soft groups, homomorphisms, isomorphisms, composition, binary and `n`-fold soft products |
 | Section 3 (Soft Group Category) | `Papers/arxiv_2307_16493/Category.lean` | `LargeCategory SoftGrpCat`, soft kernels, Remark 3.3 witnesses, Theorems 3.4 and 3.6–3.9 |
 | Section 1, Section 4 (Properties & Monoidal Structure) | `Papers/arxiv_2307_16493/Monoidal.lean` | Terminal objects (Theorem 4.1), projections (Prop. 4.2, Cor. 4.3), Theorem 4.4 counterexample & subdirect repair, `catProd`, `CartesianMonoidalCategory` & `SymmetricCategory` |

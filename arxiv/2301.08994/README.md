@@ -67,7 +67,7 @@ During formalization of Luai Al-Labadi, Ayman Alzaatreh, and Michael Evans, *How
 
 | Module | Paper Coverage | Key Formalized Results |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2301_08994.lean` | Umbrella export | Publicly imports all seven formalization modules in `Papers.arxiv_2301_08994`. |
+| `Papers/arxiv_2301_08994/` | Umbrella export | Publicly imports all seven formalization modules in `Papers.arxiv_2301_08994`. |
 | `Papers/arxiv_2301_08994/Basic.lean` | Sections 1, 2.1, 3.1, 3.2 | Principle of evidence (`Proposition 1`), valid evidence measures, discrete predictive ratios, Bayes factor vs. relative belief factorization (`Proposition 2`), non-monotonicity (`Proposition 10`, `Example 3.1.1`, `Proposition 11`), and the Prosecutor's Fallacy (`Example 3.2.1`, Jeffreys' scale). |
 | `Papers/arxiv_2301_08994/Continuous.lean` | Section 2.2 (first half) | Vitali/Besicovitch shrinking-ball limits, Radon–Nikodym and density relative belief ratios, atomic agreement, standard Borel conditional prior disintegration (`Proposition 3`), Savage–Dickey predictive ratios, and the coarea conditional prior density formula. |
 | `Papers/arxiv_2301_08994/MixturePriors.lean` | Section 2.2 (second half) | Shrinking-neighborhood limiting Bayes factors (`Proposition 4`) and point-null mixture priors (`Proposition 5`): $p$-invariance of $BF_{\psi_0,\Psi}$, strict $p$-dependence of $RB_{\psi_0,\Psi}$, and agreement with the uncontaminated Savage–Dickey relative belief ratio. |

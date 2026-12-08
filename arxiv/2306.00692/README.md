@@ -109,4 +109,4 @@ During formalization of `arXiv:2306.00692v1` under standard Lean axioms (`propex
 | `LinearStabilityCriterion.lean` | Section 5.4 | Sharp stability/instability criteria (`-p_i' < \psi_i v_{ei}'`), Greenshields specializations, instability & exponential-growth counterexample, `stableWitness_stability` |
 | `RoundaboutScheme.lean` | Section 6, Table 1 | Circular-road mesh & time horizon, $\delta \in \{0, 1\}$ singularities, `freewayInitialState`, `congestedInitialState`, 40-cell mass conservation, speed bound $\|\lambda_i\| \le 14$, `SatisfiesCFLCondition` |
 
-Umbrella module: `Papers/arxiv_2306_00692.lean` (`Papers.arxiv_2306_00692`).
+Package modules: `Papers/arxiv_2306_00692/` (`Papers.arxiv_2306_00692`).

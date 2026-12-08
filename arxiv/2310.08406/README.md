@@ -21,7 +21,7 @@ This directory contains a Lean 4 formalization of every compiled definition, cau
 
 ## Module Map
 
-- [Papers/arxiv_2310_08406.lean](Papers/arxiv_2310_08406/) — root umbrella importing all 15 modules below.
+- [Papers/arxiv_2310_08406/](Papers/arxiv_2310_08406/) — root umbrella importing all 15 modules below.
 - [CausalGraphs.lean](Papers/arxiv_2310_08406/CausalGraphs.lean) — causal DAGs (`rctArrowGraph`, `vStructureGraph`, `tridentGraph`, `confoundedTridentGraph`), acyclicity proofs, compatibility predicates (`IsCompatibleCond`), operators `deltaOfCond` / `gammaOfCond`, and Equations (4)–(5) minimax envelopes.
 - [ColliderModels.lean](Papers/arxiv_2310_08406/ColliderModels.lean) — `ColliderSCM` on the 3-node collider, counterfactual consistency, exogeneity (`iIndepFun`), Dawid bounds, and `IsMergedCollider`.
 - [RrefSystem.lean](Papers/arxiv_2310_08406/RrefSystem.lean) — linear system equivalence (Lemmas 7 and 36), augmented/target matrices, and invertible left multiplier `rrefLeftMult` for Proposition $P(N)$.

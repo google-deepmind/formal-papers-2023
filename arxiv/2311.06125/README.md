@@ -12,7 +12,7 @@ All sound definitions, intermediate lemmas, theorems, and repaired identities fr
 
 ## Module Map
 
-- [`Papers/arxiv_2311_06125.lean`](Papers/arxiv_2311_06125/) — Top-level umbrella module re-exporting all eight submodules.
+- [`Papers/arxiv_2311_06125/`](Papers/arxiv_2311_06125/) — Top-level umbrella module re-exporting all eight submodules.
 - [`Papers/arxiv_2311_06125/Defs.lean`](Papers/arxiv_2311_06125/Defs.lean) — Section 2.1 (Eqs. (1)–(11)):
   - `InputAffineSystem`, `InputAffineSystem.velocity`, `LeftGenerator`, `RightGenerator`, `SolvesControllabilityPDE`, `SolvesObservabilityPDE`.
   - `loewnerFun`, `loewnerV`, `loewnerW`, `SolvesLeftLoewnerPDE`, `rightLoewnerFun`, `shiftedLoewnerFun`, `fderiv_loewnerFun_apply_generator`, `fderiv_rightLoewnerFun_apply_generator`.

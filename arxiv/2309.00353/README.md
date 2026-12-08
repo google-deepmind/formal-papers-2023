@@ -72,7 +72,7 @@ Built on the pre-existing `PaperLib.Algebra.ContinuedFractions.Pressure`, `Paper
 
 ### Paper Modules (`Papers.arxiv_2309_00353`)
 
-- `Papers.arxiv_2309_00353` (`Papers/arxiv_2309_00353.lean`): Top-level re-export umbrella.
+- `Papers.arxiv_2309_00353` (`Papers/arxiv_2309_00353/`): Top-level re-export umbrella.
 - `Papers.arxiv_2309_00353.Defs` (`Papers/arxiv_2309_00353/Defs.lean`): Target sets `geomMeanSet` and `constBaseSet`, growth parameters `logB` and `logb`, pressure potential `cfPotential`, and critical exponents `critDim` and `levelCritDim`.
 - `Papers.arxiv_2309_00353.CantorOptimization` (`Papers/arxiv_2309_00353/CantorOptimization.lean`): Minimax optimization of partial-quotient growth profiles and optimal Cantor approximation set.
 - `Papers.arxiv_2309_00353.PressureThreshold` (`Papers/arxiv_2309_00353/PressureThreshold.lean`): Monotonicity, continuity, finite-level convergence, and asymptotic limits of `critDim`.

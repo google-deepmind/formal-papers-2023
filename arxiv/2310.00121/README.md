@@ -26,7 +26,7 @@ All declarations live in `namespace Papers.arxiv_2310_00121` and build directly 
 | `Papers/arxiv_2310_00121/Symmetrized.lean` | Section 4, Appendix A.3: symmetrized matrix `H = [[0, B], [B†, 0]]`, Kronecker Pauli expansion, exact `(n+1)`-qubit coefficients, term-count equality, Corollary 3 |
 | `Papers/arxiv_2310_00121/Simulation.lean` | Section 5: Clifford gates, explicit simultaneous diagonalization unitaries for all `S_{m, ±}^n`, matrix exponential diagonalization & commuting factorization, concrete verification of Table 2 (`D_1`–`D_4`) |
 | `Papers/arxiv_2310_00121/WaveEquation.lean` | Section 6: 1D variable-speed wave equation matrix `B`, discrete Laplacian `-B B^T`, exact Pauli coefficients, operator-norm bound `‖H‖ ≤ \|2 c_max / h\|`, concrete non-vacuity witnesses |
-| `Papers/arxiv_2310_00121.lean` | Umbrella module re-exporting the full formalization |
+| `Papers/arxiv_2310_00121/` | Umbrella module re-exporting the full formalization |
 
 ## Formalized Results
 

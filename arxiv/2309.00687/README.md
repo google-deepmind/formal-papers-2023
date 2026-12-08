@@ -4,7 +4,7 @@
 
 - **Authors**: Márton Erdélyi, Pál Hegedűs, Sándor Z. Kiss, and Gábor P. Nagy
 - **Source**: `arXiv:2309.00687v1` (2023)
-- **Umbrella Module**: `Papers.arxiv_2309_00687` (`Papers/arxiv_2309_00687.lean`)
+- **Umbrella Module**: `Papers.arxiv_2309_00687` (`Papers/arxiv_2309_00687/`)
 
 ## Source & Attribution
 

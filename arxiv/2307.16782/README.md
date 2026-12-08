@@ -81,7 +81,7 @@ Where the compiled preprint contains mathematical statement discrepancies (such 
 
 | Module | Mathematical Scope |
 |:--- |:--- |
-| [`Papers/arxiv_2307_16782.lean`](Papers/arxiv_2307_16782/) | Umbrella module re-exporting the paper formalization |
+| [`Papers/arxiv_2307_16782/`](Papers/arxiv_2307_16782/) | Umbrella module re-exporting the paper formalization |
 | [`MultiplicativeEuclideanSpace.lean`](Papers/arxiv_2307_16782/MultiplicativeEuclideanSpace.lean) | Multiplicative real field $\mathbb{R}_*$ (`NonNewtonianReal.expGenerator`), trig/inverse-trig functions, multiplicative derivative and integral, $\mathbb{E}_*^n$, inner product, norm, cross product, lines/planes/spheres, proper rigid motions, vector calculus, and Section 1 planar circle |
 | [`SpaceCurves.lean`](Papers/arxiv_2307_16782/SpaceCurves.lean) | Logarithmic curve bridge (`toEuclideanCurve` / `ofEuclideanCurve`), higher vector derivatives, chain rule, regularity, unit-speed curves, arc-length reparametrization existence, and biregularity |
 | [`FrenetFrame.lean`](Papers/arxiv_2307_16782/FrenetFrame.lean) | Multiplicative Frenet trihedron $(\mathbf{t}, \mathbf{n}, \mathbf{b})$, curvature $\kappa$, torsion $\tau$, arbitrary-speed and unit-speed Frenet–Serret equations (vector and coordinate forms), reparametrization and proper rigid-motion invariance, and twistedness |

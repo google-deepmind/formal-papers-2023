@@ -50,7 +50,7 @@ All items below concern compiled text in `main.tex` (`arXiv:2312.10848v2`, 2025-
 
 ## Module Map
 
-- `Papers/arxiv_2312_10848.lean`: Top-level umbrella module re-exporting all ten submodules.
+- `Papers/arxiv_2312_10848/`: Top-level umbrella module re-exporting all ten submodules.
 - `Papers/arxiv_2312_10848/BilevelSVC.lean`: Section 1 bilevel cross-validation problem `(OP)`, hinge/slack lower-level QP equivalence, lower- and upper-level KKT eliminations, `(MPEC1)` equivalence, and nontrivial feasibility/infeasibility witnesses.
 - `Papers/arxiv_2312_10848/Formulation.lean`: Matrix MPEC `(MPEC)` and compact affine MPEC `(compact)` reformulations (`nBar`, `mBar`, `qBar`, block matrices `A`, `B`, `E_K^n`, `P`, `Q`, `R`), canonical `SVCProblem.toCompactMPEC : Optimization.MPEC ...`, and `(MPEC1) ↔ (MPEC) ↔ (compact)` equivalences.
 - `Papers/arxiv_2312_10848/IndexPartition.lean`: Section 2 and Appendix A active-index sets (`ig1Set`–`ig4Set`, `iG1Set`–`iGH6Set`, `Psi*`, `Lambda*`, `Pi*`), non-boundary and positive-box partition identities (`Proposition 2`, including `c_pos_of_isFeasible_of_nonboundary`, `wbar_pos_of_isFeasible_of_wbarLb_pos`, `iH3Set_eq_lambda2Set_of_nonboundary`–`iGH4Set_eq_lambda3EqSet_of_nonboundary`, and `iH5Set_eq_of_wbarLb_pos`–`iGH6Set_eq_pi3ZeroSet_of_wbarLb_pos`), constraint gradient matrix `SVCProblem.gammaMatrix` and reduced block matrix `SVCProblem.gammaMatrixReduced` (`Proposition 3`, `gammaMatrix_reduced_iff`), and relaxed vs. unrelaxed MPEC-MFCQ bridge lemmas.

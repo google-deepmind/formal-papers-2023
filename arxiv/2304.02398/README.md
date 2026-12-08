@@ -89,7 +89,7 @@ The notes below record mathematical discrepancies encountered in the compiled La
 
 ## Module Map
 
-All paper declarations reside in `namespace Papers.arxiv_2304_02398` and are re-exported by [`Papers/arxiv_2304_02398.lean`](Papers/arxiv_2304_02398/):
+All paper declarations reside in `namespace Papers.arxiv_2304_02398` under [`Papers/arxiv_2304_02398/`](Papers/arxiv_2304_02398/):
 
 | Module | Source Coverage | Summary |
 |:--- |:--- |:--- |

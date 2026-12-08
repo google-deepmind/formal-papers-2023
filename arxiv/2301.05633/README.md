@@ -31,7 +31,7 @@ This formalization (`Papers.arxiv_2301_05633`) translates the mathematical defin
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv-2301.05633.lean` | Public umbrella importing all paper modules |
+| `Papers/arxiv_2301_05633/` | Public umbrella importing all paper modules |
 | `Papers/arxiv-2301.05633/Transition.lean` | Combinatorial capture counts, inclusion-exclusion `P_{r, r-t}(n)`, Markov chain `dymLuksChainLaw`, `n = 2` reduction, small-`r` cases |
 | `Papers/arxiv-2301.05633/GeneratingFunction.lean` | Round distribution `durationRoundProb`, hitting-time law, formal and rational PGFs `F_{r, n}(x)`, explicit formulas for `1 ≤ r ≤ 5` |
 | `Papers/arxiv-2301.05633/Moments.lean` | Super-unit radius of convergence, duration measure, Euler operator `(x d/dx)^m`, mean `M_n(r)`, central/scaled moments, `M_n(1..5)`, `lim_{n → ∞} M_n(r) = 1` |

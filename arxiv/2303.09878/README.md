@@ -19,7 +19,7 @@ typographical discrepancy in the printed hypothesis interval endpoint of Claim 2
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2303_09878.lean` | Public umbrella re-exporting all submodules. |
+| `Papers/arxiv_2303_09878/` | Public umbrella re-exporting all submodules. |
 | `Papers/arxiv_2303_09878/Defs.lean` | Representation sets and counts (`repCount`, `orderedRepCount`, `linearRepCount`), prefix products (`partialProd`), mixed-radix exponent sets (`exponentSFin`, `exponentSInf`, `exponentTFin`, `exponentTInf`, `exponentTInfLast`), coefficient sets (`coeffSetFin`, `coeffSetInf`), and base-$b$ digit-sum sets (`digitSums`, `digitSetFin`, `digitSetInf`, `digitSetInfLast`) with base-$b$ digit characterizations. |
 | `Papers/arxiv_2303_09878/FinsuppBridges.lean` | Unified finitely supported unique-representation predicate (`IsUniqueFinsuppRep`) and equivalences with `linearRepCount` (finite linear forms), `HasSum` (infinite series), zero-inserted digit sets, and strictly increasing finite index-tuple representations. |
 | `Papers/arxiv_2303_09878/RepresentationLemmas.lean` | Mixed-radix direct-sum bijections for $S + T$, Lemma 2.1(i)–(ii) (`linearRepCount_digitSetFin_pred`, `linearRepCount_digitSetFin`), Lemma 2.2 (`exists_two_le_linearRepCount_of_subsum_eq`), and multiplicative-collision and threshold-dichotomy lemmas for `IsUniqueFinsuppRep`. |

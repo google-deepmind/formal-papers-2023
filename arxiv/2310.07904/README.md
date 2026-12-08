@@ -47,7 +47,7 @@ All declarations live inside `namespace Papers.arxiv_2310_07904`, building direc
   dynamic controller synthesis reproducing all five rows of Table 1 (`table1_execution_trace`),
   non-degenerate joint non-vacuity (`dynamicSynthesis_joint_nonvacuity`), and compiling
   counterexamples for the formalization notes below.
-- `Papers/arxiv_2310_07904.lean`: Root umbrella module exporting the four components above.
+- `Papers/arxiv_2310_07904/`: Root umbrella module exporting the four components above.
 
 ## Source-to-Lean Correspondence
 

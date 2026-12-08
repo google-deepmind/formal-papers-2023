@@ -93,7 +93,7 @@ All declarations in `Papers.arxiv_2307_16303` and the supporting 3D Laplace mult
 
 | Module | Paper Section(s) | Main Contents |
 |:--- |:--- |:--- |
-| [Papers/arxiv-2307.16303.lean](Papers/arxiv_2307_16303/) | All | Root export of all formalization modules (`Papers.arxiv_2307_16303`). |
+| [Papers/arxiv_2307_16303/](Papers/arxiv_2307_16303/) | All | Root export of all formalization modules (`Papers.arxiv_2307_16303`). |
 | [Multipole.lean](https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Analysis/SpecialFunctions/SphericalHarmonics/Multipole.lean) | Sec. 3.2 (Lemma 1) | Shared 3D spherical coordinates, Greengard–Rokhlin semi-normalized complex/real harmonics, and shifted `closedBall` 3D Laplace multipole truncation bounds. |
 | [Octree.lean](Papers/arxiv_2307_16303/Octree.lean) | Sec. 2.1–2.2 (Strong admissibility) | `Cube3D`, `OctreeCoord`, hierarchical octree maps, covering, and strong admissibility equivalence at $\eta = \sqrt{3}$. |
 | [InteractionList.lean](Papers/arxiv_2307_16303/InteractionList.lean) | Sec. 2.2–2.3, 4 (Definition 1) | `InteractionKind`, `classify`, intersection geometry, `finsetV`/`finsetE`/`finsetF`/`finsetW`, `clanSet`, `interactionList`, and block partition theorems. |

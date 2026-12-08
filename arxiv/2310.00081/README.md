@@ -48,7 +48,7 @@ In Section 6 (*Computational experiments*), all mathematical constructions, cone
 
 ## Module Map
 
-All modules are re-exported by `Papers/arxiv_2310_00081.lean`:
+All modules live under `Papers/arxiv_2310_00081/`:
 
 | Module | Paper Sections | Main Formalized Content |
 |:--- |:--- |:--- |

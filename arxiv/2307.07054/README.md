@@ -24,7 +24,7 @@ None.
 - **Source:** https://arxiv.org/abs/2307.07054 (`arXiv:2307.07054v1`, submitted 2023-07-13)
 - **Source Paper License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`, canonical URL: https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties:** The original work is licensed under `CC BY 4.0` and is provided "as-is" without warranties or representations of any kind, as set forth in Section 5 of the Creative Commons Attribution 4.0 International Public License (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice:** The Lean 4 modules under `Papers/arxiv_2307_07054.lean` and `Papers/arxiv_2307_07054/` together with this `README.md` constitute an AI-generated formalization adapted from the source preprint `arXiv:2307.07054v1`, translating its mathematical definitions, constructions, algorithms, and proofs into machine-checked Lean 4 code. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice:** The Lean 4 modules under `Papers/arxiv_2307_07054/` and `Papers/arxiv_2307_07054/` together with this `README.md` constitute an AI-generated formalization adapted from the source preprint `arXiv:2307.07054v1`, translating its mathematical definitions, constructions, algorithms, and proofs into machine-checked Lean 4 code. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 

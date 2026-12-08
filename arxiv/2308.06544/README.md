@@ -6,7 +6,7 @@ This directory contains a Lean 4 formalization of Jeffrey Shallit's paper *Provi
 some greedily-defined integer recurrences via automata theory* (`arXiv:2308.06544v1`), verified
 under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`). All declarations in
 `Papers/arxiv_2308_06544/` reside inside `namespace Papers.arxiv_2308_06544` and are exported
-through `Papers/arxiv_2308_06544.lean`.
+through `Papers/arxiv_2308_06544/`.
 
 ## Source & Attribution
 

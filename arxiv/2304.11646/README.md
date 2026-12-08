@@ -123,7 +123,7 @@ smooth equivalence, and Itô–Lyons stability theory in `PaperLib.Probability.R
 
 ## Module Map & Source Correspondence
 
-### Paper Modules (`Papers/arxiv_2304_11646.lean` & `Papers/arxiv_2304_11646/*.lean`)
+### Paper Modules (`Papers/arxiv_2304_11646/` & `Papers/arxiv_2304_11646/*.lean`)
 
 | Module | Source Coverage (`main.tex`) | Key Declarations (`Papers.arxiv_2304_11646.*`) |
 |:--- |:--- |:--- |

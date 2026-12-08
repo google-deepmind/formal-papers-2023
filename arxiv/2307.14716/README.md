@@ -29,7 +29,7 @@ Lean 4 formalization of David Moya, *Vertically invariant minimal surfaces in un
 
 ## Module Map
 
-- [Papers/arxiv_2307_14716.lean](Papers/arxiv_2307_14716/): Top-level module re-exporting all submodules below.
+- [Papers/arxiv_2307_14716/](Papers/arxiv_2307_14716/): Top-level module re-exporting all submodules below.
 - [Geometry.lean](Papers/arxiv_2307_14716/Geometry.lean): Sections 2–4 and eq. (40) of Section 7 — coordinate metric (3), Levi-Civita connection table (4), right-invariant Killing fields (5), vertical translations (6) and Definition 1, first and second fundamental forms (11)–(18), CMC ODE (20), unimodular normal-form matrices and specializations (21), (23), (24), (31), and flat `Ẽ(2)` Gaussian curvature formula.
 - [Nil.lean](Papers/arxiv_2307_14716/Nil.lean): Section 5 — minimal ODE (25) in `Nil₃`, Proposition 2 (equations (26)–(27)), Proposition 3 (non-attainment of `kπ / 2`), Remark 4 (global existence and axis-graph monotonicity), first integral `J = (1 + y²) tan² θ`, reduced system (28), diffeomorphism `f_a`, explicit integration (29)–(30), isomorphism and isometry `Ξ` with Figueroa–Mercuri–Pedrosa Theorem 6 minimal graphs, and Remark 5 asymptotics.
 - [E2Minimal.lean](Papers/arxiv_2307_14716/E2Minimal.lean): Sections 6, 6.1, and 6.2 (Theorem 6, Parts 1–5) — flat `Ẽ(2)` minimal ODE (33)/(35), planar signed curvature equivalence, Type I lines through the origin, curvature bound `|κ| ≤ 1/2`, Type I vs Type II strict-convexity dichotomy, global existence, curvature decay `κ → 0`, curvature ODE, and `SO(2)` invariance.

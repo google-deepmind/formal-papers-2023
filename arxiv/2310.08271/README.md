@@ -56,7 +56,7 @@ All declarations live in `namespace Papers.arxiv_2310_08271`, build upon shared 
 
 | Module | Contents | Source (`main_arxiv.tex`) |
 | --- | --- | --- |
-| [`Papers/arxiv_2310_08271.lean`](Papers/arxiv_2310_08271/) | Umbrella `public import` module | Sections I–VI |
+| [`Papers/arxiv_2310_08271/`](Papers/arxiv_2310_08271/) | Umbrella `public import` module | Sections I–VI |
 | [`Defs.lean`](Papers/arxiv_2310_08271/Defs.lean) | `allOneStepPoly`, `BasePolyRing`, `modBaseRingHom`, `truncCirculant`, `blockTruncCirculant`, classical BR/IP/SIP/gRDP codes, Definitions 1–4 (`etbrCode`, `esipCode`, `vetbrCode`, `vesipCode`), MDS equivalences, `binarySubsetPoly`, Vandermonde matrices | Sections II–III, V |
 | [`GeneralizedRDP.lean`](Papers/arxiv_2310_08271/GeneralizedRDP.lean) | BR MDS property, Remarks 1–2, Lemma 1 (`lemma:01`), shortened IP ↔ ESIP MDS equivalence | Section II.A–C, Lemma 1 |
 | [`SquareBlockRank.lean`](Papers/arxiv_2310_08271/SquareBlockRank.lean) | Lemma 2 (`lemma:3`), Remark 3 (`re:3`), Table I (`rowBlockFull`, `rowBlockTrunc`), Lemma 3 (`lemma:4.1`), Lemma 4 (`le:4`) | Section IV.A |

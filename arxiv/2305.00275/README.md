@@ -46,7 +46,7 @@ Source files: `main.tex` (`arXiv:2305.00275v1`, *A spectral method for a Fokker-
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
 - **Modifications / Adaptation Notice**: These Lean 4 modules and companion `README.md` is an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
-**Umbrella module**: `Papers.arxiv_2305_00275` (`Papers/arxiv_2305_00275.lean`)
+**Umbrella module**: `Papers.arxiv_2305_00275` (`Papers/arxiv_2305_00275/`)
 
 ---
 

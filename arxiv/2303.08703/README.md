@@ -83,7 +83,7 @@ on canonical `Mathlib`, `TauCeti`, and `PaperLib` carriers (`EuclideanSpace ℂ 
 - `Papers/arxiv-2303.08703/AnalyticDet.lean`
 - `Papers/arxiv-2303.08703/SpectralCurves.lean`
 - `Papers/arxiv-2303.08703/MainTheorems.lean`
-- `Papers/arxiv-2303.08703.lean`
+- `Papers/arxiv_2303_08703/`
 
 ## Verification
 

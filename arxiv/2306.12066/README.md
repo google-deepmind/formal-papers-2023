@@ -67,7 +67,7 @@ This directory formalizes the mathematical definitions, propositions, lemmas, th
 
 | File | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2306_12066.lean` | Umbrella export module |
+| `Papers/arxiv_2306_12066/` | Umbrella export module |
 | `Papers/arxiv_2306_12066/Basic.lean` | Single-space Fréchet mean/variance, Euclidean specialization, $W_2$ Gaussian identity, Frobenius spectral formula |
 | `Papers/arxiv_2306_12066/RiemannianGeometry.lean` | SPD distances ($d_{\mathrm{Euc}}, d_{\mathrm{AIRM}}, d_{\mathrm{LERM}}$), matrix logarithm, geodesics, determinant preservation vs. swelling |
 | `Papers/arxiv_2306_12066/Anova.lean` | Multi-group Fréchet ANOVA ($F_s, U_s, T_s$) and Euclidean between-group variance reduction |

@@ -71,7 +71,7 @@ All citations below refer to the compiled LaTeX body (lines 1–545, preceding `
 - **Source**: https://arxiv.org/abs/2302.00002 (`arXiv:2302.00002v1`, `Template.tex`); arXiv eess.SY (2023)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules under `Papers/arxiv-2302.00002/`, `Papers/arxiv-2302.00002.lean`, and `README.md` are an AI-generated mathematical formalization adapted from `arXiv:2302.00002v1`, translating the paper's definitions, mathematical identities, optimization formulations, and proofs into Lean 4 and documenting verified refinements for four formula and statement discrepancies in `## Formalization Notes`. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules under `Papers/arxiv-2302.00002/`, `Papers/arxiv_2302_00002/`, and `README.md` are an AI-generated mathematical formalization adapted from `arXiv:2302.00002v1`, translating the paper's definitions, mathematical identities, optimization formulations, and proofs into Lean 4 and documenting verified refinements for four formula and statement discrepancies in `## Formalization Notes`. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 

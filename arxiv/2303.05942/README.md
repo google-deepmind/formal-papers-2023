@@ -310,7 +310,7 @@ Two general, paper-neutral analytical modules were extracted into `PaperLib`:
 ## Module and Theorem Correspondence
 
 All paper-specific declarations reside in `namespace Papers.arxiv_2303_05942` and are
-re-exported by `Papers/arxiv-2303.05942.lean`:
+re-exported by `Papers/arxiv_2303_05942/`:
 
 | Module | `main.tex` Section | Principal Lean Declarations |
 | :--- | :--- | :--- |

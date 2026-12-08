@@ -14,7 +14,7 @@
 
 ## Overview & Verification Scope
 
-This directory contains a complete, `sorry`-free Lean 4 formalization of Xi Chen and Cassandra Marcussen, *Uniformity Testing over Hypergrids with Subcube Conditioning* (`arXiv:2302.09013v2`). All declarations live inside `namespace Papers.arxiv_2302_09013` and are exported by `Papers/arxiv_2302_09013.lean`.
+This directory contains a complete, `sorry`-free Lean 4 formalization of Xi Chen and Cassandra Marcussen, *Uniformity Testing over Hypergrids with Subcube Conditioning* (`arXiv:2302.09013v2`). All declarations live inside `namespace Papers.arxiv_2302_09013` under `Papers/arxiv_2302_09013/`.
 
 - **Axioms**: Every theorem and lemma is proved unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with zero external megatheorems and zero open-conjecture hypotheses.
 - **Repaired source discrepancies**: Four intermediate statements in `arXiv:2302.09013v2` are false as literally written (missing scaling factors in Section 5 / Overview mean-testing thresholds, and two issues in Section 4.5 Case 2). For all four, we commit genuine-carrier counterexample theorems under standard Lean axioms (`ErrataCounterexamples.lean`, `Case2Errata.lean`) together with sharp repaired proofs (`MeanTesting.lean`, `ProjectedMeanTesting.lean`, `FiberOrientation.lean`, `EvenEdgesCase.lean`) that establish all downstream theorems—including Lemma 9, Theorem 6, and Theorem 1 (`thm_subcube_alg_intro`)—unconditionally. See [Formalization Notes](#formalization-notes) for exact citations and details.

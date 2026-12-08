@@ -161,7 +161,7 @@ numerical plot figures (Figs. 1–7) are not formalized.
 | Section 3 (Theorem 1 combined existence), Section 3.2 (Eqs. (3.33)–(3.38)), Section 3.3 (Bending dynamics) | `Papers/arxiv_2310_14440/ExamplesSoliton1D.lean` | `theorem1_darkBright`, `theorem1_rogueWaveI`, `theorem1_rogueWaveII`, `solvesVCNLS1D_ex5`, `ex6BendingTransform`, `solvesVCNLS1D_ex6Bending`, `solvesVCNLS1D_ex6`, `solvesVCNLS1D_ex6BendLeft`, `solvesVCNLS1D_ex6BendRight` |
 | Section 4 (Theorem 2 finite-time $L^\infty$ blow-up & Subsection 4.0.1) | `Papers/arxiv_2310_14440/Blowup1D.lean` | `solvesVCNLS1D_blowupWave`, `SimilarityTransform1D.eLpNorm_blowupWave_top`, `tendsto_blowupWave_at_Tb`, `solvesVCNLS1D_and_blowup_at_Tb`, `solvesVCNLS1D_blowupExample`, `tendsto_blowupExample_at_Tb`, `not_tendsto_blowupExample_at_deriv_gamma0`, `not_isModifiedRiccatiSolution1D_blowupExamplePaper`, `not_solvesVCNLS1D_blowupExamplePaper` |
 | Section 5 (Theorem 3 $n$-D VCNLS reduction & 2D/3D examples, Eqs. (5.15)–(5.20)) | `Papers/arxiv_2310_14440/GeneralizedND.lean` | `solvesVCNLSND_of_solvesConstNLSND`, `riccati_alpha_nd_iff_characteristic_ode`, `hyperplaneLift`, `solvesConstNLSND_hyperplaneLift`, `solvesVCNLSND_ex10`, `solvesVCNLSND_ex11` |
-| Umbrella entrypoint | `Papers/arxiv_2310_14440.lean` | Re-exports all seven modules |
+| Umbrella entrypoint | `Papers/arxiv_2310_14440/` | Re-exports all seven modules |
 
 ## Building
 

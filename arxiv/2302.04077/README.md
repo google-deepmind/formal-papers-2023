@@ -215,7 +215,7 @@ amended theorems are proved under standard Lean axioms (`propext`, `Classical.ch
 
 | Module | Source Section(s) | Summary |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2302_04077.lean` | All | Umbrella re-exporting all ten paper modules. |
+| `Papers/arxiv_2302_04077/` | All | Umbrella re-exporting all ten paper modules. |
 | `Papers/arxiv_2302_04077/NashCounterexample.lean` | §1 (Remark 1) | Scalar test function $f(x) = x^2 e^{-x^2}$, sharp global derivative Lipschitz constant $2$ (refuting $0.58$), global descent of $x \mapsto x - f'(x)$, and 2-cycle interlacing counterexample. |
 | `Papers/arxiv_2302_04077/Basic.lean` | §1, §2.1–2.3, §2.5.3 (Definition 2.1, Lemma 2.2, compact subdifferential remark) | Galerkin prolongation $P = c R^\ast$, coarse composition, Hilbert-space Moreau–Rockafellar sum/chain rules, strong convexity under boundedly-below embeddings vs. kernel counterexample, and compact composite subdifferentials. |
 | `Papers/arxiv_2302_04077/AdaptiveRestriction.lean` | §2.4 (adaptive restriction definition and $\ell_1$ example) | Adaptive restriction operator $R(x)$ on `EuclideanSpace ℝ ι`, singleton collapse of $R(x)\,\partial F_0(x)$ and the FAS $\tau$-set, kink-at-zero invariance $R(x)x = \overline{R}x$, and $\ell_1$/ReLU/orthant-indicator instances. |

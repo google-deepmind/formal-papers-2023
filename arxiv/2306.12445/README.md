@@ -27,7 +27,7 @@ deduces new two-factor composition results for constant and Hamel-basis-constant
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2306_12445.lean` | Root umbrella re-exporting all six leaf modules |
+| `Papers/arxiv_2306_12445/` | Root umbrella re-exporting all six leaf modules |
 | `Papers/arxiv_2306_12445/Preliminaries.lean` | $\mathbb{Q}$-bases (`IsQBasis`), `fnGraph`, `IsPLIF`, `IsLIF`, `IsHamelFunction`, **Proposition 1**, inverse closure of Hamel bijections, and cardinal bounds on $\mathbb{Q}$-spans |
 | `Papers/arxiv_2306_12445/PartialWord.lean` | One-to-one partial functions (`PartialBij`), reduced-word relational composition (`HasPath`, `evalSteps`, `WordPLIF`), directed unions, and **Steps II & III** |
 | `Papers/arxiv_2306_12445/StepIChain.lean` | $\mathbb{Q}$-linearly independent $z$-chain and $r$-chain coordinates and deterministic forward/backward path classification for **Step I** |

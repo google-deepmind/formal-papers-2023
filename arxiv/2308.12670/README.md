@@ -74,7 +74,7 @@ Empirical simulation tables in Section 5 (`Table 1`, `Table 2`, `Figure 2`) are 
 
 ## Module Map
 
-- [`Papers/arxiv_2308_12670.lean`](Papers/arxiv_2308_12670/): Root umbrella module re-exporting all six formalization modules.
+- [`Papers/arxiv_2308_12670/`](Papers/arxiv_2308_12670/): Root umbrella module re-exporting all six formalization modules.
 - [`Papers/arxiv_2308_12670/GammaPrior.lean`](Papers/arxiv_2308_12670/GammaPrior.lean): Initial Gamma prior, moment reparameterization, and pooled conjugate updates.
 - [`Papers/arxiv_2308_12670/BayesianModel.lean`](Papers/arxiv_2308_12670/BayesianModel.lean): Negative-binomial posterior predictive distribution, coordinate-complement product reduction, and Lemma 1.
 - [`Papers/arxiv_2308_12670/MaintenanceMDP.lean`](Papers/arxiv_2308_12670/MaintenanceMDP.lean): Condition-based maintenance MDP formulation, Remark 1, and Theorem 1.

@@ -53,7 +53,7 @@ Two minor boundary refinements in `arXiv:2310.10816v2` (off-diagonal strictness 
 
 | Paper Location (`arXiv:2310.10816v2`) | Lean Module | Key Declarations |
 |---|---|---|
-| Root export | [`Papers/arxiv_2310_10816.lean`](Papers/arxiv_2310_10816/) | Re-exports all modules below |
+| Root export | [`Papers/arxiv_2310_10816/`](Papers/arxiv_2310_10816/) | Re-exports all modules below |
 | Sec. 2, Defs. 2.1–2.3 (spherical simplex, circumsphere, insphere, polarity) | [`PaperLib/Geometry/Sphere/PolarSimplex.lean`](https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Geometry/Sphere/PolarSimplex.lean) | `InnerProductGeometry.SphericalSimplex`, `IsNondegenerate`, `IsCircumsphere`, `IsInsphere`, `MutuallyPolar` |
 | Sec. 2, Thm. `\label{adjacent}` ($\beta + B = \pi / 2$, $O_u = I_v$) | [`PaperLib/Geometry/Sphere/PolarDuality.lean`](https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Geometry/Sphere/PolarDuality.lean) | `MutuallyPolar.isInsphere_iff_isCircumsphere`, `MutuallyPolar.circumradius_add_inradius_eq_pi_div_two_and_center_eq`, `IsNondegenerate.polar` |
 | Sec. 2, Steps 2–4 (`\eqref{eq:sqrts}`–`\eqref{eq:cosh}`, Lorentz SVD & cone reduction) | [`LorentzSVD.lean`](Papers/arxiv_2310_10816/LorentzSVD.lean) | `exists_lorentzSVD2`, `exists_lorentzSVD2_strict`, `exists_lorentzSVD2_sphericalCorner`, `lorentzConeReduction` |

@@ -4,7 +4,7 @@
 
 Lean 4 formalization of Aled Williams and Daiki Haijima, *Considering a Classical Upper Bound on the Frobenius Number* (`arXiv:2312.15227v2`).
 
-All definitions, propositions, lemmas, corollaries, and theorems in `Papers/arxiv-2312.15227/` (exported via `Papers/arxiv-2312.15227.lean` in `namespace Papers.arxiv_2312_15227`) and the supporting library module `PaperLib/NumberTheory/GaussSum/FourierDedekind.lean` are proved completely (`0` `sorry`s) under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with no external axioms or megatheorems.
+All definitions, propositions, lemmas, corollaries, and theorems in `Papers/arxiv-2312.15227/` (exported via `Papers/arxiv_2312_15227/` in `namespace Papers.arxiv_2312_15227`) and the supporting library module `PaperLib/NumberTheory/GaussSum/FourierDedekind.lean` are proved completely (`0` `sorry`s) under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with no external axioms or megatheorems.
 
 ## Formalization Notes
 
@@ -65,7 +65,7 @@ The following local typographical slips appear inside proofs in `main.tex` witho
 
 ## Module Structure
 
-- `Papers/arxiv-2312.15227.lean`: public umbrella exporting all paper modules.
+- `Papers/arxiv_2312_15227/`: public umbrella exporting all paper modules.
 - `Papers/arxiv-2312.15227/Basic.lean`: Sections 1–2 (conditions (1)–(2), knapsack polytope $P(\mathbf{a}, b)$, $(6, 10, 15)^\top$ witness, Sylvester's formula (3), Propositions 1–2, Lemmas 1–2, Corollary 1).
 - `Papers/arxiv-2312.15227/CorrectedBound.lean`: Sections 3 and 5 ($UB_1$, $UB_2$, Proposition 3 with $(3, 6, 19)^\top$ and $(2, 4, 6, a_4, \dots, a_n)^\top$, strictly positive Frobenius number $F^*(\mathbf{a})$, quadratic denumerant lower bound, Theorem 1).
 - `Papers/arxiv-2312.15227/OriginalBound.lean`: Sections 3 and 6 (Proposition 4, Eq. (9) polynomial equivalence, $a_1 a_2 < 33$ reduction, cases (i)–(v), Theorem 2).

@@ -121,7 +121,7 @@ was corrected by the authors in v2 at `arxiv.tex:1294`, so `leastSquares_normalE
 | Module | Contents |
 | :--- | :--- |
 | `PaperLib/Optimization/FirstOrder/AsynchronousIteration.lean` | Paper-independent asynchronous block fixed-point iteration framework (causal schedules, block pseudo-contractions, total/partial asynchrony, realized delay epochs) |
-| `Papers/arxiv_2312_06508.lean` | Root module importing all 15 paper submodules |
+| `Papers/arxiv_2312_06508/` | Root module importing all 15 paper submodules |
 | `Papers/arxiv_2312_06508/MixingMatrix.lean` | `LocalSpace`, `NetState`, `blockMaxNorm`, `consensusProj`, `IsAveragingMatrix`, `metropolisMatrix`, `lazyMatrix`, `mixingBeta`, `mixOp`, spectral bounds |
 | `Papers/arxiv_2312_06508/Objectives.lean` | `netObj`, `consensusObj`, `penalizedObj`, `atcSmoothObj`, `proxDgdOp`, `dgdAtcOp`, proximal and gradient identities |
 | `Papers/arxiv_2312_06508/Defs.lean` | `asyncProxDgdIter`, `asyncDgdAtcIter`, `delayEpoch`, `realizedEpochCount`, assumption predicates (Assumptions 2–8), step-size rules, contraction factors |

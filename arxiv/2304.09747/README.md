@@ -19,7 +19,7 @@ Complete Lean 4 (`v4.36.0`, `module` system) formalization of:
 
 ## Architecture & Module Map
 
-All paper declarations live inside `namespace Papers.arxiv_2304_09747`, exported via the umbrella module `Papers/arxiv_2304_09747.lean`, building on `Mathlib`, `TauCeti`, and `PaperLib` (including the reusable library module `PaperLib/Algebra/Quandle/SubrackComplementation.lean` for strong complementation, relative strong complementation, finite strong-complementation chains, inverse limits of quandles, profinite quandles, and the two open conjectures):
+All paper declarations live inside `namespace Papers.arxiv_2304_09747`, exported via the umbrella module `Papers/arxiv_2304_09747/`, building on `Mathlib`, `TauCeti`, and `PaperLib` (including the reusable library module `PaperLib/Algebra/Quandle/SubrackComplementation.lean` for strong complementation, relative strong complementation, finite strong-complementation chains, inverse limits of quandles, profinite quandles, and the two open conjectures):
 
 | Module | Source Coverage (`main.tex`) | Highlights (in `Papers.arxiv_2304_09747`) |
 | :--- | :--- | :--- |

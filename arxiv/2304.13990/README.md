@@ -6,7 +6,7 @@ Lean 4 formalization of Seyyed Sadegh Gholami and Yousef Zamani, *Cartesian Symm
 
 ## Scope
 
-- **Coverage**: All compiled mathematical definitions, lemmas, propositions, theorems, corollaries, remarks, and examples in Sections 1–4 of `arXiv:2304.13990v2` are formalized inside `namespace Papers.arxiv_2304_13990` and re-exported through `Papers/arxiv_2304_13990.lean`.
+- **Coverage**: All compiled mathematical definitions, lemmas, propositions, theorems, corollaries, remarks, and examples in Sections 1–4 of `arXiv:2304.13990v2` are formalized inside `namespace Papers.arxiv_2304_13990` and re-exported through `Papers/arxiv_2304_13990/`.
 
 ## Formalization Notes
 
@@ -35,4 +35,4 @@ Lean 4 formalization of Seyyed Sadegh Gholami and Yousef Zamani, *Cartesian Symm
 | [`Papers/arxiv_2304_13990/DihedralCharacters.lean`](Papers/arxiv_2304_13990/DihedralCharacters.lean) | Section 4 (`lines 446–475`) | Faithful permutation action of `DihedralGroup m` ($m \ge 3$) on `ZMod m`, stabilizer $\{1, s\}$, and full classification of irreducible characters ($\lambda_1, \lambda_2, \lambda_3, \lambda_4, \psi_h$). |
 | [`Papers/arxiv_2304_13990/DihedralGroup.lean`](Papers/arxiv_2304_13990/DihedralGroup.lean) | Section 4 (`lines 472–551`) | Dimensions for even and odd $m$ (Theorem 4.1), necessary and sufficient condition $4 h_2 \mid m$ for $V^{\psi_h}(D_{2m})$ to admit an $O$-basis (Theorem 4.2), characterization $m = 2^a$ for $\times^m V$ to admit an $O$-basis (Corollary 4.3), sharpness witness on $D_8 \le S_4$ (Remark 4.4), and converse counterexample on $D_{2q} \le S_q$ for prime $q > 3$ (Example 4.5). |
 | [`Papers/arxiv_2304_13990/Errata.lean`](Papers/arxiv_2304_13990/Errata.lean) | Section 3 (`lines 413–418`) | Concrete Lean counterexample on $V = \mathbb{C}^2$ and $G = \langle (0\ 1) \rangle \sqcup \langle (2\ 3) \rangle \le S_4$ showing that the printed formula in the third theorem of Section 3 gives $2$ instead of the true dimension $4$. |
-| `Papers/arxiv_2304_13990.lean` | Entrypoint | Top-level barrel module re-exporting all seven submodules. |
+| `Papers/arxiv_2304_13990/` | Entrypoint | Top-level barrel module re-exporting all seven submodules. |

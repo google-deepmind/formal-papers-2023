@@ -80,7 +80,7 @@ Gholami and Yousef Zamani, *Generalized Cartesian Symmetry Classes* (`arXiv:2304
 
 | File | Contents |
 |:--- |:--- |
-| [Papers/arxiv_2304_11917.lean](Papers/arxiv_2304_11917/) | Top-level barrel module re-exporting all submodules |
+| [Papers/arxiv_2304_11917/](Papers/arxiv_2304_11917/) | Top-level barrel module re-exporting all submodules |
 | [Preliminaries.lean](Papers/arxiv_2304_11917/Preliminaries.lean) | Generalized trace $\mathrm{Tr}_{\mathfrak{X}}(A)$, Cartesian permutations $Q(\sigma)$, symmetrizer $C_{\mathfrak{X}}$, symmetry class $V^{\mathfrak{X}}(G)$, inner product & equality criterion, permutation shift, stabilizer projections $T_p$ |
 | [OrbitDecomposition.lean](Papers/arxiv_2304_11917/OrbitDecomposition.lean) | Standard Cartesian vectors $e_{ij}$, transporter operators $T_{sj}$, inner products and norms of $C_{\mathfrak{X}}(u_k \otimes e_{ij})$, index sets $\Omega_k, \Omega$, transversals $\mathcal{D}, \bar{\mathcal{D}}$, cyclic subspaces $V_{ij}^{\mathfrak{X}}(G)$, row subspaces $V_i^{\mathfrak{X}}(G)$, orthogonal direct sum decompositions |
 | [SymmetryClass.lean](Papers/arxiv_2304_11917/SymmetryClass.lean) | Dimension formula $\dim V_{ij}^{\mathfrak{X}}(G) = [\chi|_{G_j}, 1_{G_j}]$, explicit basis indexed by $\hat{\mathcal{D}}$, symmetry class dimension formulas, `IsOBRepresentation` and orthogonal basis theorem for 1-dimensional unitary representations |

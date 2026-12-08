@@ -80,7 +80,7 @@ The formalization states algebraic, order-theoretic, and model-theoretic results
 | [`Papers/arxiv-2312.05845/Densification.lean`](Papers/arxiv_2312_05845/Densification.lean) | Section 4, Thm. 4.4 & Cor. 4.5 (lines 1695–1944) | Non-densifiability of classes containing even chains, densifiability of $\mathfrak{I}^{\mathfrak{sl}}_0$ and $\mathfrak{I}^{\mathfrak{sl}}_{0,\mathfrak{symm}}$, and countable dense chain embeddings (Corollary 4.5). |
 | [`Papers/arxiv-2312.05845/BoundedDensification.lean`](Papers/arxiv_2312_05845/BoundedDensification.lean) | Section 4, Rem. 4.6 & Cor. 4.7 (lines 1946–1986) | Top-layer boundedness characterization (Remark 4.6), densifiability of `iulFpVariety` and `boundedIdempSymmIulFpVariety`, amended Corollary 4.7 (`exists_countable_bounded_dense_iulFpChain`), and `PUnit` counterexample `cor4_6_counterexample`. |
 | [`Papers/arxiv-2312.05845/StandardCompleteness.lean`](Papers/arxiv_2312_05845/StandardCompleteness.lean) | Section 1 (lines 386–389) & Section 4, Thm. 4.8 (lines 1990–2006) | Cantor isomorphism to $\mathbb{Q} \cap [0,1]$, MacNeille extension onto `unitInterval`, strong standard completeness of $\mathbf{IUL}^{fp}$ (equational `strong_standard_completeness_iulFp_iff` and logical `strong_standard_completeness_iulFp_logic_iff`), and strong standard completeness of $\mathfrak{I}^{\mathfrak{sl}}_0$ via top-layer compactification. |
-| [`Papers/arxiv-2312.05845.lean`](Papers/arxiv_2312_05845/) | — | Root barrel module re-exporting all 14 submodules. |
+| [`Papers/arxiv_2312_05845/`](Papers/arxiv_2312_05845/) | — | Root barrel module re-exporting all 14 submodules. |
 
 ## Verification
 

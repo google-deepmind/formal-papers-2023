@@ -40,7 +40,7 @@ Mathematical discrepancies identified in the compiled LaTeX source (`main.tex`, 
 
 ## Module Map
 
-All declarations live in `namespace Papers.arxiv_2308_02290` and are re-exported by [`Papers/arxiv_2308_02290.lean`](Papers/arxiv_2308_02290/):
+All declarations live in `namespace Papers.arxiv_2308_02290` under [`Papers/arxiv_2308_02290/`](Papers/arxiv_2308_02290/):
 
 - [`Papers/arxiv_2308_02290/Defs.lean`](Papers/arxiv_2308_02290/Defs.lean): Complex matrix functions via the holomorphic functional calculus, Stieltjes scalar and matrix functions, Bubnov–Galerkin and augmented FOM approximants, sketched/whitened/stabilized FOM and GMRES-type approximants, and spectral condition-number and Chebyshev convergence-rate definitions.
 - [`Papers/arxiv_2308_02290/SubspaceExtraction.lean`](Papers/arxiv_2308_02290/SubspaceExtraction.lean): Section 2, Section 2.1, Remark 2.1, Algorithm 1 (`rFOM`), and Section 2.3 — Petrov–Galerkin shifted-system orthogonality, GMRES normal-equation equivalence, Cauchy contour integral equivalence, oblique projector characterization, invariance-subspace exactness, thin QR basis invariance, block Arnoldi compression and fixed-$A$ updates, and the closed-form GMRES-type Arnoldi identity.

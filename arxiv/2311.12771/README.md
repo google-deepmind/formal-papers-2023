@@ -118,7 +118,7 @@ in `namespace Papers.arxiv_2311_12771`.
 ## Module Map & Source Correspondence
 
 All declarations reside in `namespace Papers.arxiv_2311_12771` and are re-exported by
-`Papers/arxiv_2311_12771.lean`:
+`Papers/arxiv_2311_12771/`:
 
 | Module | Source Coverage (`arXiv:2311.12771v1`) | Key Declarations |
 |:--- |:--- |:--- |

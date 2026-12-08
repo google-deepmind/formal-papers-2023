@@ -100,7 +100,7 @@ The notes below record minor statement discrepancies identified while formalizin
 - **Source**: <https://arxiv.org/abs/2302.04640> (formalized version: `arXiv:2302.04640v2`, submitted 9 February 2023, updated 10 February 2023; arXiv `cs.FL`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) (<https://creativecommons.org/licenses/by/4.0/>, legal code: <https://creativecommons.org/licenses/by/4.0/legalcode>)
 - **Disclaimer of Warranties**: The original work is provided on an "as-is" and "as-available" basis without warranties of any kind, as set forth in Section 5 of the `CC BY 4.0` legal code (<https://creativecommons.org/licenses/by/4.0/legalcode>).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2302_04640.lean` and `Papers/arxiv_2302_04640/*.lean`) and companion documentation (`README.md`) are an AI-generated mathematical formalization adapted from `arXiv:2302.04640v2`. Mathematical definitions, automaton-assisted claims, lemmas, and theorems have been translated into machine-checked Lean 4 proofs. No endorsement by or affiliation with the original author or copyright holder is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2302_04640/` and `Papers/arxiv_2302_04640/*.lean`) and companion documentation (`README.md`) are an AI-generated mathematical formalization adapted from `arXiv:2302.04640v2`. Mathematical definitions, automaton-assisted claims, lemmas, and theorems have been translated into machine-checked Lean 4 proofs. No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Mathematical Overview and Scope
 

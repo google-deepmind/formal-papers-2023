@@ -2,13 +2,13 @@
 
 > This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
 
-Lean 4 formalization of *Nonlinear and nonlocal models of heat conduction in continuum thermodynamics* by Claudio Giorgi and Federico Zullo (`arXiv:2312.09892v1`, `main.tex`), packaged under `namespace Papers.arxiv_2312_09892` and re-exported by `Papers/arxiv_2312_09892.lean`.
+Lean 4 formalization of *Nonlinear and nonlocal models of heat conduction in continuum thermodynamics* by Claudio Giorgi and Federico Zullo (`arXiv:2312.09892v1`, `main.tex`), packaged under `namespace Papers.arxiv_2312_09892` and re-exported by `Papers/arxiv_2312_09892/`.
 
 The formalization uses canonical `Mathlib`, `TauCeti`, and `PaperLib` carriers (`EuclideanSpace ℝ (Fin 3)`, `Matrix (Fin 3) (Fin 3) ℝ`, `Matrix.PosDef`, `Matrix.PosSemidef`, `gradient`, `MeasureTheory.fderivDivergence`, `MeasureTheory.GaussGreenBundle 3`, `MeasureTheory.IsGaussGreenBoundaryDomain`, `ODE.forall_re_neg_of_quadratic_iff`, and `Polynomial.forall_re_neg_of_cubic_iff`), with every compiled constitutive law, Coleman--Noll thermodynamic reduction, Proposition 5.1--5.4 and 6.1--6.2, Remarks 5.1 and 6.1, temperature evolution PDE, separation-of-variables spectral stability analysis, spatial pullback, and objectivity theorem verified with zero `sorry`s under standard Lean axioms.
 
 ## Module Inventory
 
-- `Papers/arxiv_2312_09892.lean` — Top-level umbrella re-exporting all 16 modules in `Papers.arxiv_2312_09892`.
+- `Papers/arxiv_2312_09892/` — Top-level umbrella re-exporting all 16 modules in `Papers.arxiv_2312_09892`.
 - `Papers/arxiv_2312_09892/Defs.lean` — 3D vector/tensor carriers (`Vec3`, `Mat3`, `IsSymmNonSingular`), outer/Frobenius products, Piola pullback, Representation Lemma (`representation_lemma`, `representation_lemma_vec3`, `representation_lemma_mat3`), and 3D differential operators (`partialScalar3`, `gradScalar3`, `divVec3`, `divMat3`, `vecGrad3`, `laplacianScalar3`, `laplacianVec3`, `vecConvectiveGrad3`, `crossVec3`, `curlVec3`, `materialTimeDeriv`).
 - `Papers/arxiv_2312_09892/BalanceLaws.lean` — Section 2 material/spatial kinematics, Piola identity and Nanson divergence relations `(nabla_rel)`, velocity gradient `(vel_grad)`, First Law total energy balance `(eq:1motion)`--`(eq:en)`, local and nonlocal Second Law formulations on `IsGaussGreenBoundaryDomain` `(loc_eta_ineq)`--`(basic_ent_ineq)`, and local material Clausius--Duhem inequality `(eq:CD)`.
 - `Papers/arxiv_2312_09892/BasicLocalModels.lean` — Section 3.1 Coleman--Noll reduction (`basic_local_coleman_noll_iff`), hyperelasticity, decoupled mechanical/thermal split `(eq:TqR)`, Kelvin--Voigt viscoelasticity (`kelvin_voigt_thermodynamic_consistency`, `nonvacuity_kelvin_voigt_fourth_order`), Fourier heat conduction (`fourier_law_thermodynamic_consistency`), and nonlinear Representation-Lemma models.

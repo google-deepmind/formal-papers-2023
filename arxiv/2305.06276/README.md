@@ -118,7 +118,7 @@ and Corollary 1) operate in the repaired high-entropy regime $k = M - 1$ and hol
 ## Module Map
 
 All declarations live in `namespace Papers.arxiv_2305_06276` and are re-exported by
-`Papers/arxiv_2305_06276.lean`.
+`Papers/arxiv_2305_06276/`.
 
 | Module | Contents |
 |---|---|
@@ -130,7 +130,7 @@ All declarations live in `namespace Papers.arxiv_2305_06276` and are re-exported
 | `Papers/arxiv_2305_06276/RefinedGerber.lean` | Counterexamples to literal Appendix Lemma 6 and Theorem 9 (`ZMod 4` for even and odd $r$, plus uniform `ZMod 2` boundary), adjusted formulations on subgroup cosets of order $k+1$, $k = M - 1$, and $k = 1$, and the conditional high-entropy extension for $k = M - 1$. |
 | `Papers/arxiv_2305_06276/Asymptotics.lean` | Theorem 8 (high-noise asymptotic with $C_d = (M-1)^d (\ln 2)^d$, Appendix E), Theorem 10 (refined Taylor expansion with $C_d = (\ln 2)^d$ / $(M-1)(\ln 2)^d$), constant comparison, and Corollary 1 (exact exponential and asymptotic bounds on $\mathbb{P}_s$ in nats and bits). |
 | `Papers/arxiv_2305_06276/Comparison.lean` | Classical Shannon Fano linear bound, exact second-order Taylor expansion of binary entropy at $1/M$, $\chi^2$-convolution submultiplicativity on finite abelian groups, Proposition 2 (comparison bound with $A_d = \sqrt{M-1}(2\ln 2)^{(d+1)/2} M^{-1}$, both general high-noise and unconditional $\mathbb{Z}_2$ via Theorem 4), and the Section 4.3 toy example. |
-| `Papers/arxiv_2305_06276.lean` | Umbrella module importing all eight submodules. |
+| `Papers/arxiv_2305_06276/` | Umbrella module importing all eight submodules. |
 
 ## Claim-to-Theorem Correspondence
 

@@ -12,7 +12,7 @@ Lean 4 formalization of Svante Janson, *On a central limit theorem in renewal th
 - **Copyright**: Copyright © 2023 Svante Janson (retained by the author under the license)
 - **License**: Creative Commons Attribution 4.0 International (CC BY 4.0) — [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original work and this adaptation are provided as-is and without warranties of any kind (see Section 5 of CC BY 4.0; [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv-2305.13229.lean`, `Papers/arxiv-2305.13229/*.lean`, and `README.md`) is an AI-generated mathematical formalization adapted from `main.tex`.
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2305_13229/`, `Papers/arxiv-2305.13229/*.lean`, and `README.md`) is an AI-generated mathematical formalization adapted from `main.tex`.
 - **Non-Endorsement**: No endorsement of or affiliation with this formalization by Svante Janson or the licensor is implied.
 
 ## Scope & Conventions

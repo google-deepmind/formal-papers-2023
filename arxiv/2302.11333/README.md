@@ -106,7 +106,7 @@ During formalization, six compiled assertions in `arXiv:2302.11333v1` were found
 
 | Module | Paper Coverage (`main.tex`) | Highlights |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2302_11333.lean` | Umbrella | Re-exports all five paper modules |
+| `Papers/arxiv_2302_11333/` | Umbrella | Re-exports all five paper modules |
 | `Papers/arxiv_2302_11333/Basic.lean` | §2 (`main.tex:212-335`) | Residuation calculus `(R_1)`–`(R_7)`, filter-congruence order isomorphism, uniform bases, Maltsev congruence permutability, filter-system topologies |
 | `Papers/arxiv_2302_11333/Profinite.lean` | §3 (`main.tex:339-541`) | Directed inverse limits, profinite completions, Baire category, clopen-filter/congruence profiniteness, residual finiteness TFAE |
 | `Papers/arxiv_2302_11333/Finiteness.lean` | §4 (`main.tex:552-717`) | Filter `DCC` & minimal condition, 5-way Hausdorff/subdirect TFAE, Krull prime separation, global filter systems vs. direct indecomposability, Birkhoff join-irreducible filter decomposition |

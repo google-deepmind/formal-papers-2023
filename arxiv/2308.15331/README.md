@@ -16,7 +16,7 @@ Lean 4 formalization of the mathematical definitions, algebraic projector identi
 
 ## Module Map
 
-- [`Papers/arxiv_2308_15331.lean`](Papers/arxiv_2308_15331/): Top-level umbrella module re-exporting all formalization modules.
+- [`Papers/arxiv_2308_15331/`](Papers/arxiv_2308_15331/): Top-level umbrella module re-exporting all formalization modules.
 - [`Papers/arxiv_2308_15331/ProjectorAlgebra.lean`](Papers/arxiv_2308_15331/ProjectorAlgebra.lean):
   - Normal-equation Moore–Penrose identity `mul_pinv_transpose_mul_self_mul_transpose` and orthogonal quasi-Helmholtz projectors `qhNonSolenoidalProj`, `qhSolenoidalProj` (Section III-A, Eqs. (20)–(22)).
   - Abstract high-order Star matrix `abstractStarMatrix` induced by an injective linear charge-space testing operator `L : P →ₗ[ℝ] (J → ℝ)`, explicit interpolatory point-evaluation (`pointEvalTestingOperator`) and $L^2(\Gamma)$ integral (`integralTestingOperator`) realizations, solenoidal nullspace and Loop–Star orthogonality, rank-nullity and $p$-th order GWP degree-of-freedom dimension formulas (`gwpBasisCard`, `cellPolyCard`), and Loop–Star decomposition completeness (Section II Eqs. (5)–(7); Section III-A Eqs. (14)–(19); Section III-B Eq. (31)).

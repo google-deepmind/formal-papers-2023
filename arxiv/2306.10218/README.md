@@ -37,7 +37,7 @@ Every compiled definition, lemma, proposition, theorem, and corollary in `main.t
 
 ## Module Overview
 
-- [`Papers/arxiv_2306_10218.lean`](Papers/arxiv_2306_10218/): top-level barrel exporting all modules.
+- [`Papers/arxiv_2306_10218/`](Papers/arxiv_2306_10218/): top-level barrel exporting all modules.
 - [`Defs.lean`](Papers/arxiv_2306_10218/Defs.lean): Eisenstein series `E_k`, spaces `ℰ_k(N)` / `𝒪_k(N)` / `𝒫_k(N)`, cusp bijection and prime-power cusp count, and trivial extension definitions.
 - [`EtaBasics.lean`](Papers/arxiv_2306_10218/EtaBasics.lean): eta quotients, Ramanujan derivative `D`, logarithmic derivative, and 24th-power / root-of-unity transformation laws on `Γ₀(N)`.
 - [`CuspExpansion.lean`](Papers/arxiv_2306_10218/CuspExpansion.lean): Section 2 cusp expansions, coefficient extraction, non-cuspidality, and coefficient uniqueness in `ℰ_k(p^m)`.

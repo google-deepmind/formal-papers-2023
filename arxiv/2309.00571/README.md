@@ -39,7 +39,7 @@ All paper-specific definitions and theorems are organized inside `namespace Pape
 
 | Source section / label (`main.tex`) | Lean file / declarations (`Papers.arxiv_2309_00571`) |
 | :--- | :--- |
-| Umbrella re-export | `Papers/arxiv_2309_00571.lean` |
+| Umbrella re-export | `Papers/arxiv_2309_00571/` |
 | Original Theorem 3.1 & Theorem 3.2 | `Papers/arxiv_2309_00571/Criteria.lean`: `OriginalTailAbsorptionBounded`, `OriginalTailAbsorptionCompact`, `not_original_thm_3_1_ii_implies_i`, `not_original_thm_3_2_ii_implies_i` |
 | Example 1 & condition `(ii)'` (`main.tex:144–163`) | `Papers/arxiv_2309_00571/Criteria.lean`: `StrongerOmegaLimitAbsorptionBounded`, `example1_*`, `not_stronger_ii'_implies_strongBAttractor` |
 | Corrected Theorem 3.1, ,  | `Papers/arxiv_2309_00571/Criteria.lean`: `TailCompactAbsorptionBounded`, `theorem_3_1c_eq1`, `theorem_3_1c_eq2`, `theorem_3_1c`, `theorem_3_1c_effros` |

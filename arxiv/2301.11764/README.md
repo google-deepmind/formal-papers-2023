@@ -49,7 +49,7 @@ None.
 ## Module Map
 
 All declarations reside inside `namespace Papers.arxiv_2301_11764` and are exported by
-`Papers/arxiv_2301_11764.lean`:
+`Papers/arxiv_2301_11764/`:
 
 1. `Papers/arxiv_2301_11764/ContactModel.lean` (`§2.1–§2.2`): Diploid bead indexing on
    `Fin (2 * n)`, locus partitions `IsLocusPartition U A`, contact count matrices `C^U`, `C^P`,

@@ -36,7 +36,7 @@ All definitions, lemmas, theorems, and remarks in `main.tex` (`arXiv:2311.08102v
 
 ## Module Map
 
-- [`Papers/arxiv_2311_08102.lean`](Papers/arxiv_2311_08102/): Root umbrella importing all modules of `Papers.arxiv_2311_08102`.
+- [`Papers/arxiv_2311_08102/`](Papers/arxiv_2311_08102/): Root umbrella importing all modules of `Papers.arxiv_2311_08102`.
 - [`HypergeometricRecurrence.lean`](Papers/arxiv_2311_08102/HypergeometricRecurrence.lean): Section 2 Lemma 1 odd-power hypergeometric expansions, quotient recurrence, parity split, and analytic quotient theorem.
 - [`RecurrencePolynomials.lean`](Papers/arxiv_2311_08102/RecurrencePolynomials.lean): Toeplitz–Hessenberg determinant formula (Remarks 2 & 4) and polynomial degree/majorants (Remark 5).
 - [`LaplaceKernel.lean`](Papers/arxiv_2311_08102/LaplaceKernel.lean): Damped spherical Fourier kernel, right-half-plane holomorphy, Volterra Laplace resolvent, and Pfaff's transformation.

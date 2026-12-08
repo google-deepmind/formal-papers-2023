@@ -79,7 +79,7 @@ All references below refer to the compiled LaTeX source `ReviewVersionQuantumfin
 
 ## File Structure
 
-- `Papers/arxiv_2301_08241.lean` — Root umbrella module importing all paper modules.
+- `Papers/arxiv_2301_08241/` — Root umbrella module importing all paper modules.
 - `Papers/arxiv_2301_08241/Basic.lean` — Definitions 1–2, Conjectures 1–2, Lemmas 1–2, Section 3.2 conjecture.
 - `Papers/arxiv_2301_08241/WordSpanBounds.lean` — Repaired general Lemma 2 upper bound (`wieLength_le_of_isWieGeneratingSystem`, `lemma2_repaired`) and non-degenerate witness.
 - `Papers/arxiv_2301_08241/Errata.lean` — Compiling Pauli counterexample (`lemma2_counterexample`) for Lemma 2.

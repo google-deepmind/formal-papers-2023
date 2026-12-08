@@ -49,7 +49,7 @@ The following minor statement discrepancies were noted in the compiled LaTeX sou
 - **Source**: [https://arxiv.org/abs/2303.04565](https://arxiv.org/abs/2303.04565) (`arXiv:2303.04565v1`, submitted 2023-03-08); DOI: [https://doi.org/10.1007/978-3-031-39784-4_7](https://doi.org/10.1007/978-3-031-39784-4_7)
 - **Source Paper License**: Creative Commons Attribution 4.0 International ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); full legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv-2303.04565.lean` and `Papers/arxiv-2303.04565/*.lean`, together with this `README.md`, are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2303_04565/` and `Papers/arxiv-2303.04565/*.lean`, together with this `README.md`, are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 
@@ -71,7 +71,7 @@ All formalized definitions and theorems are proved in **standard Lean axioms** (
 
 | Paper Section (`arXiv:2303.04565`) | Lean Module | Key Declarations |
 |:--- |:--- |:--- |
-| Umbrella export | `Papers/arxiv-2303.04565.lean` | Re-exports all modules below |
+| Umbrella export | `Papers/arxiv_2303_04565/` | Re-exports all modules below |
 | §2 Paraconsistent probabilities (`def:BDframesemantics`, `def:measuredmodel`, `def:4model`) | `Papers/arxiv-2303.04565/ParaconsistentProbabilities.lean` | `BDForm`, `BDModel`, `BDValidSequent`, `BDValidEquiv`, `BDPMProbModel`, `BDFourProbModel`, `ClassicalBDProbModel`, `ClassicalBDProbModel.toBDPMProbModel`, `ClassicalBDProbModel.toBDFourProbModel` |
 | §2 Classicalization (`rem:classicality`) | `Papers/arxiv-2303.04565/Classicalization.lean` | `FinBDState`, `finCanonicalBDModel`, `exists_fin_classicalBDProbModel_of_pmProb`, `exists_fin_classicalBDProbModel_of_fourProb`, `exists_classicalBDProbModel_of_pmProb`, `exists_classicalBDProbModel_of_fourProb`, `uniformFourClassicalModel` |
 | §3 Outer fuzzy logics (`def:Lukalgebra`, `def:Lukasiewicz`, `rem:smalllanguage`, `def:Luk2triangle`) | `Papers/arxiv-2303.04565/LukasiewiczTriangle.lean` | `lukSim`, `lukTri`, `lukImp`, `lukMul`, `lukAdd`, `lukSub`, `LukTriFullForm`, `LukTriForm`, `Luk2TriForm`, `luk2TriValid_iff_forall_eval₁_eq_one`, `lukTriValid_iff_luk2TriValid` |

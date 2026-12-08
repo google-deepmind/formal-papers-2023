@@ -123,7 +123,7 @@ counterexamples on finite irreducible Markov jump processes and proved sharp ame
 ## Module Overview
 
 All paper-specific declarations reside inside `namespace Papers.arxiv_2310_19219` and are
-exported via [`Papers/arxiv_2310_19219.lean`](Papers/arxiv_2310_19219/):
+exported via [`Papers/arxiv_2310_19219/`](Papers/arxiv_2310_19219/):
 
 - [`SetupAndGenerator.lean`](Papers/arxiv_2310_19219/SetupAndGenerator.lean) — **Section II (`Setup`)**: induced loopless
   support digraph, irreducible jump rate systems (`IsIrreducibleJumpRates`), backward generator

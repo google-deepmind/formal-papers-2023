@@ -20,7 +20,7 @@ Lean 4 formalization of Ron Holzman, *"The minimax property in infinite two-pers
   without warranties of any kind (see Section 5 of the CC BY 4.0 legal code at
   `https://creativecommons.org/licenses/by/4.0/legalcode`).
 - **Modifications / Adaptation Notice**: This Lean 4 formalization (the Lean modules under
-  `Papers/arxiv_2310_19314/` and `Papers/arxiv_2310_19314.lean`, together with `README.md` and
+  `Papers/arxiv_2310_19314/` and `Papers/arxiv_2310_19314/`, together with `README.md` and
   `## Formalization Notes`) is an AI-generated adaptation translated and formalized in Lean 4 from the source
   preprint. No endorsement by or affiliation with the original author or copyright holder is
   implied.
@@ -45,7 +45,7 @@ Expository remarks that state no formal theorems in the source (`Remark 2.7` on 
 ## Module Structure & Source Correspondence
 
 All declarations live in `namespace WinLoseGame.Arxiv231019314` and are re-exported by
-`Papers/arxiv_2310_19314.lean`.
+`Papers/arxiv_2310_19314/`.
 
 | Module | Paper Section | Source Labels | Key Declarations |
 |:--- |:--- |:--- |:--- |

@@ -93,7 +93,7 @@ Every formalizable theorem, claim, remark, construction, and proof argument in t
 | `Papers/arxiv_2311_02914/FinalStep.lean` | Section 3.3 | Claims 3.17, 3.18, 3.20, 3.21, 3.23, $D_{i,j}$/$S_{i,j}$/$V_{i,j}$ definitions, `rvSet`, $s_{i,j}$ counting inequality, $3x + 5y + 6z > 30$, `weighted_count_le_thirty`, `not_exists_counterexample_ge_threshold` |
 | `Papers/arxiv_2311_02914/Errata.lean` | Verified counterexamples | Compiling counterexamples for all four intermediate discrepancies listed in `## Formalization Notes` |
 | `Papers/arxiv_2311_02914/MainTheorem.lean` | Section 1 (Theorem 1.6) | `cliqueNum_graphPower_two_le_five_halves`, `thm_main`, `thm_main_real`, `maxSquareCliqueNum_eq_five_halves`, `thm_main_tight`, and joint intended-domain non-vacuity witnesses |
-| `Papers/arxiv_2311_02914.lean` | Paper entry point | Re-exports all 12 submodules |
+| `Papers/arxiv_2311_02914/` | Paper entry point | Re-exports all 12 submodules |
 
 ## Building
 

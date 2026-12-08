@@ -95,7 +95,7 @@ The notes below record statement discrepancies and boundary-case formalization n
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2305_10741.lean` | Root export barrel for `namespace Papers.arxiv_2305_10741` |
+| `Papers/arxiv_2305_10741/` | Root export barrel for `namespace Papers.arxiv_2305_10741` |
 | `Papers/arxiv_2305_10741/Basic.lean` | Section II definitions (`IsHFSeq`, `hfWords`, `IsHFCode`, `IsMaximalHFCode`, `hfSphere`, `hfBall`, `hfSphereEndCard`, `hfBallCard`), Proposition II.1, extremal code/ball quantities, and Section II worked examples |
 | `Papers/arxiv_2305_10741/Enumeration.lean` | Section III-A (Lemma III.1, Remark III.1), Section III-B sphere recurrences (Proposition III.1, Lemmas III.2–III.3), and Definition III.1 (`tau`, `charSeq`) |
 | `Papers/arxiv_2305_10741/SphereSize.lean` | Closed-form radius-1 (Lemma III.4) and repaired radius-2 (Lemma III.5, Appendix A) HF sphere cardinalities |

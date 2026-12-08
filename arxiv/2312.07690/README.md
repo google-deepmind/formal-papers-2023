@@ -23,7 +23,7 @@ outside the scope of theorem formalization.
 ## Module Overview
 
 All public declarations live in `namespace Papers.arxiv_2312_07690` and are re-exported by
-[`Papers/arxiv_2312_07690.lean`](Papers/arxiv_2312_07690/).
+[`Papers/arxiv_2312_07690/`](Papers/arxiv_2312_07690/).
 
 | Module | Source Coverage | Summary |
 | :--- | :--- | :--- |

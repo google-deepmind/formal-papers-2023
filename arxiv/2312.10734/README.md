@@ -21,7 +21,7 @@ Lean 4 formalization of Selman Ipek and Cihan Okay, *The degenerate vertices of 
 
 ## Module Map
 
-Root import: [Papers/arxiv_2312_10734.lean](Papers/arxiv_2312_10734/)
+Root import: [Papers/arxiv_2312_10734/](Papers/arxiv_2312_10734/)
 
 | Module | Mathematical scope | Key source sections |
 | :--- | :--- | :--- |

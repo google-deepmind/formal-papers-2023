@@ -55,7 +55,7 @@ All declarations live in `namespace Papers.arxiv_2303_00151` and are proved unde
 
 | Module | Contents |
 | --- | --- |
-| [`Papers/arxiv_2303_00151.lean`](Papers/arxiv_2303_00151/) | Root umbrella re-exporting all submodules |
+| [`Papers/arxiv_2303_00151/`](Papers/arxiv_2303_00151/) | Root umbrella re-exporting all submodules |
 | [`Papers/arxiv_2303_00151/Flows.lean`](Papers/arxiv_2303_00151/Flows.lean) | Linear/nonlinear flows (`linearFlow`, `nonlinearFlow`), topological equivalence `(ℋ, ℒ)` (Definition 2.1), Condition `(I)` & Remark 3.3 |
 | [`Papers/arxiv_2303_00151/Trichotomy.lean`](Papers/arxiv_2303_00151/Trichotomy.lean) | Exponential trichotomy & dichotomy (Definition 2.2, Remarks 2.3–2.4) and scalar example `x' = -tanh(t) x` (Example 2.5) |
 | [`Papers/arxiv_2303_00151/GreenKernels.lean`](Papers/arxiv_2303_00151/GreenKernels.lean) | Green's functions `trichotomyGreen` & `decompGreen` (equations `(8)` and `(11)`), norm bounds, differentiability, and improper Bochner integral estimates |

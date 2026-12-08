@@ -76,7 +76,7 @@ In `main.tex` (`arXiv:2301.01963v1`), Section 1 introduces $B_0(L)$ for finite-d
 - `Papers/arxiv_2301_01963/Applications.lean`: Theorem 3.2 (`B₀(L_d) = 0`), Corollary 3.3 (`B₀(H_{2n+1}) = 0`), Theorem 1.5 (`dim_Ω B(L) ≥ n`), and concrete joint intended-domain witness (`exists_nontrivial_finiteDimensional_classTwo_bogomolov_witness`).
 - `Papers/arxiv_2301_01963/Isoclinism.lean`: Lemma 3.4, Lemma 3.5 (with explicit evaluation `coe_bogomolovCohomologyIsoOfIsoclinism_mk`), and Theorem 1.6 (isoclinism invariance of `B₀(L)` and `B(L)`).
 - `Papers/arxiv_2301_01963/Errata.lean` & `## Formalization Notes`: compiling counterexamples (`erratum_thm9_false`, `erratum_thm0_false`) and documentation for the two omitted finite-dimensionality hypotheses.
-- `Papers/arxiv_2301_01963.lean`: top-level re-export module.
+- `Papers/arxiv_2301_01963/`: top-level re-export module.
 
 ## Source-to-Lean Correspondence
 

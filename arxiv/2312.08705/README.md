@@ -56,7 +56,7 @@ All line numbers below refer to `main.tex` (`arXiv:2312.08705`). Each item inclu
 
 ## Scope
 
-All compiled mathematical definitions, propositions, theorems, and corollaries in Sections 2–6 of `main.tex` are formalized inside `namespace Papers.arxiv_2312_08705` and exported by `Papers.arxiv_2312_08705` (`Papers/arxiv_2312_08705.lean`) under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s and zero custom axioms. Six minor typographical or boundary discrepancies in the source preprint are documented with compiling counterexamples and proved adjusted formulations in `## Formalization Notes`.
+All compiled mathematical definitions, propositions, theorems, and corollaries in Sections 2–6 of `main.tex` are formalized inside `namespace Papers.arxiv_2312_08705` and exported by `Papers.arxiv_2312_08705` (`Papers/arxiv_2312_08705/`) under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s and zero custom axioms. Six minor typographical or boundary discrepancies in the source preprint are documented with compiling counterexamples and proved adjusted formulations in `## Formalization Notes`.
 
 ## Module Overview
 

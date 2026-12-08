@@ -81,4 +81,4 @@ Empirical Runge–Kutta–Fehlberg (`RKF45`) numerical integrations in Section 6
 | Section 5 (Eq. (39)) | `Papers/arxiv_2301_00782/LargeFrictionODE.lean` | `overdampedDisc`, `overdampedLambda1`, `overdampedLambda2`, `exists_global_characteristicFG_overdamped`, `overdamped_characteristicFG_decay` |
 | Section 5 (Theorem 3, Eqs. (12), (40)–(41)) | `Papers/arxiv_2301_00782/LargeFrictionGlobal.lean` | `hillResidualR`, `integral_hill_exp_eq_ibp`, `hill_variation_of_constants`, `overdamped_blockLinear_bounds`, `theorem3_largeFriction_global`, `theorem3_largeFriction_eulerPoisson` |
 | Section 6 (Gaussian laser pulse) | `Papers/arxiv_2301_00782/LaserPulse.lean` | `laserPulseG0`, `one_sub_euclidDiv_laserPulseG0_pos`, `isAugmentedLaserODE_iff_on_Ici`, `theorem1_smallData_global_laserPulse`, `exists_nondegenerate_laserPulse_theorem1`, `exists_nondegenerate_laserPulse_theorem3` |
-| Root umbrella | `Papers/arxiv_2301_00782.lean` | Imports all submodules above |
+| Root umbrella | `Papers/arxiv_2301_00782/` | Imports all submodules above |

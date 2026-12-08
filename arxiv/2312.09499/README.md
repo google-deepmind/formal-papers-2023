@@ -18,7 +18,7 @@ Lean 4 formalization of:
 
 ## Scope
 
-All declarations reside inside `namespace Papers.arxiv_2312_09499`, re-exported via `Papers/arxiv_2312_09499.lean`, and are proved strictly **under standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s and zero extra axioms.
+All declarations reside inside `namespace Papers.arxiv_2312_09499`, re-exported via `Papers/arxiv_2312_09499/`, and are proved strictly **under standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s and zero extra axioms.
 
 This formalization covers every definition, weak limit theorem (Theorems 2.1, 2.3, 2.4, 2.5, repaired Corollary 2.6, and Lemmas 2.7–2.9), almost-sure logarithmic limit theorem (Theorem 3.1 and Lemmas 3.2–3.3), and standing-hypothesis non-vacuity witness in `main.tex` (`arXiv:2312.09499v1`). As documented in [Formalization Notes](#formalization-notes), Corollary 2.6 (eq. 2.4, `main.tex:189–195`) omits the threshold ordering condition $x_2 \le x_1$; we prove the repaired theorem under $x_2 \le x_1$, the complementary limit under $x_1 \le x_2$, and an explicit counterexample on `Uniform(-√3, √3)` for $x_1 < x_2$.
 
@@ -46,7 +46,7 @@ This formalization covers every definition, weak limit theorem (Theorems 2.1, 2.
 
 ## Module Structure
 
-- `Papers/arxiv_2312_09499.lean` — Top-level public entry point re-exporting all twelve paper modules.
+- `Papers/arxiv_2312_09499/` — Top-level public entry point re-exporting all twelve paper modules.
 - `Papers/arxiv_2312_09499/Defs.lean` — Extreme-value admissibility, `IsStandardIIDMaxDomain`, block sums, `k`-th largest order statistics, exceedance point processes, thinned multilevel Poisson laws, and coupling sequence `Z_i`.
 - `Papers/arxiv_2312_09499/WeakCoupling.lean` — Tail limit (Fact), threshold growth bounds (`|u_n|^{1+ε} / √n → 0`) via de Haan / regular-variation estimates, shifted partial-sum CLTs, and Lemma 2.7.
 - `Papers/arxiv_2312_09499/IntervalMaximaCoupling.lean` — Disjoint interval index partitions and Lemma 2.8.

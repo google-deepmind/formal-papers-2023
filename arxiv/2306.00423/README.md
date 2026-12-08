@@ -6,7 +6,7 @@
 **Authors**: Dean Muir, Kenneth Duru, Matthew Hole, Stuart Hudson  
 **Source**: `arXiv:2306.00423v4` (`https://arxiv.org/abs/2306.00423`, submitted 2023-06-01, revised 2025-02-12; `main.tex`, manuscript date April 2024)  
 **Namespace**: `Papers.arxiv_2306_00423`  
-**Umbrella module**: `Papers/arxiv_2306_00423.lean`
+**Package modules**: `Papers/arxiv_2306_00423/`
 
 ## Scope
 

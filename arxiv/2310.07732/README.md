@@ -57,7 +57,7 @@ All main theorems, propositions, lemmas, and corollaries of `arXiv:2310.07732v2`
 
 | File | Scope |
 |:--- |:--- |
-| [`Papers/arxiv_2310_07732.lean`](Papers/arxiv_2310_07732/) | Umbrella module re-exporting all six formalization files |
+| [`Papers/arxiv_2310_07732/`](Papers/arxiv_2310_07732/) | Umbrella module re-exporting all six formalization files |
 | [`Papers/arxiv_2310_07732/Defs.lean`](Papers/arxiv_2310_07732/Defs.lean) | Tropical projective torus, zero-sum hyperplane, asymmetric tropical distance `asymTropDist`, weighted Fermat–Weber sets `fermatWeberSet`, weighted tropical signomial `weightedFWSignomialFun`, `prop_trop_sig`, `minTropConv`, `covectorCell`, and running Example 2.5 |
 | [`Papers/arxiv_2310_07732/SimplexWeights.lean`](Papers/arxiv_2310_07732/SimplexWeights.lean) | Simplex product $\Delta^{m-1} \times \Delta^{n-1}$, subdivisions, bipartite subgraph equivalence with $K_{m,n}$ (Example 2.16), cycle-deletion spanning forest refinement, and fractional-matching weights `thm_simplex_weights` (Proposition 3.2) |
 | [`Papers/arxiv_2310_07732/NormalComplex.lean`](Papers/arxiv_2310_07732/NormalComplex.lean) | Normal complex `normalComplex`, `lem_barycenter` (Lemma 2.7), Cayley subdivisions and weighted Cayley trick `thm_cayley_trick` (Lemma 2.9 / Example 2.10), tropical vanishing sets (Lemma 2.12), covector decomposition `cor_normal_complex_fVw` (Lemma 2.13), and `ex_tconv` (Example 2.15) |

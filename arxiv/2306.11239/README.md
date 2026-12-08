@@ -32,7 +32,7 @@ One boundary-case divergence at $n = 2$ in the necessity direction of the local-
 
 ## Module Structure & Source Mapping
 
-All declarations live in `namespace Papers.arxiv_2306_11239` and are re-exported by `Papers/arxiv_2306_11239.lean` (building on `Braid.FlatVirtualBraidGroup` in `PaperLib.GroupTheory.Braid.FlatVirtualBraid`):
+All declarations live in `namespace Papers.arxiv_2306_11239` under `Papers/arxiv_2306_11239/` (building on `Braid.FlatVirtualBraidGroup` in `PaperLib.GroupTheory.Braid.FlatVirtualBraid`):
 
 | Module | Paper sections / items | Main formalized results |
 | :--- | :--- | :--- |

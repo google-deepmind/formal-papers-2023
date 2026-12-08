@@ -39,7 +39,7 @@ fraction) are made explicit.
 
 | Module | Paper Coverage | Key Declarations |
 |---|---|---|
-| [`Papers/arxiv_2310_10758.lean`](Papers/arxiv_2310_10758/) | Root export | Re-exports all 9 paper submodules |
+| [`Papers/arxiv_2310_10758/`](Papers/arxiv_2310_10758/) | Root export | Re-exports all 9 paper submodules |
 | [`BousquetAux.lean`](Papers/arxiv_2310_10758/BousquetAux.lean) | Appendix `thm:bousequet_thm` | `bousquet_mgf_and_tail_le`, `bousquet_tail_le_of_iid` |
 | [`ContractionAux.lean`](Papers/arxiv_2310_10758/ContractionAux.lean) | Appendix `thm:ledtal`, `cor:ledtal` | `ledoux_talagrand_convex_one_sided`, `ledoux_talagrand_convex_abs_half`, `ledoux_talagrand_abs_expect` |
 | [`IntrinsicBarycenter.lean`](Papers/arxiv_2310_10758/IntrinsicBarycenter.lean) | Intrinsic centroid for `alg:gentuk` | `affineBarycenter`, `affineBarycenter_mem`, `affineBarycenter_affineEquiv` |

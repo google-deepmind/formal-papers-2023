@@ -29,7 +29,7 @@ Reusable foundation module added alongside this formalization:
 
 - `PaperLib/RingTheory/Derivation/JacobianAlgebraic.lean` — multivariate polynomial chain rule for derivations, characteristic-zero Jacobian criterion for Kähler vanishing and algebraicity, derivative stability of finitely generated power-series adjunctions, and linearized higher-order lifting.
 
-Paper modules (all declarations inside `namespace Papers.arxiv_2305_09030`, exported by [`Papers/arxiv-2305.09030.lean`](Papers/arxiv_2305_09030/)):
+Paper modules (all declarations inside `namespace Papers.arxiv_2305_09030`, exported by [`Papers/arxiv_2305_09030/`](Papers/arxiv_2305_09030/)):
 
 - [`Walks.lean`](Papers/arxiv_2305_09030/Walks.lean) — `GenDyckWalk`, `StrictGenDyckWalk`, trapezoidal and intermediate-height `area`, canonical equivalences to Mathlib's `DyckWord` (`dyckEquivDyckWord`) and PaperLib's `MotzkinPath` (`motzkinEquivLukasiewiczMotzkin`, `motzkinEquivLatticeMotzkinPath`), and the unrestricted Laurent constant-term identity (`card_unrestrictedWalk_eq_laurentPolynomial_coeff`).
 - [`WalkOps.lean`](Papers/arxiv_2305_09030/WalkOps.lean) — empty walk, length/bound casts, append, take/drop, vertical shift `lift`/`lower`, `cons`/`snoc`, and `posSteps`/`negSteps`.

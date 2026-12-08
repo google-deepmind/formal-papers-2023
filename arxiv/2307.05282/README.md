@@ -2,7 +2,7 @@
 
 > This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
 
-Lean 4 (`v4.36.0`) formalization of *Introducing Asynchronicity to Probabilistic Hyperproperties* (`arXiv:2307.05282`) under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s and zero custom axioms. All declarations live under `namespace Papers.arxiv_2307_05282` and are exported through `Papers/arxiv_2307_05282.lean`.
+Lean 4 (`v4.36.0`) formalization of *Introducing Asynchronicity to Probabilistic Hyperproperties* (`arXiv:2307.05282`) under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s and zero custom axioms. All declarations live under `namespace Papers.arxiv_2307_05282` under `Papers/arxiv_2307_05282/`.
 
 ## Source & Attribution
 
@@ -29,7 +29,7 @@ The formalization builds directly on canonical upstream carriers:
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2307_05282.lean` | Root export module re-exporting all 16 submodules. |
+| `Papers/arxiv_2307_05282/` | Root export module re-exporting all 16 submodules. |
 | `DTMC.lean` | Definitions 1 & 6: DTMCs on `Cslib.Probability.MarkovChain`, path measures, cylinders, reachability, until events, DTMC composition. |
 | `MDP.lean` | Definitions 2–5, 7, 8: MDPs, schedulers, stutter-schedulers, stutter-induced DTMCs, fairness, induced product DTMCs, `m`-bounded counting stutter-schedulers. |
 | `SyntaxSemantics.lean` | Sections 3.2–3.3: full AHyperPCTL and HyperPCTL syntax, semantics, bisimulation invariance, rational-arithmetic fragment. |

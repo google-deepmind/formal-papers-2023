@@ -31,7 +31,7 @@ Reusable finite-dimensional convex geometry & local Aleksandrov–Fenchel machin
 ### Paper Formalization (`Papers/arxiv-2304.12839/`)
 All paper declarations are isolated inside `namespace Papers.arxiv_2304_12839`:
 
-- `Papers/arxiv-2304.12839.lean`: top-level umbrella re-exporting all six paper modules.
+- `Papers/arxiv_2304_12839/`: top-level umbrella re-exporting all six paper modules.
 - `Background.lean` (1,152 LOC): $\sigma_k = \mathrm{principalRadiiSymm}$, reciprocal identity with canonical `ConvexBody.gaussCurvature` ($\mathcal{K} = 1/\sigma_n$), ambient/spherical gradient & Hessian calculus, $\sigma_1 = \bar{\Delta} h + n h$, `.toSphere` integration by parts, ball characterizations, and cone-volume centroid identity (`Remark 3.3`, distinct from `Eq. (3.3)`).
 - `Ellipsoid.lean` (730 LOC): `ellipsoidOfPosDef` from SPD operators (bridged to `Convex.IsEllipsoid` and `ConvexBody.IsOriginEllipsoid`), exact $\mathcal{K} = h^{n+2}/\det S$, gradient rigidity characterizing centered and unimodular ellipsoids, and non-spherical unimodular ellipsoid witness.
 - `LuWangIdentity.lean` (1,164 LOC): projective vector fields `sphericalProjectiveField` ($\xi_M$), first-variation moment identity, and Lu–Wang centro-affine orthogonality (`Remark 3.4`, `lines 250`–`259`).

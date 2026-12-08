@@ -49,7 +49,7 @@ Discrepancies identified between the compiled LaTeX source (`main.tex`, `arXiv:2
 
 ## Module Map
 
-- [`Papers/arxiv-2304.12121.lean`](Papers/arxiv_2304_12121/) — Root umbrella module re-exporting all seven sub-modules.
+- [`Papers/arxiv_2304_12121/`](Papers/arxiv_2304_12121/) — Root umbrella module re-exporting all seven sub-modules.
 - [`Defs.lean`](Papers/arxiv_2304_12121/Defs.lean) — Inner dual graphs (`chocolateGraph` as `Combinatorics.Grid.rectGridGraph n 2` / `pathGraph n □ pathGraph 2`, `chocolateLinearGraph`, `honeycombGraph` as `(pathGraph n).square`), subgraph embedding into `honeycombGraph (2 * n)`, division counts (`rRect`, `qRect`, `tRect`, `rRectTotal`, `dHex`, `sHex`, `tHex`, `dHexTotal`), and base evaluations (Section 2).
 - [`ChocolateBars.lean`](Papers/arxiv_2304_12121/ChocolateBars.lean) — Brown's coupled recurrence system (Theorem 1), eliminated recurrences (Equations (2.1)–(2.2)), Table 1 values, $r_2(n) = n(2n - 1)$, and the column alternating binomial recurrence (Theorem 2) (Sections 2–3).
 - [`ChocolateDiagonals.lean`](Papers/arxiv_2304_12121/ChocolateDiagonals.lean) — Polynomiality of columns ($r_k(n)$ of degree $2k - 2$), explicit diagonals $k = 0, 1, 2$, and general near-top diagonal polynomiality ($r_{2n - k}(n)$ of degree $k$ with leading coefficient $3^k / k!$, Theorem 3) (Section 3).

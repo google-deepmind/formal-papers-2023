@@ -48,7 +48,7 @@ Lean 4 formalization of Giulia Ferrandi and Michiel E. Hochstenbach,
 
 ### Paper Modules (`namespace Papers.arxiv_2308_15145`)
 
-- [Papers/arxiv_2308_15145.lean](Papers/arxiv_2308_15145/) — root export umbrella.
+- [Papers/arxiv_2308_15145/](Papers/arxiv_2308_15145/) — root export umbrella.
 - [Defs.lean](Papers/arxiv_2308_15145/Defs.lean) — quadratic objective/gradient (`quadObj`, `quadGrad`, `sdStep`,
   `quadObjEuclidean`), BB1/BB2 stepsizes (`bb1Step`, `bb2Step`, `secantBB1Inv`, `secantBB2Step`),
   and stored matrix relations (`gradMatrix`, `stepMatrix`, `gradDiffMatrix`, `diffMatrixK`,

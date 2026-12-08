@@ -35,7 +35,7 @@ require `x ≠ 0`.
 
 ## Module Map (`namespace Papers.arxiv_2307_14513`)
 
-- [`Papers/arxiv-2307.14513.lean`](Papers/arxiv_2307_14513/): Public umbrella re-exporting all six
+- [`Papers/arxiv_2307_14513/`](Papers/arxiv_2307_14513/): Public umbrella re-exporting all six
   paper modules.
 - [`Defs.lean`](Papers/arxiv_2307_14513/Defs.lean):
   - Hartshorne `I`-cofiniteness (`IsCofinite`), subcategory $\mathscr{C}(R, I)_{cof}$

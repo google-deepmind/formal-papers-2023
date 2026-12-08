@@ -48,7 +48,7 @@ All declarations live in `namespace Papers.arxiv_2305_00568` and build directly 
 - `Papers/arxiv_2305_00568/DomainWallExamples.lean`: Corollary 4.1 (`dwCounterexample`,
   `k = 1, l = 4`, strict local minima) and a complete formal analysis of the paper's `k = 2, l = 3`
   matrix Eq. (31) (`dwPaperEq31`) under both strict and weak local minima.
-- `Papers/arxiv_2305_00568.lean`: Top-level re-export module.
+- `Papers/arxiv_2305_00568/`: Top-level re-export module.
 
 ## Paper-to-Lean Correspondence
 

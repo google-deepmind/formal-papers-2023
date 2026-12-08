@@ -246,7 +246,7 @@ by explicit counterexamples under standard Lean axioms; see `## Formalization No
 
 | Module | Source correspondence | Role |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2306_17644.lean` | Whole paper | Top-level re-export umbrella |
+| `Papers/arxiv_2306_17644/` | Whole paper | Top-level re-export umbrella |
 | `Papers/arxiv_2306_17644/Defs.lean` | Sec. 2, Sec. 3.2 (Eqs. (19), (21)–(22), (39)) | Pore cells, fluid properties, double well, stress & boundary operators |
 | `Papers/arxiv_2306_17644/PoreScaleModels.lean` | Sec. 2.1–2.2 (Eqs. (1)–(9)) | Sharp- and diffuse-interface models, equivalences, hydrostatic witness |
 | `Papers/arxiv_2306_17644/NonDimensional.lean` | Sec. 3.1 (Eqs. (12)–(18)), App. B | Reference scales, dimensionless numbers, scaling calculus, equivalence |

@@ -50,7 +50,7 @@ All formalized definitions, propositions, lemmas, and theorems across Sections I
 
 ## Module Map
 
-- `Papers/arxiv_2307_09232.lean`: root umbrella module re-exporting the entire formalization.
+- `Papers/arxiv_2307_09232/`: root umbrella module re-exporting the entire formalization.
 - `Papers/arxiv_2307_09232/ChannelModel.lean`: 3D localization geometry (`groundPoint`, `linkDistance`, `timeOfArrival`, `totalToA`, `irsDirection`), ULA steering vectors and first/second derivative orthogonality and curvature identities, BS–IRS–target–sensor cascaded channels (`channelB2I`, `channelI2S`), and maximum-ratio BS transmit beamforming optimality (`optimalBsBeamformer`, `bs_beamforming_gain_le`, `receivedSignal_after_cancellation_and_opt_beamformer`) (Section II.A–B).
 - `Papers/arxiv_2307_09232/PositionFisher.lean`: channel-to-position coordinate transformation `positionToChannel`, exact Jacobian matrix `channelPosJacobian`, Fréchet derivative proof `hasFDerivAt_positionToChannel`, Fisher information matrix congruence `positionFisherMatrix`, nonsingularity and positive definiteness (`det_channelPosJacobian`, `positionFisherMatrix_posDef_channelPosJacobian`), and localization Cramér–Rao bound `crbPosition` (Section II.C).
 - `Papers/arxiv_2307_09232/SlepianBangs.lean`: continuous-time circularly symmetric complex Gaussian log-likelihood differentiation (`slepianBangs_logLik_hasDerivAt`, `slepianBangs_neg_score_hasDerivAt`), zero-mean noise Hessian expectation (`slepianBangs_neg_hessian_eq`), positive semidefiniteness (`slepianBangsFisherMatrix_posSemidef`), and chain-rule congruence (`slepianBangsFisherMatrix_chain_rule`) (Section II.C).

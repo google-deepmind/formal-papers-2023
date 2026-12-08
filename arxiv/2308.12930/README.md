@@ -22,7 +22,7 @@ None.
   <https://creativecommons.org/licenses/by/4.0/legalcode>)
 * **Disclaimer of Warranties:** The source work is provided without warranties under Section 5
   of CC BY 4.0 (<https://creativecommons.org/licenses/by/4.0/legalcode>).
-* **Modifications / Adaptation Notice:** These Lean 4 modules (`Papers/arxiv_2308_12930.lean` and
+* **Modifications / Adaptation Notice:** These Lean 4 modules (`Papers/arxiv_2308_12930/` and
   `Papers/arxiv_2308_12930/*.lean`) together with `README.md` are an AI-generated
   formalization adapted from the source preprint, translating its definitions, lemmas, and theorems
   into machine-checked Lean 4 proofs. No endorsement by or affiliation with the original author or
@@ -71,4 +71,4 @@ axioms:
 | Section 2 (Eq. (1), Eq. (2)) | `Papers/arxiv_2308_12930/Group.lean` | `GLGroup`, `glGroupEquivFreeProd`, `sigma`, `gamma`, `one_sub_algA_mul_sigma`, `sigma_sq`, `one_sub_algA_mul_gamma` |
 | Section 2 (Eq. (3), Lemma 2.1, Theorem 2.2) | `Papers/arxiv_2308_12930/RelationModule.lean` | `RelMod`, `genD`, `genE`, `genE_ne_zero`, `nontrivial_relMod`, `genD_rsmul_sigma`, `genE_rsmul_one_sub_algA`, `lemma_calc`, `genX`, `coeffD`, `genD_eq_sum_coeffD_rsmul_genX`, `span_genX_eq_top` |
 | Section 3 (Lemma 3.1, Theorem 3.2) | `Papers/arxiv_2308_12930/D2Complex.lean` | `CayleyComplex`, `c2IsoFreeRelIdx`, `hatX`, `alphaCycle`, `alphaCycle_d_eq_zero`, `c2FactorIso`, `c2Basis_factor`, `D2ThreeComplex`, `isD2Complex_d2ThreeComplex`, `cwEulerChar_d2ThreeComplex`, `theorem_d2_three_complex`, `d2ThreeComplex_two_three_five_witness` |
-| Umbrella export | `Papers/arxiv_2308_12930.lean` | Re-exports `Group`, `RelationModule`, `D2Complex` |
+| Umbrella export | `Papers/arxiv_2308_12930/` | Re-exports `Group`, `RelationModule`, `D2Complex` |

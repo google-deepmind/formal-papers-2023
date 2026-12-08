@@ -51,7 +51,7 @@ This package formalizes **100%** of the compiled mathematical content of `arXiv:
 
 ## Modules
 
-- [`Papers/arxiv-2305.13116.lean`](Papers/arxiv_2305_13116/) — top-level re-export umbrella.
+- [`Papers/arxiv_2305_13116/`](Papers/arxiv_2305_13116/) — top-level re-export umbrella.
 - [`Defs.lean`](Papers/arxiv_2305_13116/Defs.lean) — distortion measures, finite/infinite common-randomness codes, induced laws, achievability sets, uniform integrability, single-letter domains/regions, and non-vacuity witnesses.
 - [`RealismEquivalence.lean`](Papers/arxiv_2305_13116/RealismEquivalence.lean) — Dobrushin resampling equivalence (Remark 6 and Theorem 5).
 - [`Converse.lean`](Papers/arxiv_2305_13116/Converse.lean) — single-letter time-sharing converse for $\overline{\mathcal{A}_{D,\infty,\mathrm{perf}}} \subseteq \overline{\mathcal{S}_{D,\infty}}$.

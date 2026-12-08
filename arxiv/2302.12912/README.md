@@ -116,7 +116,7 @@ The notes below record all statement discrepancies, tacit domain/regularity hypo
 | [DiminishingCounterexample.lean](Papers/arxiv_2302_12912/DiminishingCounterexample.lean) | Section 4.2 | Concrete 2D counterexamples `diminishing_limit_le_counterexample` (`f₀(x^1) < f₀(x^*)`) and `remark_three_zero_counterexample` (`k = 0`) |
 | [RobustRegularizer.lean](Papers/arxiv_2302_12912/RobustRegularizer.lean) | Section 5 | Box domain `boxDomain`, polyhedral uncertainty set `uncertaintySet` (Eq. (5.4)), closed-form `Convex.supportFun` evaluation `supportFun_uncertaintySet_eq_sum_abs` (Eq. (5.3)), verification of `(A2)`–`(A4)` |
 | [RobustSubproblemLP.lean](Papers/arxiv_2302_12912/RobustSubproblemLP.lean) | Section 5 | Weak and strong LP duality (`evalg_weak_duality`, `evalg_strong_duality`), equivalence of the direction-finding subproblem and its LP dual reformulation (`gapFun_eq_sInf_vproblem2`), joint 2D instantiation `robustExample_joint_instantiation` |
-| [../arxiv_2302_12912.lean](Papers/arxiv_2302_12912/) | Root export | Top-level module re-exporting all 11 submodules |
+| [Papers/arxiv_2302_12912/](Papers/arxiv_2302_12912/) | Root export | Top-level module re-exporting all 11 submodules |
 
 ## Building and Checking
 

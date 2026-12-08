@@ -41,7 +41,7 @@ This formalization covers all definitions, rule systems, lemmas, worked examples
 
 ## Module Structure
 
-- `Papers/arxiv_2309_00486.lean`: top-level umbrella exporting all modules of the formalization.
+- `Papers/arxiv_2309_00486/`: top-level umbrella exporting all modules of the formalization.
 - `Papers/arxiv_2309_00486/SyntaxSemantics.lean`: Sections 2.1–2.3 (modal syntax, Dyckhoff weight, generalised Hilbert system $\mathsf{iSLH}$, and Kripke semantics).
 - `Papers/arxiv_2309_00486/SequentCalculus.lean`: Section 2.4 and Section 3 (part 1) ($\mathsf{G4iSLt}$ proof trees, height, rule properties, Kripke soundness, permutation, exchange, and weakening).
 - `Papers/arxiv_2309_00486/Invertibility.lean`: Section 3 (parts 2–3) (height-preserving left-unboxing $(\boxtimes)$, modal constructors, $(\Box{\to}\mathrm{LIR})$, $({\to}{\to}\mathrm{LIR})$, and Lemma 2 invertibility).

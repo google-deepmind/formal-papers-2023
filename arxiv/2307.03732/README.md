@@ -26,7 +26,7 @@ the literal claims; see [Formalization Notes](#formalization-notes).
 
 ## Module Map
 
-The umbrella module [`Papers/arxiv-2307.03732.lean`](Papers/arxiv_2307_03732/) re-exports all 17
+The umbrella module [`Papers/arxiv_2307_03732/`](Papers/arxiv_2307_03732/) re-exports all 17
 paper modules:
 
 - [`KaramataAppendix.lean`](Papers/arxiv_2307_03732/KaramataAppendix.lean): Appendix A Karamata regular-variation and

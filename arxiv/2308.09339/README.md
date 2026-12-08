@@ -51,7 +51,7 @@ Notes on statement discrepancies and domain clarifications encountered when form
 
 ## Module Map
 
-- [Papers/arxiv_2308_09339.lean](Papers/arxiv_2308_09339/): top-level barrel exporting all paper modules.
+- [Papers/arxiv_2308_09339/](Papers/arxiv_2308_09339/): top-level barrel exporting all paper modules.
 - [Defs.lean](Papers/arxiv_2308_09339/Defs.lean): shrinkage priors `priorKappa`, `halfCauchyPriorKappa`, modifier functions `logAdjustedH` and `hypergeometricH`, regularity assumptions `RegularPriorAssumptions`, marginal finiteness `MarginalFiniteCond`, induced prior `priorBeta`, marginal density `marginalDensity` (`radialMarginal`), shrinkage factor `shrinkageFactor`, Bayes estimator `bayesEstimator`, quadratic risk `quadraticRisk`, minimaxity predicate `IsMinimaxGaussianMean`, and functionals `logDerivRatio`, `runningInfH`, `excessH`.
 - [PriorProperties.lean](Papers/arxiv_2308_09339/PriorProperties.lean): half-Cauchy scale change of variables (Section 1, Eq. (1.4)), Lemma 2.1 prior propriety (`priorKappa_integrableOn`) and marginal representation/finiteness (`marginalDensity_eq_integral`), differentiation under the integral sign, and Tweedie's formula (`tweedie_bayesEstimator`).
 - [GaussianMinimaxRisk.lean](Papers/arxiv_2308_09339/GaussianMinimaxRisk.lean): Lemma 3.1 monotone/antitone correlation inequalities (`integral_mul_ge_mul_integral_of_monotone`), exact Gaussian location minimax risk `p` via `ProbabilityTheory.minimaxRisk` (`minimaxRisk_gaussianLocation_eq`), and Stein's unbiased risk identity.

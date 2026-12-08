@@ -37,7 +37,7 @@ The notes below record one statement discrepancy encountered while formalizing P
 
 ## Verification Scope
 
-All declarations in `Papers/arxiv_2303_16953.lean` and `Papers/arxiv_2303_16953/*.lean` live inside `namespace Papers.arxiv_2303_16953` and are verified under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with no external `megatheorem` axioms and no open-conjecture hypotheses.
+All declarations in `Papers/arxiv_2303_16953/` and `Papers/arxiv_2303_16953/*.lean` live inside `namespace Papers.arxiv_2303_16953` and are verified under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with no external `megatheorem` axioms and no open-conjecture hypotheses.
 
 - **Formalized mathematical content (Sections 2–5)**:
   - **Section 2 & Section 3.1**: Deterministic and stochastic 2D Helmholtz PDEs, outgoing Sommerfeld radiation condition and Rellich uniqueness, inverse random source formulations `IP1`–`IP3`, medium-independence of the two-stage pipeline, outgoing 2D Hankel Green's function $G_\kappa(x, y) = -\frac{\mathrm{i}}{4} H_0^{(1)}(\kappa \lVert x - y \rVert)$, infinite-dimensional spatial white noise $\dot{W}$ constructed via an isonormal Gaussian process on $L^2(D)$, mild solution representation, and the exact first- and second-moment Fredholm integral equations of the first kind.
@@ -58,4 +58,4 @@ All declarations in `Papers/arxiv_2303_16953.lean` and `Papers/arxiv_2303_16953/
 | Sec. 4.1 & Sec. 4.2 (PCA & DMD) | `Papers/arxiv_2303_16953/PCADMD.lean` | `pcaPrincipalModes_eckartYoung_optimality`, `pca_isLeastSquaresSol_pinv`, `dmdExactGain_eq_mul_pinv`, `dmdReducedOp_eigenvector_koopman`, `dmdProjectedPredict_eq_proj_dmdExactPredict`, `dmdProjectedPredict_eq_dmdExactPredict_iff_range` |
 | Sec. 4.3 & Sec. 4.4 (U-Net & Pix2pix cGAN) | `Papers/arxiv_2303_16953/NeuralStage.lean` | `UNetNetwork`, `UNetNetwork.eval`, `expectedL1Loss_eq_zero_iff`, `PatchGANDiscriminator`, `cganLoss`, `pix2pixLoss`, `goodfellow_optimal_discriminator_maximizes`, `exists_pix2pix_minimax_solution` |
 | Sec. 5 (Experiment geometry & benchmark profiles) | `Papers/arxiv_2303_16953/ExperimentGeometry.lean` | `hExpr_pos`, `continuous_etaExpr`, `closure_sourceSquare_subset_ball_two`, `closedBall_subset_sourceSquare`, `measurementCircle_two_subset_pmlInterior`, `l1RelativeError`, `neuralStage_intended_domain_witness` |
-| Umbrella export | `Papers/arxiv_2303_16953.lean` | Re-exports all six paper modules |
+| Umbrella export | `Papers/arxiv_2303_16953/` | Re-exports all six paper modules |

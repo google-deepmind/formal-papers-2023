@@ -151,7 +151,7 @@ counterexamples and adjusted formulations in `## Formalization Notes`.
 
 ## Module Map
 
-- [`Papers/arxiv-2310.05992.lean`](Papers/arxiv_2310_05992/) — root export module importing all
+- [`Papers/arxiv_2310_05992/`](Papers/arxiv_2310_05992/) — root export module importing all
   formalized sections.
 - [`Defs.lean`](Papers/arxiv_2310_05992/Defs.lean) — weak measurability (`IsWeaklyMeasurableFamily`), continuous and
   `V`-controlled frame operators (`contFrameOp`, `controlledFrameOp`), `V`-controlled continuous

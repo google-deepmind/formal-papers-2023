@@ -5,7 +5,7 @@
 Lean 4 formalization of Sergey M. Sergeev, *"On difference equations with `$B$'-type solitons on
 three dimensional lattice"* (`arXiv:2303.17726v1`, `main.tex`),
 contained in `namespace Papers.arxiv_2303_17726` and exported via
-[Papers/arxiv_2303_17726.lean](Papers/arxiv_2303_17726/).
+[Papers/arxiv_2303_17726/](Papers/arxiv_2303_17726/).
 
 ## Source & Attribution
 
@@ -75,7 +75,7 @@ contained in `namespace Papers.arxiv_2303_17726` and exported via
 
 | File | Paper section(s) | Main formal content |
 | :--- | :--- | :--- |
-| [Papers/arxiv_2303_17726.lean](Papers/arxiv_2303_17726/) | Umbrella | Publicly imports and exports all six submodules |
+| [Papers/arxiv_2303_17726/](Papers/arxiv_2303_17726/) | Umbrella | Publicly imports and exports all six submodules |
 | [EulerLattice.lean](Papers/arxiv_2303_17726/EulerLattice.lean) | Sec. 1–2 (Eqs. (1.1)–(2.5)) | `SO(3)` Euler decompositions, opposite-order flip, `R`-map, 3D lattice equation (2.4), source-typo counterexamples |
 | [ThetaFunctions.lean](Papers/arxiv_2303_17726/ThetaFunctions.lean) | Sec. 3 (Eqs. (3.5)–(3.7)), Eq. (4.1) | Cross-ratios, shift exponents, AKP/BKP/KdV phases, recursive/sum/determinant/Pfaffian theta functions |
 | [BKPFactorization.lean](Papers/arxiv_2303_17726/BKPFactorization.lean) | Sec. 3, Statements 3.1 & 3.2 (Eqs. (3.13), (3.16)–(3.17)) | Rank-one alternating determinant lemma and arbitrary-genus factorizations $\Theta_A = \tau_B^2$, $\Theta_A = \tau_B \tau_{B,k}$ |

@@ -22,7 +22,7 @@ Formalization in Lean 4 of the paper by L-E. Persson, V. Tsagareishvili, and G. 
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2308_04403.lean` | Root export module re-exporting all formalization modules |
+| `Papers/arxiv_2308_04403/` | Root export module re-exporting all formalization modules |
 | `Papers/arxiv_2308_04403/Basic.lean` | Section 2 definitions (`IsOrthonormalSystemOnUnit`, `totalVariationOnUnit`, Banach space `AbsContUnitSpace`, `IsInLittleL2`, `HasWeightGrowth`, `fourierCoeff`, `kernelQ`, `functionalU`, `supPartialKernelIntegral`, `IsBoundedFunctionalSeq`), Lemma 1.1 (`lemma_1_1`), and $L^2$/bounded-variation estimates |
 | `Papers/arxiv_2308_04403/MainBounds.lean` | Section 3 main results: uniform boundedness on $BV([0, 1])$ (`theorem_3_1`, `theorem_3_1_bound`, `theorem_3_1_limsup_lt_top`) and sharpness in the Banach space $A$ (`theorem_3_2`, `theorem_3_2_limsup_eq_top`) |
 | `Papers/arxiv_2308_04403/Applications.lean` | Section 4 applications: square-summability of weighted Fourier coefficients (`theorem_3_3`), almost-everywhere convergence (`corollary_3_4`, `remark_unit_weights`), sharpness for non-zero $g \in A$ (`theorem_3_5`), uniform $O(1/n)$ antiderivative criterion (`theorem_4_1`, `theorem_4_1_bound`), and the classical trigonometric orthonormal system witness (`trigSystem`, `isOrthonormalSystemOnUnit_trigSystem`, `trigSystem_antideriv_bound`, `theorem_4_1_trigSystem`, `isBoundedFunctionalSeq_trigSystem`) |

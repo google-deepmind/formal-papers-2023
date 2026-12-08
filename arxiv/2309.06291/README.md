@@ -16,7 +16,7 @@
 
 ## Overview & Architecture
 
-This directory contains a `0`-`sorry` Lean 4 (`v4.36.0`, `module` system) formalization of Mutlubas and Freire (`arXiv:2309.06291`), re-exported through the root umbrella module `Papers/arxiv-2309.06291.lean` inside `namespace Papers.arxiv_2309_06291`. Every sound definition, lemma, proposition, theorem, and remark of the paper is proved strictly under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with `0` megatheorem axioms; see `## Axioms` for the exact dependency list and `## Formalization Notes` for verified source discrepancies and their machine-checked counterexamples.
+This directory contains a `0`-`sorry` Lean 4 (`v4.36.0`, `module` system) formalization of Mutlubas and Freire (`arXiv:2309.06291`), re-exported through the root umbrella module `Papers/arxiv_2309_06291/` inside `namespace Papers.arxiv_2309_06291`. Every sound definition, lemma, proposition, theorem, and remark of the paper is proved strictly under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with `0` megatheorem axioms; see `## Axioms` for the exact dependency list and `## Formalization Notes` for verified source discrepancies and their machine-checked counterexamples.
 
 ### Paper Modules (`Papers/arxiv-2309.06291/`)
 
@@ -37,7 +37,7 @@ This directory contains a `0`-`sorry` Lean 4 (`v4.36.0`, `module` system) formal
 
 ## Source-to-Lean Correspondence Table
 
-All declarations below reside in `namespace Papers.arxiv_2309_06291` (unless prefixed with `MovingFrame.` or `PeriodicBessel.`) and are re-exported by `Papers/arxiv-2309.06291.lean`.
+All declarations below reside in `namespace Papers.arxiv_2309_06291` (unless prefixed with `MovingFrame.` or `PeriodicBessel.`) under `Papers/arxiv_2309_06291/`.
 
 | Source Item (`main.tex`) | Description | Lean 4 Declaration(s) | Module |
 | :--- | :--- | :--- | :--- |

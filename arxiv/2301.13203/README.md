@@ -34,7 +34,7 @@ documented with formal counterexamples/disproofs and sharp repairs in
 
 ## Module Map
 
-Exported via `Papers/arxiv_2301_13203.lean`:
+Exported via `Papers/arxiv_2301_13203/`:
 
 | Module | Paper Section | Key Contents |
 |---|---|---|

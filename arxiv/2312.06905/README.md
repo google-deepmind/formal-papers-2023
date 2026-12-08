@@ -64,7 +64,7 @@ Five mathematical discrepancies in the source preprint (in Examples 3.3, 3.6, an
 
 ## Module Map
 
-- [`Papers/arxiv_2312_06905.lean`](Papers/arxiv_2312_06905/) — Root module re-exporting the formalization.
+- [`Papers/arxiv_2312_06905/`](Papers/arxiv_2312_06905/) — Root module re-exporting the formalization.
 - [`Papers/arxiv_2312_06905/Basic.lean`](Papers/arxiv_2312_06905/Basic.lean) — Continuous frames (Definition 2.1, eq. `(2.1)`), controlled and bi-controlled continuous frames, continuous biframes (Definition 3.1, eq. `(3.1)`), Parseval continuous biframes, the weak (Pettis) biframe operator `biframeOperator`, pair frames, dual and `g`-dual frames, biorthogonality, Riesz bases, orthonormal biframe orbits `[e]`, continuous biframe-Riesz (`b`-Riesz) bases, and Neumann-series invertibility (Theorem 2.4).
 - [`Papers/arxiv_2312_06905/OperatorCalculus.lean`](Papers/arxiv_2312_06905/OperatorCalculus.lean) — Complex sesquilinear polarization for continuous biframes, positive-operator norm inequality (eq. `(3.4)`), strict positivity of `biframeOperator`, converse biframe construction from strictly positive biframe operators, and the Musazadeh–Khandani operator factorization (Proposition 2.5).
 - [`Papers/arxiv_2312_06905/BiframeOperator.lean`](Papers/arxiv_2312_06905/BiframeOperator.lean) — Specializations to continuous and controlled frames (Remark 3.2), positivity, invertibility, and symmetry of continuous biframes (Theorem 3.5, Corollary 3.7), weak and Bochner reconstruction formulas (Theorem 3.8), repaired operator characterization of continuous biframes (Theorem 3.10), Riesz-basis invariance (Theorem 3.11), and operator-action characterizations (Theorem 3.13, Corollary 3.14, Remark 3.15).

@@ -26,7 +26,7 @@ and all declarations live inside `namespace Papers.arxiv_2302_11426`.
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2302_11426.lean` | Umbrella module exporting all submodules. |
+| `Papers/arxiv_2302_11426/` | Umbrella module exporting all submodules. |
 | `Papers/arxiv_2302_11426/Defs.lean` | Quantitative items, itemsets, patterns, q-sequences, datasets, utilities, utility matrices, remaining utilities, and matching (Definitions 1–8). |
 | `Papers/arxiv_2302_11426/Utilities.lean` | Pattern occurrences, ending q-item maximum utilities, sequence utilities, supports, HUSPs, FHUSPs, and CHUSPs (Definitions 9–15). |
 | `Papers/arxiv_2302_11426/Pruning.lean` | I-/S-extensions, LQS-tree reachability, SWU, PEU, RSU, Theorems 1–3, and maximal closure (Definitions 19–22, Theorems 1–3). |

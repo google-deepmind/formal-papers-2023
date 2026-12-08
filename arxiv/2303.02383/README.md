@@ -79,7 +79,7 @@ All theorems are proved under standard Lean axioms (`propext`, `Classical.choice
 
 | File | Scope |
 |:--- |:--- |
-| [`../arxiv-2303.02383.lean`](Papers/arxiv_2303_02383/) | Top-level umbrella importing all modules below |
+| [`Papers/arxiv_2303_02383/`](Papers/arxiv_2303_02383/) | Top-level umbrella importing all modules below |
 | [`Equations.lean`](Papers/arxiv_2303_02383/Equations.lean) | `ℓ^r ↪ ℓ^s` embeddings, shifts, discrete Laplacian, DGL/DNLS/AL fields, time scalings, conserved quantities |
 | [`WellPosedness.lean`](Papers/arxiv_2303_02383/WellPosedness.lean) | Banach blow-up alternative, `Proposition thloc`, DNLS & AL conservation laws, `Proposition thlocDNLSAL` |
 | [`Closeness.lean`](Papers/arxiv_2303_02383/Closeness.lean) | Sqrt-regularized Grönwall lemma, `Theorem Theorem:scaledcloseness`, `Theorem Lemma:closeness`, `Theorem Theorem:scaledclosenessAL`, `Corollary JQ` |

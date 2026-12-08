@@ -43,7 +43,7 @@ Formalizes every definition, lemma, remark, example, case split, and theorem of 
 
 ### Paper Formalization (`Papers/arxiv_2305_02754`)
 
-- [`Papers/arxiv_2305_02754.lean`](Papers/arxiv_2305_02754/): Root module re-exporting all formalization components.
+- [`Papers/arxiv_2305_02754/`](Papers/arxiv_2305_02754/): Root module re-exporting all formalization components.
 - [`Papers/arxiv_2305_02754/DigammaLemmas.lean`](Papers/arxiv_2305_02754/DigammaLemmas.lean):
   - **Section 1 Eq. (1.2), Lemma 2.1, and full Lemma 2.2**: 1-to-1 recalls inside `namespace Papers.arxiv_2305_02754` of Ivády's inequalities and equality loci (`ivady_beta_lower`, `ivady_beta_upper`, `ivady_beta_lower_eq_iff`, `ivady_beta_upper_eq_iff`), Alzer's digamma bound (`alzer_digamma_sub_gt`), and Yang's full sharp trigamma/tetragamma chains and best-possible constant characterizations (`lemma_2_2_trigamma`, `lemma_2_2_tetragamma`, `yangTrigammaApprox_a1_best`, `yangTrigammaApprox_a2_best`, `yangTetragammaApprox_a3_best`, `yangTetragammaApprox_a1_best`).
 - [`Papers/arxiv_2305_02754/PosNegPolynomial.lean`](Papers/arxiv_2305_02754/PosNegPolynomial.lean):

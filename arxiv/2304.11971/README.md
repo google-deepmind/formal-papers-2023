@@ -69,7 +69,7 @@ This formalization covers **all** compiled definitions, lemmas, claims, theorems
 
 | Module | Contents |
 |---|---|
-| `Papers/arxiv_2304_11971.lean` | Root export module re-exporting all nine submodules |
+| `Papers/arxiv_2304_11971/` | Root export module re-exporting all nine submodules |
 | `Papers/arxiv_2304_11971/Basic.lean` | Section 2.1 notation (`infectedSet`, `interedgesCount`, `avgDeg`, `avgSqDeg`, `uniSubsetMeasure`, `expectedInfected`, `expectedInfectedRand`), Definitions 2.1, 2.2, 2.10, property `(*)`, Remark 2.11, and Lemma 3.1 |
 | `Papers/arxiv_2304_11971/Asymptotics.lean` | Boundary limits ($\beta \to 0, 1$), small-$\beta$ expansion Eq. (1), and large-$\beta$ expansion Eq. (2) under property `(*)` (both $|S| \ge 2$ and singleton $|S| = 1$) |
 | `Papers/arxiv_2304_11971/WeakSwitchover.lean` | Theorem 2.3 (a), (b) singleton case, multi-seed repair, and 4-vertex counterexample; Theorem 2.4 (a), (b); Remark 2.5; Corollary 2.6 |

@@ -25,7 +25,7 @@ This formalization establishes the mathematical theory of topological phases and
 
 ## Modules
 
-- `Papers/arxiv_2312_08518.lean` — Top-level public umbrella module.
+- `Papers/arxiv_2312_08518/` — Top-level public umbrella module.
 - [`Papers/arxiv_2312_08518/Defs.lean`](Papers/arxiv_2312_08518/Defs.lean) — Shared definitions for the 1D and 2D periodic and interface spring-mass systems.
 - [`Papers/arxiv_2312_08518/ArgAndZak.lean`](Papers/arxiv_2312_08518/ArgAndZak.lean) — 1D Bloch eigenpairs, Lemma 1 (`arg`), and Lemma 2 (`Zak_lemma`).
 - [`Papers/arxiv_2312_08518/OneDEdgeModes.lean`](Papers/arxiv_2312_08518/OneDEdgeModes.lean) — 1D transfer matrices and Theorem 1 (`one_d_main_thm`).

@@ -29,7 +29,7 @@ Every definition, theorem, proposition, corollary, and numbered inequality in `m
 
 ## Module Map
 
-- `Papers/arxiv_2308_05188.lean`: Root umbrella module re-exporting all nine paper modules.
+- `Papers/arxiv_2308_05188/`: Root umbrella module re-exporting all nine paper modules.
 - `Papers/arxiv_2308_05188/PointConfigurationBasic.lean`: Configuration Mahler measure $\mathfrak{M}(\boldsymbol{\alpha})$ and discriminant magnitude $|\Delta_{\boldsymbol{\alpha}}|$ on `Fin d → EuclideanSpace ℝ (Fin k)`, permutation invariance, inductive cons formula, and closed-ball bound $(2r)^{q(q-1)}$.
 - `Papers/arxiv_2308_05188/PointConfiguration.lean`: Section 2's discrete logarithmic energy inequality $\mathfrak{M}(\boldsymbol{\alpha})^{2d - 3} \ge (2r)^{d(1 - d)} |\Delta_{\boldsymbol{\alpha}}|$ for Euclidean point configurations whose points outside the closed ball of radius $r \ge 1$ occur in equal-norm pairs.
 - `Papers/arxiv_2308_05188/PointConfigurationSharpness.lean`: Sharpness of the exponent $2d - 3$ for Euclidean point configurations (`\label{thm:mainresultforvecs}`, `main.tex` line 628).

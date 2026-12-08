@@ -18,7 +18,7 @@ All formalizable definitions, worked examples, lemmas, corollaries, and theorem 
 - **Source**: [https://arxiv.org/abs/2310.14426v3](https://arxiv.org/abs/2310.14426v3) (`arXiv:2310.14426v3`; submitted to arXiv `2023-11-18`, manuscript LaTeX header dated November 19, 2023; compiled `main.tex`, lines 1–523 up to `\end{document}`; published in *Palestine Journal of Mathematics* 14 (2025), 213–216, arXiv metadata updated `2025-03-03`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) — [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/), legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Both the source preprint and this adapted formalization are provided without warranties of any kind (see Section 5 of CC BY 4.0, [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2310_14426.lean` and `Papers/arxiv_2310_14426/*.lean`), and `README.md` are an AI-generated Lean 4 formalization adapted from the source preprint, translating its mathematical definitions, worked examples, lemmas, corollaries, and theorem statements and proofs into machine-checked Lean 4. No endorsement by or affiliation with the original author or copyright holder is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2310_14426/` and `Papers/arxiv_2310_14426/*.lean`), and `README.md` are an AI-generated Lean 4 formalization adapted from the source preprint, translating its mathematical definitions, worked examples, lemmas, corollaries, and theorem statements and proofs into machine-checked Lean 4. No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Scope
 
@@ -38,7 +38,7 @@ All declarations below are scoped inside `namespace Papers.arxiv_2310_14426`.
 | Section 2, Corollary 1 (unlabelled) | `324–335` | `Papers/arxiv_2310_14426/GreedyBh.lean` | `Papers.arxiv_2310_14426.Nat.geomPartialSumFinset`, `Papers.arxiv_2310_14426.Nat.geomPartialSumSet`, `Papers.arxiv_2310_14426.Nat.isAddSidonOfOrder_geomPartialSumSet`, `Papers.arxiv_2310_14426.Nat.infinite_geomPartialSumSet` |
 | Section 2, Corollary 2 (`Bh-third:lemma:ak`) | `337–358` | `Papers/arxiv_2310_14426/GreedyBh.lean` | `Papers.arxiv_2310_14426.Nat.greedyBhSeq_le_sum_range_pow`, `Papers.arxiv_2310_14426.Nat.greedyBhSeq_lt_zpow_rat`, `Papers.arxiv_2310_14426.Nat.greedyBhSeq_lt_zpow_real`, `Papers.arxiv_2310_14426.Nat.greedyBhSeq_lt_pow_nat` |
 | Section 2, Theorem 1 (`Bh-third:theorem`) & $a_4(h)$ bound | `362–451` | `Papers/arxiv_2310_14426/ThirdElement.lean` | `Papers.arxiv_2310_14426.Nat.not_isAddSidonOfOrder_insert_greedyBhPrefix_two_of_coeff`, `Papers.arxiv_2310_14426.Nat.greedyBhSeq_three_ne_sq_add`, `Papers.arxiv_2310_14426.Nat.greedyBhSeq_three_ne_of_lt_sq_add`, `Papers.arxiv_2310_14426.Nat.greedyBhSeq_three`, `Papers.arxiv_2310_14426.Nat.greedyBhSeq_initial_chain`, `Papers.arxiv_2310_14426.Nat.greedyBhSeq_four_le`, `Papers.arxiv_2310_14426.Nat.exists_infinite_B3_greedy_witness` |
-| Umbrella export | `138–523` | `Papers/arxiv_2310_14426.lean` | Exports `BhSets`, `Examples`, `GreedyBh`, and `ThirdElement` |
+| Umbrella export | `138–523` | `Papers/arxiv_2310_14426/` | Exports `BhSets`, `Examples`, `GreedyBh`, and `ThirdElement` |
 
 ## Reusable Infrastructure Used
 

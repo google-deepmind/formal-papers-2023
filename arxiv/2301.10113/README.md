@@ -29,7 +29,7 @@ This formalization covers all definitions, assumptions, lemmas, propositions, th
 
 ## Module Structure
 
-All paper-specific declarations live inside `namespace Papers.arxiv_2301_10113` and are exported by `Papers/arxiv_2301_10113.lean`.
+All paper-specific declarations live inside `namespace Papers.arxiv_2301_10113` under `Papers/arxiv_2301_10113/`.
 
 | Module | Paper Sections & Key Results |
 | :--- | :--- |

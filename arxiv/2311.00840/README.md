@@ -31,7 +31,7 @@ Note on proof strengthenings: because `ε / (τ(1 - τ)) ≤ 1` holds uniformly 
 
 ## Module Structure
 
-- `Papers/arxiv_2311_00840.lean`: root umbrella module re-exporting all submodules.
+- `Papers/arxiv_2311_00840/`: root umbrella module re-exporting all submodules.
 - `Papers/arxiv_2311_00840/Defs.lean`: problem definitions (`IsGoodInterval`, `MonotonicNBSInstance`, `fixedNoiseProbs`, `fixedNoiseInstance`), closed-form BAC capacity/optimizer/multipliers and Lemma A.1 (`bacCapacity`, `bacOptQ`, `dFactor`), adaptive query trees and randomized query algorithms (`QueryTree`, `RandQueryAlg`), BAC channel (`bacChannel`), and interactive feedback communication protocols (`FeedbackCode`, `SharedRandFeedbackProtocol`).
 - `Papers/arxiv_2311_00840/Capacity.lean`: BAC capacity maximization (`bacOptQ_mem_Ioo`, `bacCapacity_eq_sSup`), Lemma A.2, and the Appendix A optimizer bound `|q - 1/2| ≤ 2ε / (τ(1 - τ))`.
 - `Papers/arxiv_2311_00840/CapacityBounds.lean`: Lemma A.5 and Lemma A.4 (capacity scaling under `(1 - α)ε`).

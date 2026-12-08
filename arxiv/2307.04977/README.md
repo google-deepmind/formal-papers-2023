@@ -186,7 +186,7 @@ theorems.
 
 ## Module Map
 
-- [Papers/arxiv_2307_04977.lean](Papers/arxiv_2307_04977/) — Umbrella module exporting all six
+- [Papers/arxiv_2307_04977/](Papers/arxiv_2307_04977/) — Umbrella module exporting all six
   paper modules.
 - [Papers/arxiv_2307_04977/SystemModel.lean](Papers/arxiv_2307_04977/SystemModel.lean) — NCV motion model `ncvTransitionMatrix` / `ncvProcessCov`,
   sensing measurement model (`aoaMeas`, `delayMeas`, `dopplerMeas`, `basebandEcho`, `measCov`),

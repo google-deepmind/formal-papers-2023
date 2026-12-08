@@ -47,7 +47,7 @@ All general parametric theorems (`theorem_1`, `theorem_1_of_mem_Icc`, `corollary
 
 | Paper Section / Equations | Lean Module | Key Declarations |
 | :--- | :--- | :--- |
-| Root umbrella (`arXiv:2304.09267v1`) | `Papers/arxiv-2304.09267.lean` | Re-exports all three submodules |
+| Root umbrella (`arXiv:2304.09267v1`) | `Papers/arxiv_2304_09267/` | Re-exports all three submodules |
 | Sections 1.1, 2, 7.1–7.4 (`(1.1)`–`(1.6)`, `(2.1)`–`(2.5)`, `(3.1)`–`(3.3)`, `(7.1)`–`(7.6)`) | `Papers/arxiv-2304.09267/Increments.lean` | `hardyLittlewood_asymptotic_2_1`, `hliRemainder`, `hliRemainder_isBigO_littlewood`, `not_printed_eq_2_2`, `not_printed_eq_2_2_eighth`, `ingham_asymptotic_2_3`, `hliRemainder_isBigO_ingham`, `hliRemainder_isBigO_balasubramanian`, `complementaryEulerConst`, `jacobsLadderIncrement`, `jacobsLadderRevIter_strictChain`, `formula_2`, `formula_3_eq_7_2`, `jacobsLadder_add_primeCounting_isEquivalent`, `zetaMeanSq_jacobsLadderRevIter_pred`, `zetaMeanSq_jacobsLadderRevIter_eq`, `not_printed_eq_7_6`, `not_printed_eq_7_6_standard` |
 | Section 3 (`Theorem 1`, `(3.4)`–`(3.6)`, Remarks 9, 11, 12) | `Papers/arxiv-2304.09267/Increments.lean` | `remark_11_expanding_points`, `theorem_1`, `theorem_1_of_mem_Icc`, `theorem_1_ingham`, `theorem_1_balasubramanian`, `jacobsLadderIncrement_isEquivalent` |
 | Section 4 (`Corollaries 1–4`, Remark 1, `(4.1)`–`(4.11)`) | `Papers/arxiv-2304.09267/Increments.lean` | `corollary_1`, `corollary_1_ingham`, `corollary_1_balasubramanian`, `corollary_2_tendsto`, `corollary_2`, `remark_1`, `inv_jacobsLadderRevIter_sub_isBigO`, `corollary_3`, `corollary_3_ingham`, `corollary_3_balasubramanian`, `corollary_4`, `corollary_4_ingham`, `corollary_4_balasubramanian` |

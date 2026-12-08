@@ -21,7 +21,7 @@ Gustavson and Sarah Rosen (`arXiv:2301.08308v1`).
   and Limitation of Liability) of CC BY 4.0
   (https://creativecommons.org/licenses/by/4.0/legalcode).
 - **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2301_08308/`, the
-  umbrella file `Papers/arxiv_2301_08308.lean`, and the accompanying `README.md` file are an
+  umbrella file `Papers/arxiv_2301_08308/`, and the accompanying `README.md` file are an
   AI-generated formalization adapted from `arXiv:2301.08308v1` by translating and formalizing its
   mathematical definitions, algorithm, worked examples, theorems, and proofs in Lean 4. No
   endorsement by or affiliation with the original authors or copyright holders is implied.
@@ -72,7 +72,7 @@ All declarations below reside in `namespace Papers.arxiv_2301_08308`.
 | Section 2 (Theorem 2) & Section 4 (Algorithm 1, Theorem 4) | `Papers/arxiv_2301_08308/ReductionAlgorithm.lean` | `ReductionStep`, `treePotential`, `forestPotential`, `wellFounded_flip_reductionStep`, `reduceTree`, `reduceForest`, `isBranchless_of_mem_reduceForest`, `forestEquivalent_reduceForest`, `theorem4_reductionAlgorithm_witness`, and constructive Theorem 2 (`VolterraEquation.reduceSeparableOfNeZero`, `VolterraEquation.exists_sameKernel_equivalent_isOperatorLinear`, `VolterraEquation.exists_equivalent_isOperatorLinear_of_isSeparable`, `VolterraEquation.theorem2_vanishingFactor_witness`). |
 | Section 5 (Examples 1–2) | `Papers/arxiv_2301_08308/ReductionExamples.lean` | Length-$2$ and length-$3$ iterated wye reductions (`exampleIteratedTwo*`, `exampleIteratedThree*`) and counterexamples/repairs for localized display slips (`not_exampleIteratedTwo_step1_misparenthesized_eq`, `exampleIteratedTwo_step1_operator_eq`, `not_exampleIteratedThree_omitted_a_eq`, `exampleIteratedThree_operator_eq`). |
 | Section 5 (Examples 3–4: three-branch star & five-vertex nested tree) | `Papers/arxiv_2301_08308/ReductionExamplesMulti.lean` | Worked reductions and operator identities for the three-branch star tree (`exampleThreeBranch*`) and five-vertex nested branching tree (`exampleNestedFive*`). |
-| Umbrella | `Papers/arxiv_2301_08308.lean` | Re-exports all ten modules above. |
+| Umbrella | `Papers/arxiv_2301_08308/` | Re-exports all ten modules above. |
 
 ## Formalization Notes
 

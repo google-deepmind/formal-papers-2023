@@ -22,7 +22,7 @@ Stability of Error Bounds for Semi-infinite Convex Constraint Systems in Banach 
 - **Disclaimer of Warranties**: Provided "as-is", without warranties or conditions of any kind,
   as set forth in Section 4(b) of the CC0 1.0 Universal legal code.
 - **Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2302_02279/` (together with
-  `Papers/arxiv_2302_02279.lean` and `README.md`) are an AI-generated formalization adapted from the
+  `Papers/arxiv_2302_02279/` and `README.md`) are an AI-generated formalization adapted from the
   `arXiv:2302.02279v1` LaTeX source (`stability_of_error_bound_for_SCC.tex`).
 - **Non-Endorsement Notice**: Nothing in this repository constitutes or implies endorsement by the
   authors of the source preprint or any affiliated institution.

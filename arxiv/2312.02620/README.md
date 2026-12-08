@@ -22,7 +22,7 @@ Lean 4 formalization of every definition, identity, bijection, worked example, a
 
 ## Module Map
 
-- [../arxiv-2312.02620.lean](Papers/arxiv_2312_02620/): Top-level module re-exporting all 15 submodules of `Papers.arxiv_2312_02620`.
+- [Papers/arxiv_2312_02620/](Papers/arxiv_2312_02620/): Top-level module re-exporting all 15 submodules of `Papers.arxiv_2312_02620`.
 - [GeneratingFunctions.lean](Papers/arxiv_2312_02620/GeneratingFunctions.lean): Analytic $q$-Pochhammer telescoping identities, $q$-binomial theorem (`hasSum_qBinomial`, `tsum_qBinomial`, ), Cauchy antidiagonal convolutions, and Euler / largest-part-bounded / $m$-strict partition generating functions on $\lVert q \rVert < 1$.
 - [GlaisherBijection.lean](Papers/arxiv_2312_02620/GlaisherBijection.lean): Positive-$r$ extension (`glaisherEquiv`) of `Nat.Partition.glaisherBaseEquiv` ($2 \le r$) and link to `Nat.Partition.glaisherOddDistinctEquiv` at $r = 2$, proving Euler's odd/distinct theorem (`card_odds_eq_card_distincts`, ) and Glaisher's theorem (`card_restricted_not_dvd_eq_card_countRestricted`, ) with worked example and sharpness witness at $r = 0$.
 - [FranklinBijection.lean](Papers/arxiv_2312_02620/FranklinBijection.lean): Explicit merge-split-and-conjugation bijection (`franklinEquiv`) proving Franklin's theorem, worked example, and sharpness at $r = 0$.

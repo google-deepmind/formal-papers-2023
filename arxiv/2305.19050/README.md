@@ -27,7 +27,7 @@ None. All definitions, lemmas, theorems, tables, and lower-bound arguments in J�
 
 ### Paper Formalization (`namespace Papers.arxiv_2305_19050`)
 
-- `Papers/arxiv-2305.19050.lean`: umbrella entry point importing all five submodules.
+- `Papers/arxiv_2305_19050/`: umbrella entry point importing all five submodules.
 - `Papers/arxiv-2305.19050/Defs.lean`: dart/graph orientation bridges, `IsStronglyConnectedOrientation`, `IsKArcConnectedOrientation`, `IsDeletable`, `IsFrankFamily`, `HasFrankFamily`, `frankNumber : ℕ∞`, Robbins' and Nash–Williams's theorems, cut-of-size-at-most-$2$ obstruction, `F(G) = 1 ↔ G.IsEdgeConnected 4`, integer/group flow definitions, and initial witnesses on $K_5$, $C_4$, and $K_4$.
 - `Papers/arxiv-2305.19050/Flows.lean`: sign-flip to all-positive flows (`toAllPositiveOrientation`, `toAllPositiveVal`), cut balance, absence of directed cuts and strong connectivity (Remark 3.1), value-$1$ deletability (Lemma 2.1), Jaeger's $8$-flow and Seymour's $6$-flow bridges, direct proof of Theorem 2.2 ($F(G) = 2$ for nowhere-zero $4$-flows), conditional Tutte $4$-flow conjecture corollaries, and $F(K_4) = 2$.
 - `Papers/arxiv-2305.19050/Superposition.lean`: coordinate subgraphs and Eulerian orientations of $(\mathbb{Z}/2\mathbb{Z})^m$-flows, positive weighted superposition `(superposeOrientation, superposeFlowVal)` (including Footnote 1), `(O_1, f_1)`, and complete Table 1 (`table1_complete`, `flowValO1_eq_one_iff`).

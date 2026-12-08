@@ -38,7 +38,7 @@ Five minor index and type-signature clarifications in `CALCO23PaperArXiv.tex` (`
 
 | Source Section / Item | Lean Module | Key Declarations |
 | :--- | :--- | :--- |
-| Root export | [`Papers/arxiv_2303_08894.lean`](Papers/arxiv_2303_08894/) | Re-exports all six submodules |
+| Root export | [`Papers/arxiv_2303_08894/`](Papers/arxiv_2303_08894/) | Re-exports all six submodules |
 | §2, §3.1, §5 (Definitions 1 & 3, Example 2, Remarks 4 & 9, Notes 6, 8, & 10) | [`OperadModel.lean`](Papers/arxiv_2303_08894/OperadModel.lean) | `bullet`, `bullet_horiz_assoc`, `bullet_vert_assoc`, `ColoredOperad`, `HorizAssocParams`, `ColoredOperadLaws`, `singleSortedOp`, `singleSortedMultiComp`, `singleSorted_horizAssoc`, `singleSorted_vertAssoc` |
 | §2, §3.1, §4.1–§4.2 (Examples 5 & 7, Remark 11, Notes 13–15 & 17, Definition 16) | [`TypeOperad.lean`](Papers/arxiv_2303_08894/TypeOperad.lean) | `typeCast`, `typeCast_trans`, `typeCast_rfl`, `typeCast_proof_irrel`, `typeCast_arrow_apply`, `arr`, `compose`, `typeMultiComp`, `typeOperad`, `typePermOfEquiv`, `arrNilEquivPUnit`, `setsNilEquivPUnit`, `curryEquiv`, `arrMultihomEquiv` |
 | §4.2 (Eq. (4) and operad axioms for `Type`) | [`TypeOperadLaws.lean`](Papers/arxiv_2303_08894/TypeOperadLaws.lean) | `postComp_id`, `compose_id_right`, `compose_horiz_assoc`, `compose_vert_assoc`, `typeOperad_leftUnit`, `typeOperad_rightUnit`, `typeOperad_horizAssoc`, `typeOperad_vertAssoc`, `typeOperadLaws` |

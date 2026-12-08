@@ -44,7 +44,7 @@ All declarations live inside `namespace Papers.arxiv_2312_04489`, built directly
 
 ## Module Map
 
-- [`Papers/arxiv-2312.04489.lean`](Papers/arxiv_2312_04489/): umbrella module re-exporting all 10 formalization leaves.
+- [`Papers/arxiv_2312_04489/`](Papers/arxiv_2312_04489/): umbrella module re-exporting all 10 formalization leaves.
 - [`Preliminaries.lean`](Papers/arxiv_2312_04489/Preliminaries.lean): planar coordinates on `EuclideanSpace ℝ (Fin 2)`, ODE vector field $A = \partial_x + \phi \partial_u$, graph solutions, first integrals, area form $\Omega = dx \wedge du$, characteristic 1-form $\omega = -\phi\,dx + du$, integrating factors, Poincaré-lemma local quadrature, Lie point symmetries, and symmetrizing factors.
 - [`FlowBox.lean`](Papers/arxiv_2312_04489/FlowBox.lean): local flow-box / straightening theorem for pairs of commuting planar vector fields (Theorem 2.6).
 - [`ODESymmetries.lean`](Papers/arxiv_2312_04489/ODESymmetries.lean): integral-curve reparametrization onto graph solutions, exactness $dF = \mu\omega$, flow invariance of Lie point symmetries, and $\partial_u$-symmetrizing factor PDEs.

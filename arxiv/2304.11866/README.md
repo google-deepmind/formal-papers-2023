@@ -22,7 +22,7 @@ This directory contains a formalization in Lean 4 (`v4.36.0`) of the results of 
 
 ## Module Overview
 
-- [`Papers/arxiv_2304_11866.lean`](Papers/arxiv_2304_11866/): umbrella module re-exporting the formalization.
+- [`Papers/arxiv_2304_11866/`](Papers/arxiv_2304_11866/): umbrella module re-exporting the formalization.
 - [`Gasket.lean`](Papers/arxiv_2304_11866/Gasket.lean):
   - `Plane`, `IsEquilateralTriple`, `gasketMap`, `gasketInvMap`, `contractingWith_gasketMap`, `isHyperbolicIFS_gasketMap`: contraction maps $u_i(t) = \frac{1}{2}(t + v_i)$ on `EuclideanSpace ℝ (Fin 2)`.
   - `gasketCompacts`, `gasketSet`, `iUnion_gasketMap_gasketSet`: unique nonempty compact Sierpiński gasket $\triangle = \bigcup_{i=0}^2 u_i(\triangle)$.

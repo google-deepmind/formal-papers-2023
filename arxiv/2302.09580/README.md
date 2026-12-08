@@ -249,7 +249,7 @@ nine standing-hypothesis non-vacuity witnesses (`nonvacuity_ldhoQuadUnder`,
 
 ### Paper modules (`namespace Papers.arxiv_2302_09580`)
 
-- [`../arxiv-2302.09580.lean`](Papers/arxiv_2302_09580/): Umbrella export importing all nine leaf
+- [`Papers/arxiv_2302_09580/`](Papers/arxiv_2302_09580/): Umbrella export importing all nine leaf
   modules below.
 - [`Defs.lean`](Papers/arxiv_2302_09580/Defs.lean): Stationary covariance kernels (`IsNonnegDefinite`, `IsPosDefinite`,
   `kernelGramMatrix`), physics-normalized space-time Fourier transform (`spacetimeFT`,

@@ -24,7 +24,7 @@ The source preprint (`main.tex`) is a pedagogical tool paper
 without numbered theorem environments; its prose states complexity-theoretic facts, SAT/ROBDD/SMT
 solver algorithms and correctness properties, an N-Queens SMT reduction, and a Section 4 ROBDD
 case study. Every mathematical claim and algorithmic property in the compiled source is formalized
-in six modules re-exported by `Papers/arxiv_2308_07890.lean`:
+in six modules re-exported by `Papers/arxiv_2308_07890/`:
 
 | Source Section (`main.tex`) | Module | Key Formalized Declarations |
 | :--- | :--- | :--- |

@@ -16,7 +16,7 @@ This directory contains a Lean 4 formalization of the mathematical definitions, 
 
 ## Scope & Overview
 
-All declarations in `Papers/arxiv-2304.13978/` reside in `namespace Papers.arxiv_2304_13978` and are exported via the umbrella module `Papers/arxiv-2304.13978.lean`. Every theorem in this formalization is proved unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with no custom axioms, external megatheorems, or conditional conjecture hypotheses.
+All declarations in `Papers/arxiv-2304.13978/` reside in `namespace Papers.arxiv_2304_13978` and are exported via the umbrella module `Papers/arxiv_2304_13978/`. Every theorem in this formalization is proved unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with no custom axioms, external megatheorems, or conditional conjecture hypotheses.
 
 Minor typographical discrepancies in displayed auxiliary formulas and index conditions in `arXiv:2304.13978v2` (such as $\mathcal{Q} = z^4(1-x)$ vs. $z^4(1-x)^2$ in Proposition 2.8 and the shifted subscript $s - r$ and odd-$r+s$ parity in Theorem 2.17) are documented under [Formalization Notes](#formalization-notes) below alongside both their repaired theorems and compiling counterexamples.
 

@@ -12,7 +12,7 @@ Lean 4 formalization of the mathematical theory in **arXiv:2302.06283v1**.
 - **Source**: https://arxiv.org/abs/2302.06283 (`arXiv:2302.06283v1`, February 13, 2023)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ (legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The original preprint is licensed without warranties of any kind, as set forth in Section 5 of the Creative Commons Attribution 4.0 International Public License (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation & Non-Endorsement Notice**: The Lean 4 modules under `Papers/arxiv_2302_06283/` (re-exported by `Papers/arxiv_2302_06283.lean`) together with `README.md` are an AI-generated formalization adapted from `arXiv:2302.06283v1`. Mathematical definitions, analytical formulas, and proofs from the source paper have been translated and formalized in Lean 4; no endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation & Non-Endorsement Notice**: The Lean 4 modules under `Papers/arxiv_2302_06283/` (re-exported by `Papers/arxiv_2302_06283/`) together with `README.md` are an AI-generated formalization adapted from `arXiv:2302.06283v1`. Mathematical definitions, analytical formulas, and proofs from the source paper have been translated and formalized in Lean 4; no endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 
@@ -32,7 +32,7 @@ All paper-specific declarations live inside `namespace Papers.arxiv_2302_06283`,
 
 | Paper section | Lean module | Contents |
 |:--- |:--- |:--- |
-| Umbrella | `Papers/arxiv_2302_06283.lean` | Re-exports all paper modules under `Papers.arxiv_2302_06283` and summarizes main theorems |
+| Umbrella | `Papers/arxiv_2302_06283/` | Re-exports all paper modules under `Papers.arxiv_2302_06283` and summarizes main theorems |
 | Section 2 (lines 96–101, 111–112, 144) | `Papers/arxiv_2302_06283/Sinogram.lean` | Sinogram line $l_{t, \theta}$, `radonSinogram`, Euclidean hyperplane line-integral identity, compact-support regularity, $2\pi$-periodicity, roto-translation equivariance, and figure overlap linearity |
 | Section 2 (`\begin{phm}[Phantom of ellipses]`, `\eqref{eq:radon_ellipse}`) | `Papers/arxiv_2302_06283/EllipsePhantom.lean` | Six-parameter `EllipsePhantom`, exact line–ellipse boundary intersections, chord-distance derivation, and closed-form proof of `\eqref{eq:radon_ellipse}` |
 | Section 1–2 (lines 90, 93, 144) | `Papers/arxiv_2302_06283/MultiEllipse.lean` | Multi-ellipse phantom superposition, overlap additivity, and non-degenerate single and overlapping ellipse witnesses |

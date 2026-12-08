@@ -163,7 +163,7 @@ during formalization (`BoundedGapAP.lean`):
 | Section 2 (lines 133–136) | Lemma 2.3: bounded-gap sequences contain APs of length `w(K, ⌊m / K⌋)` | [`BoundedGapAP.lean`](Papers/arxiv_2307_07237/BoundedGapAP.lean) | `HasArithProgIn`, `HasArithProgUpTo`, `hasArithProgIn_range_of_bounded_step`, `hasArithProgUpTo_range_of_bounded_step_nat` |
 | Section 2 (lines 106–139) | Theorem 2.1: quantitative a.e. APs in `C_{p, α} + (p - 1) C_{p, α}` for `p > 1` | [`BoundedGapAP.lean`](Papers/arxiv_2307_07237/BoundedGapAP.lean) | `mem_cantorSumsetSet_add_dilate_iff`, `cantorPrefixSum_sub_cantorDelta_mem`, `cantorSumset_arithProg_ae`, `cantorSumset_arithProg_ae_const` |
 | Complete-sequence foundations | Subset sums, `prefixSubsetSums`, Brown's criterion, floor-scaled sequences | `PaperLib.NumberTheory.CompleteSequence` | `Nat.subsetSums`, `Nat.prefixSubsetSums`, `Nat.floorScaleSeq`, `Nat.isStronglyCompleteSeq_iff_brown` |
-| Umbrella export | Re-exports all paper modules under `Papers.arxiv_2307_07237` | [`../arxiv_2307_07237.lean`](Papers/arxiv_2307_07237/) | All declarations above |
+| Umbrella export | Re-exports all paper modules under `Papers.arxiv_2307_07237` | [`Papers/arxiv_2307_07237/`](Papers/arxiv_2307_07237/) | All declarations above |
 
 ## Verification
 

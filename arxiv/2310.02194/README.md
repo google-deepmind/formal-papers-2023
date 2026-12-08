@@ -58,7 +58,7 @@ All sequences are indexed by `ℕ` (`0, 1, 2, ...`), corresponding to `1`-based 
 
 ## Module Map
 
-- [`Papers/arxiv-2310.02194.lean`](Papers/arxiv_2310_02194/): Root umbrella importing all formalization modules.
+- [`Papers/arxiv_2310_02194/`](Papers/arxiv_2310_02194/): Root umbrella importing all formalization modules.
 - [`Papers/arxiv-2310.02194/Defs.lean`](Papers/arxiv_2310_02194/Defs.lean): Canonical carriers (`unitMeasure`, `L2Unit`, `LipOneUnit`, `lpSeq`), conjugate exponents `conjP` and `conjQ`, Fourier functionals `onsCoeff`, `partialSystemSum`, `meanAntiderivativeNorm`, `coeffFunctionalCLM`, Lemma 2.1 (`abel_integral_identity`, `abel_integral_identity_memLp`), and Lemma 2.2 (`l2_partial_bound`).
 - [`Papers/arxiv-2310.02194/SequenceDualityAndMenshov.lean`](Papers/arxiv_2310_02194/SequenceDualityAndMenshov.lean): Theorem C (`lp_dual_summable_iff`), Theorem B (`menshov_rademacher_unconditional_ae`), Theorem 3.1 (`theorem1`), Corollary 3.3 (`cor1`), Theorem 3.4 (`theorem4`), and Theorem 3.5 (`theorem5`).
 - [`Papers/arxiv-2310.02194/OptimalityTheorem.lean`](Papers/arxiv_2310_02194/OptimalityTheorem.lean): Theorem 3.2 (`theorem2`).

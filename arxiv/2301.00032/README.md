@@ -30,7 +30,7 @@ Two repairable mathematical discrepancies identified in the preprint—(1) non-a
 
 ## Module Map
 
-All declarations are re-exported by [Papers/arxiv-2301.00032.lean](Papers/arxiv_2301_00032/):
+All modules live under [Papers/arxiv_2301_00032/](Papers/arxiv_2301_00032/):
 
 | Module | Contents |
 | :--- | :--- |

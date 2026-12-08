@@ -31,7 +31,7 @@ Rather than duplicating standard structures locally, all theorems are stated dir
 
 | Module | Compiled TeX (`main.tex`) | Key Declarations (`Papers.arxiv_2301_00388`) |
 | :--- | :--- | :--- |
-| [`../arxiv-2301.00388.lean`](Papers/arxiv_2301_00388/) | Full compiled paper (110–2272) | Umbrella re-exporting all 17 paper modules |
+| [`Papers/arxiv_2301_00388/`](Papers/arxiv_2301_00388/) | Full compiled paper (110–2272) | Umbrella re-exporting all 17 paper modules |
 | [`KantorAlgebras.lean`](Papers/arxiv_2301_00388/KantorAlgebras.lean) | 134–223, 478–745, 1385–1419 | `NonUnitalAlgAut`, `S2`, `W2`, `W2Full`, `s2ToW2`, `w2ToW2Full`, `w2FullEquivKantorAlg`, `aff2Subgroup`, `aff2Functor`, `aff2LieSubalgebra` |
 | [`MultiplicationAlgebra.lean`](Papers/arxiv_2301_00388/MultiplicationAlgebra.lean) | §1 (189–477; `\label{ohcum}`) | `s2_stronglyConnected_of_three_ne_zero`, `s2_char3_tree_fixedPoints`, `ideal_span_of_tree_eq_of_monomial`, `simplicity_iff_graph_and_orbit`, `mulAlg_eq_top_of_centralSimple`, `mulAlg_jacobson_density`, `mulAlg_eq_top_iff_graph_and_matrixUnits`, `s2_mulAlg_eq_top_and_isSimple`, `s2_char3_structure` |
 | [`AutomorphismsS2.lean`](Papers/arxiv_2301_00388/AutomorphismsS2.lean) | §2.1 Part 1 (481–560) | `s2LeftAnnihilator`, `s2AutMatA`, `s2AutA`, `s2AutEquivAff2CaseA` |

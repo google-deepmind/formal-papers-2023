@@ -292,7 +292,7 @@ rather than deductive theorems.
 | `Papers/arxiv_2310_00824/MBEScheme.lean` | Section 3.1 & Example 4.2: callback-free $\theta \ne 0$ continuous MBE TDSR uniqueness, stabilized MBE Fourier symbol and operator splitting, fully discrete MBE TDSR-ETD schemes, modified energy dissipation, mass conservation, Picard solvability, and Example 4.2 initial datum. |
 | `Papers/arxiv_2310_00824/PFCEnergy.lean` | Sections 2.1, 3.2, 4.1 & 4.2: $H^1_{\mathrm{per}} \hookrightarrow L^6$ cubic superposition ($d \le 3$), concrete double-well Allen–Cahn and periodic Cahn–Hilliard schemes, shifted $(\Delta + \sigma)$ and $(\Delta + \sigma)^2$ operators, and continuous Swift–Hohenberg / PFC free energy, Fréchet derivative, dissipation, mass conservation, and $\theta \ne 0$ factor conservation. |
 | `Papers/arxiv_2310_00824/PFCScheme.lean` | Section 3.2 & Example 4.3: discrete spectral PFC TDSR-ETD scheme, stationary consistency counterexample and $\theta = 0$ step non-existence for the line-566 $L^2$ quadrature formula (Discrepancy 4), repaired $H^{-1}$ Dirichlet-gradient scheme preserving all constant equilibria, energy dissipation, mass conservation, Picard solvability, and Example 4.3 initial datum. |
-| `Papers/arxiv_2310_00824.lean` | Top-level umbrella module re-exporting all 11 paper modules. |
+| `Papers/arxiv_2310_00824/` | Top-level umbrella module re-exporting all 11 paper modules. |
 
 ---
 

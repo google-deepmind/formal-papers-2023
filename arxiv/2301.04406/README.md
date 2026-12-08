@@ -35,7 +35,7 @@ Two minor statement discrepancies discovered in the compiled preprint (both repa
 | `Papers/arxiv_2301_04406/NonAdaptiveSchedule.lean` | Section 4.2 hyperbolic query set, harmonic bound `\sum_{i=1}^T \lfloor T/i \rfloor \le T(1 + \log T)`, Lemma `\ref{TDR}` tape-cursor bounds, hyperbolic table adequacy (`main.tex:566-570`), and deterministic table-vs-full-matrix tape equivalence. |
 | `Papers/arxiv_2301_04406/NonAdaptiveTester.lean` | Section 4.2 distributional tape-to-online coupling, `Non-Adaptive-Test-Rank` (Figure 2) via `Cslib.Code.nonadaptive`, exact acceptance-probability equivalence with `Adaptive-Test-Rank`, and non-adaptive rank-at-most-`d` tester (`nonAdaptiveAtMostTester`, Theorem 2 `\le d` half). |
 | `Papers/arxiv_2301_04406/ExactRank.lean` | Section 5: single-row/column rank perturbation (Lemma `\ref{ChRC}`), counterexample to unguarded Lemma `\ref{EEE}` and exact-rank reduction, repaired Lemma `\ref{EEE}` under `d \le \min(n, m)`, `fullQueryExactTester`, repaired exact-rank testers (`adaptiveExactTester`, `nonAdaptiveExactTester`), full headline Theorems 1–2 (`\ref{TH1}`, `\ref{TH2}`), and `4 × 4` joint non-vacuity witness. |
-| `Papers/arxiv_2301_04406.lean` | Root export module re-exporting all submodules. |
+| `Papers/arxiv_2301_04406/` | Root export module re-exporting all submodules. |
 
 ## Compiled Result Mapping
 

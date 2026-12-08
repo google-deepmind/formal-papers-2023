@@ -132,14 +132,14 @@ Every repair hypothesis added during formalization corresponds to a difference f
 - `PaperLib/Optimization/LinearProgramming/UnrestrictedDual.lean` (`PaperLib/Optimization/LinearProgramming`):
   - Sign-unrestricted inequality LPs $\min \{c^\top x : A x \ge b\}$ and duals $\max \{b^\top y : A^\top y = c, y \ge 0\}$ over arbitrary linearly ordered fields, `Matrix.fromRows` and `sigmaRowMatrix` scenario-block decompositions, weak duality, complementary slackness, strong LP duality (derived under standard Lean axioms from `LinearProgramming.StrongDuality` via `x = x⁺ - x⁻` splitting), real `sInf`/`sSup` identities, and sharpness witnesses.
 
-### Layer 4 — Paper Formalization (`Papers/arxiv-2312.13180/` & `Papers/arxiv-2312.13180.lean`)
+### Layer 4 — Paper Formalization (`Papers/arxiv-2312.13180/` & `Papers/arxiv_2312_13180/`)
 
 - `Papers/arxiv-2312.13180/Defs.lean`: Big-$M$ scenario and partitioned formulations (`IsScenarioBigMFeasible`, `IsPartitionBigMFeasible`) and exactness equivalences, optimality and uniqueness predicates (`IsWeightedJCCOptimal`, `IsLowerPartitionOptimal`, `IsUniqueLowerPartitionOptimal`, `IsUpperPartitionOptimal`), Adaptive Partitioning Method (APM) bounding and gap certificates, finite termination in at most `Fintype.card S - #P₀.parts` strict steps, and shared operators (`refinementExtraSize`, `newParts`, `objSublevelRegion`, `deltaFeasibleRegion`, `paperLiteralDeltaFeasibleRegion`).
 - `Papers/arxiv-2312.13180/Refinement.lean`: Single- and multi-violated block/scenario decompositions, excess split capacity, two-way block splitting `splitPart`, iterated minimal-size refinement `algRefinement` and specification `IsAlgRefinementOutput`, exclusion lower bound and `IsLeast` minimality, sharp strict lower-bound improvement under unique optimality (plus unconditional finite and compact/closed/lower-semicontinuous specializations), and Appendix A clamped excess splits.
 - `Papers/arxiv-2312.13180/Merging.lean`: Multi-block merging `mergeFinsetParts`, direct and refinement-based merger lower bounds, strict lower-bound improvement on mergers, maximal-size excluding mergers `algMerge` and `IsAlgMergeOutput`, direct Algorithm 2 + Algorithm 3 compositions, non-cycling guarantees, equal-value pairwise-union and multi-block mergers over `deltaFeasibleRegion`, and completely sufficient partitions at `⊥`.
 - `Papers/arxiv-2312.13180/StrongPartition.lean`: Exact and partition-tightened Big-$M$ optimization (`exactScenarioBigM`, `partitionTightenedBigM`), minimal-size partition closed-form cost, equiprobable quantile index `equiprobableQuantileFin` and round-robin initial partition `roundRobinPartition`, bilevel-to-single-level LP strong duality for split selection (`IsSplitAssignment`, `IsSplitLowerLPFeasible`, `splitLowerLPVal`, `IsRepairedSingleLevelSplitFeasible`, `IsPaperLiteralSingleLevelSplitFeasible`, generalized to arbitrary finite `ι`-way splits), and primal projection recovery.
 - `Papers/arxiv-2312.13180/ErrataWitnesses.lean`: Six self-contained counterexamples (under standard Lean axioms) establishing the necessity of all repair hypotheses documented in `## Formalization Notes`.
-- `Papers/arxiv-2312.13180.lean`: Top-level public export umbrella.
+- `Papers/arxiv_2312_13180/`: Top-level public export umbrella.
 
 ---
 

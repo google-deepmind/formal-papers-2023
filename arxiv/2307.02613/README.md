@@ -32,7 +32,7 @@ of those full orbit potentials, which correspond to the finite-level verified co
 
 | Module | Paper Coverage | Main Contents |
 | :--- | :--- | :--- |
-| `Papers/arxiv_2307_02613.lean` | Umbrella | Re-exports all 10 formalization modules below. |
+| `Papers/arxiv_2307_02613/` | Umbrella | Re-exports all 10 formalization modules below. |
 | `Papers/arxiv_2307_02613/Defs.lean` | §2 (`LorentzianWeyl.tex:72–141`) | `a2ExtCartanMatrix` (`det = -6`), cubic/eigenvalue spectrum, `3 + 4` Lorentzian `BilinForm` `lorentzianBilin7`, simple roots, Diophantine equation (`LorentzianWeyl.tex:126`), orthogonal `CoxeterSystem.lift` representation `a2ExtWeylRep`, and Coxeter elements `σ_{A2}, σ_{A3}, σ_{A4}, σ_{A12}, σ_a, σ_h, σ_L`. |
 | `Papers/arxiv_2307_02613/FiniteAffineOrbits.lean` | §§2.1–2.2 (`LorentzianWeyl.tex:142–296`) | Finite Coxeter orbits and exact orders (`3`, `4`, `5`, `6`), integer unit `sigmaAUnit`, 4th-order affine recurrence (repaired from `LorentzianWeyl.tex:269`), closed-form polynomial/alternating orbit formula for all `k : ℤ`, and infinite order of `σ_a`. |
 | `Papers/arxiv_2307_02613/HyperbolicOrbits.lean` | §2.3 (`LorentzianWeyl.tex:297–431`) | Integer unit `sigmaHUnit`, 5th-order recurrence, characteristic factorization, two-sided Lucas/trig closed-form orbit formula `sigmaH_zpow_eq_closed` for all `k : ℤ` (repaired from `LorentzianWeyl.tex:375–423`), infinite order of `σ_h`, and 4 verified counterexamples (`eq409`, `eq415`, `eq418`, `eq420`). |

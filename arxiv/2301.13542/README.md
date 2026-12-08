@@ -58,7 +58,7 @@ Sections 5–6 (application discussion and conclusions) contain no further mathe
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2301_13542.lean` | Umbrella module re-exporting the full formalization |
+| `Papers/arxiv_2301_13542/` | Umbrella module re-exporting the full formalization |
 | `Papers/arxiv_2301_13542/BilevelAndEkeland.lean` | Bi-level HPO formulations (Eqs. (4), (5), (7), (8)–(9), (10), (11)), Hypothesis 1 existence theorem, Ekeland's variational principle (Theorem 1), and its $\sqrt{\varepsilon}$ corollary (Corollary 1) |
 | `Papers/arxiv_2301_13542/HilbertExistence.lean` | Topological lower semicontinuity (Definitions 1–2), sequential lower semicontinuity (Definition 3), epigraph characterization (Proposition 3), Mazur weak sequential bridges (Propositions 4–5), generalized Weierstrass theorem (Theorem 6), coercivity localization (Remark 3), and coercive existence corollary (Corollary 2) |
 | `Papers/arxiv_2301_13542/PerturbationAndConvergence.lean` | Weak vs. strong topology comparison and metrizability (Theorem 2), Taylor-like model perturbation theorem (Theorem 7 and Eq. (13)), subsequence convergence to stationary points (Corollary 3), and quadratic sufficient-decrease step-size convergence |

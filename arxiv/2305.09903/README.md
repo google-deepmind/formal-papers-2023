@@ -4,7 +4,7 @@
 
 - **Authors**: Shahab Asoodeh and Mario Diaz
 - **Source**: [`arXiv:2305.09903v1`](https://arxiv.org/abs/2305.09903) (submitted May 16, 2023)
-- **Umbrella Module**: [`Papers/arxiv_2305_09903.lean`](Papers/arxiv_2305_09903/)
+- **Umbrella Module**: [`Papers/arxiv_2305_09903/`](Papers/arxiv_2305_09903/)
 - **Formalization notes**: [Formalization Notes](#formalization-notes)
 
 ## Overview & Scope
@@ -102,5 +102,5 @@ This section records three substantive adjustments made when formalizing `arXiv:
 - **Copyright Notice**: Copyright © 2023 Shahab Asoodeh and Mario Diaz, retained under the Creative Commons Attribution 4.0 International License.
 - **License**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) (full legal code: [`https://creativecommons.org/licenses/by/4.0/legalcode`](https://creativecommons.org/licenses/by/4.0/legalcode)).
 - **Disclaimer of Warranties**: Consistent with Section 5 of CC BY 4.0, the original work and this adapted formalization are provided "as-is" and "as-available", without representations or warranties of any kind.
-- **Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2305_09903/`, `Papers/arxiv_2305_09903.lean`, and the accompanying documentation files `README.md` are an AI-generated formalization adapted from `arXiv:2305.09903v1`, translating the paper's definitions, propositions, lemmas, and theorems into machine-checked Lean 4 proofs.
+- **Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2305_09903/`, `Papers/arxiv_2305_09903/`, and the accompanying documentation files `README.md` are an AI-generated formalization adapted from `arXiv:2305.09903v1`, translating the paper's definitions, propositions, lemmas, and theorems into machine-checked Lean 4 proofs.
 - **Non-Endorsement Notice**: Nothing in this formalization constitutes or implies permission to assert or imply that the original authors endorse this adaptation or any downstream use.

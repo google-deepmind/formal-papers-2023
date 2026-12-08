@@ -60,7 +60,7 @@ their reported parameters and co-state vectors are encoded in `CR3BP.lean` and `
 
 | Module | Paper Section(s) | Main Contents |
 |:--- |:--- |:--- |
-| [`../arxiv-2302.04128.lean`](Papers/arxiv_2302_04128/) | Sections 1–4 | Public umbrella exporting all five formalization modules. |
+| [`Papers/arxiv_2302_04128/`](Papers/arxiv_2302_04128/) | Sections 1–4 | Public umbrella exporting all five formalization modules. |
 | [`CR3BP.lean`](Papers/arxiv_2302_04128/CR3BP.lean) | §2.1 (Eqs. 2–5), §2.2 (Eqs. 11–19), §4 (Table 1) | Synodic CR3BP fields $\mathbf{g}, \mathbf{h}$, Jacobians $\mathbf{G}, \mathbf{H}$, regularity, Jacobi integral, Table 1 constants. |
 | [`OptimalControl.lean`](Papers/arxiv_2302_04128/OptimalControl.lean) | §2.1–§2.2 (Eqs. 1, 6–27), §3.3 (Eq. 37) | 7D/14D state-costate packing, homotopy cost, Hamiltonian, primer vector, switching function, $u^*$, 14D ODEs. |
 | [`ShootingAndSTM.lean`](Papers/arxiv_2302_04128/ShootingAndSTM.lean) | §3.2–§3.3 (Eqs. 29–30, 32–40) | Continuation law ($N = 25$), variational STM ODE, $\det \boldsymbol{\Phi} = 1$, IFT saltation jump matrix, multi-jump STM, shooting Jacobian. |

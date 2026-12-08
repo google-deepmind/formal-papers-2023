@@ -31,7 +31,7 @@ A few minor typographical conventions in the source preprint are handled as foll
 
 ## Module Map
 
-- `Papers/arxiv_2305_11637.lean` — root export importing all paper modules.
+- `Papers/arxiv_2305_11637/` — root export importing all paper modules.
 - `Papers/arxiv_2305_11637/IntervalPoset.lean` — Section 2.1 (interval poset `[P]`, functor `intervalFunctor`, finite product preservation, concrete posets `ExDiagEl` and `DiscreteTwo`).
 - `Papers/arxiv_2305_11637/LabelledInterval.lean` — Section 2.1 (`labelledIntervalBun`, `LabelledInterval C`, Grothendieck fibration `shapeForget C`, `labelledIntervalMap`, iterated construction, and concrete examples `exLabelledMain`, `discreteTwoLabelEquiv`, `exMapMor`, `exMapMorProse`).
 - `Papers/arxiv_2305_11637/PosetalDiagram.lean` — Section 3 (`IsAtomicCospan`, `IsLocalFunctor`, Section 3.1 examples, `PosetalDiagram C`, faithful inclusion `posetalToLabelled C`, and Section 3.2 lattice-interval characterization and preservation theorems).

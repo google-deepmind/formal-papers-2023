@@ -90,7 +90,7 @@ Six mathematical discrepancies identified in `arXiv:2312.00235v2` (Theorem 1.2, 
 
 | Paper Section | Lean Module | Key Declarations |
 |:--- |:--- |:--- |
-| Top-level export | [`Papers/arxiv_2312_00235.lean`](Papers/arxiv_2312_00235/) | Re-exports all eleven modules below |
+| Top-level export | [`Papers/arxiv_2312_00235/`](Papers/arxiv_2312_00235/) | Re-exports all eleven modules below |
 | Section 2 | [`SimplicialHomology.lean`](Papers/arxiv_2312_00235/SimplicialHomology.lean) | `simplicialBoundary`, `cycleSubmodule`, `boundarySubmodule`, `SimplicialHomologyMod`, `simplicialHomologyMap`, `IsSimplicialWellOrder`, `SimplicialFiltration`, `chainPersistenceModule`, `cyclePersistenceModule`, `persistentHomologyModule`, `epi_cycleToPersistentHomology` |
 | Section 3.1–3.3 & Theorem 1.1 | [`SpanningTrees.lean`](Papers/arxiv_2312_00235/SpanningTrees.lean) | `IsHomologicalSpanningTree`, `IsHomologicalSpanningTree.edgeExchange`, `spanningTreeCycleIso`, `spanningTreeHomologyIsoOfDimOne` |
 | Section 3.4 | [`OrderMinimalTrees.lean`](Papers/arxiv_2312_00235/OrderMinimalTrees.lean) | `setLexLinearOrder`, `IsOrderMinimalSpanningTree`, `orderMinimalSpanningTree`, `triangleGradedLexOrder_orderMinimal`, `isOrderMinimalSpanningTree_iff_no_edgeExchange`, `leadingSimplex`, `leadingSimplex_notMem_of_isOrderMinimalSpanningTree` |

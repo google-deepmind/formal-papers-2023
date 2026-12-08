@@ -19,7 +19,7 @@ None. See `## Formalization Notes`.
 ## Overview & Scope
 
 - **Source TeX**: `D12.tex` (`arXiv:2301.11782v3`)
-- **Root umbrella**: `Papers/arxiv_2301_11782.lean` (`Papers.arxiv_2301_11782`)
+- **Package modules**: `Papers/arxiv_2301_11782/` (`Papers.arxiv_2301_11782`)
 - **Reusable `PaperLib` modules**:
   - `PaperLib.NumberTheory.Beurling.Defs`
   - `PaperLib.NumberTheory.Beurling.Bohr`

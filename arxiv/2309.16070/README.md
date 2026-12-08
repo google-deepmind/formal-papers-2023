@@ -34,7 +34,7 @@ This formalization covers all definitions, lemmas, propositions, theorems, and c
 
 ## Module & Section Correspondence
 
-- `Papers/arxiv_2309_16070.lean`: Root export module importing all four formalization files below.
+- `Papers/arxiv_2309_16070/`: Root export module importing all four formalization files below.
 - `Papers/arxiv_2309_16070/DistortedNegativeType.lean` — **Sections 1 & 2, and Definition 3.1**:
   - Definition 1.1 (`HasPNegativeType`, `HasStrictPNegativeType`, `supremalPNegativeType`)
   - Theorem 1.2 (`basic_negative_type_hilbert_iff`, `basic_negative_type_strict_of_lt`) and supremal attainment (`hasPNegativeType_supremal`)

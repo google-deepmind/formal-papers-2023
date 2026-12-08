@@ -52,7 +52,7 @@ All mathematical definitions, propositions, theorems, corollaries, and the stabi
 
 ## Module Map
 
-- [`Papers/arxiv_2312_07291.lean`](Papers/arxiv_2312_07291/): umbrella module re-exporting the entire formalization.
+- [`Papers/arxiv_2312_07291/`](Papers/arxiv_2312_07291/): umbrella module re-exporting the entire formalization.
 - [`Papers/arxiv_2312_07291/LaguerreFunctions.lean`](Papers/arxiv_2312_07291/LaguerreFunctions.lean): generalized Laguerre polynomials $L_n^\alpha(t)$ (`genLaguerrePoly`), scaled generalized Laguerre functions $l_{n,\tau}^\alpha(t)$ (`genLaguerreFun`), derivative and three-term contiguous relations, and $L_2(0,\infty)$ orthonormality (`orthonormal_genLaguerreLp`).
 - [`Papers/arxiv_2312_07291/ScalarCoefficients.lean`](Papers/arxiv_2312_07291/ScalarCoefficients.lean): scalar exponential kernel $h_\lambda(t) = e^{\lambda t}$ (`expKernel`), $L_2$ norm (`norm_expKernel_sq_Ioi`), hypergeometric formulas for $s_{n,\tau,\alpha,\lambda}$ and $q_{n,\tau,\alpha,j,\lambda}$ (Proposition 1, Remarks 1–2), Schwarz reflection (`star_scalarLaguerreCoeff`), analyticity (`analyticAt_scalarLaguerreCoeff`), and higher $\lambda$-derivatives (`iteratedDeriv_scalarLaguerreCoeff`).
 - [`Papers/arxiv_2312_07291/LaguerreBasis.lean`](Papers/arxiv_2312_07291/LaguerreBasis.lean): Hilbert basis $\{l_{n,\tau}^\alpha\}_{n \ge 0}$ of $L_2(0,\infty)$ (`genLaguerreHilbertBasis`) and Parseval tail identity $\zeta(N,\tau,\alpha,\lambda) = \sum_{n=N+1}^\infty \lvert s_{n,\tau,\alpha,\lambda}\rvert^2$ (`hasSum_scalarApproxErrorSq`, `scalarApproxErrorSq_eq_tsum`, `scalarApproxErrorSq_eq_sub_sum`).

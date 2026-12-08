@@ -26,7 +26,7 @@ All declarations in `Papers/arxiv-2304.14758/` are formalized under standard Lea
 
 | File | Scope | Key Declarations |
 | :--- | :--- | :--- |
-| [Papers/arxiv-2304.14758.lean](Papers/arxiv_2304_14758/) | Public umbrella | Re-exports all four sub-modules |
+| [Papers/arxiv_2304_14758/](Papers/arxiv_2304_14758/) | Public umbrella | Re-exports all four sub-modules |
 | [Symbols.lean](Papers/arxiv_2304_14758/Symbols.lean) | Symbol calculus & traces | `diracSymbol_sq_eq`, `parametrix_expansion`, `trace_symbolB0_sq`, `trace_neg_symbolB0_symbolA0_symbolB0`, `trace_symbolB0_symbolA1_symbolB0_symbolA1_symbolB0`, `trace_symbolB2` |
 | [Integrals.lean](Papers/arxiv_2304_14758/Integrals.lean) | 2D Lebesgue integrals | `integral_comp_mulVec_abs_det`, `integral_inv_vecNormSq_add_one_sq`, `integral_inv_frameNormSq_add_one_sq`, `integralI1_eq_arcsin`, `integralI1_symm_add`, `potentialV1Vec_eq_trace` |
 | [Invariants.lean](Papers/arxiv_2304_14758/Invariants.lean) | `2 × 2` matrix invariants | `exists_orthogonal_diag_transpose_mul_self`, `sqrt_posDef_fin_two`, `polar_trace_ratio_eq_sign`, `interactionPotential_of_det_neg`, `interactionPotential_of_det_pos`, `interactionPotential_comm` |

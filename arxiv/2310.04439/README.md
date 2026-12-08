@@ -82,7 +82,7 @@ This Lean 4 formalization covers all definitions, lemmas, propositions, theorems
 
 | Module | Description |
 |:--- |:--- |
-| `Papers/arxiv-2310.04439.lean` | Top-level umbrella module re-exporting all submodules below. |
+| `Papers/arxiv_2310_04439/` | Top-level umbrella module re-exporting all submodules below. |
 | `Papers/arxiv-2310.04439/Defs.lean` | Core `sumSqDigits`, `fixedPoints`, `IsCycle`, `IsCycleWithTerminal`, `IsIsolatedFixedPt`, `IsCompanionBase`, `triangular`, Section 3 Fibonacci identities, `pellPoly`, and `polySumSqDigits`. |
 | `Papers/arxiv-2310.04439/Beardon.lean` | Section 2 digit-length bounds, eventual periodicity, two-square fixed-point characterization, divisor-count formula via Jacobi's two-squares identity, cycle upper bound, and base-12 examples. |
 | `Papers/arxiv-2310.04439/FibonacciCycles.lean` | Section 1.1 worked examples and Sections 4–5 fundamental Fibonacci cycles of Type I and Type II (`thm:fibplus` through `thm:fibminuscycle`). |

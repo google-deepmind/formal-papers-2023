@@ -25,7 +25,7 @@ This formalization develops the declarative logic $\mathcal{L}_D$ of positive lo
 
 ## Module Structure
 
-All declarations live in `namespace Papers.arxiv_2304_13430` and are re-exported by `Papers/arxiv_2304_13430.lean`:
+All declarations live in `namespace Papers.arxiv_2304_13430` under `Papers/arxiv_2304_13430/`:
 
 | Module | Contents |
 | :--- | :--- |

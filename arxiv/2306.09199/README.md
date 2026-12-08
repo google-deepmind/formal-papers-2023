@@ -14,11 +14,11 @@ Lean 4 formalization of Giacomo Albi, Federica Ferrarese, and Claudia Totzeck,
 - **Source**: https://arxiv.org/abs/2306.09199 (`arXiv:2306.09199v2`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_09199.lean` and `Papers/arxiv_2306_09199/*.lean`) and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_09199/` and `Papers/arxiv_2306_09199/*.lean`) and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope and Overview
 
-All declarations in `Papers/arxiv_2306_09199.lean` and `Papers/arxiv_2306_09199/*.lean` reside inside
+All declarations in `Papers/arxiv_2306_09199/` and `Papers/arxiv_2306_09199/*.lean` reside inside
 `namespace Papers.arxiv_2306_09199` and are proved under **standard Lean axioms** (`propext`,
 `Classical.choice`, `Quot.sound`).
 
@@ -255,4 +255,4 @@ repaired theorem + all downstream proofs are formalized under standard Lean axio
 | Sections 5–6 | `Papers/arxiv_2306_09199/Discrete.lean` | `discreteCollisionStep`, `discreteCollisionStep_nonneg`, `speciesMass_discreteCollisionStep`, `discreteLabelStepF`, `discreteLabelStepL`, `discreteLabelSpatialIter`, `tendsto_discreteLeaderFractionIter`, `section6_stationaryLeaderFraction`, `nanbuLeaderStep`, `nanbuAgentStep`, `isStallStep`, `isSuccessfulRun`, `translatedRastrigin`, `translatedRastrigin_eq_zero_iff` |
 | Non-vacuity witnesses | `Papers/arxiv_2306_09199/Witnesses.lean` | `intervalBoxDensity`, `sinPerturbedEnergy`, `witnessE`, `witnessF`, `isMeanFieldGCBOSolution_witness`, `exists_nondegenerate_gkbo_regime`, `exists_meanFieldGCBOSolution` |
 | Source notes & counterexamples | `Papers/arxiv_2306_09199/Errata.lean` | `counterexample_cor1_negative_coordinate`, `counterexample_cor1_nonsymmetric_matrix`, `counterexample_cor1_nonsymmetric_matrix_from_params`, `counterexample_prop1_transition_sign`, `counterexample_prop2_strict_inequality`, `counterexample_laplace_missing_log`, `counterexample_prop2_laplacian_vs_hessian`, `exists_nondegenerate_prop2_wellPrepared_params`, `exists_large_alpha_prop2_wellPrepared_params` |
-| Root export | `Papers/arxiv_2306_09199.lean` | Re-exports all 16 modules above |
+| Root export | `Papers/arxiv_2306_09199/` | Re-exports all 16 modules above |

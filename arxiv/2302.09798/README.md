@@ -52,7 +52,7 @@ During formalization of Zuo Ye, Xin Liu, Xiande Zhang, and Gennian Ge, *Reconstr
 
 | Module | Source Coverage |
 | :--- | :--- |
-| [`Papers/arxiv_2302_09798.lean`](Papers/arxiv_2302_09798/) | Public umbrella exporting all paper modules. |
+| [`Papers/arxiv_2302_09798/`](Papers/arxiv_2302_09798/) | Public umbrella exporting all paper modules. |
 | [`Defs.lean`](Papers/arxiv_2302_09798/Defs.lean) | Section 2 binary sequence/set operations, Section 3 `TypeBConfusable`, `invCount`, `hammingWeight`, `vtSum`, Section 4 (`rsvCondition`, `tableC1Pred`, `np4Code`, `np5Code`), and Section 5 (`fBlock`, `hBlockLiteral`, `hBlockRepaired`, `n5Code`, `n5CodeExt`). |
 | [`BallAPI.lean`](Papers/arxiv_2302_09798/BallAPI.lean) | Insertion-ball prefix/suffix/reversal decomposition API, Equations `(1)` (`Nl=0`), `(2)` (`Nl=1`), `(3)` (`comN`), `(5)` (`eq_VTcode`), Theorem 2.1 (`thm_1inser`), and Example `L212`. |
 | [`Confusability.lean`](Papers/arxiv_2302_09798/Confusability.lean) | Section 3 Type-A/Type-B confusability characterizations (Lemma 3.1 `lem_typA`, Proposition 3.1 `prop_summary`, Example 3.1 `examp_typAtypB`, Lemma 3.2 `lem_typB`, Corollary 3.1 `cor_summary`) and Lemma 3.3 (`lem_basecase2`). |

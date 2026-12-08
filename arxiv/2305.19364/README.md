@@ -51,7 +51,7 @@ Two minor exponent typos in the source preprint (`arXiv:2305.19364v1`) are docum
 
 ## Module Map
 
-- `Papers/arxiv_2305_19364.lean`: Root export module re-exporting all 11 modules below.
+- `Papers/arxiv_2305_19364/`: Root export module re-exporting all 11 modules below.
 - [`Papers/arxiv_2305_19364/KHessianOperator.lean`](Papers/arxiv_2305_19364/KHessianOperator.lean): Radial $k$-Hessian constant $c_{n,k} = \binom{n-1}{k-1}/n$, special cases ($k = 1, 2, n$), scaling, and orthogonal invariance.
 - [`Papers/arxiv_2305_19364/SelfSimilarReductions.lean`](Papers/arxiv_2305_19364/SelfSimilarReductions.lean): Classical PDE and evolution predicates, scale-invariance exponent relation $(k - 1)\alpha + 2k\beta = \pm 1$, Type I / Type II / Type III self-similar reductions, and mass conservation laws.
 - [`Papers/arxiv_2305_19364/RadialProfileODE.lean`](Papers/arxiv_2305_19364/RadialProfileODE.lean): Radial $k$-Hessian formula on punctured balls and $C^2(\mathbb{R}^n)$ lifting of radial profile ODE solutions across the origin.

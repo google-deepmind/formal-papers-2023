@@ -28,7 +28,7 @@ This formalization covers all analytical and numerical results of `arXiv:2307.02
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2307_02597.lean` | Public root export module |
+| `Papers/arxiv_2307_02597/` | Public root export module |
 | `Papers/arxiv_2307_02597/ContinuousBVP.lean` | Continuous 4th-order BVP, Green's operator, Theorems 1–3 |
 | `Papers/arxiv_2307_02597/DiscreteSpectrum.lean` | Beam matrix $\mathcal{A} = T_N^2$, DST-I eigenvalues, resolvent norms |
 | `Papers/arxiv_2307_02597/DiscreteBVP.lean` | Discrete BVP (Theorem 4), AVE reformulation, Lemma 5, Theorem 6 |

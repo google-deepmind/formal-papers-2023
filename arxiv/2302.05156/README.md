@@ -248,7 +248,7 @@ counterexamples below, together with three minor generality/notation clarificati
 
 ## Module Inventory
 
-* [Papers/arxiv_2302_05156.lean](Papers/arxiv_2302_05156/) — root export module importing all 13
+* [Papers/arxiv_2302_05156/](Papers/arxiv_2302_05156/) — root export module importing all 13
   submodules.
 * [GenericityDefs.lean](Papers/arxiv_2302_05156/GenericityDefs.lean) — genericity, relative genericity, and minor definitions.
 * [Genericity.lean](Papers/arxiv_2302_05156/Genericity.lean) — algebraic, topological, measure, and convex genericity

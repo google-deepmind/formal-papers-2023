@@ -25,7 +25,7 @@ This directory contains a complete, `sorry`-free Lean 4 (`v4.36.0`, `module` sys
 
 | File | Scope |
 | --- | --- |
-| [`Papers/arxiv_2302_07757.lean`](Papers/arxiv_2302_07757/) | Root re-export module for all 12 paper modules |
+| [`Papers/arxiv_2302_07757/`](Papers/arxiv_2302_07757/) | Root re-export module for all 12 paper modules |
 | [`Defs.lean`](Papers/arxiv_2302_07757/Defs.lean) | `genJohnsonGraph`, `genGrassmannGraph`, specializations to `kneserGraph`/`johnsonGraph`/`grassmannGraph`, `IsTotalZeroForcingSet`, `totalZeroForcingNumber`, `IsConnectedZeroForcingSet`, `connectedZeroForcingNumber`, and $Z \le Z_t \le Z_c$ |
 | [`Preliminaries.lean`](Papers/arxiv_2302_07757/Preliminaries.lean) | Lemma 2 (`lem:grundy`), Lemma 7 (`lem:bollobas`), Lemma 13 (`lem:bollobassubspace`), errata witnesses, and shared forcing/connectivity lemmas |
 | [`GrassmannDiameter.lean`](Papers/arxiv_2302_07757/GrassmannDiameter.lean) | Lemma 3 (`lemma:sparse`), Theorem 4 (`thm:diamgrassmann`), Corollary 5 (`cor:diamgrassmann`), Proposition 6 (`thm:girthgrassmann`), duality isomorphism, and errata counterexamples |

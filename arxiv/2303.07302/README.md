@@ -80,7 +80,7 @@ standard Lean axioms. Every declaration lives in `namespace Papers.arxiv_2303_07
 | `Papers/arxiv_2303_07302/SmallBlocksGrid.lean` | `grid2x4Pair_solvesProblem1` (`≤ 7`; shards `SmallBlocksGrid{Common,Data0..2,S0..S3}.lean`) |
 | `Papers/arxiv_2303_07302/SmallBlocksDiag.lean` | `grid2x4DiagPair_solvesProblem1` (`≤ 6`; shards `SmallBlocksDiag{Common,Data0..1,S0..S3}.lean`) |
 | `Papers/arxiv_2303_07302/GridLayouts.lean` | Propositions 1–3, Table 3 grid/ladder bounds, non-degenerate witnesses |
-| `Papers/arxiv_2303_07302.lean` | Public umbrella exporting all mathematical modules |
+| `Papers/arxiv_2303_07302/` | Public umbrella exporting all mathematical modules |
 
 ## Fidelity Table
 

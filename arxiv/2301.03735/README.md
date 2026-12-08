@@ -110,7 +110,7 @@ Sin-Ei Takahasi, *Multipliers and weak multipliers of algebras*).
 
 All declarations live in `namespace Papers.arxiv_2301_03735`:
 
-- [`Papers/arxiv_2301_03735.lean`](Papers/arxiv_2301_03735/): Root umbrella importing all ten
+- [`Papers/arxiv_2301_03735/`](Papers/arxiv_2301_03735/): Root umbrella importing all ten
   formalization modules.
 - [`Defs.lean`](Papers/arxiv_2301_03735/Defs.lean): Function-space carrier `FunMap A` ($A^A$), predicates
   `IsWeakMultiplier` and `IsMultiplier`, submodules/subalgebras $M(A), M'(A), LM(A), LM'(A)$,

@@ -33,7 +33,7 @@ All compiled mathematical statements in the paper (Sections 2–8, Proposition 1
 
 ## Module Structure
 
-- `Papers/arxiv-2311.12870.lean`: Root export module importing all 21 formalization modules.
+- `Papers/arxiv_2311_12870/`: Root export module importing all 21 formalization modules.
 - `Papers/arxiv-2311.12870/RadialIntegrals.lean`: 3D radial integration formulas in `Vec3` (`ℝ³`), finite-sum norm inequalities, and super-exponential product decay constants (`constC1`, `constC2`).
 - `Papers/arxiv-2311.12870/FockSpace.lean`: Hilbert space `FockHilbert := lp SectorHilbert 2`, pointwise operators `aPlusSector`, `aMinusSector`, `aOpSector`, sets $E_n, F_n$, disjointness $F_{n-1}\times\mathbb{R}^3 \subseteq F_n^\complement$, projections $\hat 1_T, \hat 1_{T^\complement}$, and domains $V, U, \mathrm{Dom}$.
 - `Papers/arxiv-2311.12870/SupportBoxes.lean`: Linearity of sector operators and domains, radial boxes, permutation-invariant repair `repairedSetD`, and counterexample `not_setF_subset_ballBox`.

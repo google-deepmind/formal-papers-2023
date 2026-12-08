@@ -102,7 +102,7 @@ arcwise-connectedness theorems of `arXiv:2311.15185v1` (Theorem 3.1 , Theorem 4.
 - **Source**: https://arxiv.org/abs/2311.15185 (formalized version: `arXiv:2311.15185v1`, 2023-11-25)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — canonical license deed: https://creativecommons.org/licenses/by/4.0/; full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 - **Disclaimer of Warranties**: The original paper is licensed under `CC BY 4.0` without warranties of any kind, as set forth in Section 5 of https://creativecommons.org/licenses/by/4.0/legalcode.
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2311_15185.lean` and `Papers/arxiv_2311_15185/*.lean`) together with `README.md` constitute an AI-generated formalization adapted from `arXiv:2311.15185v1`, translating the paper's definitions, lemmas, propositions, and theorems into machine-checked Lean 4 code. No endorsement by, or affiliation with, the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2311_15185/` and `Papers/arxiv_2311_15185/*.lean`) together with `README.md` constitute an AI-generated formalization adapted from `arXiv:2311.15185v1`, translating the paper's definitions, lemmas, propositions, and theorems into machine-checked Lean 4 code. No endorsement by, or affiliation with, the original authors or copyright holders is implied.
 
 ---
 
@@ -126,7 +126,7 @@ This directory formalizes **Bin Chen and Yu Han, "Contractibility of the solutio
 | Section 5 (Topological engine): Convex-fiber homotopy contraction | `Papers/arxiv_2311_15185/ConvexFiberHomotopy.lean` | Dugundji/Michael metric tent-function approximate-selection homotopy theorem (`exists_contraction_of_convex_fibers`, `contractibleSpace_of_convex_fibers`) establishing contractibility of any metric space admitting a continuous convex-fiber surjection from a nonempty compact convex subset of a real locally convex topological vector space. |
 | Section 5: Contractibility of $p$-minimal and $p$-weak minimal solution sets | `Papers/arxiv_2311_15185/ParametricScalarization.lean` | Scalarized solution sets $Q(f)$ (`pScalarSolSet`, `pWeakScalarSolSet`), Hahn–Banach scalarization $W_p(F, K) = \bigcup_{f \in B_e^*} Q(f)$, weak-star upper semicontinuity, uniqueness and singleton attainment ( + counterexamples), $W_p(F, K) = E_p(F, K)$, arcwise connectedness, and contractibility. |
 | Section 6: Application to vector optimization & 2D benchmarks | `Papers/arxiv_2311_15185/VectorOptimization.lean` | Efficient and weakly efficient solution sets $E(f, K)$ and $W(f, K)$, singleton reductions, strict quasi $C$-convexlikeness, contractibility of $W(f, K)$ and $E(f, K)$, and multi-criteria 2D benchmarks on `EuclideanSpace ℝ (Fin 2)` (both a box-valued problem whose Pareto set is $[0, 1] \times \{0\}$ across all solution concepts and a non-convex starshaped L-domain problem). |
-| Paper umbrella | `Papers/arxiv_2311_15185.lean` | Public re-export of all six modules above. |
+| Paper umbrella | `Papers/arxiv_2311_15185/` | Public re-export of all six modules above. |
 
 ---
 

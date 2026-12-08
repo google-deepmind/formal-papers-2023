@@ -86,7 +86,7 @@ repaired expressions in [Formalization Notes](#formalization-notes).
   durations (`Fig_FlxFrameStr`), adaptive transmit power control (ATPC) received-power equalization,
   `BER` (`Eq_BER`), non-coherent payload efficiency (`Eq_PE1`), and latency metrics (`Eq_delayNCD`,
   `Eq_delaySBD`).
-- [../arxiv_2303_04414.lean](Papers/arxiv_2303_04414/) — Umbrella module re-exporting all six files.
+- [Papers/arxiv_2303_04414/](Papers/arxiv_2303_04414/) — Umbrella module re-exporting all six files.
 
 ## Formalization Notes
 

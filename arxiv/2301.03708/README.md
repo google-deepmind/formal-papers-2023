@@ -19,7 +19,7 @@ Highlights"* (`arXiv:2301.03708`), verified completely under standard Lean axiom
 ## Main Formalized Results
 
 All public declarations live in `namespace Papers.arxiv_2301_03708` and are exported by
-`Papers/arxiv_2301_03708.lean`. Every compiled theorem and definition in
+`Papers/arxiv_2301_03708/`. Every compiled theorem and definition in
 `main.tex` (lines 1–483, up to `\end{document}`) is formalized
 with 1:1 mathematical fidelity and paired with an unconditional non-vacuity witness:
 
@@ -33,7 +33,7 @@ with 1:1 mathematical fidelity and paired with an unconditional non-vacuity witn
 
 ## Module Structure
 
-- **`Papers/arxiv_2301_03708.lean`**: Top-level export module importing all 13 submodules.
+- **`Papers/arxiv_2301_03708/`**: Top-level export module importing all 13 submodules.
 - **`Papers/arxiv_2301_03708/Defs.lean`**: Core definitions and API for descriptional systems (`DescriptionalSystem`, `IsComplexityMeasure`, `HasNonRecursiveTradeoff`), NFA computation-path counts (`pathCount`, `ambiguity`, `IsUFA`, `IsFNFA`, `IsPNFA`, `trimNFA`), deterministic state complexity (`stateComplexity` bridged to `Cslib` Myhill–Nerode), Definition 1 (`IsStateComplexityUpperBound`, `IsPreciseWorstCaseStateComplexity`), marked concatenation (`markedConcat`), `(∩, ♯)`-compositions (`CapSharpComp`), positive-integer polynomials (`PosIntPoly` bridged to `MvPolynomial`), and `Primcodable` instances.
 - **`Papers/arxiv_2301_03708/NonRecursiveTradeoff.lean`**: Proof of Theorem 1 (`nonRecursiveTradeoff_of_nonSemiDecidable`) and a halting-threshold non-vacuity witness (`nonRecursiveTradeoff_nonvacuous`).
 - **`Papers/arxiv_2301_03708/MatrixSemigroup.lean`**: NFA ambiguity characterizations (IDA criterion for FNFAs, self-loop path bound for PNFAs), SCC decomposition and topological ordering, killer-chain lemma, idempotent existence and 0–1 matrix rank/trace/permutation-matrix theory.

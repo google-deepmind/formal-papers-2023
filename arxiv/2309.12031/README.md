@@ -16,7 +16,7 @@ Lean 4 formalization of Sven Jäger and Philipp Warode, *"Simple Approximation A
 
 ## Scope & Main Results
 
-All declarations live in `namespace Papers.arxiv_2309_12031` and are exported through `Papers/arxiv_2309_12031.lean`. The formalization covers every algorithm, theorem, lemma, corollary, and worked example in `main.tex`, including a self-contained strongly polynomial `O(n³)` Gallo–Grigoriadis–Tarjan (GGT89) parametric maximum-flow solver on `ℚ` and McNaughton's wrap-around scheduler, proved under standard Lean axioms.
+All declarations live in `namespace Papers.arxiv_2309_12031` under `Papers/arxiv_2309_12031/`. The formalization covers every algorithm, theorem, lemma, corollary, and worked example in `main.tex`, including a self-contained strongly polynomial `O(n³)` Gallo–Grigoriadis–Tarjan (GGT89) parametric maximum-flow solver on `ℚ` and McNaughton's wrap-around scheduler, proved under standard Lean axioms.
 
 | Source item (`main.tex`) | Lean declaration(s) (`Papers.arxiv_2309_12031.*`) | Summary |
 | :--- | :--- | :--- |

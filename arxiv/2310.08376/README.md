@@ -19,7 +19,7 @@ DOI: `10.1088/1751-8121/ad29a8`).
   `https://creativecommons.org/licenses/by/4.0/legalcode`)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY
   4.0; see `https://creativecommons.org/licenses/by/4.0/legalcode`).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2310_08376.lean` and
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2310_08376/` and
   `Papers/arxiv_2310_08376/*.lean`) and the companion [Formalization Notes](#formalization-notes)
   section are an AI-generated mathematical formalization adapted from the source preprint
   `arXiv:2310.08376v2`. No endorsement by or affiliation with the original authors or copyright

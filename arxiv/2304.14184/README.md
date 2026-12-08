@@ -19,7 +19,7 @@ proved unconditionally under standard Lean axioms with zero megatheorem axioms.
 ## Formalized Results
 
 All seven numbered claims in `main.tex` are formalized under
-`namespace Papers.arxiv_2304_14184` and exported by `Papers/arxiv_2304_14184.lean`:
+`namespace Papers.arxiv_2304_14184` and exported by `Papers/arxiv_2304_14184/`:
 
 | Paper Item (`main.tex`) | Lean Declaration | Module | Summary |
 | :--- | :--- | :--- | :--- |
@@ -45,7 +45,7 @@ All seven numbered claims in `main.tex` are formalized under
 - `Papers/arxiv_2304_14184/PivotSpanner.lean`: Dense pivot graphs $H_{(j, S)}$, capped pivot spanners $T_{(j, S)}$, auxiliary graph $H^F$ on $B \cup \{s, t\}$, extended-pivot decomposition, and **Lemma 4**.
 - `Papers/arxiv_2304_14184/LargeDiameter.lean`: Large-diameter $f$-DSO query/space/preprocessing definitions, **Lemma 3**, and **Theorem 2**.
 - `Papers/arxiv_2304_14184/Witnesses.lean`: Non-degenerate weighted fan-graph family `(fanGraph n, fanWeight n)` and unconditional joint-hypothesis witnesses for all seven numbered results.
-- `Papers/arxiv_2304_14184.lean`: Root umbrella module re-exporting all submodules.
+- `Papers/arxiv_2304_14184/`: Root umbrella module re-exporting all submodules.
 
 ## Upstream Library Reuse
 

@@ -81,7 +81,7 @@ All formalizable definitions, theorems, corollaries, remarks, and explicit binar
 
 Theorem 3 (Section 2 and Section 5) has two statement discrepancies in the literal preprint formulation (concerning exponential versus principal complex-power ODE bases, leading-coefficient normalization, and branch cuts of complex powers). Both discrepancies are established by compiling counterexamples on genuine complex polynomials, smooth exponential ODE solutions, and principal complex-power functions, and sharp amended versions are proved; see `## Formalization Notes`.
 
-All paper-specific definitions, lemmas, theorems, and instances reside inside `namespace Papers.arxiv_2308_13817` and are re-exported by [`Papers/arxiv_2308_13817.lean`](Papers/arxiv_2308_13817/).
+All paper-specific definitions, lemmas, theorems, and instances reside inside `namespace Papers.arxiv_2308_13817` under [`Papers/arxiv_2308_13817/`](Papers/arxiv_2308_13817/).
 
 ## Mathematical Overview
 

@@ -25,7 +25,7 @@ Every definition, lemma, corollary, remark, and theorem in `main.tex`—includin
 
 ## Module Structure
 
-All paper-specific declarations reside in `namespace Papers.arxiv_2312_03765` and are re-exported by `Papers/arxiv_2312_03765.lean`:
+All paper-specific declarations reside in `namespace Papers.arxiv_2312_03765` under `Papers/arxiv_2312_03765/`:
 
 1. **`Papers/arxiv_2312_03765/FunctionClasses.lean`** — *Section 1 (Introduction) & Section 2 (Lemmas 1–2 and Corollary 1)*:
    - Algebraic retractions (`IsAlgebraicRetraction`, `IsAmbientAlgebraicRetraction`), piecewise continuous functions $\mathscr{P}(X, Y)$ (`IsPiecewiseContinuous`), and first-level Borel functions $\mathfrak{flB}(X, Y)$ (`IsFirstLevelBorel`), built directly on `Descriptive.IsBaireOne` for the first Borel class $\mathfrak{fcBor}(X, Y)$ and `IsBaireClassOne` for Baire-one functions $\mathscr{B}_1(X, Y)$.

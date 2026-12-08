@@ -38,7 +38,7 @@ For an integer matrix $A \in \mathbb{Z}^{m \times n}$ with column lattice $\math
 | `Papers/arxiv_2307_08826/SupportBound.lean` | Sections 1, 2, 3.2 | `hermiteNullBlock`, Lemma 5 (`hermiteNullBlock_properties_of_isIntegrallyIndependentMatrix`), Theorem 6 (`primeSupportBound_le_maxSubdet_div_minorGcd_of_isIntegrallyIndependentMatrix`), Theorem 2 upper bound (`primeSupportBound_le_maxSubdet_div_minorGcd`), and Remark 1 / Equation (6) (`integerLinearRank_le_add_truncatedPrimeOmega`, `integerLinearRank_le_add_sInf_truncatedPrimeOmega`) |
 | `Papers/arxiv_2307_08826/TightExample.lean` | Sections 1, 3.4 | Explicit prime-quotient block matrix `tightMatrix` and target `tightTarget`, exact norm, $\gcd(A) = 1$, $\Gamma(A) = \prod_{s=2}^k p_s^m$, $f(A) = k m$, and Proposition 10 (`exists_tight_matrix_of_rows_pos`, `exists_arbitrarily_large_tight_matrix`) |
 | `Papers/arxiv_2307_08826/AsymptoticBounds.lean` | Sections 1, 3.3 | Combined Theorem 2 (`subdet_ratio_ge_primeSupportBound_and_tight`), Hadamard's inequality (`abs_det_le_sqrt_mul_norm_pow`), Corollary 9 (`primeSupportBound_maxMinSupport_le_sqrt_mul_pow`), Theorem 1 (`maxMinSupport_le_mul_log_div_log_log`, `maxMinSupport_isBigO`, `maxMinSupport_isBigO_atTop_prod`, `maxMinSupport_isBigO_right`), and concrete evaluation `tightMatrix_two_three_summary` on `tightMatrix 2 3` |
-| `Papers/arxiv_2307_08826.lean` | All sections | Top-level umbrella module re-exporting all submodules |
+| `Papers/arxiv_2307_08826/` | All sections | Top-level umbrella module re-exporting all submodules |
 
 ## Verification
 

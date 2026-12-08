@@ -108,7 +108,7 @@ all carriers are built on canonical `Mathlib` and `PaperLib` structures:
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2310_07655.lean` | Umbrella module re-exporting all submodules |
+| `Papers/arxiv_2310_07655/` | Umbrella module re-exporting all submodules |
 | `Papers/arxiv_2310_07655/Diameter.lean` | Section 2.1: right congruences, `USeq`, Lemma 2.1, `rightDist`, `rightDiamOf`, `rightDiameter` (Definition 2.2), Lemma 2.3, `MulEquiv` invariance, Dandan et al. Lemma 2.5 |
 | `Papers/arxiv_2310_07655/DiameterDuals.lean` | Section 2.1: left congruences, `LSeq`, `MulOpposite` duality (`mulOpEquiv`), Lemma 2.4, Corollary 2.5, and left duals |
 | `Papers/arxiv_2310_07655/DiagonalActs.lean` | Sections 2.1 & 2.3: $\mathcal{L}^*$- and $\mathcal{R}^*$-simplicity, Proposition 2.6, Remark 2.7 (group remark), diagonal acts, Proposition 2.10 |

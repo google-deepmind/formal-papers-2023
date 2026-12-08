@@ -66,7 +66,7 @@ Section 5 of the paper presents empirical simulation plots ($\mathcal{N}(0,1)$, 
 
 ## Module Map
 
-- `Papers/arxiv_2309_04428.lean`: top-level umbrella importing all modules below.
+- `Papers/arxiv_2309_04428/`: top-level umbrella importing all modules below.
 - [`Papers/arxiv_2309_04428/Preliminaries.lean`](Papers/arxiv_2309_04428/Preliminaries.lean): Wasserstein distance, KL divergence support inclusion, smooth minimum and conditional smooth minimum ($\lambda = 0$ and $\lambda > 0$), Jensen/Chernoff bounds, $\lambda \to 0^+$ convergence, equivariance/nesting properties, and softmin directional derivatives (Section 2).
 - [`Papers/arxiv_2309_04428/SoftTessellation.lean`](Papers/arxiv_2309_04428/SoftTessellation.lean): discrete weighted smooth minimum and softmin weights, zero-regularization Voronoi limits, location objective and Fréchet gradients, stochastic gradient weight-simplex invariance and Robbins–Monro step sizes, weighted $\ell^p$ derivative, empirical cumulant expansion, and softmin Hessian (Sections 4.1–4.2 and Appendix A).
 - [`Papers/arxiv_2309_04428/Quantization.lean`](Papers/arxiv_2309_04428/Quantization.lean): finitely supported probability measures, classical and entropic quantization objectives, explicit Gibbs transport plans (Proposition 3.1, Lemma 3.5), marginal-improvement inequality (Proposition 3.6), discrete Shannon-entropy formulation, optimal support weights, and unregularized support-minimum representation (Sections 3 and 4.1).

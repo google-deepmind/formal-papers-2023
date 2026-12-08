@@ -73,7 +73,7 @@ This formalization covers all definitions, propositions, theorems, corollaries, 
 
 | Paper Section | Lean Module | Key Declarations |
 |:--- |:--- |:--- |
-| Root export | `Papers/arxiv-2306.03113.lean` | Imports and re-exports all modules below |
+| Root export | `Papers/arxiv_2306_03113/` | Imports and re-exports all modules below |
 | Sections 1 & 2 | `Papers/arxiv-2306.03113/ApproxMonotone.lean` | `monotoneOn_add_id_of_isPhiMonotoneOn_id`, `monotoneOn_of_rpow_monotone`, `prp_88_ineq`, `cor_903_repaired`, `thm_777_forward`, `thm_777_converse`, `cor_2233` |
 | Section 3 (definitions & basic properties) | `Papers/arxiv-2306.03113/PowerVariationDefs.lean` | `Partition`, `partitionPVariation`, `rVarFun`, `dirichletIndicator`, `prp_91`, `prp_9991_superadditive`, `prp_9991_eq_of_le_one` |
 | Section 3 (modulus & Jordan decomposition) | `Papers/arxiv-2306.03113/PowerVariationDecomposition.lean` | `rVarModulus`, `prp_phi`, `prp_000`, `thm_233_le_one`, `thm_233_one_iff`, `thm_233_gt_one`, `prp_99` |

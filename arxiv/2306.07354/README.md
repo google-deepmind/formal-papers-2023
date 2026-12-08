@@ -86,7 +86,7 @@ Every module in `Papers/arxiv_2306_07354` compiles cleanly with zero `sorry` and
 declarations, proved under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
 All compiled statements in `main.tex` (`arXiv:2306.07354v1`) are
-formalized across seven submodules exported by `Papers/arxiv_2306_07354.lean`:
+formalized across seven submodules exported by `Papers/arxiv_2306_07354/`:
 
 - **Section 1 (Preliminaries and external lemmas)**:
   - Independence complexes, unmixedness (`IsUnmixedGraph`), Woodroofe's shedding vertices

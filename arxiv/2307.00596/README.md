@@ -136,6 +136,6 @@ model in one-dimensional molecular dynamics* (`arXiv:2307.00596v1`).
 
 ## Entry Point and Notes
 
-- Umbrella import: `Papers.arxiv_2307_00596` (`Papers/arxiv_2307_00596.lean`).
+- Umbrella import: `Papers.arxiv_2307_00596` (`Papers/arxiv_2307_00596/`).
 - Minor formula and numerical evaluation discrepancies in `arXiv:2307.00596v1` are recorded in
   `## Formalization Notes`.

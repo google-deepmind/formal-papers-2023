@@ -4,7 +4,7 @@
 
 Lean 4 formalization of Jintao Sun and Michael Cantoni, *"On Riccati contraction in time-varying linear-quadratic control"* (`arXiv:2305.06003v2`, `root.tex`), verified under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
-All declarations live in `namespace Papers.arxiv_2305_06003` and are re-exported by [`Papers/arxiv-2305.06003.lean`](Papers/arxiv_2305_06003/).
+All declarations live in `namespace Papers.arxiv_2305_06003` under [`Papers/arxiv_2305_06003/`](Papers/arxiv_2305_06003/).
 
 ## Source & Attribution
 

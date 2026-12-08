@@ -149,7 +149,7 @@ theorems, and corollaries of the paper are formalized (no downstream theorems ar
 
 ## Module Map
 
-All modules are re-exported by [`Papers/arxiv_2304_12168.lean`](Papers/arxiv_2304_12168/) inside
+All modules live under [`Papers/arxiv_2304_12168/`](Papers/arxiv_2304_12168/) inside
 `namespace Papers.arxiv_2304_12168`:
 
 | Module | Paper Section(s) | Main Contents |

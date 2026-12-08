@@ -74,7 +74,7 @@ theorems underlying Figures 2–3 and Section V are proved in `QuadraticTransfor
 | Section III-A (Eqs. (15)–(17), Proposition 1) | Three-user and $K$-user weak and strict inductive concentration, zero-penalty optimality, `sSup` optimal-value equality, and equivalence of Problem (6) and Problem (8) | `Papers/arxiv_2308_02298/ContinuousReformulation.lean` |
 | Section III-B (Eqs. (18)–(20)) | Combined $(K+1) \times N$ matrix reformulation of user and sum rates, radar SINR, and feasibility constraints | `Papers/arxiv_2308_02298/MatrixFormulation.lean` |
 | Section III-B (Eqs. (21)–(23), Algorithm 1) and Sections IV–V | Multi-ratio quadratic transform, closed-form $y_{n,k}^*$, fixed-$\bm{Y}$ concavity, Algorithm 1 monotone ascent and convergence, and radar-constrained power saturation | `Papers/arxiv_2308_02298/QuadraticTransform.lean` |
-| Umbrella export | Top-level re-export of all paper modules | `Papers/arxiv_2308_02298.lean` |
+| Umbrella export | Top-level re-export of all paper modules | `Papers/arxiv_2308_02298/` |
 
 ## Formalization Notes
 

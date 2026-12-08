@@ -92,7 +92,7 @@ All notes below refer to the compiled LaTeX source `main.tex` of Andreas Schlagi
 - **Source**: [https://arxiv.org/abs/2306.00629](https://arxiv.org/abs/2306.00629) (formalized version: `arXiv:2306.00629v1`, submitted 2023-06-01)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) ([legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The source preprint is provided as-is and without warranties or representations of any kind (see Section 5 of the CC BY 4.0 license at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications & Non-Endorsement**: The Lean 4 modules (`Papers/arxiv_2306_00629.lean` and `Papers/arxiv_2306_00629/*.lean`) and accompanying documentation (`README.md`) are an AI-generated formalization adapted from the source preprint, translating and formalizing its mathematical definitions, statements, and proofs in Lean 4 (including explicit counterexamples and sharpened statements where noted in `## Formalization Notes`). No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications & Non-Endorsement**: The Lean 4 modules (`Papers/arxiv_2306_00629/` and `Papers/arxiv_2306_00629/*.lean`) and accompanying documentation (`README.md`) are an AI-generated formalization adapted from the source preprint, translating and formalizing its mathematical definitions, statements, and proofs in Lean 4 (including explicit counterexamples and sharpened statements where noted in `## Formalization Notes`). No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 
@@ -117,7 +117,7 @@ All notes below refer to the compiled LaTeX source `main.tex` of Andreas Schlagi
 | Section 4.2 & App. C.6–C.7 | Generalizability (`def:generalizability`), intersection theorem (`thm:intersection`), non-generalizability (`cor:non-gen`), linear reward rank condition (`prop:linear_reward_identifiability`, `eq:cirl_identifiability_condition`) | [`Generalizability.lean`](Papers/arxiv_2306_00629/Generalizability.lean) |
 | Section 5 & Appendix D | Empirical occupancy $\hat{\boldsymbol{\mu}}^E_{\mathcal{D}}$, IPM dual norms (`eq:reward_classes`), Sion minimax (`eq:cirl_occ_emp`), Hoeffding + truncation uniform error bound (`app:eq:uniform_bound_f`) | [`EmpiricalIRL.lean`](Papers/arxiv_2306_00629/EmpiricalIRL.lean) |
 | Section 5 & Appendix D | Discrete Pinsker's inequality, soft suboptimality (`app:lemma:soft-sub-optimality`), sample complexity (`thm:sample_complexity`, `eq:value_diff`, `eq:occ_diff`, `eq:policy_diff`), counterexamples | [`SampleComplexity.lean`](Papers/arxiv_2306_00629/SampleComplexity.lean) |
-| Umbrella export | Re-exports all 13 modules above | [`../arxiv_2306_00629.lean`](Papers/arxiv_2306_00629/) |
+| Umbrella export | Re-exports all 13 modules above | [`Papers/arxiv_2306_00629/`](Papers/arxiv_2306_00629/) |
 
 ## Build & Verification
 

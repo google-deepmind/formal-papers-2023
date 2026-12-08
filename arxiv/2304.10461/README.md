@@ -136,7 +136,7 @@ preprint statement refinements alongside formal counterexamples to literal readi
 
 ## Module Map
 
-- [`Papers/arxiv_2304_10461.lean`](Papers/arxiv_2304_10461/): Root export module importing all
+- [`Papers/arxiv_2304_10461/`](Papers/arxiv_2304_10461/): Root export module importing all
   submodules below.
 - [`Papers/arxiv_2304_10461/Defs.lean`](Papers/arxiv_2304_10461/Defs.lean): Individual and aggregate shortfall, allocation
   rules, validity and shortfall-minimizing predicates, feasibility predicates for `(P-NS)`,

@@ -56,7 +56,7 @@ The following mathematical discrepancies between compiled formulas in `arXiv:230
 
 ## Module Map
 
-- `Papers/arxiv_2306_11693.lean`: Top-level export barrel for `Papers.arxiv_2306_11693`.
+- `Papers/arxiv_2306_11693/`: Top-level export barrel for `Papers.arxiv_2306_11693`.
 - `Papers/arxiv_2306_11693/PochhammerStructure.lean`: Polymorphic Pochhammer identities, `structureN`, `structureNAlt`, `symbolM`, and soft-current binomial-to-Pochhammer bridges (Proposition 2.3, Proposition 3.2, Lemma 3.3).
 - `Papers/arxiv_2306_11693/CelestialContours.lean`: Conformal weights, soft-current limits, normalized Cauchy circle integrals, 2D contour commutators, iterated derivative identities, and the Euler–Beta light-transform integral and substitution (Sections 2, 3.1, 3.2, 4.2).
 - `Papers/arxiv_2306_11693/OPEContourKernel.lean`: Shared mixed-derivative Leibniz engine, smooth Laurent differentiation, single-mode contour residues, and parametric Fubini vanishing for regular OPE remainders.

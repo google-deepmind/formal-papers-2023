@@ -42,7 +42,7 @@ Empirical Monte Carlo simulation plots (Section 4.3, Figures 2–3) and raw sign
 
 ### Paper Modules (`Papers/arxiv_2306_12984/`)
 
-- `Papers/arxiv_2306_12984.lean`: root umbrella module re-exporting all formalization files.
+- `Papers/arxiv_2306_12984/`: root umbrella module re-exporting all formalization files.
 - `Papers/arxiv_2306_12984/Defs.lean`: subvariables `subvariable` / `finSubvariable`, mutual independence patterns `IsMutualIndep` / `mutualIndepSet`, finest pattern `finestMutualIndep`, dichotomic independence `IsSubsetDichotomicIndep` / `dichotomicIndepSet`, and `Finpartition` order-isomorphic counterparts.
 - `Papers/arxiv_2306_12984/MutualIndependence.lean`: block restriction and coarsening (`IsMutualIndep.iIndepFun_of_disjoint_blocks`, `IsMutualIndep.mono`, Proposition 1, Corollary 1) and sublattice structure (`mutualIndepSetSublattice`, `finestMutualIndep_mem_mutualIndepSet`, Theorem 1).
 - `Papers/arxiv_2306_12984/DichotomicIndependence.lean`: coatom equivalence (`isMutualIndep_coatom_iff_isSubsetDichotomicIndep`), enumeration of $\Delta(X)$ (`finDichotomicIndepSetEquivTwoBlockParts`, `card_finDichotomicIndepSet`, Proposition 2), exact reconstruction (`finestMutualIndep_eq_sInf_dichotomicIndepSet`, Theorem 2), and Gaussian block-diagonality / KL divergence equivalences.

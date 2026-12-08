@@ -25,7 +25,7 @@ Mathematical scope notes:
 
 | Module | Source Coverage | Main Declarations |
 | :--- | :--- | :--- |
-| `Papers/arxiv_2307_13195.lean` | Root umbrella | Re-exports all 15 leaf modules |
+| `Papers/arxiv_2307_13195/` | Root umbrella | Re-exports all 15 leaf modules |
 | `Papers/arxiv_2307_13195/Defs.lean` | Sections 2–3 (eqs. (2)–(38)) | `unitIcc`, `triDomain`, `EnsembleL2`, `ensembleIntegralOp`, `ensembleIntegralOpTranspose`, `ensembleMultOp`, `ensembleMultOpInv`, `AugmentedState`, `jointSpatialNorm`, `IsOriginalEnsembleSystem`, `backsteppingBeta`, `backsteppingFeedback`, `IsTargetCascadeSystem`, `IsKernelPDESolution`, `IsScalarKernelPDESolution` |
 | `Papers/arxiv_2307_13195/CascadeVolterra.lean` | Section 3 (eqs. (36)–(38)), Section 5 (Lemma 1, Prop. 2, eqs. (61)–(83)) | `exists_cascadeKernel_and_resolvent`, `exists_cascadeKernel_and_cascadeOp`, `scalarCascadeKernel`, `integral_scalarCascadeKernel_eq` |
 | `Papers/arxiv_2307_13195/InverseKernel.lean` | Section 4 (Prop. 1), Appendix A.3 | `exists_unique_inverseBacksteppingKernel` |

@@ -115,7 +115,7 @@ documented in `## Formalization Notes` together with a counterexample on $C_4$.
 
 ## Module Map (`namespace Papers.arxiv_2305_01948`)
 
-- `Papers/arxiv_2305_01948.lean`: top-level umbrella re-exporting all modules of the paper.
+- `Papers/arxiv_2305_01948/`: top-level umbrella re-exporting all modules of the paper.
 - `Papers/arxiv_2305_01948/SpecialEdge.lean`: single-edge deletion degree/cardinality bounds,
   special-edge existence in $k$-degenerate graphs (Lemma 3), minimum-degree neighbor refinement,
   and the `5`-vertex `3`-degenerate witness `fiveVertexThreeDegenerateGraph`.

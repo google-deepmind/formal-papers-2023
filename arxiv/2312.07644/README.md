@@ -51,7 +51,7 @@ performing strictly worse than uniform random guessing).
 ## Module Organization
 
 All declarations live inside `namespace Papers.arxiv_2312_07644` and are re-exported by
-[`Papers/arxiv_2312_07644.lean`](Papers/arxiv_2312_07644/):
+[`Papers/arxiv_2312_07644/`](Papers/arxiv_2312_07644/):
 
 - [`Defs.lean`](Papers/arxiv_2312_07644/Defs.lean) — Section 2 (`main.tex:107-172`): vertex-to-set distance `vertexSetDist`,
   farness `farness` (`eqn:farness`), average distance `avgDist` (`eq:avgdist`), $k$-median

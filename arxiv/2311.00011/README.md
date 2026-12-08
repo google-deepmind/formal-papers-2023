@@ -6,7 +6,7 @@ Lean 4 formalization of Goutam Haldar, *"Characterization of entire solutions of
 
 ## Scope
 
-All declarations live inside `namespace Papers.arxiv_2311_00011`, are re-exported by `Papers/arxiv_2311_00011.lean`, and are proved completely under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`s and zero custom axioms.
+All declarations live inside `namespace Papers.arxiv_2311_00011`, live under `Papers/arxiv_2311_00011/`, and are proved completely under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`s and zero custom axioms.
 
 The formalization covers all compiled main theorems and examples in `main.tex`:
 

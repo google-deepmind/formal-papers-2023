@@ -18,14 +18,14 @@ All definitions, intermediate lemmas, and main theorems of the paper are proved 
 * **Source**: https://arxiv.org/abs/2305.08679 (`arXiv:2305.08679v1`)
 * **License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — https://creativecommons.org/licenses/by/4.0/ (full legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 * **Disclaimer of Warranties and Limitation of Liability**: Provided under CC BY 4.0 Section 5 (disclaimer of warranties and limitation of liability).
-* **Adaptation Notice**: This directory and `Papers/arxiv_2305_08679.lean` constitute an AI-generated Lean 4 formalization and mathematical documentation adapted from the `arXiv:2305.08679v1` preprint. No endorsement by the original authors or attribution parties is implied.
+* **Adaptation Notice**: This directory and `Papers/arxiv_2305_08679/` constitute an AI-generated Lean 4 formalization and mathematical documentation adapted from the `arXiv:2305.08679v1` preprint. No endorsement by the original authors or attribution parties is implied.
 
 ## Module Structure
 
 * `Papers/arxiv_2305_08679/Defs.lean`: Section 1 definitions (Definitions 1–6), Heisenberg group commutator and Korányi ball volume scaling, $m$-fold product Heisenberg group `HeisenbergProduct`, coordinatewise parabolic dilations `productDilation`, unit-ball rescaling for $\mathcal{P}_m$, and single-factor and product Hardy/Cesàro duality.
 * `Papers/arxiv_2305_08679/SharpHardyBound.lean`: Section 2 product Korányi polar coordinates (`productPolarMap`, `measurePreserving_productPolarMap`), radialization `eProductRadialization` and `productRadialization`, $\mathcal{P}_m(g_f) = \mathcal{P}_m(f)$, $\|g_f\|_{L^p} \le \|f\|_{L^p}$, Minkowski integral upper bound, the interior power extremal family $f_\varepsilon$, and **Theorem 1**.
 * `Papers/arxiv_2305_08679/WeightedBoundedness.lean`: Section 3 weight constants `eWeightedHardyIntegral` and `eWeightedCesaroIntegral`, Minkowski sufficiency upper bounds (Eq. (7)), exterior Korányi power integral and extremal family $f_\varepsilon$, necessity lower bounds (Eq. (8)), **Theorem 2**, **Theorem 3**, and non-vacuity witnesses (`powerProductWeight`).
-* `Papers/arxiv_2305_08679.lean`: Top-level umbrella module re-exporting all submodules.
+* `Papers/arxiv_2305_08679/`: Top-level umbrella module re-exporting all submodules.
 
 ## Paper-to-Lean Fidelity Table
 

@@ -241,7 +241,7 @@ written with typographical endpoint slips:
 
 | Module | Source Sections | Summary of Formalized Content |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2307_10508.lean` | All | Root module re-exporting all 10 formalization modules in `Papers.arxiv_2307_10508`. |
+| `Papers/arxiv_2307_10508/` | All | Root module re-exporting all 10 formalization modules in `Papers.arxiv_2307_10508`. |
 | `Papers/arxiv_2307_10508/Formulation.lean` | §§1–2.2, §4.1 | Complexified Burgers PDE (`burgersResidualℂ`, `IsClassicalBurgersℂOn`), rational IC $(1 + x^2)^{-1}$, 3-term outer expansion `uApprox2`, similarity coordinates `innerXi` / `outerFromInner`, equivalence between `IsInnerODESolOn` and `IsInnerRiccatiSolOn`, 3-term inner matching `innerMatching3`, and Note 1 counterexample. |
 | `Papers/arxiv_2307_10508/ExactSolution.lean` | §2.3 | Exact parabolic cylinder ratio `exactInnerSol` (Eq. `(13)`, `eq:exactsoln`), simple zeros/poles, satisfaction of `IsInnerRiccatiSolOn` / `IsInnerODESolOn` / `IsClassicalBurgersℂOn`, 3-term far-field asymptotic, exact Stokes multiplier `exactLambda` and `exactSigma`, and order-$N$ upper/lower Stokes expansions. |
 | `Papers/arxiv_2307_10508/StokesAnalysis.lean` | §§3.1–3.4 | Rescaled ODE `rescaledInnerODEResidual`, algebraic series `vSeriesCoeff` / `vTerm`, late-order ansatz (`stokesSingulant`, `stokesPrefactor`, `lateOrderGammaExp`), Stokes & anti-Stokes curves, local Gaussian jump integral `integral_stokesJump_gaussian`, $\epsilon$-cancellation in $U_{\mathrm{exp}}$, and Formalization notes 3–5 counterexamples. |

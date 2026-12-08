@@ -40,7 +40,7 @@ The paper analyzes an optimal control problem governed by a double-phase partial
 
 ## Module Map
 
-All declarations live in `namespace Papers.arxiv_2312_09142` and are exported by `Papers/arxiv_2312_09142.lean`:
+All declarations live in `namespace Papers.arxiv_2312_09142` under `Papers/arxiv_2312_09142/`:
 
 - **`Papers/arxiv_2312_09142/Hyperconvexity.lean`**: Defines `IsGammaHyperconvex` (revised Definition 1, `main.tex` lines 284–285) and `DoublePhaseWeightBound` (revised Assumption 1, lines 286–297), proves closure under addition and nonnegative scaling, establishes the two-exponent inequality `two_exponent_hyperconvex_bound` (`main.tex` lines 299–317), and verifies hyperconvexity on concrete real power functions.
 - **`Papers/arxiv_2312_09142/EnergyFunctional.lean`**: Defines weak partial derivatives (`weakPartialDeriv`), the homogeneous $\mathcal{W}_0^{1,p}(\Omega)$ gradient norm (`sobolevW1p0GradNorm`, lines 144–147), and the double-phase energy functional (`doublePhaseEnergy`, lines 165–170); proves well-definedness of $\mathcal{J}$ on $\mathcal{W}_0^{1,p}(\Omega)$ for $q \le p$ under both $1/p + 1/r \le 1$ (`doublePhaseEnergy_well_defined_of_inv_add_le_one`) and the Sobolev exponent regime (`doublePhaseEnergy_well_defined_of_sobolevExponent`, lines 193–200); and constructs counterexamples on $(0, 1)$ showing that $L^p(\Omega)$ does not embed into $L^q(\Omega)$ when $q > p$ (`exists_memLp_not_memLp_unitInterval_of_lt`).

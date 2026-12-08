@@ -89,4 +89,4 @@ and `TauCeti.UniformHypergraph` carriers:
 | `Papers/arxiv_2308_11366/LayerEmbedding.lean` | Lemma 4, full-vertex hypergraphs, Erdős 1964 application, Conlon's theorem |
 | `Papers/arxiv_2308_11366/LeafBlock.lean` | Block-cut tree leaf-block decomposition and disconnected bridge-path supergraph completion |
 | `Papers/arxiv_2308_11366/BlockTuran.lean` | Lemma 5, Theorem 1, Theorem 2, $H(3)$ witness |
-| `Papers/arxiv_2308_11366.lean` | Root umbrella module exporting the complete formalization |
+| `Papers/arxiv_2308_11366/` | Root umbrella module exporting the complete formalization |

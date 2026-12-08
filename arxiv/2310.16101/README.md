@@ -92,7 +92,7 @@ standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
 | Module | Paper Section | Key Declarations |
 | --- | --- | --- |
-| [`Papers/arxiv_2310_16101.lean`](Papers/arxiv_2310_16101/) | All | Top-level re-export of all 12 modules |
+| [`Papers/arxiv_2310_16101/`](Papers/arxiv_2310_16101/) | All | Top-level re-export of all 12 modules |
 | [`Defs.lean`](Papers/arxiv_2310_16101/Defs.lean) | §2.1 | `IsLinearAdvectionSol1D`, `advectionSol1D`, `cutCellWidth`, `cutCellWidth_eq_singleSmallCellWidth`, `leastSquaresSlope1D`, `musclTrapPhi1D`, `musclTrapPhi1D_eq_nonuniformUpdate`, `oneStepError1D`, `sum_Icc_cutCellWidth_mul_musclTrapPhi1D`, `abs_intervalAverage_sub_cubicTaylorPoly_le` |
 | [`BlockGrid.lean`](Papers/arxiv_2310_16101/BlockGrid.lean) | §2.1.2–2.1.3 | `BlockGrid`, `blockDomainLength`, `blockMusclTrapPhi`, `blockOneStepError`, `blockMusclTrap_error_decomp`, `sum_blockMusclTrapPhi_conservation`, `weightedL1Norm`, `weightedL1Seminorm` |
 | [`OneStepError1D.lean`](Papers/arxiv_2310_16101/OneStepError1D.lean) | §2.1.1–2.1.2 | `leadingSecondOrderCoeff1D`, `abs_oneStepError1D_sub_leading_le`, `abs_oneStepError1D_uniform_le`, `abs_oneStepError1D_two_at_one_le`, `singleCutCell_weightedL1_le`, `blockGrid_weightedL1_le` |

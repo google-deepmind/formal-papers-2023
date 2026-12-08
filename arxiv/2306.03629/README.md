@@ -24,7 +24,7 @@ Three additional local discrepancies—the repeated-$T$ typo in Definition 1.1 (
 
 | Module | Contents |
 | :--- | :--- |
-| [../arxiv-2306.03629.lean](Papers/arxiv_2306_03629/) | Umbrella module re-exporting all six formalization modules |
+| [Papers/arxiv_2306_03629/](Papers/arxiv_2306_03629/) | Umbrella module re-exporting all six formalization modules |
 | [Defs.lean](Papers/arxiv_2306_03629/Defs.lean) | $1$-indexed $s$-functions, Gelfand seminorm numbers, Hausdorff ball & Kuratowski measures of non-compactness, local reflexivity (`HasLocalReflexivity`), generalized approximation schemes (`GeneralizedApproximationScheme`), generalized Kolmogorov numbers, $Q$-compactness, $a_n(T, Q)$, $Q^{**}$, and `HasELRP` |
 | [SNumbersDuality.lean](Papers/arxiv_2306_03629/SNumbersDuality.lean) | Sections 1–2 (`lpOneToCZero`, `lpOneToLpInfty`, Runde's compactness lemma, Hutton's theorem `a_n(T^*) = a_n(T)`, Kolmogorov & Gelfand duality `kol`, Astala's theorem `χ(T^*) = χ(T)`, full Hasumi–Seever duality `hasMetricLiftingProperty_strongDual_iff_finiteDimensional` and `snumber_precomp_collapse_of_lifting_of_finiteDimensional_extension`) and Proposition 3.10 (`refined_schauder_theorem`) |
 | [WeightedShiftScheme.lean](Papers/arxiv_2306_03629/WeightedShiftScheme.lean) | Finite-rank scheme recovering classical Kolmogorov numbers, weighted backward shifts on `c₀(ℕ)`, boundedness iff bounded weights, `ℓ_n` scheme `Q`-compactness (`weightedBackwardShift_isQCompact`), and non-compact $Q$-compact examples (`weightedBackwardShift_qCompact_not_compact`, `unitBackwardShift_qCompact_not_compact`) |

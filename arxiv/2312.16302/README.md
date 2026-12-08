@@ -37,7 +37,7 @@ Two typographical misstatements appear in Section 3 of *On the non-parabolicity 
 
 | File | Mathematical content |
 | :--- | :--- |
-| [`../arxiv_2312_16302.lean`](Papers/arxiv_2312_16302/) | Top-level barrel module importing all five paper modules |
+| [`Papers/arxiv_2312_16302/`](Papers/arxiv_2312_16302/) | Top-level barrel module importing all five paper modules |
 | [`SemidirectModel.lean`](Papers/arxiv_2312_16302/SemidirectModel.lean) | Semidirect-product models `TauCeti.SemidirectR2R (solMatrix a)`, closed-form exponential `exp(z • A(a))`, left-invariant orthonormal frame `(E₁, E₂, E₃)`, canonical metric `ds²` (Definition 2), Meeks–Pérez congruence (Remark 4), isometric Lie group isomorphism with `TauCeti.Sol`, and counterexamples to the two source coordinate typos |
 | [`MetricClassification.lean`](Papers/arxiv_2312_16302/MetricClassification.lean) | Classification of arbitrary left-invariant metrics on `Sol_3` up to homothety and isometric Lie group isomorphism (Proposition 3) for both `SemidirectR2R (solMatrix 0)` and `TauCeti.Sol` |
 | [`HyperbolicEigenfunction.lean`](Papers/arxiv_2312_16302/HyperbolicEigenfunction.lean) | Coordinate gradient and Laplacian on `TauCeti.UpperHalfSpace ℝ`, vertical drift vector field `J` and its geodesic orbits (Claim 6, Figure 1), horocycle signed distance `s = -log η`, exponential weight `w = e^{s/2}`, radial `1/4`-eigenfunction `v`, and drift-harmonic solution `u = v w` satisfying `Δ u - ⟨∇ u, J⟩ = 0`, `u > 0`, `u(0, 2) < u(0, 1) = 1` |

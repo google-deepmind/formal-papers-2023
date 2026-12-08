@@ -117,7 +117,7 @@ and repairs in `Papers.arxiv_2304_13503`.
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv-2304.13503.lean` | Top-level module re-exporting all five formalization files |
+| `Papers/arxiv_2304_13503/` | Top-level module re-exporting all five formalization files |
 | `Papers/arxiv-2304.13503/EffectiveCapacity.lean` | Markov-reward effective capacity (Theorem 1), Strategy I transition matrix (Corollary 1), Strategy II transition matrix (Corollary 2), and explicit small-$(M, N)$ matrix examples |
 | `Papers/arxiv-2304.13503/ErlangConvolution.lean` | Rayleigh Strategy I outage (Eq. (27)), Erlang PDF/CDF (Corollary 3), sum of two independent Erlang variables (Eq. (32), Appendix A), and Strategy II HARQ-RR outage (Eqs. (33)–(37)) |
 | `Papers/arxiv-2304.13503/ShiftedExponentialProduct.lean` | Shifted exponential distribution $ShE(\mu, \alpha)$, complex upper incomplete gamma function, and Mellin transforms of $k$-fold and two-group products (Corollary 4 Mellin lemmas, Eqs. (58)–(59)) |

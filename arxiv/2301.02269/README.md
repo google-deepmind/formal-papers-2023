@@ -46,7 +46,7 @@ Notes on source conventions, figures, and minor discrepancies:
 
 | File | Mathematical Contents |
 |:--- |:--- |
-| `Papers/arxiv_2301_02269.lean` | Top-level umbrella module exporting all submodules |
+| `Papers/arxiv_2301_02269/` | Top-level umbrella module exporting all submodules |
 | `Papers/arxiv_2301_02269/Ladder.lean` | Complex Hermite Schwartz functions `hermiteSchwartzC`, `a`, `a†`, `N`, `[a, a†] = I`, and `L²` Parseval identities |
 | `Papers/arxiv_2301_02269/OscillatorPhase.lean` | Schwartz `N`-representation theorem (`hasSum_hermiteSchwartzC`, `existsUnique_schwartz_of_rapidDecay`) and oscillator phase group `oscillatorPhase` |
 | `Papers/arxiv_2301_02269/SpinBoson.lean` | `SpinBosonH`, `SpinBosonCore`, completeness, Fock Hilbert basis `fockHilbertBasis`, Pauli operators, and `qubitPhase` |

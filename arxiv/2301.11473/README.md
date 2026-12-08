@@ -87,7 +87,7 @@ Lemma 6; and Section 5 bounds) hold unconditionally.
 
 | Module | Summary |
 |:--- |:--- |
-| [`Papers/arxiv-2301.11473.lean`](Papers/arxiv_2301_11473/) | Umbrella module exporting all paper files |
+| [`Papers/arxiv_2301_11473/`](Papers/arxiv_2301_11473/) | Umbrella module exporting all paper files |
 | [`Defs.lean`](Papers/arxiv_2301_11473/Defs.lean) | `c`, sets `powTwoSet`, `setA`, `setB`, `setD`, `setJ`, DFAOs `aut0`/`aut1`/`aut3`, `a₀`/`a₁`/`a₃`, recurrences `pRec`/`dRec`/`seEoRec`/`cRec`, and 16-tuple invariant `closedTupleList` |
 | [`ExceptionalSets.lean`](Papers/arxiv_2301_11473/ExceptionalSets.lean) | Decidable Boolean predicates and reflection lemmas for `powTwoSet`, `setA`, `setB`, `setD`, `setJ` |
 | [`ThueMorseFactors.lean`](Papers/arxiv_2301_11473/ThueMorseFactors.lean) | Factor-language parity decomposition (`tmLEven`, `tmLOdd`) and recurrence identities for `pCount`, `dCount`, `seCount`, `eoCount` |

@@ -18,7 +18,7 @@ Two theorems in Part II (Part II Theorem 4.3, `thm:dis`, and Part II Theorem 4.4
 
 ## Module Structure
 
-All declarations live in `namespace Papers.arxiv_2310_14807` and are exported via `Papers/arxiv_2310_14807.lean`.
+All declarations live in `namespace Papers.arxiv_2310_14807` under `Papers/arxiv_2310_14807/`.
 
 | Module | Contents & Source Correspondence |
 | --- | --- |

@@ -6,7 +6,7 @@ Lean 4 formalization of **Xu Xu and Chao Zheng**, *Rigidity and deformation of g
 packings on 3-dimensional manifolds with boundary* (`arXiv:2309.01205`,
 `tangential_sphere_packing.tex`).
 
-- **Umbrella target**: `Papers.arxiv_2309_01205` ([`Papers/arxiv-2309.01205.lean`](Papers/arxiv_2309_01205/))
+- **Umbrella target**: `Papers.arxiv_2309_01205` ([`Papers/arxiv_2309_01205/`](Papers/arxiv_2309_01205/))
 - **Namespace**: `Papers.arxiv_2309_01205`
 - **Axioms**: Standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound` — zero `sorry`, zero custom or megatheorem axioms)
 

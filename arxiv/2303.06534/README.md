@@ -6,7 +6,7 @@
 - **Publication**: *Bull. Aust. Math. Soc.* **109** (2024), 409–413 (DOI: `10.1017/S0004972723000758`)
 - **e-Print**: `arXiv:2303.06534v1` (`arXiv:2303.06534v1`)
 - **LaTeX Source**: `main.tex`
-- **Umbrella Module**: [`Papers/arxiv_2303_06534.lean`](Papers/arxiv_2303_06534/) (`Papers.arxiv_2303_06534`)
+- **Umbrella Module**: [`Papers/arxiv_2303_06534/`](Papers/arxiv_2303_06534/) (`Papers.arxiv_2303_06534`)
 
 ## Source & Attribution
 

@@ -86,7 +86,7 @@ During formalization of `arXiv:2304.04001v1` (`AR-p-adic_2.tex`), eight statemen
 
 ## Module Structure
 
-- `Papers/arxiv_2304_04001.lean`: umbrella module re-exporting all five submodules of `Papers.arxiv_2304_04001`.
+- `Papers/arxiv_2304_04001/`: umbrella module re-exporting all five submodules of `Papers.arxiv_2304_04001`.
 - `Papers/arxiv_2304_04001/Algebra.lean`: general field-theoretic Möbius dynamics (`Papers.arxiv_2304_04001`).
 - `Papers/arxiv_2304_04001/RealDynamics.lean`: Section 3 real Möbius dynamics (`Papers.arxiv_2304_04001`).
 - `Papers/arxiv_2304_04001/PadicSiegelBasin.lean`: Section 4.1 complex $p$-adic Siegel disks, radial maps, parameter loci, and basins of attraction (`Papers.arxiv_2304_04001`).

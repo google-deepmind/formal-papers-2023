@@ -35,7 +35,7 @@ All compiled results across `intro.tex`, `main.tex`, `appendix_missing_proof.tex
 | `Papers/arxiv_2303_00209/QuantumInfo.lean` | Weyl monotonicity, Mirsky `L₁` bound, binary entropy bound, Fannes–Audenaert, quantum Pinsker |
 | `Papers/arxiv_2303_00209/QuantumExtractors.lean` | `X`-strong quantum extractors, `quantumDependency`, Eq. `eq:tauv`, Lemmas C.1 & C.2 |
 | `Papers/arxiv_2303_00209/LinearQuantumBound.lean` | Lemma C.3, `PureQuantumBranchingProgram`, Theorem 3 (`thm_C`), parity quantum extractor, `thm_C_nonvacuous` |
-| `Papers/arxiv_2303_00209.lean` | Umbrella module re-exporting all submodules |
+| `Papers/arxiv_2303_00209/` | Umbrella module re-exporting all submodules |
 
 ## Claim-by-Claim Results
 

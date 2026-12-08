@@ -39,7 +39,7 @@ Sections 5.2–5.9 (`main.tex:1750-1841`) contain open-ended qualitative discuss
 
 | Module | Paper Sections | Highlights |
 | :--- | :--- | :--- |
-| `Papers/arxiv_2311_13072.lean` | Umbrella | Re-exports all modules of the formalization |
+| `Papers/arxiv_2311_13072/` | Umbrella | Re-exports all modules of the formalization |
 | `Papers/arxiv_2311_13072/Defs.lean` | Sec. 1.1–1.3, 1.5 | `Cell`, `DihedralGroup 4` generators, `rectDihedral`, `sqCellAct`, `rectCellAct`, `RectGridGroup`, `cylShift`, `torusShift`, `rightStabilizer` |
 | `Papers/arxiv_2311_13072/SemidirectActions.lean` | Sec. 1.4–1.5 | `CylGroup`, `RectTorusGroup`, `SqTorusGroup`, `Tiling`, `tilingGraph`, `mkTilingRightMulAction`, `tilingGraph_smul`, `example_torus_cell_compatibility` |
 | `Papers/arxiv_2311_13072/OrbitClassification.lean` | Sec. 1.5–1.6 | `SubgroupConjClass`, `orbitCountByStab`, Lemma 1.6.3 (`tiling_orbit_count_depends_only_on_orbitCountByStab`), `IsSingleOrbitType`, `CanonicalOrbitTile`, `RectSampleTile` |

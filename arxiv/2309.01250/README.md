@@ -16,7 +16,7 @@ Lean 4 (`v4.36.0`) formalization of the quantum circuit-model algorithms for the
 
 ## Overview & Upstream Reuse
 
-All declarations live in `namespace Papers.arxiv_2309_01250` and are exported via `Papers/arxiv_2309_01250.lean`. Every quantum operator (`ROT`, `SFC`, `FPM`), oracle ($U_\psi / P_\psi$, $U_\varphi / P_\varphi$, $U_\rho / P_\rho$), Grover search circuit, and end-to-end decision test is constructed explicitly as a parallel-layered circuit (`LayeredCircuit`) over the elementary gate set `{H, X, Z, CNOT, Toffoli}` acting on `Cslib.Quantum.Qubits`.
+All declarations live in `namespace Papers.arxiv_2309_01250` under `Papers/arxiv_2309_01250/`. Every quantum operator (`ROT`, `SFC`, `FPM`), oracle ($U_\psi / P_\psi$, $U_\varphi / P_\varphi$, $U_\rho / P_\rho$), Grover search circuit, and end-to-end decision test is constructed explicitly as a parallel-layered circuit (`LayeredCircuit`) over the elementary gate set `{H, X, Z, CNOT, Toffoli}` acting on `Cslib.Quantum.Qubits`.
 
 Upstream declarations reused directly:
 - `Cslib.Quantum.{Qubits, Gate, PlacedGate, Circuit, grover, uniform, run, regProb}` (from `CslibFrontier.Computability.Circuit.Quantum.{Basic, Code, PhaseGates}` and `CslibFrontier.Computability.QueryComplexity.Quantum.UnknownSearch`): quantum registers, unitary gates, Grover iteration semantics, and measurement probabilities.

@@ -16,7 +16,7 @@ Lean 4 (`v4.36.0`) formalization of Avinash Mocherla, Lingling Lao, and Dan E. B
 
 ## Module Structure
 
-Root export module: `Papers/arxiv_2302_02654.lean` (`import Papers.arxiv_2302_02654`).
+Package modules: `Papers/arxiv_2302_02654/` (`import Papers.arxiv_2302_02654`).
 
 | Module | Contents |
 | :--- | :--- |

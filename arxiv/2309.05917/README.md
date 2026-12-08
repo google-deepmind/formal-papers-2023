@@ -20,7 +20,7 @@ with zero `sorry`s and zero custom axioms.
 ## Scope and Module Overview
 
 The formalization covers all four sections of `main.tex` inside
-`namespace Papers.arxiv_2309_05917`, re-exported from `Papers/arxiv_2309_05917.lean`:
+`namespace Papers.arxiv_2309_05917`, re-exported from `Papers/arxiv_2309_05917/`:
 
 | Module | Source section (`main.tex`) | Key Lean declarations |
 | :--- | :--- | :--- |

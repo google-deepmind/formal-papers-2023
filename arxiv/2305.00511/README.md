@@ -12,7 +12,7 @@ Lean 4 formalization of the mathematical results in **Efe A. Ok**, *Monotonic Ex
 - **Source**: [https://arxiv.org/abs/2305.00511](https://arxiv.org/abs/2305.00511) (`arXiv:2305.00511v1`, posted 2023-04-30); arXiv math.FA (2023)
 - **Source Paper License**: Creative Commons Attribution 4.0 International ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); full legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2305_00511.lean` and `Papers/arxiv_2305_00511/*.lean`) and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2305_00511/` and `Papers/arxiv_2305_00511/*.lean`) and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 
@@ -29,7 +29,7 @@ All formalized definitions and theorems are proved under **standard Lean axioms*
 
 | Paper Section (`arXiv:2305.00511v1`) | Lean Module | Key Declarations |
 | :--- | :--- | :--- |
-| Umbrella export | `Papers/arxiv_2305_00511.lean` | Re-exports all seven modules below |
+| Umbrella export | `Papers/arxiv_2305_00511/` | Re-exports all seven modules below |
 | §2.1, §2.2 (defs), §2.3 (Lemma 1), §2.4 (intro), §2.5–§2.6 (Remark 1) | `Papers/arxiv_2305_00511/Defs.lean` | `BulletRel`, `IsTopologicalPoset`, `IsNormallyOrderedPoset`, `IsMetricPoset`, `IsRadiallyConvex`, `IsRadial`, `isRadial_iff_isRadiallyConvex`, `EqOrder`, `EuclideanPlanePoset`, `HasMonotoneLipschitzExtensionProperty`, `clampToSubset` |
 | §2.2 (Nachbin extension theorem) & §3 Remark 2 | `Papers/arxiv_2305_00511/Nachbin.lean` | `exists_continuous_monotone_extension_of_closed_closures`, `nachbin_extension_preorder`, `nachbin_extension`, `isNormallyOrderedSpace_of_total`, `isNormallyOrderedPoset_of_linearOrder`, `metric_loset_compact_monotone_extension` |
 | §2.4 Examples 1–4 | `Papers/arxiv_2305_00511/Examples.lean` | `DiamondMetricPoset`, `isRadial_diamondMetricPoset_iff`, `TreePathMetricPoset`, `TreeTruncatedMetricPoset`, `isRadial_treeTruncatedMetricPoset`, `DisjointSumPoset`, `isRadial_disjointSumPoset`, `UnitIntervalSumPrinted`, `UnitIntervalSumRepaired`, `isRadial_unitIntervalSumRepaired` |

@@ -151,7 +151,7 @@ in `arXiv:2310.13942v1`; all four theorem columns proved in `arXiv:2310.13942v1`
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2310_13942.lean` | Top-level umbrella re-exporting all modules in `namespace Papers.arxiv_2310_13942` |
+| `Papers/arxiv_2310_13942/` | Top-level umbrella re-exporting all modules in `namespace Papers.arxiv_2310_13942` |
 | `Papers/arxiv_2310_13942/Defs.lean` | Core CI triples, $\Gamma_n$ / $\Delta_n$ cones, $I$-measure sets, exact and $\lambda$-approximate implication, syntactic CI classes, projections, and discrete PMF subset entropies |
 | `Papers/arxiv_2310_13942/ConditionalEntropy.lean` | Elemental CI decompositions, conditional entropy chain rules, discrete PMF conditional mutual independence, and semi-graphoid information inequalities |
 | `Papers/arxiv_2310_13942/IntersectionCounterexample.lean` | Twelve-variable strictly positive counterexample to approximate relaxation of the intersection axiom and Appendix A proofs |

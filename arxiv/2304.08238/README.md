@@ -61,7 +61,7 @@ dimension $\nu = \mathrm{saloffCosteDim}\,n$.
 | `LpEstimate.lean` | Section 3.3, Lemma 3.3 / Eq. (3.29) (`n ≥ 2` and `n > 2`), plus `ℝ³` geodesic-ball witness |
 | `MainTheorems.lean` | Section 3.4 Lemma 3.4, Theorem 1.1 (restated as Theorem 3.5), Corollary 1.2, Theorem 1.3, Remark 1 item (3) semilinear Liouville deduction, Theorem 1.4, plus `ℝ³` witnesses |
 | `Counterexamples.lean` | `p = 2` classical-to-weak bridge, `a = 0` counterexample and universal refutation (`erratum_thm2_a_eq_zero`, `not_theorem1_3_on_euclidean_r3_without_a_ne_zero`) on `ℝ³`, dimension/exponent sharpness witnesses (`n = 1` `cosh` on `ℝ`; `q = p - 1` `exp` on `ℝ³`), and `B(0, 2) ⊂ ℝ³` solution witness |
-| `Papers/arxiv_2304_08238.lean` | Umbrella module re-exporting all seven modules |
+| `Papers/arxiv_2304_08238/` | Umbrella module re-exporting all seven modules |
 
 ## Main Source-to-Lean Correspondence
 

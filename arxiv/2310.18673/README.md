@@ -39,7 +39,7 @@ Full mathematical explanations, source locations, and counterexamples are docume
 
 ## Module Map
 
-All declarations live inside `namespace Papers.arxiv_2310_18673` and are re-exported by [`Papers/arxiv_2310_18673.lean`](Papers/arxiv_2310_18673/).
+All declarations live inside `namespace Papers.arxiv_2310_18673` under [`Papers/arxiv_2310_18673/`](Papers/arxiv_2310_18673/).
 
 ### Preliminaries and Canonical Decompositions (Sections 2 and 3.2)
 - [`GlobularFiltration.lean`](Papers/arxiv_2310_18673/GlobularFiltration.lean): Vertically trivial double category $\mathbb{H}B$ (`VertTrivial`), decorated internalizations (`IsInternalization`), total squares (`TotalSq`), globularly generated piece $\gamma D$ (`GlobGenPiece`, `inGlobGen_minimal`), vertical filtration (`InV`, `InH`, `verticalLength`), and canonical decomposition criterion `\label{lem:canonicalform}` (`HasCanonicalDecomp`, `HasCanonicalDecomp.hComp`, `verticalLength_eq_one_of_forall_canonicalDecomp`, `verticalLength_vertTrivial`).

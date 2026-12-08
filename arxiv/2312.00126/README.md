@@ -51,7 +51,7 @@ This Lean 4 formalization covers all definitions, remarks, propositions, lemmas,
 
 ## Module Structure
 
-- `Papers/arxiv_2312_00126.lean`: Root export importing the paper formalization modules.
+- `Papers/arxiv_2312_00126/`: Root export importing the paper formalization modules.
 - `Papers/arxiv_2312_00126/ControlledDirichlet.lean`: Sections 1–2.1 and Appendix (`TendstoControlled`, Proposition 2.2, Remark 2.3(ii), Corollary 2.4, Theorem 2.5, and 3D hemisphere benchmark).
 - `Papers/arxiv_2312_00126/LinearSchrodinger.lean`: Subsection 2.2 (`IsInKatoClass`, `IsGreenTightOn`, Remark 2.6, `feynmanKacSemigroupOp`, `feynmanKacPotentialOp`, Theorem 2.7, and formalization notes counterexamples).
 - `Papers/arxiv_2312_00126/SemilinearFixedPoint.lean`: Section 3 functional-analytic setup (`AdmissibleSlice`, `slopeFun`, `semilinearPotential`, `stoppedFeynmanKacFunctional`, `semilinearFixedPointOp`, `semilinearSliceOp`, and `semilinearSliceOp_contractingWith`).

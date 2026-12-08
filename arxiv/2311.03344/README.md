@@ -58,7 +58,7 @@ The notes below record mathematical statement discrepancies identified while for
 
 ### Paper Formalization (`Papers.arxiv_2311_03344.*`)
 
-- [`Papers/arxiv_2311_03344.lean`](Papers/arxiv_2311_03344/): root umbrella exporting all paper modules.
+- [`Papers/arxiv_2311_03344/`](Papers/arxiv_2311_03344/): root umbrella exporting all paper modules.
 - [`Basic.lean`](Papers/arxiv_2311_03344/Basic.lean): diagonal-sum additivity (Proposition 2.1, `coveringNumber_union_of_isDiagonalSum`), covering numbers of $B$-subspaces (Proposition 2.2(i), `coveringNumber_of_isBoxSubspace`), and family-meet submultiplicativity (Proposition 2.2(ii), `coveringNumber_familyMeet_le`).
 - [`IndependentSubsets.lean`](Papers/arxiv_2311_03344/IndependentSubsets.lean): $M$-independence number `familyIndependenceNumber`, amended bound $\mathrm{Mc}(A) \le |M| \cdot I_M(A)$ and literal counterexample (Lemma 3.1), linear restriction bound (Theorem 2.3), probabilistic off-diagonal restriction (Lemma 3.2), and off-diagonal linear restriction bound (Theorem 2.4).
 - [`LowerOrderBounds.lean`](Papers/arxiv_2311_03344/LowerOrderBounds.lean): lower-order family `lowerOrderFamily` ($C^*$) and descending-subspaces size bound (Proposition 4.1, `card_le_pow_mul_coveringNumber_of_subspace_bound`).

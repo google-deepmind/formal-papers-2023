@@ -58,7 +58,7 @@ The notes below record seven localized statement discrepancies encountered when 
 - **Source**: https://arxiv.org/abs/2307.12196v1 (`arXiv:2307.12196v1`, 2023-07-22)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — https://creativecommons.org/licenses/by/4.0/ (legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The original work is licensed without warranties of any kind, as set forth in Section 5 of CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2307_12196/` and `Papers/arxiv_2307_12196.lean`, together with `README.md`, constitute an AI-generated formalization adapted from `arXiv:2307.12196v1` that translates the mathematical definitions, recurrences, bounds, and proofs into machine-checked Lean 4 code. No endorsement by or affiliation with J. S. C. Prentice or Mathsophical Ltd. is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2307_12196/` and `Papers/arxiv_2307_12196/`, together with `README.md`, constitute an AI-generated formalization adapted from `arXiv:2307.12196v1` that translates the mathematical definitions, recurrences, bounds, and proofs into machine-checked Lean 4 code. No endorsement by or affiliation with J. S. C. Prentice or Mathsophical Ltd. is implied.
 
 ## Scope
 

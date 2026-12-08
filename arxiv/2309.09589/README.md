@@ -58,7 +58,7 @@ Non-analytical software notes in `Section 2.3` (`Software`), empirical random-va
 
 ## Module Map
 
-- [Papers/arxiv_2309_09589.lean](Papers/arxiv_2309_09589/): public umbrella module exporting all paper modules.
+- [Papers/arxiv_2309_09589/](Papers/arxiv_2309_09589/): public umbrella module exporting all paper modules.
 - [Papers/arxiv_2309_09589/PiecewisePareto.lean](Papers/arxiv_2309_09589/PiecewisePareto.lean): general two-regime piece-wise Pareto density, normalization constant, `MeasureTheory.Measure.withDensity` probability measure, CDF, general $k$-th moments, observation partition $(\Lambda, S)$, sample averages, and general log-likelihood (`Section 2`).
 - [Papers/arxiv_2309_09589/PowerLawCore.lean](Papers/arxiv_2309_09589/PowerLawCore.lean): `pow-Pareto` and forced ($\beta = \alpha$) `pow-Pareto` distributions, MLE score equations, concavity, joint interior stationarity, and `Appendix C` properties.
 - [Papers/arxiv_2309_09589/ExponentialCore.lean](Papers/arxiv_2309_09589/ExponentialCore.lean): `exp-Pareto` and forced ($\beta = \alpha$) `exp-Pareto` distributions, $C^1$ smoothness at $x_{\min}$, MLE score equations, profile reductions, and `Appendix B` properties.

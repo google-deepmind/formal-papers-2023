@@ -6,7 +6,7 @@
 - **Title**: *Groups with finitely many Busemann points*
 - **Publication**: *Groups, Geometry, and Dynamics* (2024), DOI `10.4171/ggd/824`
 - **arXiv**: `arXiv:2305.02303v1` (`finite_Buseman_boundary-arxiv.tex`)
-- **Lean Umbrella**: `Papers.arxiv_2305_02303` (`Papers/arxiv-2305.02303.lean`)
+- **Lean Umbrella**: `Papers.arxiv_2305_02303` (`Papers/arxiv_2305_02303/`)
 
 ## Formalization Notes
 

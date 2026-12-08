@@ -53,7 +53,7 @@ Every theorem and definition in this formalization relies solely on standard Lea
 
 | File | Mathematical Scope & Key Declarations |
 | --- | --- |
-| [`../arxiv-2308.09203.lean`](Papers/arxiv_2308_09203/) | Top-level umbrella importing all eleven formalization modules |
+| [`Papers/arxiv_2308_09203/`](Papers/arxiv_2308_09203/) | Top-level umbrella importing all eleven formalization modules |
 | [`Preliminaries.lean`](Papers/arxiv_2308_09203/Preliminaries.lean) | Multiplicity functions `MultFunc`, Jordan block matrix `jordanMatrix`, complex almost Abelian Lie algebras `AlmostAbelianLieAlg`, matrix exponential `expJ`, and simply connected complex/real Lie group `SimpConnAlmostAbelian ℵ` (Section 2, Prop. 2.1 geometry) |
 | [`ExponentialAndCenter.lean`](Papers/arxiv_2308_09203/ExponentialAndCenter.lean) | Faithful $(d+2) \times (d+2)$ matrix representation `repMatrix` and Lie algebra isomorphism `lieAlgebraEquiv` (Prop. 2.1), exponential map `expG` on $\ker(J(\aleph)) \oplus \mathbb{C}$ (Remark 2.2), $\exp_G(Z(\mathfrak{g})) \subseteq Z(G)$ (Lemma 2.3), central torus `centralTorusSubgroup`, center $Z(G)$, and identity component $Z(G)_0$ (Prop. 2.4) |
 | [`HaarAndFrames.lean`](Papers/arxiv_2308_09203/HaarAndFrames.lean) | Left/right Haar measures `leftHaarMeasure`, `rightHaarMeasure` and modular function `modularFunc` bridged with `Measure.modularCharacter` (Prop. 3.1), generator vector fields `leftGenVecField`/`rightGenVecField` (Prop. 3.2), and global invariant frames/coframes `leftHoloFrame`, `rightHoloFrame`, `leftHoloCoframe`, `rightHoloCoframe`, `leftAntiHoloCoframe`, `rightAntiHoloCoframe` (Cor. 3.3, Remark 3.4) |

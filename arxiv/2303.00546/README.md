@@ -77,7 +77,7 @@ This document records statement discrepancies observed while formalizing the com
 - **Copyright**: Copyright © 2023 Peter J. Cameron, Aparna Lakshmanan S., and Midhuna V. Ajith (retained under the source license)
 - **Source License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The source work is provided under CC BY 4.0 without warranties of any kind; see Section 5 (*Disclaimer of Warranties and Limitation of Liability*) of CC BY 4.0.
-- **Adaptation / Modification Notice**: All Lean 4 modules in `Papers/arxiv_2303_00546.lean` and `Papers/arxiv_2303_00546/` together with this `README.md` constitute an AI-generated formalization adapted from the source preprint `arXiv:2303.00546v1`.
+- **Adaptation / Modification Notice**: All Lean 4 modules in `Papers/arxiv_2303_00546/` and `Papers/arxiv_2303_00546/` together with this `README.md` constitute an AI-generated formalization adapted from the source preprint `arXiv:2303.00546v1`.
 - **Non-Endorsement**: Nothing in this formalization implies endorsement by the original authors or licensors.
 
 ## Mathematical Scope

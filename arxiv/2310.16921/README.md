@@ -72,7 +72,7 @@ Numerical Monte Carlo simulation plots for `n = 5` qubits in Figures 2–6 illus
 
 | File | Description |
 |:--- |:--- |
-| `Papers/arxiv-2310.16921.lean` | Root module re-exporting all formalization leaves |
+| `Papers/arxiv_2310_16921/` | Root module re-exporting all formalization leaves |
 | `Papers/arxiv-2310.16921/Defs.lean` | POVMs, Born probabilities, empirical frequencies, measurement maps, vectorization, informational completeness, rank-1 orthonormal POVMs |
 | `Papers/arxiv-2310.16921/LeastSquares.lean` | LS estimator & shadows, Lemma 1, RLS estimator & shadows, Tikhonov optimality, condition-number monotonicity, `μ → 0⁺` limit |
 | `Papers/arxiv-2310.16921/ClassicalShadows.lean` | Shadow channel `ℳ`, CS estimator, two-stage random-POVM + multinomial law, unbiasedness, distribution mismatch, multishot duplication |

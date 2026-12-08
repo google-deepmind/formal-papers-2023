@@ -77,7 +77,7 @@ This formalization covers all mathematical definitions, propositions, lemmas, an
 | `Papers/arxiv-2306.10546/MainApproximation.lean` | §4 (Lemma 4.3) | Small-perturbation matrix bounds and uniform Lemma 4.3 |
 | `Papers/arxiv-2306.10546/JointTailExpansion.lean` | §4 (tail expansion) | Non-asymptotic Radon–Nikodym expansion and first- and second-order joint tail expansions |
 | `Papers/arxiv-2306.10546/CorrectionFactor.lean` | §4 (Theorem 4.1 & remarks) | First-order equivalence, fixed-$K$ residual envelope, second-order correlation correction, joint witness |
-| `Papers/arxiv-2306.10546.lean` | All | Root umbrella exporting all formalized paper modules |
+| `Papers/arxiv_2306_10546/` | All | Root umbrella exporting all formalized paper modules |
 
 ## Key Declarations
 

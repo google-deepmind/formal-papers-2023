@@ -201,7 +201,7 @@ than mathematical theorems and are not formalized.
 
 | Module | Source Coverage (`arXiv:2308.01209v1`) | Key Declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2308_01209.lean` | Umbrella re-export | Re-exports all three leaf modules |
+| `Papers/arxiv_2308_01209/` | Umbrella re-export | Re-exports all three leaf modules |
 | `Papers/arxiv_2308_01209/MaxExpExp.lean` | Sections 2–3 (Preliminaries, Theorem 1, Corollaries 1–2, Eqs. (1)–(6), (9)–(12)) | `hypoexpCoeff`, `meeMeasure`, `meePDFReal`, `meeHazard`, `meeNatMeasure`, `cdf_meeMeasure_eq_prod_tsum`, `cdf_meeMeasure_nat_eq_prod_sum`, `meePDFReal_nat_of_pos`, `tsum_paperMeeSeriesTerm_half_ne_cdf_fin2`, `not_summable_complexPaperMeeSeriesTerm_half` |
 | `Papers/arxiv_2308_01209/ExponentiatedHypoexponential.lean` | Section 4 (Theorems 2–4, Propositions 1–2, Subsection 4.1 Example 4.1, Eqs. (13)–(18)) | `ehypoMeasure`, `ehypoPDFReal`, `ehypoHazard`, `simplexIndices`, `ehypoCoeff`, `sum_ehypoCoeff_eq_one`, `cdf_ehypoMeasure_nat_eq_sum_meeNatMeasure`, `ehypoPDFReal_nat_eq_sum_meePDFReal`, `survivalFun_ehypoMeasure_nat_eq_sum`, `ehypoHazard_nat_eq_div_sum`, `ehypoPDFReal_exampleAlpha`, `cdf_ehypoMeasure_exampleAlpha`, `survivalFun_ehypoMeasure_exampleAlpha`, `ehypoHazard_exampleAlpha` |
 | `Papers/arxiv_2308_01209/MaximumLikelihood.lean` | Section 5 & Subsection 5.1 (MLE, rate score equation, two-stage likelihood) | `ehypoLikelihood`, `ehypoLogLikelihood`, `ehypoShapeMLE`, `ehypoLogLikelihood_le_ehypoShapeMLE`, `ehypoLogLikelihood_eq_ehypoShapeMLE_iff`, `trueScoreAlpha`, `hasDerivAt_ehypoLogLikelihood_rate`, `ehypoLikelihood_fin2`, `exists_trueScoreAlpha_eq_zero_and_paperScoreAlpha_ne_zero`, `exists_ehypoLikelihood_pos_and_paperLikelihoodFin2_neg` |

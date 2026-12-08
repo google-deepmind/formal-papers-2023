@@ -61,7 +61,7 @@ This section records statement discrepancies identified while formalizing Kunle 
 - **Source**: https://arxiv.org/abs/2311.07610 (`arXiv:2311.07610v1`, dated 2023-11-11; MSC 2020 Primary 11B39, Secondary 11B37)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — canonical deed https://creativecommons.org/licenses/by/4.0/ and legal code https://creativecommons.org/licenses/by/4.0/legalcode
 - **Disclaimer of Warranties**: The original paper is provided on an "as-is" and "as-available" basis without warranties or representations of any kind, as set forth in Section 5 of the CC BY 4.0 legal code (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: All Lean 4 modules (`Papers/arxiv_2311_07610.lean` and `Papers/arxiv_2311_07610/*.lean`), together with `README.md`, constitute an AI-generated formalization adapted from `arXiv:2311.07610v1`, translating the paper's mathematical definitions, lemmas, theorems, corollaries, remarks, and proofs into machine-checked Lean 4 code (including formal counterexamples and repaired hypotheses, factors, and initial-pair specializations for three statement discrepancies documented in `## Formalization Notes`). No endorsement by, or affiliation with, the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: All Lean 4 modules (`Papers/arxiv_2311_07610/` and `Papers/arxiv_2311_07610/*.lean`), together with `README.md`, constitute an AI-generated formalization adapted from `arXiv:2311.07610v1`, translating the paper's mathematical definitions, lemmas, theorems, corollaries, remarks, and proofs into machine-checked Lean 4 code (including formal counterexamples and repaired hypotheses, factors, and initial-pair specializations for three statement discrepancies documented in `## Formalization Notes`). No endorsement by, or affiliation with, the original authors or copyright holders is implied.
 
 ## Formalization Scope
 
@@ -75,7 +75,7 @@ Every definition, lemma, theorem, corollary, proof-intermediate identity, and ma
 
 | Paper Section (`arXiv:2311.07610v1`) | Lean Module | Mathematical Contents |
 |:--- |:--- |:--- |
-| Umbrella | `Papers/arxiv_2311_07610.lean` | Public re-export of all paper modules |
+| Umbrella | `Papers/arxiv_2311_07610/` | Public re-export of all paper modules |
 | §1 Preliminaries & §6 Setup | `Papers/arxiv_2311_07610/LucasGibonacci.lean` | `Int.lucas` parity reflection $L_{-n} = (-1)^n L_n$ and $F_{-n} = (-1)^{n-1} F_n$, backward recurrences, real Binet formulas, $2\alpha^r = L_r + F_r\sqrt{5}$ and $2\beta^r = L_r - F_r\sqrt{5}$ (Eq. (5)), and `gibonacci` |
 | §2 Lemmas 2–3 & §4 Lemmas 7, 10 | `Papers/arxiv_2311_07610/TrigModFive.lean` | Modulo-5 evaluations of $\cos(n\pi/5)$, $\cos(2n\pi/5)$, $\sin(n\pi/5)/\sin(\pi/5)$, $\sin(3n\pi/5)/\sin(3\pi/5)$, $\sin((2n+1)\pi/5)/\sin(\pi/5)$, $T_n(-\alpha/2)$, and $T_n(-\beta/2)$ |
 | §2 Lemma 1 & §3 Lemmas 4–5 | `Papers/arxiv_2311_07610/WaringTrig.lean` | Algebraic Waring and dual Waring identities; multiple-angle cosine and sine expansions (Eqs. (1)–(2), (10)–(13), and odd/even sine companions) |

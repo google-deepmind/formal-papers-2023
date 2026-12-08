@@ -32,7 +32,7 @@ All declarations live in `namespace Papers.arxiv_2303_09320` and are proved unde
 
 | Module | Paper Section | Key Declarations |
 | :--- | :--- | :--- |
-| `Papers/arxiv_2303_09320.lean` | Umbrella | Public re-export of all 14 modules |
+| `Papers/arxiv_2303_09320/` | Umbrella | Public re-export of all 14 modules |
 | `Papers/arxiv_2303_09320/Defs.lean` | §1 | `weightedHalfLineMeasure`, `duhamelConv`, `duhamelENorm`, `duhamelNorm`, `duhamelRadius`, `timeScale` |
 | `Papers/arxiv_2303_09320/SobolevDefs.lean` | §1, §3, §4 | `duhamelOperatorLp`, `hilbertResolventRadius`, `IsAdmissibleCutoff`, `CutoffSign`, `IntervalW1p`, `sobolevH`, `sobolevG`, `variationalInf`, `variationalSup`, `kernelRatio`, `kernelRatioInf` |
 | `Papers/arxiv_2303_09320/BanachBound.lean` | §2.1–2.2 | `semigroup_norm_le_of_duhamelNorm` (`Theorem \ref{thBanach}`), `semigroup_norm_le_exp_of_duhamelNorm` (Latushkin–Yurov theorem) |

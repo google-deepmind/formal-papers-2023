@@ -23,7 +23,7 @@ solid mechanics* (`arXiv:2301.13547v1`).
   provided without warranties of any kind, as set forth in Section 5 of CC BY 4.0
   ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
 - **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2301_13547/`, the
-  umbrella module `Papers/arxiv_2301_13547.lean`, and this companion `README.md` are an
+  umbrella module `Papers/arxiv_2301_13547/`, and this companion `README.md` are an
   AI-generated Lean 4 formalization adapted from the source preprint. No endorsement by or
   affiliation with the original authors or copyright holders is implied.
 
@@ -68,7 +68,7 @@ strictly on standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
 ## Module Structure
 
-- `Papers/arxiv_2301_13547.lean`: Top-level umbrella re-exporting all paper modules.
+- `Papers/arxiv_2301_13547/`: Top-level umbrella re-exporting all paper modules.
 - `Papers/arxiv_2301_13547/ScaleBridging.lean`: Section 2 ($\mathrm{FE}^2$ displacement ansatz,
   homogenization, Hill–Mandel macrohomogeneity, internal-variable models, rest invariance).
 - `Papers/arxiv_2301_13547/HybridArchitecture.lean`: Sections 3.1–3.2 & 4.2 (hybrid architecture,

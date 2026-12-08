@@ -41,7 +41,7 @@ All definitions, propositions, lemmas, and theorems are formalized inside `names
 
 ## Module Map
 
-- [`Papers/arxiv_2305_07996.lean`](Papers/arxiv_2305_07996/) — Umbrella export module importing `Defs`, `AveragePooling`, `Analysis`, `Smoothing`, and `Examples`.
+- [`Papers/arxiv_2305_07996/`](Papers/arxiv_2305_07996/) — Umbrella export module importing `Defs`, `AveragePooling`, `Analysis`, `Smoothing`, and `Examples`.
 - [`Papers/arxiv_2305_07996/Defs.lean`](Papers/arxiv_2305_07996/Defs.lean) — Section 2: DNNs, $L_2(\mathbb{D}, \mathbb{R}^t)$, and single-grade and multi-grade deep learning models.
 - [`Papers/arxiv_2305_07996/AveragePooling.lean`](Papers/arxiv_2305_07996/AveragePooling.lean) — Sections 3 & 4: Average pooling operator $\mathcal{P}_\mu$ and SAL sequence foundations.
 - [`Papers/arxiv_2305_07996/Analysis.lean`](Papers/arxiv_2305_07996/Analysis.lean) — Sections 3 & 5: Discrete SAL, $1 + l$ hybrid MGDL--SAL model, unrolled DNN representation, Pythagorean/Parseval/termination theorems, and errata counterexamples.

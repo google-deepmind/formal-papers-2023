@@ -20,7 +20,7 @@ All definitions, lemmas, propositions, theorems, corollaries, and Remark 7.3 in 
 
 ## Module Map
 
-- [`Papers/arxiv_2312_13800.lean`](Papers/arxiv_2312_13800/): Root module re-exporting all 10 paper modules in `namespace Papers.arxiv_2312_13800`.
+- [`Papers/arxiv_2312_13800/`](Papers/arxiv_2312_13800/): Root module re-exporting all 10 paper modules in `namespace Papers.arxiv_2312_13800`.
 - [`Basic.lean`](Papers/arxiv_2312_13800/Basic.lean) *(Section 2)*: `graphOn`, `rangeOn`, Suslin analyticity and projection bounds, Peres–Sousi scaling (Proposition 2.2, Equation (2.2)), countable stability (Proposition 2.3), and Euclidean/parabolic comparison inequalities (Theorem 2.4).
 - [`GraphUpperBound.lean`](Papers/arxiv_2312_13800/GraphUpperBound.lean) *(Section 4)*: Expected $\gamma$-parabolic random covers from Pruitt–Taylor bounds and almost-sure upper bounds on `dimH` and `parabolicHausdorffDim` of `graphOn (X · + f) T` (Theorem 4.1, Corollary 4.2), plus an intended-domain witness.
 - [`GraphKernelBounds.lean`](Papers/arxiv_2312_13800/GraphKernelBounds.lean) *(Section 5)*: Converted graph difference kernel `graphDiffKernel` (Definition 5.1, Lemma 5.3), parabolic Frostman statements (Theorem 5.2, Theorem 5.4), radial convolution monotonicity (Lemma 5.5), and the six a priori kernel upper estimates (Lemma 5.6) with the repaired $\beta \le d + 1$ guard.

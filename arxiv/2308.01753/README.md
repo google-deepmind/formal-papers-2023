@@ -37,7 +37,7 @@ Where the compiled source contains minor formula or boundary-condition discrepan
 | `Papers/arxiv_2308_01753/CubedHypersphereMeasure.lean` | Section 8 (Proposition 8.1) | Radial projection Jacobian `(fderiv ℝ F y).normDet = ‖cubeFaceMap N i b y‖⁻¹ ^ N` (`normDet_cubeFaceProj`) and spherical surface change-of-variables via the area formula (`integral_uniformSphereMeasure_eq_sum_cubeSubBox`). |
 | `Papers/arxiv_2308_01753/CubedHypersphere.lean` | Section 8 (Proposition 8.1) | $N = 1$ exact quadrature, composite midpoint error analysis, corrected accuracy bound $\frac{N^2 2^N \sqrt{N - 1}}{|S^{N-1}| s}$ (`isEpsilonAccurate_cubedSphere`), and literal-weight discrepancy witness (`exists_cubedHypersphere_literal_erratum`). |
 | `Papers/arxiv_2308_01753/MainResults.lean` | Sections 1, 2, 4.2, 5, 8 | Separating-hyperplane reliability reduction (`prob_mem_le_prob_inner_ge_of_disjoint_convex`), 2D uniform-grid main theorem with Crofton perimeter bounds (`planarUniform_main_theorem`), LP boundary discrepancy witnesses (`exists_isLPOptimal_weight_zero_strict_gap`, `exists_BPrime_not_compact_not_positiveSpan`), and asymptotic cubed hypersphere convergence (`cubedSphere_asymptotic_convergence`). |
-| `Papers/arxiv_2308_01753.lean` | Public umbrella | Re-exports all 13 submodules of `Papers.arxiv_2308_01753`. |
+| `Papers/arxiv_2308_01753/` | Public umbrella | Re-exports all 13 submodules of `Papers.arxiv_2308_01753`. |
 
 ## Formalization Notes
 

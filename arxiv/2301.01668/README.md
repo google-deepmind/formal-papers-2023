@@ -43,7 +43,7 @@ This file records statement discrepancies observed in the compiled source manusc
 - **Source:** [arXiv:2301.01668v2](https://arxiv.org/abs/2301.01668v2) (`arXiv:2301.01668v2`, dated December 29, 2022 / arXiv submission 2023-01-04; compiled source `main.tex`)
 - **Source Paper License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties:** The original preprint is licensed as-is without warranties of any kind (see Section 5 of the [CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice:** The Lean 4 modules in `Papers/arxiv-2301.01668.lean` and `Papers/arxiv-2301.01668/*.lean`, together with `Papers/arxiv-2301.01668/README.md`, are an AI-generated Lean 4 formalization adapted from the source preprint. Mathematical definitions, theorems, proofs, and statement-discrepancy analyses were translated and formalized into Lean 4. No endorsement by or affiliation with the original authors or licensors is implied.
+- **Modifications / Adaptation Notice:** The Lean 4 modules in `Papers/arxiv_2301_01668/` and `Papers/arxiv-2301.01668/*.lean`, together with `Papers/arxiv-2301.01668/README.md`, are an AI-generated Lean 4 formalization adapted from the source preprint. Mathematical definitions, theorems, proofs, and statement-discrepancy analyses were translated and formalized into Lean 4. No endorsement by or affiliation with the original authors or licensors is implied.
 
 ## Scope & Foundations
 

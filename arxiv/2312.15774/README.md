@@ -172,7 +172,7 @@ high-temperature regime $0 \le \beta < \beta'(S)$, proved in Yueqi Sheng and Qia
 - **Axioms**: Every declaration in `Papers.arxiv_2312_15774` is proved unconditionally under
   standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with zero custom axioms.
 - **Namespace**: All declarations live inside `namespace Papers.arxiv_2312_15774` and are exported
-  by `Papers/arxiv-2312.15774.lean`.
+  by `Papers/arxiv_2312_15774/`.
 - **Source Repairs**: Minor repairable discrepancies in `arXiv:2312.15774v2` (such as the
   $S^4$ exponent in Proposition 1.1, the $p/q$ swap in Definition 1.2, site-wise quenched means in
   Definition 2.1, the missing $1/2$ factor in `C_0` in Theorem 4.18, and the unsquared signed

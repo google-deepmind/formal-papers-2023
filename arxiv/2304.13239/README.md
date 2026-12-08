@@ -32,7 +32,7 @@ Plots with Optimal Spatial-Spectral Smoothing* (`arXiv:2304.13239`).
 
 ## Module Map (`namespace Papers.arxiv_2304_13239`)
 
-- [`Papers/arxiv_2304_13239.lean`](Papers/arxiv_2304_13239/): top-level entry module re-exporting all
+- [`Papers/arxiv_2304_13239/`](Papers/arxiv_2304_13239/): top-level entry module re-exporting all
   13 submodules.
 - [`DataMatrixSVD.lean`](Papers/arxiv_2304_13239/DataMatrixSVD.lean): Section 1.4 data matrix `dataMatrix`, left singular
   basis `leftSingularBasis`, zero-padded singular values `sigmaPad`, zigzag bijection `intEquivNat`,

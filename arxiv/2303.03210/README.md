@@ -4,7 +4,7 @@
 
 - **Authors**: Stefan Gerdjikov and Nikolai Nikolov
 - **Source**: `arXiv:2303.03210v1` (2023-03-06; published in *Monatshefte für Mathematik*, DOI `10.1007/s00605-024-02004-7`)
-- **Umbrella module**: `Papers.arxiv_2303_03210` (`Papers/arxiv_2303_03210.lean`)
+- **Umbrella module**: `Papers.arxiv_2303_03210` (`Papers/arxiv_2303_03210/`)
 - **Axiom foundation**: Verified under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`); zero imported megatheorems and zero open-conjecture hypotheses.
 
 ## Formalization Notes

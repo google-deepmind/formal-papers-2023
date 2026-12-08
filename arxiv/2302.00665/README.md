@@ -27,7 +27,7 @@ Formalization in Lean 4 (`v4.36.0`) with standard axioms (`propext`, `Classical.
 
 | Module | Role |
 |:--- |:--- |
-| [`Papers/arxiv_2302_00665.lean`](Papers/arxiv_2302_00665/) | Root export umbrella re-exporting all six submodules |
+| [`Papers/arxiv_2302_00665/`](Papers/arxiv_2302_00665/) | Root export umbrella re-exporting all six submodules |
 | [`Papers/arxiv_2302_00665/Defs.lean`](Papers/arxiv_2302_00665/Defs.lean) | Block-diagonal covariance $D(\tau)^{-1}$, index partitions $I_1, I_2, I_3$, augmented signed matrices $X_\triangle, X^*_\triangle, X^*$, GLMM likelihoods and marginal constants $c(y)$, and Chen–Shao / Farkas / monotone-ray integral tools |
 | [`Papers/arxiv_2302_00665/JeffreysPrior.lean`](Papers/arxiv_2302_00665/JeffreysPrior.lean) | Approximate independence Jeffreys' prior $\pi_J(\beta, \tau)$ (for general binomial and Poisson canonical links), $\tau_i^{-5/4}$ bound, and tail comparison with $\pi_{NK}(\tau)$ |
 | [`Papers/arxiv_2302_00665/Sufficiency.lean`](Papers/arxiv_2302_00665/Sufficiency.lean) | Sufficient conditions under proper gamma priors (Theorem 1, Corollary 1, Lemma 1) |

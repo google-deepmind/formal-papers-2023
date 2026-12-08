@@ -70,7 +70,7 @@ The following statement discrepancies and formalization notes apply to the LaTeX
 - **Source**: [https://arxiv.org/abs/2308.12359](https://arxiv.org/abs/2308.12359) (`arXiv:2308.12359v3`, `math.OC`, submitted 2025-06-01, updated 2025-06-03)
 - **Dedication / License**: Creative Commons Zero 1.0 Universal Public Domain Dedication ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); full legal code: [https://creativecommons.org/publicdomain/zero/1.0/legalcode](https://creativecommons.org/publicdomain/zero/1.0/legalcode))
 - **Disclaimer of Warranties**: The source work is provided on an "as-is" basis without warranties of any kind, as set forth in Section 4(b) of CC0 1.0.
-- **Modification / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2308_12359.lean` and `Papers/arxiv_2308_12359/*.lean`, together with this `README.md`, constitute an AI-generated formalization adapted from `arXiv:2308.12359v3` (`math.OC`, updated 2025-06-03).
+- **Modification / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2308_12359/` and `Papers/arxiv_2308_12359/*.lean`, together with this `README.md`, constitute an AI-generated formalization adapted from `arXiv:2308.12359v3` (`math.OC`, updated 2025-06-03).
 - **Non-Endorsement Notice**: Nothing in this formalization implies that the original authors endorse this adaptation or its use.
 
 ## Mathematical Scope
@@ -90,7 +90,7 @@ All formalized definitions, Lyapunov inequalities, convergence rates, and counte
 
 | Paper Section (`arXiv:2308.12359v3`) | Lean Module | Key Declarations |
 |:--- |:--- |:--- |
-| Umbrella export | `Papers/arxiv_2308_12359.lean` | Re-exports all seven modules below |
+| Umbrella export | `Papers/arxiv_2308_12359/` | Re-exports all seven modules below |
 | §1, §2.3 Preliminaries & Numerical Benchmarks (compiled §6 / `main.tex` §7) | `Papers/arxiv_2308_12359/Preliminaries.lean` | `IsConvexConcave`, `IsSaddlePoint`, `saddleOp`, `hamiltonian`, `IsSmoothSaddle`, `IsComonotone`, `cSeq`, `cInf`, `anchorGamma`, `almostBilinear`, `negComonotoneQuad` |
 | §3 Original Algorithm, EAG-V (Theorem 3.1, Lemma 3.2) | `Papers/arxiv_2308_12359/FixedAnchorEAG.lean` | `eagvAlpha`, `eagvAlphaInf`, `yoonRyu_sos_step_nonneg`, `eagvFixedIter`, `eagFixedLyapunov_antitone`, `eagvFixedIter_convergence_rate`, `hamiltonian_eagvFixedIter_le`, `not_norm_fderiv_saddleOp_sq_le_eagv_bound` |
 | §4 EAG-V with moving anchor & §4.1 `-γ_k` (Lemma 4.1, Theorem 4.2, Lemma 4.3) | `Papers/arxiv_2308_12359/MovingAnchorEAGV.lean` | `maEagvIter`, `maEagvAnchor`, `maEagvLyapunov_antitone`, `maEagv_convergence_rate`, `maEagv_nonvacuity_almostBilinear`, `maEagvNeg_lyapunov_step_bound`, `maEagvNeg_shiftedLyapunov_antitone`, `maEagvNeg_convergence_rate`, `not_antitone_maEagvLyapunov_negGamma` |

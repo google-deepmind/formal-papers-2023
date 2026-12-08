@@ -18,7 +18,7 @@ This formalization covers all definitions, characterizations, counterexamples, a
 
 ## Module Map
 
-- [Papers/arxiv_2305_02717.lean](Papers/arxiv_2305_02717/): root module re-exporting the formalization.
+- [Papers/arxiv_2305_02717/](Papers/arxiv_2305_02717/): root module re-exporting the formalization.
 - [MomentCharacterization.lean](Papers/arxiv_2305_02717/MomentCharacterization.lean): moment $O(\cdot)/o(\cdot)$ characterizations of $(\alpha, s)$- and vanishing $(\alpha, s)$-logarithmic Carleson measures on $[0, 1)$, and the non-radial weighted area measure counterexample.
 - [KernelCharacterization.lean](Papers/arxiv_2305_02717/KernelCharacterization.lean): four-way reproducing-kernel characterizations on $[0, 1)$ for bounded and vanishing logarithmic Carleson measures.
 - [QLogCounterexample.lean](Papers/arxiv_2305_02717/QLogCounterexample.lean): non-radial disc counterexample in $\mathcal{Q}_{\log}^s \setminus \mathcal{Q}_{\log}^t$ together with an explicit lacunary witness in $\mathcal{Q}_{\log}^{3/4} \setminus \mathcal{Q}_{\log}^{1/8}$.

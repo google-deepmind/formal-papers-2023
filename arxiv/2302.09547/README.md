@@ -40,7 +40,7 @@ documented with compiling counterexamples and proved repairs in
 
 ## Module Map
 
-- [`Papers/arxiv_2302_09547.lean`](Papers/arxiv_2302_09547/): root export module.
+- [`Papers/arxiv_2302_09547/`](Papers/arxiv_2302_09547/): root export module.
 - [`SystemModel.lean`](Papers/arxiv_2302_09547/SystemModel.lean): Section II UAV trajectory, reachability and multi-slot
   trajectory stitching, rotary-wing propulsion power, UPA Kronecker LoS steering vectors, bounded
   channel-error ellipsoids, computation/offloading/SINR models, Problem $\mathbf{P}_1$, and

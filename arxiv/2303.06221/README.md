@@ -80,7 +80,7 @@ counterexamples in `## Formalization Notes`.
 
 ## Module Map
 
-- [`Papers/arxiv_2303_06221.lean`](Papers/arxiv_2303_06221/) — Root module exporting all fourteen
+- [`Papers/arxiv_2303_06221/`](Papers/arxiv_2303_06221/) — Root module exporting all fourteen
   formalization modules.
 - [`Papers/arxiv_2303_06221/ProblemFormulation.lean`](Papers/arxiv_2303_06221/ProblemFormulation.lean) — Section II and
   Section III.A: radial ball saturation, plant dynamics, Bolza LQT cost, `Assumption 1`,

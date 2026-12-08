@@ -202,7 +202,7 @@ satisfying all standing assumptions of the paper and a proof of the amended stat
 
 ## Verification
 
-- Barrel entrypoint: [`Papers/arxiv_2301_09238.lean`](Papers/arxiv_2301_09238/) (target `Papers.arxiv_2301_09238`).
+- Barrel entrypoint: [`Papers/arxiv_2301_09238/`](Papers/arxiv_2301_09238/) (target `Papers.arxiv_2301_09238`).
 - Verified under standard Lean axioms with `lake build`,
   `lake exe runLinter --no-build`,
   `lake exe module-system Papers.arxiv_2301_09238`, and

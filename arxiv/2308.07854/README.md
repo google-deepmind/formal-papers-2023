@@ -129,5 +129,5 @@ Remark 3 (eq. (24), `sections/03-DMB-MPC.tex:204-209`).
 
 ## Entry Point
 
-Import `Papers.arxiv_2308_07854` (defined in `Papers/arxiv_2308_07854.lean`), which re-exports
+Import `Papers.arxiv_2308_07854` (defined in `Papers/arxiv_2308_07854/`), which re-exports
 all five submodules inside `namespace Papers.arxiv_2308_07854`.

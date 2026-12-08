@@ -162,7 +162,7 @@ routine algebraic typos in the piecewise window definitions shift the Walnut per
 - **Disclaimer of Warranties**: The original paper is licensed under `CC BY 4.0` without warranties
   of any kind (see Section 5 of `CC BY 4.0` at
   [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_09493.lean` and
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_09493/` and
   `Papers/arxiv_2306_09493/*.lean`) together with `README.md` are an AI-generated
   formalization adapted from the source preprint `arXiv:2306.09493v2` (`LKVashisht.tex`),
   translating mathematical definitions, theorems, proofs, and examples into machine-checked Lean 4

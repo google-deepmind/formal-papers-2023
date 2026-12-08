@@ -30,7 +30,7 @@ for a degenerate nonlinear parabolic equation"* (`arXiv:2301.13292`, DOI
 
 ## Module Map & Source Correspondence
 
-Root umbrella: [`Papers/arxiv_2301_13292.lean`](Papers/arxiv_2301_13292/) (namespace
+Package modules: [`Papers/arxiv_2301_13292/`](Papers/arxiv_2301_13292/) (namespace
 `Papers.arxiv_2301_13292`).
 
 | Module | Source section / results | Key formalized declarations |

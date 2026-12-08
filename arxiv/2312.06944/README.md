@@ -55,7 +55,7 @@ The notes below record two mathematical discrepancies identified during the form
 All formalizations are proved in Lean 4 (`v4.36.0`) under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s and zero external axioms:
 
 - **Reusable HOSVD infrastructure**: `PaperLib.LinearAlgebra.HigherOrderSVD.Basic` (`PaperLib/LinearAlgebra/HigherOrderSVD/Basic.lean`) develops mode slices, all-orthogonality, mode ordering, constructive existence of the higher-order singular value decomposition (`Matrix.exists_isHOSVD`), singular-value uniqueness (`Matrix.modeSliceNorm_eq_of_isHOSVD`), all-mode unitary invariance (`Matrix.isHOSVD_multilinearContract_unitary`), and mode-permutation equivariance (`Matrix.isHOSVD_permuteModes`).
-- **Paper formalization**: `Papers.arxiv_2312_06944` (`Papers/arxiv_2312_06944.lean`) formalizes all definitions, propositions, lemmas, theorems, corollaries, and examples in Sections 2–4 of `arXiv:2312.06944v3`. For two claims in Section 3 regarding $\pi$-transposes on $n \ge 3$ qubits, explicit counterexamples and sharp amended theorems are proved and documented in `## Formalization Notes`.
+- **Paper formalization**: `Papers.arxiv_2312_06944` (`Papers/arxiv_2312_06944/`) formalizes all definitions, propositions, lemmas, theorems, corollaries, and examples in Sections 2–4 of `arXiv:2312.06944v3`. For two claims in Section 3 regarding $\pi$-transposes on $n \ge 3$ qubits, explicit counterexamples and sharp amended theorems are proved and documented in `## Formalization Notes`.
 
 ## Section-to-Module Map
 

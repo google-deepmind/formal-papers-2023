@@ -77,7 +77,7 @@ Built on canonical `TauCeti` linear coding and `Mathlib` primitives:
 
 | Module | Source Coverage | Key Declarations |
 |:--- |:--- |:--- |
-| [`Papers/arxiv_2312_14749.lean`](Papers/arxiv_2312_14749/) | Root export umbrella | Exports all seven paper modules |
+| [`Papers/arxiv_2312_14749/`](Papers/arxiv_2312_14749/) | Root export umbrella | Exports all seven paper modules |
 | [`Defs.lean`](Papers/arxiv_2312_14749/Defs.lean) | Sec. II-A, II-B, II-D, III-A | `ptpcCode`, `IsPreTransformMatrix`, `exists_ptpcCode_eq_of_linearCode` (Footnote 1), `IsCrcAidedPreTransform`, `pacPreTransformMatrix`, `rowMergedPolarCode`, `totalDynamicFrozenXorCount_rowMergeMatrix_eq_zero`, `weightIncreasingFrozen`, `weightNonIncreasingFrozen` |
 | [`AwgnUnionBound.lean`](Papers/arxiv_2312_14749/AwgnUnionBound.lean) | Sec. II-B (`eq:unionbound`) | `gaussianQ`, `awgnNoiseMeasure`, `awgnBpskMlFer_eq_zero_codeword`, `awgnBpskMlFer_le_unionBound`, `awgnBpskTruncatedUnionBound_le_unionBound`, `nonvacuity_rowMergedPolarCode_witness` |
 | [`CosetFramework.lean`](Papers/arxiv_2312_14749/CosetFramework.lean) | Sec. III-A (`thm:dmin=wmin`), Ex. 1–2, Tab. II/V | `ptpcCoset`, `ptpcCode_coe_eq_singleton_zero_union_biUnion_ptpcCoset`, `weightDistribution_ptpcCode_eq_sum_ptpcCosetWeightSet`, `minRowWeight_le_hammingMinDist_ptpcCode`, `hammingMinDist_ptpcCode_eq_of_isDecreasingPolarSet`, `erratum1_literalWeightNonIncreasingFrozen_counterexample`, `example1RowMerges`, `example2RowMerges` |

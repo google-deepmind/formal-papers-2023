@@ -20,7 +20,7 @@ Sections 4 and 5 of the paper also present empirical numerical experiments on ha
 
 ## Modules
 
-- [`Papers/arxiv_2308_05357.lean`](Papers/arxiv_2308_05357/): Top-level umbrella re-exporting all submodules.
+- [`Papers/arxiv_2308_05357/`](Papers/arxiv_2308_05357/): Top-level umbrella re-exporting all submodules.
 - [`Papers/arxiv_2308_05357/Defs.lean`](Papers/arxiv_2308_05357/Defs.lean): Section 2–3 definitions (coin operator `C(θ)`, parity predicate `ifeven`, general `m`-step and embedded `(s₀, s₁)`-step direction-determine permutations and unitaries, shift operators on `ℤ` and `ZMod n`, controlled evolution unitaries `U_{msg}`, QHFM-P parameters and hash function `qhfmHash`, Section 6 basis encoding `basisToFin8`, and the concrete `QHFM-P-296` / `QHFM-P-264` instances).
 - [`Papers/arxiv_2308_05357/Dynamics.lean`](Papers/arxiv_2308_05357/Dynamics.lean): Coin symmetry/determinant, exact `(1, 2)`-specialization of the general `(s₀, s₁)`-step model to the 1- and 2-step focus model, probability normalization laws, Section 6 basis expansion (Eq. (11)), all 8 rows × 3 columns of Table 4, the QW2M-P amplitude recurrence (Eq. (12)) and QW1M-P recurrence, full equivalence between fast classical simulation and the `8n × 8n` unitary evolution, and a concrete 1-step sensitivity witness on `QHFM-P-296`.
 - [`Papers/arxiv_2308_05357/Complexity.lean`](Papers/arxiv_2308_05357/Complexity.lean): Instrumented `Cslib.Algorithms.Lean.TimeM` classical implementation proving exact 16-multiplication / 8-addition node updates, `24n` basic operations per walk step, exact correctness `(qhfmHashM P msg).ret = qhfmHash P msg`, and asymptotic `O(M · L)` time and `O(L)` working-space bounds (`Asymptotics.IsBigO`).

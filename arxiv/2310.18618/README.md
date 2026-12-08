@@ -64,7 +64,7 @@ The notes below record four minor typographical and parameter-regime discrepanci
 
 All mathematical definitions, iterative algorithms, lemmas, propositions, theorems, and remarks in Sections 1–4 of `arXiv:2310.18618v2` — together with the projected generalized hybrid Tikhonov equivalence (5.1) and isotropic/diagonal Gaussian noise expectation formulas in Section 5 — are formalized under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), using no external `megatheorem` axioms and no unproven conjecture assumptions. The empirical MATLAB benchmark experiments in Section 5 (`gravity`, `shaw`, `PRdiffusion`, and `PRspherical`, including quadrature/FEM discretizations and plotted reconstruction curves) are numerical illustrations and are not formalized.
 
-All paper-specific declarations live in `namespace Papers.arxiv_2310_18618` and are exported through the top-level umbrella `Papers/arxiv-2310.18618.lean`.
+All paper-specific declarations live in `namespace Papers.arxiv_2310_18618` and are exported through the top-level umbrella `Papers/arxiv_2310_18618/`.
 
 ## Mathematical Overview
 

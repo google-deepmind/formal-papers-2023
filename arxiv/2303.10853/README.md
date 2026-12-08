@@ -83,7 +83,7 @@ with Lean counterexamples and amended statements in `## Formalization Notes`.
 ## Module Map
 
 All declarations live in `namespace Papers.arxiv_2303_10853` and are exported through
-[`Papers/arxiv_2303_10853.lean`](Papers/arxiv_2303_10853/).
+[`Papers/arxiv_2303_10853/`](Papers/arxiv_2303_10853/).
 
 | Module | Contents & Source Correspondence |
 |:--- |:--- |

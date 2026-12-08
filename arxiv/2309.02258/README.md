@@ -67,7 +67,7 @@ outside the formalization scope.
 ## Module Structure
 
 All declarations live in `namespace Papers.arxiv_2309_02258` and are re-exported by
-`Papers/arxiv_2309_02258.lean`.
+`Papers/arxiv_2309_02258/`.
 
 | Module | Contents | Key Declarations |
 | :--- | :--- | :--- |

@@ -43,7 +43,7 @@ Every compiled mathematical definition, assumption, main theorem, corollary, pro
 
 | Module | Declarations | Source Scope |
 |:--- |:--- |:--- |
-| [Papers/arxiv_2302_12684.lean](Papers/arxiv_2302_12684/) | Root export | Full paper |
+| [Papers/arxiv_2302_12684/](Papers/arxiv_2302_12684/) | Root export | Full paper |
 | [Defs.lean](Papers/arxiv_2302_12684/Defs.lean) | Error probabilities, `klDivergence`, `EquivMeasures`, `acceptanceRegion`, `thresholdQuantile`, `llrStdDev` | Sec. 1, Def. 1, Sec. 1.1 |
 | [MainBounds.lean](Papers/arxiv_2302_12684/MainBounds.lean) | `lower_bound_log_minTypeIIError`, `upper_bound_log_minTypeIIError`, `stein_nonasymptotic_bounds`, `stein_nonasymptotic_chebyshev_bounds` | Sec. 1.2 & Sec. 2 (Theorem & Corollary) |
 | [PoissonSetup.lean](Papers/arxiv_2302_12684/PoissonSetup.lean) | `poissonIntensity`, `poissonProcessLaw`, `intensityInner`, `pointProcessIntegral`, `poissonLikelihoodRatio`, moments | Sec. 3, Example 1 setup & moments |

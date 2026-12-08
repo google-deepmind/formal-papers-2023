@@ -36,7 +36,7 @@ Discrepancies identified between the compiled LaTeX source of Xianyi Zeng, *An E
 
 | Module | Paper Scope | Summary of Contents |
 |:--- |:--- |:--- |
-| [`../arxiv-2308.10357.lean`](Papers/arxiv_2308_10357/) | Umbrella root | Exports all twelve formalization modules |
+| [`Papers/arxiv_2308_10357/`](Papers/arxiv_2308_10357/) | Umbrella root | Exports all twelve formalization modules |
 | [`Defs.lean`](Papers/arxiv_2308_10357/Defs.lean) | §2 (`section_hv.tex`) | Polytropic Euler EOS, 1D/multi-D states, upwind DDOs + `O(h³)` bounds, AV scaling & centered DDOs, periodic viscous conservation, RK4, CFL step, Gauss–Legendre IC |
 | [`SymbolStability.lean`](Papers/arxiv_2308_10357/SymbolStability.lean) | §3 (`section_anal.tex`) | Semi-discrete linear advection symbol `C_θ`, characteristic polynomial, Lemmas 3.2 & 3.3 (`lm:anal_sc_sw_diff`, `lm:anal_sc_sw_stab`), fifth-order Puiseux roots |
 | [`SimpleWave.lean`](Papers/arxiv_2308_10357/SimpleWave.lean) | §3 (`section_anal.tex`) | Simple-wave modal ODEs and amplitudes, `O(h⁴)` & linear-in-`m` amplitude bounds, periodicity, discrete `L²` uniqueness on `[0, T]` |

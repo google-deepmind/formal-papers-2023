@@ -40,7 +40,7 @@ Rather than postulating external random-hypergraph peeling theorems as axioms, b
 
 | Module | Contents |
 | :--- | :--- |
-| [Papers/arxiv_2302_05245.lean](Papers/arxiv_2302_05245/) | Root re-export of all package modules |
+| [Papers/arxiv_2302_05245/](Papers/arxiv_2302_05245/) | Root re-export of all package modules |
 | [Defs.lean](Papers/arxiv_2302_05245/Defs.lean) | Basic & conservative Count-Min sketches, error metrics, step distribution, hash hypergraphs, `IsPeelable`, `peelIter`, `edgeBall` |
 | [PeelingError.lean](Papers/arxiv_2302_05245/PeelingError.lean) | Degree-1 exactness, CIAC 2023 Lemma 5 overestimate bound, Kolmogorov maximal inequality, fixed-hypergraph tail bound |
 | [PeelabilityThreshold.lean](Papers/arxiv_2302_05245/PeelabilityThreshold.lean) | `peelabilityThreshold`, `uniformPeelabilityThreshold`, `λ₂ = 1 / 2`, `peelingSeq → 0`, quantitative multinomial-to-Poisson limits |

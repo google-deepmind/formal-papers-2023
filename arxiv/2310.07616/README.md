@@ -55,7 +55,7 @@ All references below are to the compiled text of `Manuscript_arXiv.tex` (`arXiv:
 | [NearZeroPerturbation.lean](Papers/arxiv_2310_07616/NearZeroPerturbation.lean) | §4 (Lemma `\ref{near-zero}`), §5.1, §5.2 | Implicit-function perturbation of the dominant eigenvalue near `τ = 0` with derivative `D_{kk} A_{kk}`, 1D population dynamics, two-class STH model and exact parameter verifications (`A₁, D₁`, `A₂, D₂`, `A₃, D₃`) |
 | [SpectralRadiusConvexity.lean](Papers/arxiv_2310_07616/SpectralRadiusConvexity.lean) | §3 (Thm `\ref{main}`, Remark & Claim), §4 (Lemma `\ref{near-infinity}`), §6 | Ellipsoid Rayleigh quotient representation, global convexity and compact-interval strong convexity of `τ ↦ r(D exp (τ A))`, scalar-`D` special case, `±∞` asymptotics, `2 × 2` rotation counterexample with Section 3 formalization notes disproofs and amended Claim, triangular non-necessity counterexample |
 | [StabilityAndApplications.lean](Papers/arxiv_2310_07616/StabilityAndApplications.lean) | §4 (Thm `\ref{main-stability}`, Remark, Lemma `\ref{all-neg}`, Thm `\ref{main-stability2}`, Fig. 1), §5.2.3 | Unique stability threshold `τ_s` and optimal period `τ_m` when `A_{kk} < 0`, strict increase and threshold when `A_{kk} > 0`, negative diagonal entries and strict decrease for stable systems, Figure 1 matrix behaviors, STH threshold/optimal-period theorems |
-| [Papers/arxiv_2310_07616.lean](Papers/arxiv_2310_07616/) | Umbrella | Top-level module re-exporting all six submodules |
+| [Papers/arxiv_2310_07616/](Papers/arxiv_2310_07616/) | Umbrella | Top-level module re-exporting all six submodules |
 
 ## Build & Verification
 

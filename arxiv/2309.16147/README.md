@@ -22,7 +22,7 @@ Several compiled statements in `arXiv:2309.16147v1` (Footnote 2, Proposition 3.1
 
 ## Module Map
 
-All declarations live in `namespace Papers.arxiv_2309_16147` and are re-exported by `Papers/arxiv_2309_16147.lean`:
+All declarations live in `namespace Papers.arxiv_2309_16147` under `Papers/arxiv_2309_16147/`:
 
 | Module | Sections | Key Contents |
 | :--- | :--- | :--- |

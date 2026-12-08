@@ -99,7 +99,7 @@ All mathematical results from Sections 1–4 of the preprint are formalized:
 
 ## Module Map
 
-- [`Papers/arxiv_2310_19209.lean`](Papers/arxiv_2310_19209/) — Umbrella module publicly exporting all paper submodules under `Papers.arxiv_2310_19209`.
+- [`Papers/arxiv_2310_19209/`](Papers/arxiv_2310_19209/) — Umbrella module publicly exporting all paper submodules under `Papers.arxiv_2310_19209`.
 - [`Basic.lean`](Papers/arxiv_2310_19209/Basic.lean) — Sections 1–2 framework:
   - Mixed quadratic-linear Liénard predicates (`IsMixedLienardSolOn`, `IsMixedLienardSol`) reducing to `ODE.IsLienardSolOn` at `μ = 0`.
   - Autonomous Gambier equation (`IsGambierSolOn`, `isGambierSolOn_const_iff_isMixedLienardSolOn`, `isGambierSolOn_const_zero_of_paramFactor`).

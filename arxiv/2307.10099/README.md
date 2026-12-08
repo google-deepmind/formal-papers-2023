@@ -24,7 +24,7 @@ Empirical numerical simulations, timing benchmarks, and diagnostic plots in Sect
 
 ## Module Map
 
-- [Papers/arxiv_2307_10099.lean](Papers/arxiv_2307_10099/): top-level export module re-exporting all nine submodules.
+- [Papers/arxiv_2307_10099/](Papers/arxiv_2307_10099/): top-level export module re-exporting all nine submodules.
 - [UnitCube.lean](Papers/arxiv_2307_10099/UnitCube.lean): `UnitCube d p`, $\ell^p$ metric and diameter, `GridIdx`, `gridCell`, `binIndex`, `unitCubeVolume`, `ProbSpace`, and `wassersteinDist`.
 - [ConcentrationBounds.lean](Papers/arxiv_2307_10099/ConcentrationBounds.lean): Result 3.2 (`multinomialConcentration`) and Result 3.3 (`dirichletConcentration`, partition variants).
 - [DyadicPartitions.lean](Papers/arxiv_2307_10099/DyadicPartitions.lean): Definitions 1–2 (`IsNestedPartitionSeq`, `partitionResolution`), Result 3.1 (`wassersteinMultiRes`), and dyadic grid partitions with Lemma 1 (`nestedPartitionDetails`, `dyadicCell`, `wassersteinDist_rpow_le_dyadic`).

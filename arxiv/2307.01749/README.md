@@ -4,7 +4,7 @@
 
 Lean 4 formalization of Geoffrey Beck, David Lannes, and Lisl Weynans, *"A numerical method for wave-structure interactions in the Boussinesq regime"* (`arXiv:2307.01749`).
 
-All declarations reside in `namespace Papers.arxiv_2307_01749`, are exported by `Papers/arxiv_2307_01749.lean`, and are proved completely under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`s and zero external axioms.
+All declarations reside in `namespace Papers.arxiv_2307_01749`, live under `Papers/arxiv_2307_01749/`, and are proved completely under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`s and zero external axioms.
 
 ## Source & Attribution
 

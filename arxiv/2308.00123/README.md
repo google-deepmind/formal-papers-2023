@@ -121,7 +121,7 @@ All definitions, propositions, main theorems, proofs, and mathematical distribut
 
 ## Module Map
 
-- **`Papers/arxiv_2308_00123.lean`**: top-level umbrella re-exporting all five submodules.
+- **`Papers/arxiv_2308_00123/`**: top-level umbrella re-exporting all five submodules.
 - **`Papers/arxiv_2308_00123/Defs.lean`** (Introduction, Proposition 1.1, constants):
   `partitionCount`, `partitionNorm`, `maxPartitionNorm`, Proposition 1.1
   (`maxPartitionNorm_of_mod_three_eq_zero`, `maxPartitionNorm_of_mod_three_eq_one`,

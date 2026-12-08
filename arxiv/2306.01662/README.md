@@ -16,7 +16,7 @@ Complete Lean 4 (`v4.36.0`) formalization of Stephen Dolan, *A fixed point theor
 
 ## Overview & Module Structure
 
-All declarations live inside `namespace Papers.arxiv_2306_01662` and are re-exported by `Papers/arxiv_2306_01662.lean`:
+All declarations live inside `namespace Papers.arxiv_2306_01662` under `Papers/arxiv_2306_01662/`:
 
 - `Papers/arxiv_2306_01662/Defs.lean`: ordered families of equivalences (`OFE`), coherent sequences (`OFE.IsCoherent`), OFE limits (`OFE.IsLimit`) and uniqueness (`OFE.IsLimit.unique`), OFE Cauchy sequences and convergence (`OFE.IsCauchy`, `OFE.ConvergesTo`), complete OFEs (`COFE`), contractive maps (`IsContractive`), and maps contractive on fixed points (`IsContractiveOnFixedPoints`).
 - `Papers/arxiv_2306_01662/Metric.lean`: the 1-bounded bisected ultrametric distance `ofeDist` and `AsMetric` wrapper (`MetricSpace`, `IsUltrametricDist`, `CompleteSpace`), the converse construction `OFE.ofBisectedUltrametric`, equivalence of coherent completeness with Cauchy completeness and Mathlib's `CompleteSpace`, equivalence of `IsContractive` with Mathlib's `ContractingWith (1 / 2)`, and the ultrametric characterization of `IsContractiveOnFixedPoints`.

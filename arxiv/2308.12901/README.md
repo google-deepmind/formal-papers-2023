@@ -8,7 +8,7 @@ Complete, `sorry`-free, under standard Lean axioms Lean 4 (`v4.36.0`, `module` s
 - **Title**: *A limit of nonplanar 5-body central configurations is nonplanar*
 - **e-Print**: [arXiv:2308.12901](https://arxiv.org/abs/2308.12901)
 - **Source**: `AlbouyFernandes_5bodies_v2.tex`
-- **Root umbrella**: `Papers/arxiv-2308.12901.lean` (`Papers.«arxiv-2308.12901»`)
+- **Package modules**: `Papers/arxiv_2308_12901/` (`Papers.«arxiv-2308.12901»`)
 - **Dependencies**: `Mathlib` (Layer 1), `TauCeti` (Layer 2: `TauCeti.Analysis.*`, `TauCeti.Geometry.RealAlgebraic.*`), Layer 3 `PaperLib` (`PaperLib.Dynamics.NBody.{Basic,WintnerConley,DimensionPersistence}`, `PaperLib.Analysis.AnalyticOMinimality.PowerField.PuiseuxWitness`), and intra-paper modules (`Papers.«arxiv-2308.12901».*`). All declarations depend solely on the standard Lean axioms `[propext, Classical.choice, Quot.sound]`.
 
 ## Formalization Notes
@@ -46,7 +46,7 @@ All mathematical claims in `AlbouyFernandes_5bodies_v2.tex` were audited during 
 - **Copyright**: Copyright © 2023 Alain Albouy and Antonio Carlos Fernandes (retained by the original author(s) / copyright holder(s) under CC BY 4.0).
 - **Source Paper License**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original preprint is provided under CC BY 4.0 subject to its disclaimer of warranties and limitation of liability (Section 5 of [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv-2308.12901.lean` and `Papers/arxiv-2308.12901/**/*.lean`) and accompanying `README.md` is a modified, adapted work generated autonomously by AI from the source preprint: informal definitions, lemmas, and theorems were translated into Lean 4 declarations with machine-checked proofs (and any formalization discrepancies recorded in `## Formalization Notes`). Nothing in this formalization implies endorsement by, or affiliation with, the original authors or copyright holders.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2308_12901/` and `Papers/arxiv-2308.12901/**/*.lean`) and accompanying `README.md` is a modified, adapted work generated autonomously by AI from the source preprint: informal definitions, lemmas, and theorems were translated into Lean 4 declarations with machine-checked proofs (and any formalization discrepancies recorded in `## Formalization Notes`). Nothing in this formalization implies endorsement by, or affiliation with, the original authors or copyright holders.
 
 ## Module Architecture
 
@@ -63,7 +63,7 @@ All mathematical claims in `AlbouyFernandes_5bodies_v2.tex` were audited during 
 | `Papers/arxiv-2308.12901/PlanarFiveSigns.lean` | Discrete `Sign3` and Krediet–Laura–Andoyer (KLA) / Stewart planar five-body sign eliminations (`Cases 1–3`) |
 | `Papers/arxiv-2308.12901/PlanarFiveHessian.lean` | Unconditional positive semidefiniteness of $Z(m, q, \lambda)\,\mathrm{diag}(m)$ for every positive-mass planar $5$-body central configuration (`posSemidef_shiftedWintnerConley_mul_diagonal_of_planar_five`) and centered-square witness |
 | `Papers/arxiv-2308.12901/MainTheorems.lean` | Planar $5$-body nondegeneracy ($\mathrm{rank}\, Z = 2$), unconditional Theorem 1.2 vertical Hessian negativity (`amendedHessian_vertical_nondegenerate_of_planar_five`, `amendedHessian_vertical_neg_of_planar_five`, `amendedHessian_vertical_neg_iff_of_planar_five`, `amendedHessian_vertical_neg_of_critical_planar_five`, `amendedHessian_vertical_neg_iff_of_critical_planar_five`), Section 5 rank-2 algebraic sharpness counterexample, Theorem 1.1 (`configDim_eq_of_tendsto_centralConfig_fin_five`, `configDim_eq_of_tendsto_seq_fin_five`, `configDim_eq_of_tendsto_centralConfig_fin_five_constructive`), centered-square witness, and $N \le 5$ base cases of `DimensionPersistenceConjectureFor` and `NoFlatDziobekConjectureFor` |
-| `Papers/arxiv-2308.12901.lean` | Root umbrella re-exporting all nine paper modules (`Papers.«arxiv-2308.12901»`) |
+| `Papers/arxiv_2308_12901/` | Root umbrella re-exporting all nine paper modules (`Papers.«arxiv-2308.12901»`) |
 
 ## Paper-to-Lean Correspondence
 

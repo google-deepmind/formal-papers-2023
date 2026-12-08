@@ -72,7 +72,7 @@ Two formalization notes in the source preprint (Lemma 2.5 at `main.tex:254–259
 
 ## Module Structure
 
-All declarations live in `namespace Papers.arxiv_2312_06894` and are re-exported by `Papers/arxiv_2312_06894.lean`.
+All declarations live in `namespace Papers.arxiv_2312_06894` under `Papers/arxiv_2312_06894/`.
 
 | Module | Contents & Source Correspondence |
 | --- | --- |

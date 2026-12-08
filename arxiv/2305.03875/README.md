@@ -251,7 +251,7 @@ and identifies the amended theorem proved under standard Lean axioms.
   primal-graph commutation with `SimpleGraph.tensorProd`, and Cooper–Dutle adjacency, degree,
   signless Laplacian, and Laplacian hypermatrix Kronecker identities.
 
-### Paper Formalization (`Papers/arxiv_2305_03875.lean` & `Papers/arxiv_2305_03875/`)
+### Paper Formalization (`Papers/arxiv_2305_03875/` & `Papers/arxiv_2305_03875/`)
 
 - `Papers/arxiv_2305_03875/TensorPreliminaries.lean` (Sections 2.1.1 & 2.2, Definitions 2.1–2.6,
   2.8, 2.13): $\ell_1$ and Frobenius norms, inner/outer/mode-matrix/Einstein products, fibers,

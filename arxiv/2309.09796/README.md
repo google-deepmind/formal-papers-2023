@@ -64,7 +64,7 @@ This document records three statement discrepancies in intermediate Equation `(5
 - **Source**: [https://arxiv.org/abs/2309.09796](https://arxiv.org/abs/2309.09796) (formalized version: `arXiv:2309.09796v2`, 18 September 2023)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`, [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/), legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original preprint is licensed under `CC BY 4.0` without warranties or representations of any kind (see Section 5, *Disclaimer of Warranties and Limitation of Liability*, of [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: All Lean 4 modules (`Papers/arxiv_2309_09796.lean` and `Papers/arxiv_2309_09796/*.lean`) together with `README.md` constitute an AI-generated formalization adapted from `arXiv:2309.09796v2`, translating the informal mathematical definitions, lemmas, propositions, theorems, and corollary into machine-checked Lean 4 declarations and proofs (with minor logarithmic boundary-term repairs for Equation `(5.2)` documented in `## Formalization Notes`). No endorsement by, or affiliation with, the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: All Lean 4 modules (`Papers/arxiv_2309_09796/` and `Papers/arxiv_2309_09796/*.lean`) together with `README.md` constitute an AI-generated formalization adapted from `arXiv:2309.09796v2`, translating the informal mathematical definitions, lemmas, propositions, theorems, and corollary into machine-checked Lean 4 declarations and proofs (with minor logarithmic boundary-term repairs for Equation `(5.2)` documented in `## Formalization Notes`). No endorsement by, or affiliation with, the original authors or copyright holders is implied.
 
 ## Mathematical Scope & Overview
 
@@ -82,7 +82,7 @@ Every definition, lemma, proposition, theorem, and corollary in `arXiv:2309.0979
 
 ## Module Structure & Source Mapping
 
-All paper-specific declarations reside in `namespace Papers.arxiv_2309_09796` and are re-exported by `Papers/arxiv_2309_09796.lean`:
+All paper-specific declarations reside in `namespace Papers.arxiv_2309_09796` under `Papers/arxiv_2309_09796/`:
 
 | Module | Source Section (`arXiv:2309.09796v2`) | Key Formalized Declarations |
 |:--- |:--- |:--- |

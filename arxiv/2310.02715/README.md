@@ -85,7 +85,7 @@ Four literal compiled statements in `arXiv:2310.02715v2` (`main.tex`) do not hol
 
 | Module | Source Coverage (`arXiv:2310.02715v2`) | Key Formalized Declarations |
 | :--- | :--- | :--- |
-| `Papers/arxiv_2310_02715.lean` | Umbrella export | Re-exports all 12 submodules |
+| `Papers/arxiv_2310_02715/` | Umbrella export | Re-exports all 12 submodules |
 | `SaturatingCodes.lean` | §1, §2.1, Eq. (1.1) | `PG`, `theta`, `IsCoveringCode`, `IsCoveringCodeWithDist`, `TauCeti.IsAMDS`, `IsRhoCovered`, `IsSaturatingSet`, `parityCheckOfPointSet`, `codeOfPointSet`, `lengthFun_eq_minSaturatingSize`, `qLengthFun_eq_qMinSaturatingSize` |
 | `ConstantBounds.lean` | §1, §3.2 Stirling, §5 Lemmas 5.1–5.3 | `cNew`, `cKnwSingle`, `cKnw`, `cNewLowerEnv_mul_exp_lt_cNew`, `cNew_robbins_bounds`, `tendsto_cNew_one_div_exp`, `cNew_enclosed_by_decreasing`, `strictMonoOn_singleCodimRatio`, `cKnw_div_cNew_multi_isEquivalent` |
 | `ConstructionB.lean` | §2.1–§2.3 (Lemma 2.1, Corollaries 2.2–2.5) | `IsProjectiveHyperplane`, `exists_hyperplane_disjoint`, `stdStartingSet`, `bCount`, `subspaceV`, `subspaceT`, `forbiddenUnion`, `candidateSet`, `uncoveredSet`, `deltaCount`, `sumDelta`, `exists_leading_point_ge_avg` |

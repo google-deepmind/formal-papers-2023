@@ -33,7 +33,7 @@ The paper generalizes the classical three-jug wine-dividing puzzle to arbitrary 
 
 ## File Structure
 
-- `Papers/arxiv_2308_13868.lean`: Top-level export module importing all submodules.
+- `Papers/arxiv_2308_13868/`: Top-level export module importing all submodules.
 - `Papers/arxiv_2308_13868/Defs.lean`: Jugs, quadruples, grid vertices, the graph model `G_Q`, wine distributions, measurable pours, and generic three-jug puzzles.
 - `Papers/arxiv_2308_13868/ModelEquivalence.lean`: Edge-pour equivalence (Theorem 3.1), length-preserving walk and path transport, and directed distance equality.
 - `Papers/arxiv_2308_13868/Solvability.lean`: Solvability characterization (Corollary 3.2), equal-halves equivalence, and existence of optimal minimum-pour solutions.

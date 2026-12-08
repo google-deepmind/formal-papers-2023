@@ -12,7 +12,7 @@ Lean 4 formalization of Rahul Mondal and Nesar Hossain, *Rough Statistical Conve
 - **Source**: https://arxiv.org/abs/2302.11142 (`arXiv:2302.11142v2`, submitted `2023-02-21`, updated `2023-03-17`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2302_11142.lean` and `Papers/arxiv_2302_11142/*.lean`) and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2302_11142/` and `Papers/arxiv_2302_11142/*.lean`) and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 
@@ -62,7 +62,7 @@ All references below are to `main.tex` (`arXiv:2302.11142`). Each item documents
 | [ClusterPoints.lean](Papers/arxiv_2302_11142/ClusterPoints.lean) | Closedness of rough statistical cluster sets (`Theorem 3.8`), repaired neighborhood inclusion (`Theorem 3.9`), unconditional inclusion and finite-dimensional Heaviside union characterization (`Theorem 3.10`), repaired limit-vs-cluster inclusion and finite-dimensional bounded intersection characterization (`Theorem 3.11`), repaired limit set of a statistically convergent sequence (`Theorem 3.12`), and unconditional coincidence `Λ^r = st₂-LIM^r` under double statistical convergence (`Theorem 3.13`). |
 | [Examples.lean](Papers/arxiv_2302_11142/Examples.lean) | Canonical continuous t-norms (`Example 2.1`) and normed PNS convergence equivalence (`Example 2.2`), evaluations and refutations of `ex31Seq` and `ex32Seq` / `ex32Subseq` under both `heavisideProbNorm ℝ` and `normProbNorm ℝ` (`Examples 3.1–3.2` and remarks), and non-uniqueness / subsequence non-heredity witnesses. |
 | [Counterexamples.lean](Papers/arxiv_2302_11142/Counterexamples.lean) | Compiling counterexamples for Section 3 statement discrepancies on genuine probabilistic normed spaces (`normProbNorm ℝ`, `heavisideProbNorm ℝ`, and `heavisideProbNorm (lp (fun _ : ℕ ↦ ℝ) 2)`), plus positive non-vacuity witnesses on `EuclideanSpace ℝ (Fin 2)` (with `TNorm.product`), infinite-dimensional `lp (fun _ : ℕ ↦ ℝ) 2`, non-identity dense double subsequences, and Theorem 3.6 approximation. |
-| [arxiv-2302.11142.lean](Papers/arxiv_2302_11142/) | Top-level umbrella module re-exporting `Defs`, `Properties`, `ClusterPoints`, `Examples`, and `Counterexamples`. |
+| [Papers/arxiv_2302_11142/](Papers/arxiv_2302_11142/) | Top-level umbrella module re-exporting `Defs`, `Properties`, `ClusterPoints`, `Examples`, and `Counterexamples`. |
 | [formalization.yaml](formalization.yaml) | Machine-readable `v0.4` provenance, license, and axiom metadata. |
 
 ## Reusable Foundations

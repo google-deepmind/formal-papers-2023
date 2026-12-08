@@ -88,7 +88,7 @@ This formalization covers all mathematical definitions, fixed-point reformulatio
 
 | Module | Source Section | Contents |
 |:--- |:--- |:--- |
-| `Papers/arxiv-2306.03563.lean` | Sections 1–4 | Root entry module re-exporting all submodules |
+| `Papers/arxiv_2306_03563/` | Sections 1–4 | Root entry module re-exporting all submodules |
 | `Papers/arxiv-2306.03563/Preliminaries.lean` | Sections 1–2 (`main.tex:104–221`) | `IsICPSolution`, `IsHPlusMatrix`, `IsMSplitting`, `IsHSplitting`, comparison & Perron–Frobenius lemmas, repaired Hong–Li equivalence |
 | `Papers/arxiv-2306.03563/Method.lean` | Section 3 (`main.tex:222–269`) | Theorem 3.1 (`relaxationModulusEq_of_isICPSolution`, `isICPSolution_of_relaxationModulusEq`), Method 3.1 (`nrmStep`, `nrmIterSeq`, `icpResidual`) |
 | `Papers/arxiv-2306.03563/Specializations.lean` | Section 3 (`main.tex:270–295`) | `aorM`, `aorN`, and `NRM`, `NRMM`, `NRMAOR`, `NRMSOR`, `NRMGS`, `NRMJ` specializations |

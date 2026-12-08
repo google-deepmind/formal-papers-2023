@@ -37,7 +37,7 @@ proof scope.
 | `Papers/arxiv_2308_13189/Packing.lean` | Omitted substring-sufficiency proof (`channel_packing_poly_correct`), leading-zero removal invariance (`drop_leading_zeros_poly_correct`), exact 2D depthwise convolution extraction in `Polynomial R` (`falcon_dwconv_poly_correct`), `Cslib.Negacyclic R N` (`falcon_dwconv_negacyclic_correct`), and `AdjoinRoot (X^N + 1)` (`falcon_dwconv_adjoinRoot_correct`), multi-polynomial slicing for `Cx = k * Cw` (`falcon_dwconv_slice_poly_correct`, `falcon_dwconv_slice_negacyclic_correct`), and simplified degree-bound counterexample (`simplified_degree_bound_insufficient`). |
 | `Papers/arxiv_2308_13189/GroupConv.lean` | Section 4.4 extension to group convolution: flattened group-channel encodings (`flattenGroupInput`, `encodeGroupInputPoly`, `encodeGroupWeightPoly`, `encodeGroupInputNegacyclic`, `encodeGroupWeightNegacyclic`), exact extraction theorems (`falcon_groupConv_poly_correct`, `falcon_groupConv_negacyclic_correct`), and non-degenerate witness (`falcon_groupConv_nonvacuity`). |
 | `Papers/arxiv_2308_13189/ComplexityAndTiling.lean` | Section 3.2 Iron vs. Cheetah communication and zero-channel waste analysis, Section 4.2 Falcon utilization lower bound and comparison against Cheetah, Section 4.3 communication-aware operator tiling NLP, computable exact `O((N / (H * W))²)` solver `solveTiling`, dominance over naive max-`Cx` packing, formalization-note witnesses, and unconditional non-degenerate witness `falcon_end_to_end_nonvacuity`. |
-| `Papers/arxiv_2308_13189.lean` | Umbrella re-exporting all submodules under `namespace Papers.arxiv_2308_13189`. |
+| `Papers/arxiv_2308_13189/` | Umbrella re-exporting all submodules under `namespace Papers.arxiv_2308_13189`. |
 
 ## Source Correspondence
 

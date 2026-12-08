@@ -29,7 +29,7 @@ Numerical MATLAB/IPOPT/CasADi runtime benchmarks and closed-loop simulation plot
 
 ## Module Map
 
-- `Papers/arxiv_2303_05607.lean` — Root umbrella importing all submodules of `Papers.arxiv_2303_05607`.
+- `Papers/arxiv_2303_05607/` — Root umbrella importing all submodules of `Papers.arxiv_2303_05607`.
 - `Papers/arxiv_2303_05607/MPCAndNLP.lean` — Finite-horizon MPC (`MPCProblem`), stability/single-shooting bridges, parametric NLP (`ParametricNLP` unified with `Optimization.ParametricNLP`), Lagrangian, active inequality finset, KKT optimality, strict complementarity, LICQ, SSOSC, and strict/isolated local optimality.
 - `Papers/arxiv_2303_05607/SensitivityDefs.lean` — Reduced active primal-dual carriers (`ActiveState`), compact KKT map (`compactKKTMap`), KKT and parameter sensitivity Jacobians (`kktMatrix`, `paramSensitivityMatrix`, `sensitivityMatrix`), linear predictor, SQP corrector step, parametric policies, parameter covers, and localized KKT sublevel sets.
 - `Papers/arxiv_2303_05607/SensitivityMatrix.lean` — KKT matrix symmetry, block row action, nonsingularity under LICQ + SSOSC, implicit sensitivity equation `M * H + N = 0`, and $C^k$ regularity and Fréchet derivatives of `compactKKTMap`.

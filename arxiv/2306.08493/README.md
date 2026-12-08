@@ -191,7 +191,7 @@ odd prime) on canonical polynomial carriers in `namespace Papers.arxiv_2306_0849
   https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of
   CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_08493.lean` and
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_08493/` and
   `Papers/arxiv_2306_08493/*.lean`) and companion `README.md` is an
   AI-generated mathematical formalization adapted from the source preprint, including statement
   refinements and counterexamples documented in `## Formalization Notes`. No endorsement by or
@@ -227,7 +227,7 @@ odd prime) on canonical polynomial carriers in `namespace Papers.arxiv_2306_0849
 
 | Module | Lines | Scope (`main.tex`) |
 |:--- | ---: |:--- |
-| [Papers/arxiv_2306_08493.lean](Papers/arxiv_2306_08493/) | 87 | Top-level umbrella exporting all 13 modules in `namespace Papers.arxiv_2306_08493`. |
+| [Papers/arxiv_2306_08493/](Papers/arxiv_2306_08493/) | 87 | Top-level umbrella exporting all 13 modules in `namespace Papers.arxiv_2306_08493`. |
 | [Defs.lean](Papers/arxiv_2306_08493/Defs.lean) | 993 | Section 2: monic polynomial strata $\mathbb{A}^+_{\le n}$ and $\mathbb{A}^+_{< n}$, $\omega(R)$ and $\mu(R)$, Eq. (2.1) rational and Euler-product formulas for $\zeta_{\mathbb{A}}(s)$, Eqs. (2.3)–(2.4) weighted Möbius divisor sums, and Lemma 2.6(a) ($\sum_{E \mid R} \lvert\mu(E)\rvert = 2^{\omega(R)}$). |
 | [Characters.lean](Papers/arxiv_2306_08493/Characters.lean) | 1,489 | Section 2: Definition 2.1 (`DirichletCharMod`, `evalChar`, parity classes and $\phi^\pm(R)$), Definition 2.2 (`changeModulus`, `conductorPoly`, `IsPrimitiveChar`, $\phi^*(R)$), Definition 2.3 (`dirichletL`, finite degree truncation, Dirichlet series convergence), Lemma 2.9 (`sum_primitiveChars_evalChar_mul_conj_ite`, `sum_primitiveChars_evalChar_mul_conj_divisors_ite`), and Corollary 2.10 (`polyPrimitiveTotient_eq_sum_moebius_mul_totient`). |
 | [ArithmeticBounds.lean](Papers/arxiv_2306_08493/ArithmeticBounds.lean) | 1,189 | Sections 2 & 3: base-$q$ logarithm `logBaseQ`, Lemma 2.4 (`sum_deg_div_polyNorm_sub_one_le_log_of_two_le`, `sum_deg_div_polyNorm_sub_one_le_log_add_two`, and $\mathbb{F}_3[T]$ counterexample), Lemma 2.5 (`polyOmega_le_eight_mul_log_div_log_log`), Lemma 2.6(b) (`exists_two_pow_polyOmega_le_rpow`), Lemma 2.7 (`polyNorm_div_log_log_le_polyTotient`), Lemma 2.8 (`polyTotient_div_log_log_le_polyPrimitiveTotient_of_odd`), and Lemma 3.5 (`exists_two_pow_polyOmega_mul_sqrt_mul_deg_div_primitiveTotient_le_of_odd`). |

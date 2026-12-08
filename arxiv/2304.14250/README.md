@@ -5,7 +5,7 @@
 This directory contains a Lean 4 formalization of S. H. Saker, A. I. Saied, and R. P. Agarwal,
 *"Discrete Rubio de Francia extrapolation theorem via factorization of weights and iterated
 algorithms"* (`arXiv:2304.14250v1`), inside `namespace Papers.arxiv_2304_14250` and exported via
-`Papers/arxiv-2304.14250.lean`.
+`Papers/arxiv_2304_14250/`.
 
 ## Formalization Notes
 
@@ -223,7 +223,7 @@ class—are proved from first principles under standard Lean axioms.
 | `Papers/arxiv-2304.14250/RubioAlgorithms.lean` | Theorem 2.1 (`rescaledDualMaximal`), Lemma 2.1 (`rubioAlgo`), Lemma 2.2 and `(3.19)` (`dualPrefixMaximal`, `dualPrefixMaximalOpNorm_eq`), Lemma 2.3 (`dualRubioAlgo`), and Lemmas 2.4–2.5 (reverse factorization bounds). |
 | `Papers/arxiv-2304.14250/Extrapolation.lean` | Explicit extrapolation constants (`extrapolationNormConstDown`, `extrapolationNormConstUp`, `extrapolationNormConst`, `extrapolationPowerConst`) and Theorems 3.1–3.4 (downward, upward, full-range sequence-pair, and non-sublinear operator extrapolation in both norm and power-sum forms). |
 | `Papers/arxiv-2304.14250/Applications.lean` | Dyadic-shell $\mathcal{A}_\infty$ factorization (`IsPrefixAInfty.exists_factorization_isPrefixAp`), Corollaries 3.1–3.2 (rescaled $\mathcal{A}_{p/r}$ and unconditional $\mathcal{A}_\infty$ extrapolation across $0 < p_0, p < \infty$), statement-discrepancy counterexamples, and `benchmark_extrapolation_geometricMeanMaximalOp` / `benchmark_corollary3_2_dyadicExpSpikeWeight`. |
-| `Papers/arxiv-2304.14250.lean` | Top-level umbrella module re-exporting all eight submodules. |
+| `Papers/arxiv_2304_14250/` | Top-level umbrella module re-exporting all eight submodules. |
 
 ## Source-to-Lean Correspondence
 

@@ -26,7 +26,7 @@ repaired small-angle and aligned (`θ = 0`) versions.
   Section 5 of the CC BY 4.0 legal code at
   [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
 - **Modifications / Adaptation Notice**: This Lean 4 formalization (including all files in
-  `Papers/arxiv_2306_02132/`, `Papers/arxiv_2306_02132.lean`, and `README.md`) is an
+  `Papers/arxiv_2306_02132/`, `Papers/arxiv_2306_02132/`, and `README.md`) is an
   AI-generated formalization adapted from the source preprint, translating and formalizing its
   mathematical definitions, statements, and proofs in Lean 4, with explicit formalization notes
   and counterexamples documented below. No endorsement by or affiliation with the original authors
@@ -34,7 +34,7 @@ repaired small-angle and aligned (`θ = 0`) versions.
 
 ## Scope & Reused Foundations
 
-- **Root umbrella**: [`Papers/arxiv_2306_02132.lean`](Papers/arxiv_2306_02132/)
+- **Package modules**: [`Papers/arxiv_2306_02132/`](Papers/arxiv_2306_02132/)
   (`Papers.arxiv_2306_02132`)
 - **Reused library infrastructure**:
   - `TauCeti.Analysis.Convex.Combination`
@@ -242,4 +242,4 @@ repaired small-angle and aligned (`θ = 0`) versions.
 | `Papers/arxiv_2306_02132/VertexMatrix.lean` | Vertex difference matrices `E_N` / `\mathcal{E}_N`, nonnegative convex-hull matrix factorizations, and telescoping left-product error bounds (`\label{eq10}`–`\label{eq11}`) |
 | `Papers/arxiv_2306_02132/Convergence.lean` | Repaired large-angle and aligned intertwining, exponential formation convergence, and Section IV four-agent switching square formation (`\label{fig:1}`–`\label{fig:4}`) |
 | `Papers/arxiv_2306_02132/Counterexamples.lean` | Six-agent circulant signed-graph counterexamples refuting unamended large-angle Lemma 6 and Theorem 1 |
-| `Papers/arxiv_2306_02132.lean` | Root umbrella module re-exporting all eight submodules under `Papers.arxiv_2306_02132` |
+| `Papers/arxiv_2306_02132/` | Root umbrella module re-exporting all eight submodules under `Papers.arxiv_2306_02132` |

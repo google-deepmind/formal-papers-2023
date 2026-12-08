@@ -16,7 +16,7 @@ Lean 4 formalization of István Porupsánszki, *On edge-girth-regular graphs: lo
 
 ## Scope & Formalization Overview
 
-All definitions, constructions, lemmas, propositions, theorems, and corollaries in `main.tex` are formalized inside `namespace Papers.arxiv_2305_17014` on canonical `SimpleGraph`, `Configuration.ProjectivePlane`, `Configuration.IsGeneralizedQuadrangle`, `Projectivization`, `QuadraticMap`, and spectral graph theory carriers from `Mathlib` and `PaperLib`, and exported through `Papers/arxiv_2305_17014.lean`.
+All definitions, constructions, lemmas, propositions, theorems, and corollaries in `main.tex` are formalized inside `namespace Papers.arxiv_2305_17014` on canonical `SimpleGraph`, `Configuration.ProjectivePlane`, `Configuration.IsGeneralizedQuadrangle`, `Projectivization`, `QuadraticMap`, and spectral graph theory carriers from `Mathlib` and `PaperLib`, and exported through `Papers/arxiv_2305_17014/`.
 
 Notes on non-theorem remarks:
 - **Remarks 1.4, 3.15, and 4.5** are qualitative asymptotic / comparative remarks on the order of magnitude of the lower bounds.
@@ -28,7 +28,7 @@ Notes on non-theorem remarks:
 
 | Module | Paper Section & Results |
 |:--- |:--- |
-| `Papers/arxiv_2305_17014.lean` | Public umbrella exporting all 14 modules below. |
+| `Papers/arxiv_2305_17014/` | Public umbrella exporting all 14 modules below. |
 | `Papers/arxiv_2305_17014/Defs.lean` | §1: Definition 1.1 (`IsEGR`, `IsBipartiteEGR`, `IsExtremalEGR`, `IsExtremalBipartiteEGR`, `extremalOrder`, `extremalBipartiteOrder`), Theorem 1.2 (Moore bound), vertex distance spheres. |
 | `Papers/arxiv_2305_17014/LowerBounds.lean` | §1: Theorem 1.3 (DFJR lower bound, odd girth). |
 | `Papers/arxiv_2305_17014/EdgeDistSpheres.lean` | §1: Edge distance spheres supporting even-girth bounds. |

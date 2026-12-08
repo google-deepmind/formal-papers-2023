@@ -16,7 +16,7 @@ Complete Lean 4 (`v4.36.0`) formalization of the analytical theory of magnetic-n
 
 ## Module Structure & Main Results
 
-Root export module: [`Papers/arxiv_2311_08508.lean`](Papers/arxiv_2311_08508/) (namespace `Papers.arxiv_2311_08508`).
+Package modules: [`Papers/arxiv_2311_08508/`](Papers/arxiv_2311_08508/) (namespace `Papers.arxiv_2311_08508`).
 
 1. **[`Spin1Algebra.lean`](Papers/arxiv_2311_08508/Spin1Algebra.lean)** — Spin-1 ($F = 1$) angular momentum algebra and unitary frame transformations (Sections II–III):
    - Canonical basis `Spin1State` ($m_F \in \{+1, 0, -1\}$), dimensionless and $\hbar$-scaled spin operators `spinJx`/`spinJy`/`spinJz` and `spinFx`/`spinFy`/`spinFz`, Hermiticity, commutation relations (`comm_spinFx_spinFy`, `comm_spinFy_spinFz`, `comm_spinFz_spinFx`), and Casimir identity (`casimir_spinF`, $F_x^2 + F_y^2 + F_z^2 = 2\hbar^2 I$).

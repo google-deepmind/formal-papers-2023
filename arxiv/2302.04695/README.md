@@ -34,7 +34,7 @@ Lean 4 formalization of Hongyu Wang, Xinmin Hou, and Yue Ma, *Spectral extrema o
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2302_04695.lean` | Root export module re-exporting the seven paper modules. |
+| `Papers/arxiv_2302_04695/` | Root export module re-exporting the seven paper modules. |
 | `Papers/arxiv_2302_04695/Defs.lean` | `{K_{k+1}, M_{s+1}}`-free predicates (`IsMatchingFree`, `IsForbiddenFree`), `exCliqueMatching`, `spexCliqueMatching`, `extremalGraph` ($G_k(n, s) = T_{k-1}(s) \vee \overline{K_{n-s}}$) and its multipartite isomorphism, `setSwitch`, and `vertexSwitch`. |
 | `Papers/arxiv_2302_04695/Preliminaries.lean` | Non-cut vertex removal, `OddComponentPartition`, sharp Lemma 2.1 (`isMatchingFree_succ_iff_exists_oddComponentPartition`) and counterexample `lemma2_1_counterexample_small_n`, Lemma 2.4 (`equitable_quotient_spectralRadius`), and Proposition 2.5 (`setSwitch_adjSpectralRadius_ge_or`) plus simultaneous subset switching. |
 | `Papers/arxiv_2302_04695/Multipartite.lean` | Lemma 2.2 (Esser–Harary characteristic polynomial and greatest-root characterization), Lemma 2.3 (`adjSpectralRadius_completeMultipartiteGraphFin_lt_balance`, including empty parts), spectral extremality of `extremalGraph`, and the `√(n - s)` Rayleigh lower bound. |

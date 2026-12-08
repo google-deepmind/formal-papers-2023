@@ -61,7 +61,7 @@ The following four statement discrepancies appear in the compiled LaTeX source `
 
 | Module | Paper Coverage | Key Declarations |
 |:--- |:--- |:--- |
-| [`Papers/arxiv_2311_00881.lean`](Papers/arxiv_2311_00881/) | Top-level export | Re-exports all seven submodule components of `Papers.arxiv_2311_00881` |
+| [`Papers/arxiv_2311_00881/`](Papers/arxiv_2311_00881/) | Top-level export | Re-exports all seven submodule components of `Papers.arxiv_2311_00881` |
 | [`Papers/arxiv_2311_00881/Defs.lean`](Papers/arxiv_2311_00881/Defs.lean) | Sections 1 & 2 | `SingularBraidMonoid`, `PositiveSingularBraidMonoid`, `sigma`, `sing`, `wordLen`, `sigmaCount`, `singCount`, `reverseSymm`, `strandRev`, `fromArtinMonoid`, `forgetSingToArtinMonoid`, `toBraidGroup`, `sbCount`, `sbGeneratingSeries`, `sbGeneratingSeriesReal`, `sb3PresentationEquiv` |
 | [`Papers/arxiv_2311_00881/ComplementedMonoid.lean`](Papers/arxiv_2311_00881/ComplementedMonoid.lean) | Section 2 & Subsection 3.1 infrastructure | `Complemented.ComplementPresentation`, Dehornoy right-reversing (`RevStep`, `Reverses`), cube condition (`SatisfiesCubeCondition`), `isLeftCancelMul`, `exists_isRightLcm_of_common_mul`, `denomPoly`, `denomPoly_mul_growthSeries`, `isSemiringRational_growthSeries` |
 | [`Papers/arxiv_2311_00881/CubeCondition.lean`](Papers/arxiv_2311_00881/CubeCondition.lean) | Section 2 & Subsection 3.1 infrastructure | `sbComp`, `sbComplementPresentation`, `sbComplementEquiv`, `sbComplementPresentation_cubeCondition` |

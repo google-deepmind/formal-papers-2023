@@ -2,7 +2,7 @@
 
 > This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
 
-Lean 4 formalization of Zhijun Ning and Zhongquan Tan, *The asymptotic relation between the first crossing point and the last exit time of Gaussian order statistics sequences* (`arXiv:2303.01088v1`). All compiled definitions, lemmas, theorems, and corollaries are formalized inside `namespace Papers.arxiv_2303_01088` and exported via `Papers/arxiv-2303.01088.lean`, proved entirely under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with no external megatheorem axioms.
+Lean 4 formalization of Zhijun Ning and Zhongquan Tan, *The asymptotic relation between the first crossing point and the last exit time of Gaussian order statistics sequences* (`arXiv:2303.01088v1`). All compiled definitions, lemmas, theorems, and corollaries are formalized inside `namespace Papers.arxiv_2303_01088` and exported via `Papers/arxiv_2303_01088/`, proved entirely under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with no external megatheorem axioms.
 
 ## Source & Attribution
 
@@ -18,7 +18,7 @@ Lean 4 formalization of Zhijun Ning and Zhongquan Tan, *The asymptotic relation 
 
 ### Paper Modules (`Papers/arxiv-2303.01088/`)
 
-- `Papers/arxiv-2303.01088.lean`: Top-level umbrella re-exporting all paper modules.
+- `Papers/arxiv_2303_01088/`: Top-level umbrella re-exporting all paper modules.
 - `Papers/arxiv-2303.01088/Defs.lean`: Stationary standard Gaussian sequences (`IsStationaryStdGaussianSeq`), independent-copy Gaussian arrays (`IsIndepCopyGaussianArray`), `r`-th order statistics (`orderStatSeq`, backed by `TauCeti.orderStatistic`), first crossing point (`firstCrossing`), last exit time (`lastExit`), almost-sure finiteness, all normalization functions (`normA`, `normUWeak`, `normRho`, `normB`, `normUStrongOne`, `normUStrongFull`, `maxNormA`, `maxNormBLiteral`, `maxNormBRepaired`), and Gaussian tail/Mills-ratio asymptotics.
 - `Papers/arxiv-2303.01088/IidLimits.lean`: Lemma 3.2 (joint and marginal Gumbel limits for i.i.d. Gaussian order statistics) and equicorrelated window helpers.
 - `Papers/arxiv-2303.01088/EquicorrelatedLimits.lean`: Lemma 3.3 (parts 1 and 2, plus literal sign-typo counterexample), Lemma 3.4 (strong-dependence tail truncation for `r = 1` and `r = d`), and Lemma 3.5 (very-strong-dependence equicorrelated window limit).

@@ -142,7 +142,7 @@ Source verified: `root.tex` (`arXiv:2304.01797v1`, dated `2023-04-04`).
   https://creativecommons.org/publicdomain/zero/1.0/legalcode)
 - **Disclaimer of Warranties:** Provided as-is without warranties of any kind (Section 4(b) of
   CC0 1.0; see https://creativecommons.org/publicdomain/zero/1.0/legalcode).
-- **Modifications / Adaptation Notice:** These Lean 4 modules in `Papers/arxiv_2304_01797.lean` and
+- **Modifications / Adaptation Notice:** These Lean 4 modules in `Papers/arxiv_2304_01797/` and
   `Papers/arxiv_2304_01797/`, together with `README.md`, are an AI-generated
   mathematical formalization adapted from the source preprint, incorporating the two mathematical
   repairs documented in `## Formalization Notes`. No endorsement by or affiliation with
@@ -178,7 +178,7 @@ All declarations live inside `namespace Papers.arxiv_2304_01797`.
 | [`Papers/arxiv_2304_01797/KKTConvergence.lean`](Papers/arxiv_2304_01797/KKTConvergence.lean) | 347 | Theorem 3 (`exists_isKKTPair_of_hasLICQAt`) establishing KKT accumulation under LICQ (`HasLICQAt`) for both empty and nonempty active sets via Farkas duality and LICQ surjectivity (`root.tex` §4, Appendix C). |
 | [`Papers/arxiv_2304_01797/Witnesses.lean`](Papers/arxiv_2304_01797/Witnesses.lean) | 383 | Joint non-degenerate `EuclideanSpace ℝ (Fin 2)` witness (`exists_joint_szoLP_fin2_witness`) with curved quadratic + linear constraints, uniform LICQ, Theorems 1–3, and explicit strictly complementary KKT point. |
 | [`Papers/arxiv_2304_01797/ErrataCounterexamples.lean`](Papers/arxiv_2304_01797/ErrataCounterexamples.lean) | 674 | Compiling 1D Euclidean disproofs of Formalization Notes 1–2 (`exists_erratum1_lemma1_counterexample`, `exists_erratum1_prop1_counterexample`, `exists_erratum1_lemma2_and_thm2_counterexample`, `exists_erratum2_lemma1_segment_counterexample`). |
-| [`Papers/arxiv_2304_01797.lean`](Papers/arxiv_2304_01797/) | 120 | Umbrella module re-exporting all nine paper modules. |
+| [`Papers/arxiv_2304_01797/`](Papers/arxiv_2304_01797/) | 120 | Umbrella module re-exporting all nine paper modules. |
 
 ## Verification
 

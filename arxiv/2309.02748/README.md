@@ -20,7 +20,7 @@ All declarations live in `namespace Papers.arxiv_2309_02748` and build directly 
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2309_02748.lean` | Root module re-exporting the full formalization |
+| `Papers/arxiv_2309_02748/` | Root module re-exporting the full formalization |
 | `Papers/arxiv_2309_02748/Defs.lean` | `BFA`, `IsAFA`, `IsMNFA`, `IsNFA`, `IsDFA`, `HasBFA`, `HasAFA`, `HasMNFA`, `HasNFA`, `HasDFA`, `HasDFAWithFinal`, `bsc`, `asc`, and Example 1 (`exampleBFA`) |
 | `Papers/arxiv_2309_02748/Simulations.lean` | Propositions 2 & 5, Corollaries 3, 4, 6 & 7, Myhill–Nerode / fooling-set lower bounds, Proposition 8 upper bound, Theorem 9 upper bound, tightness (`2 ≤ n`), and `n = 1` boundary theorem |
 | `Papers/arxiv_2309_02748/RevMaxWitness.lean` | Maximal-reversal binary DFA `revMaxDFA` and tightness of Proposition 8 and reversal |

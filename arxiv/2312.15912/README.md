@@ -20,7 +20,7 @@ concrete witness is proved unconditionally under standard Lean axioms (`propext`
 ## Scope & Module Structure
 
 All declarations live inside `namespace Papers.arxiv_2312_15912`, exported via
-`Papers/arxiv_2312_15912.lean`, and build on `TauCeti.LinearCode`, `Matrix.generatedBy`,
+`Papers/arxiv_2312_15912/`, and build on `TauCeti.LinearCode`, `Matrix.generatedBy`,
 `Matrix.checkedBy`, `TauCeti.LinearCode.IsParityCheckMatrix`, `Set.hammingMinDist`,
 `TauCeti.puncture`, `hammingNorm`, `hammingDist`, `PEquiv.toMatrix`, and `Matrix.diagonal`.
 The formalization covers all compiled mathematical definitions, proofs, equations, Algorithm 1,
@@ -35,7 +35,7 @@ summary with no additional mathematical theorems.
 | `Papers/arxiv_2312_15912/SyndromeAttack.lean` | Section 3, Attack 1 (`main.tex:190-213`) | Repaired injectivity of `W D P₁ + P₂`, refutation of literal `W D P₁` claims (`main.tex:195-198`), `d(C') ≥ 2 t + a`, unique syndrome decoding for `wt(e) ≤ t` when `a ≥ 1` |
 | `Papers/arxiv_2312_15912/PermutationAttack.lean` | Section 3, Attack 2 (`main.tex:214-320`) | `E_pub = E₁ + E₂` for `M = P`, `≤ |F|^{r(D)}` (`2^{r(D)}`) subcode bound, collision & kernel (`e W D = 0`) identities, Algorithm 1 (`alg:cap`) soundness & recovery of `P* = P₂ P`, `2 n · 2^r = 2^{r + 1 + log₂ n}`, `rank(A₁) = r(D)`, quasi-systematic reduction `e A₀ = s₂`, erasure-error separation, MMT probability ratio & 84% repetition bound |
 | `Papers/arxiv_2312_15912/RemedialAndWitnesses.lean` | Section 4 (`main.tex:322-333`) | Extended code `G = [G₀ ‖ G₁]` (`r(D) = v`, rate `k / (n + v) < k / n`, `d(C') ≥ d(C₀)` decoupling `t` from `v`), modified `E_pub' = (W U G + W D P₁ + P₂) P` closing Attack 2 while preserving decryption and Attack 1, and concrete `[8, 4, 4]` & `[10, 4]` binary witnesses |
-| `Papers/arxiv_2312_15912.lean` | Root umbrella | Re-exports all five modules |
+| `Papers/arxiv_2312_15912/` | Root umbrella | Re-exports all five modules |
 
 ## Statement-by-Statement Correspondence
 

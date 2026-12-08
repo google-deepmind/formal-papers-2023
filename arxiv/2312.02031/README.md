@@ -31,7 +31,7 @@ All definitions, theorems, structural examples, semidefinite-programming dualiti
 
 | Module | Contents & Source Correspondence |
 | :--- | :--- |
-| `Papers/arxiv_2312_02031.lean` | Root umbrella re-exporting all nine paper modules |
+| `Papers/arxiv_2312_02031/` | Root umbrella re-exporting all nine paper modules |
 | `Defs.lean` | Subsystem contractions, `condBlockB` ($Q_B^{(ij)}$), `condBlockBC` ($Q_{BC}^{(ij)}$), `thetaB` ($\Theta_{B\mid A}$), `thetaBC` ($\Theta_{BC\mid A}$), `IsVQMC` (Def. 1), `IsQMC` (Eq. (1)), `HasHJPWDecomp` (Eq. (2)), `samplingOverhead` / `expSamplingOverhead` (Def. 2), `approxVQMCDist` (Def. 3) |
 | `Characterization.lean` | Theorem 1 (`isVQMC_iff_ker_thetaB_le_ker_thetaBC`), linear-independence corollary (`isVQMC_of_linearIndependent_condBlockB`), Remark 1 (`isVQMC_tfae`), Proposition S1 (`isVQMC_of_isQMC`, `isVQMC_of_hasHJPWDecomp`), Proposition S2 (`isVQMC_of_isClassicalMarkovChain`), and classical-on-$C$ counterexample + sharp characterization (`prop3_disproof_classicalOnC_not_all_vqmc`, `prop3_nonvacuous_classicalOnC`, `isVQMC_iff_of_classicalOnC`, matching Remark 3) |
 | `Examples.lean` | Maximally mixed QMC, Proposition 2 non-convexity (`not_convex_setOf_isVQMC`), generalized W state + repaired Choi matrix (Eq. (36)) + Eq. (36) erratum witness, GHZ non-VQMC, Example 1 (`isVQMC_depolarizedW`) + block/linear-independence witness (`depolarizedW_offDiag_erratum`), Example 2 (`not_isVQMC_depolarizedGHZ`), Example 3 (`not_isVQMC_ghzMixW_iff`) |

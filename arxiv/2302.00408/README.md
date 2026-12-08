@@ -84,6 +84,6 @@ This formalization covers all definitions, theorems, lemmas, and shrinking-polyn
 | Section 3 (examples & value-set bounds) | [`ShrinkingExamples.lean`](Papers/arxiv_2302_00408/ShrinkingExamples.lean) | `isEtaDensePrimeSet_primes_modEq_one`, `isShrinkingPoly_X_pow`, `isShrinkingPoly_X_cubed_add_X`, `exists_card_natValueSetUpTo_bounds`, `exists_quasiProgPolyCoverCost_upper_singleton` |
 | Section 3 (main theorem) | [`ShrinkingCover.lean`](Papers/arxiv_2302_00408/ShrinkingCover.lean) | `card_arithProg_inter_natValueSetUpTo_le`, `card_boundedQuasiProg_inter_natValueSetUpTo_le`, `quasiProgPolyCoverCost_lower_asymptotic`, `quasiProgPolyCoverCost_lower_asymptotic_monic` |
 | Formalization notes counterexamples | [`ErrataCounterexamples.lean`](Papers/arxiv_2302_00408/ErrataCounterexamples.lean) | `counterexample_lemma1_3_k_eq_one`, `counterexample_proof_line189_dyadic_omission`, `counterexample_proof_line209_factor`, `counterexample_thm3_1_neg_leadingCoeff`, `counterexample_thm3_1_mu_gt_one`, `counterexample_proof_line294_nonmonic`, `counterexample_proof_line273_primorial` |
-| Umbrella export | [`../arxiv-2302.00408.lean`](Papers/arxiv_2302_00408/) | Re-exports all modules above |
+| Umbrella export | [`Papers/arxiv_2302_00408/`](Papers/arxiv_2302_00408/) | Re-exports all modules above |
 
 See `## Formalization Notes` for documented statement and proof discrepancies in the compiled source.

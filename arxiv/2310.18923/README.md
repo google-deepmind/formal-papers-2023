@@ -10,7 +10,7 @@ All definitions, constructions, lemmas, propositions, theorems, algorithms, exam
 
 All declarations live in `namespace Papers.arxiv_2310_18923` across the following modules:
 
-- [`Papers/arxiv_2310_18923.lean`](Papers/arxiv_2310_18923/): Top-level umbrella re-exporting all 17 formalization modules.
+- [`Papers/arxiv_2310_18923/`](Papers/arxiv_2310_18923/): Top-level umbrella re-exporting all 17 formalization modules.
 - [`Papers/arxiv_2310_18923/Basic.lean`](Papers/arxiv_2310_18923/Basic.lean): Presentation of `PSL(2, ℤ)` via `ModularGroup.psl2zCoprodEquiv`, geodesic normal forms (`geodesicEquiv`), combinatorial types (`CombType`), isomorphism types (`IsomType`), canonical free product `ModelGroup`, uniqueness `HasIsomType.unique`, and `PSLGraph` with its edge/degree predicates and morphisms.
 - [`Papers/arxiv_2310_18923/LabeledGraph.lean`](Papers/arxiv_2310_18923/LabeledGraph.lean): Weakly labeled `PSL(2, ℤ)`-cyclically reduced graphs (`WeakLabeledGraph`), vertex relabeling and order-preserving normalization (`WeakLabeledGraph.norm`), index-insertion maps (`shift1`, `shift2`), properly labeled `PSL(2, ℤ)`-reduced and cyclically reduced graphs (`LabeledReducedGraph`, `LabeledCRGraph`), small graphs `delta1`–`delta4`, silhouette predicate `IsSilhouette`, and exact counts `sCount` and `LCount`.
 - [`Papers/arxiv_2310_18923/Stallings.lean`](Papers/arxiv_2310_18923/Stallings.lean): Right-coset Schreier graph (`schreierGraph`), geodesic core Stallings graph (`stallingsGraph`), accepted subgroup (`acceptedSubgroup`), finite-graph bijection between finitely generated subgroups of `PSL(2, ℤ)` and finite `PSL(2, ℤ)`-reduced graphs (`eq_iff_stallingsGraph_rootedIso`, `stallingsGraph_finite_iff_fg`).

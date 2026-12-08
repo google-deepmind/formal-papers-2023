@@ -69,7 +69,7 @@ This formalization covers all definitions, constructions, asymptotic theorems, a
 
 | Module | Description |
 |:--- |:--- |
-| `Papers/arxiv_2305_13470.lean` | Umbrella export importing all formalized modules. |
+| `Papers/arxiv_2305_13470/` | Umbrella export importing all formalized modules. |
 | `Papers/arxiv_2305_13470/RegularizedCalculus.lean` | Dependently-typed stochastic order (`O_P` / `o_P`), concave sphere-domination and $\ell^1$-KKT sparsity, and integral-exponential calculus. |
 | `Papers/arxiv_2305_13470/SpatialPointProcesses.lean` | Campbell/GNZ equations, Poisson point processes, exponential-family models, `LSFR`, Gibbs existence bridge, and Strauss model. |
 | `Papers/arxiv_2305_13470/LowDimInference.lean` | Eroded domains, log-(pseudo)likelihoods, score unbiasedness, Hessians, and Berman–Turner weighted Poisson GLM equivalence. |

@@ -29,7 +29,7 @@ mathematical formalization.
 ## Overview & Module Structure
 
 All declarations live in `namespace Papers.arxiv_2305_17598` and are re-exported by
-`Papers/arxiv_2305_17598.lean`. The hypergraph model builds directly on
+`Papers/arxiv_2305_17598/`. The hypergraph model builds directly on
 `PaperLib.Combinatorics.Hypergraph.MultiHypergraph`, and all parameterized complexity statements
 use `Cslib.Complexity.{FPT, XP, WHard, FptReducible, HasKernel, SetCover, IndependentSet, Graph}`
 together with `CslibFrontier` multi-tape polynomial-time Turing machine infrastructure and

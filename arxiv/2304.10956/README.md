@@ -22,7 +22,7 @@ the 2-category $\mathbf{Pretopos}$ nor the 2-category $\mathbf{Ult}$ is defined 
 ## Module Map
 
 All declarations live in `namespace Papers.arxiv_2304_10956` and are re-exported by
-`Papers/arxiv_2304_10956.lean`:
+`Papers/arxiv_2304_10956/`:
 
 | Module | Paper Section(s) | Main Formalized Content |
 |:--- |:--- |:--- |

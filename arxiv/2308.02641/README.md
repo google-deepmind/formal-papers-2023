@@ -22,7 +22,7 @@ Formalization in Lean 4 of S. B. Kologrivova and E. A. Pchelintsev, *Improved pa
 
 ## Module Map
 
-- [Papers/arxiv_2308_02641.lean](Papers/arxiv_2308_02641/) — root export module importing all paper submodules.
+- [Papers/arxiv_2308_02641/](Papers/arxiv_2308_02641/) — root export module importing all paper submodules.
 - [Basic.lean](Papers/arxiv_2308_02641/Basic.lean) — quadratic risk (`quadRisk`), MLE (`mleEstimator`), Hudson's estimator (`hudsonEstimator`), unit-vector shrinkage estimator (`shrinkageEstimator`), Condition $\mathbf{C}$ (`ConditionC`, `UniformConditionC`), strict quadratic-risk dominance (`DominatesUnderQuadRisk`), and Theorem 2.1 (`quadRisk_mle_pi_eq`, `theorem_2_1_risk_eq`, `theorem_2_1_dominates`, `theorem_2_1_preserves_minimax`, `theorem_2_1_optimal_choice`).
 - [DependentCounterexample.lean](Papers/arxiv_2308_02641/DependentCounterexample.lean) — correlated bivariate Gaussian marginal dependence counterexample (`theorem_2_1_dependent_counterexample`).
 - [Theorem21Counterexamples.lean](Papers/arxiv_2308_02641/Theorem21Counterexamples.lean) — unbounded and bounded-domain minimaxity counterexamples (`theorem_2_1_unbounded_minimax_counterexample`, `integral_fin2_inv_norm_gaussianZero`, `theorem_2_1_bounded_minimax_counterexample`).

@@ -12,7 +12,7 @@ Lean 4 formalization of:
 
 All compiled definitions, constructions, lemmas, theorems, corollaries, and proofs of
 `arXiv:2305.07013v1` are formalized inside `namespace Papers.arxiv_2305_07013` and exported via
-`Papers/arxiv_2305_07013.lean`. Every declaration is proved under **standard Lean axioms**
+`Papers/arxiv_2305_07013/`. Every declaration is proved under **standard Lean axioms**
 (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s, zero external megatheorems, and
 zero unproved conjecture hypotheses. Four mathematical discrepancies in the compiled preprint
 (Corollary 1 `\myleq` (`<`), Lemma 4 full-tuple vs. $(k_2 - 1)$-prefix support, Appendix B eq. (85)

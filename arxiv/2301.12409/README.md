@@ -37,7 +37,7 @@ Open remarks in the introduction that do not enter any theorem statement (Remark
 
 ## Module Map
 
-- `Papers/arxiv_2301_12409.lean` — root export module.
+- `Papers/arxiv_2301_12409/` — root export module.
 - `Papers/arxiv_2301_12409/GrowthSeries.lean` — Lemma 2.3 and Remark 2.4(1)–(2).
 - `Papers/arxiv_2301_12409/SkewProduct.lean` — Section 2.4 carriers and local-CLT point-mass bounds.
 - `Papers/arxiv_2301_12409/ProductPartitions.lean` — inverse-automorphism invariance, Birkhoff range growth, and product partitions.

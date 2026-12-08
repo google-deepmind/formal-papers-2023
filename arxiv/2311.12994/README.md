@@ -19,7 +19,7 @@ Minimum Circuit Size Problem"* (`arXiv:2311.12994`, 2023), verified under standa
 ## Overview and Module Structure
 
 The formalization establishes every result across Sections 1–6 and Appendix A of `arXiv:2311.12994`
-inside `namespace Papers.arxiv_2311_12994`, exported via `Papers/arxiv-2311.12994.lean`:
+inside `namespace Papers.arxiv_2311_12994`, exported via `Papers/arxiv_2311_12994/`:
 
 - **`Papers/arxiv-2311.12994/Defs.lean`** (Sections 1.1, 2, 2.1, 2.2): explicit bipartite graph
   families (`ExplicitBipartiteFamily`, Definition 2.1), `(r, d, c)`-expanders (`IsExpander`,

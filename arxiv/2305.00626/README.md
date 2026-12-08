@@ -33,7 +33,7 @@ This formalization covers all definitions, two-term hypergeometric recurrences, 
 
 | File | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2305_00626.lean` | Top-level module re-exporting all formalization modules |
+| `Papers/arxiv_2305_00626/` | Top-level module re-exporting all formalization modules |
 | `Papers/arxiv_2305_00626/Pochhammer.lean` | Pochhammer symbols, Chu-style ratios, `{}_p F_q`, and Gamma reflection values |
 | `Papers/arxiv_2305_00626/Acceleration.lean` | P-recursive sequences, Markov--WZ pairs (Def. 3.1), Zeilberger telescoping, and series acceleration |
 | `Papers/arxiv_2305_00626/SeedEvaluations.lean` | Gauss `{}_2 F_1(1)` theorem, contiguous evaluations, and classical seed sums |

@@ -122,7 +122,7 @@ bijections, or generating-function identities.
   set forth in Section 5 (Disclaimer of Warranties and Limitation of Liability) of the CC BY 4.0
   legal code
   ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2307_05198.lean` and
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2307_05198/` and
   `Papers/arxiv_2307_05198/*.lean`) together with `README.md` constitute an
   AI-generated formal mathematical adaptation of `arXiv:2307.05198v2`, translating its definitions,
   theorems, proofs, algorithms, and worked examples into machine-checked Lean 4. No endorsement by
@@ -196,7 +196,7 @@ inversion table $I(w) = (\mathrm{inv}_1(w) : \cdots : \mathrm{inv}_n(w))$.
   linear order `SignedPerm.adinRoichmanLt`, and Theorem 2.1
   (`SignedPerm.flagMajorIndex_eq_two_mul_add_negCount`).
 
-### Paper Formalization (`Papers/arxiv_2307_05198/` & `Papers/arxiv_2307_05198.lean`)
+### Paper Formalization (`Papers/arxiv_2307_05198/` & `Papers/arxiv_2307_05198/`)
 
 All declarations in the modules below reside in `namespace Papers.arxiv_2307_05198`:
 

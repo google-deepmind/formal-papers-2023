@@ -58,4 +58,4 @@ conjecture in `arXiv:2308.05228v1` is formalized inside `namespace Papers.arxiv_
 | Section 4, Theorem 4.1 | `Papers/arxiv_2308_05228/BasePredStep.lean` | `exists_isAntiNivenAP_two_of_eq_two_pow_add_one`, `le_maxAntiNivenAPLength_two_of_eq_two_pow_add_one` |
 | Section 4, Theorem 4.2 | `Papers/arxiv_2308_05228/BasePredStep.lean` | `isAntiNivenAP_one_sub_one_of_prime_odd`, `le_maxAntiNivenAPLength_sub_one_of_prime_odd` |
 | Section 4, Conjectures 4.3 & 4.4 | `Papers/arxiv_2308_05228/BasePredStep.lean` | `OddBaseEvenStepConjecture`, `maxAntiNivenAPLength_eq_of_oddBaseEvenStepConjecture`, `EvenBaseOddStepAntiNivenConjecture`, `EvenBaseOddStepNivenConjecture` |
-| Paper Umbrella | `Papers/arxiv_2308_05228.lean` | Re-exports all modules above |
+| Paper Umbrella | `Papers/arxiv_2308_05228/` | Re-exports all modules above |

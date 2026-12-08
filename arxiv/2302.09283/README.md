@@ -36,7 +36,7 @@ None.
 
 ## Module Map
 
-- `Papers/arxiv_2302_09283.lean`: public root module re-exporting all 12 submodules below.
+- `Papers/arxiv_2302_09283/`: public root module re-exporting all 12 submodules below.
 - `Papers/arxiv_2302_09283/SquareCycle.lean`: the square cycle $C_n^2$ (`squareCycleGraph`),
   translation automorphisms (`squareCycleTranslateIso`), frame edges $e_i$, window edges $f_i$,
   $\mathcal{F}(n)$, $\mathcal{W}(n)$, triangles $T_i$, and edge-set decompositions.

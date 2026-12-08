@@ -4,7 +4,7 @@
 
 - **Authors**: Alejandro D. Domínguez-García, Madi Zholbaryssov, Temitope Amuda, and Olaoluwapo Ajala
 - **Source preprint**: `arXiv:2303.08164v1` (`ACC_2023_Extended_Voltage_control.tex`, lines 1–866 up to `\end{document}`)
-- **Umbrella module**: `Papers.arxiv_2303_08164` (`Papers/arxiv_2303_08164.lean`)
+- **Umbrella module**: `Papers.arxiv_2303_08164` (`Papers/arxiv_2303_08164/`)
 - **Axioms**: Proved under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) — zero `sorry`s, zero custom axioms, and zero external megatheorems
 
 ## Scope & Upfront Disclosures
@@ -21,7 +21,7 @@
 - **Source**: [https://arxiv.org/abs/2303.08164](https://arxiv.org/abs/2303.08164) (`arXiv:2303.08164v1`, submitted 2023-03-14; arXiv math.OC).
 - **Source Paper License**: Creative Commons Attribution 4.0 International (**CC BY 4.0**), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2303_08164.lean` and `Papers/arxiv_2303_08164/*.lean`) and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. In addition to translating informal mathematical statements and proofs into Lean 4, this adaptation introduces sharper hypotheses on Propositions 1 and 2, adds compiled-source counterexamples and multi-bus witnesses, and omits Section VII's IEEE 123-bus numerical experiments.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2303_08164/` and `Papers/arxiv_2303_08164/*.lean`) and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. In addition to translating informal mathematical statements and proofs into Lean 4, this adaptation introduces sharper hypotheses on Propositions 1 and 2, adds compiled-source counterexamples and multi-bus witnesses, and omits Section VII's IEEE 123-bus numerical experiments.
 - **Non-Endorsement Notice**: No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Module Architecture & Source Correspondence (`ACC_2023_Extended_Voltage_control.tex`, `v1`)

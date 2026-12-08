@@ -104,7 +104,7 @@ resolved and accompanied by explicit counterexamples in Lean.
 
 ## Module Overview
 
-- [`Papers/arxiv_2311_02755.lean`](Papers/arxiv_2311_02755/): root import file re-exporting all six
+- [`Papers/arxiv_2311_02755/`](Papers/arxiv_2311_02755/): root import file re-exporting all six
   paper modules.
 - [`GreensFunction.lean`](Papers/arxiv_2311_02755/GreensFunction.lean): standing parameters `NonlocalBVP6` (`m ≥ 2`,
   `0 < η₁ < ... < ηₘ ≤ 1`, weights `α`, `β`, resonance denominator `μ`), Green's kernel

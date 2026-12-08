@@ -152,4 +152,4 @@ counterexamples and adjusted formulations, are documented in `## Formalization N
   multi-processor partition.
 - `Papers/arxiv_2304_03957/AlgorithmComplexity.lean` — Proposition 2.6 complexity analysis on
   `Computability.euclidSteps` and unbounded convergent-count witnesses for fixed moduli.
-- `Papers/arxiv_2304_03957.lean` — Top-level umbrella module re-exporting all six modules.
+- `Papers/arxiv_2304_03957/` — Top-level umbrella module re-exporting all six modules.

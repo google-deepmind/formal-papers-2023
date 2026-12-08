@@ -50,7 +50,7 @@ All definitions, intermediate constructions, theorems, lemmas, propositions, cor
 
 ## Entry Point
 
-`Papers/arxiv-2307.03023.lean` re-exports all 21 submodules above.
+`Papers/arxiv_2307_03023/` re-exports all 21 submodules above.
 
 ## Formalization Notes
 

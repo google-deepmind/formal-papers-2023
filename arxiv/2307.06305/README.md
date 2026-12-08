@@ -78,7 +78,7 @@ All three imprecise boundary or pattern statements in the informal source are do
   - Compressed Sparse Row storage (`Matrix.CSR`, `Matrix.StrictCSR`), disjoint row-slice partitions (`CSR.rowSlice`, `CSR.rowOfIdx`), canonical matrix bijection (`StrictCSR.equivMatrix`), and exact Sparse Matrix-Vector Multiplication (`CSR.mulVec`, `CSR.spmv`) over arbitrary (not necessarily commutative) semirings.
 
 ### Layer 4 (`Papers/arxiv-2307.06305`) Modules
-- `Papers/arxiv-2307.06305.lean`: top-level umbrella re-exporting all paper modules.
+- `Papers/arxiv_2307_06305/`: top-level umbrella re-exporting all paper modules.
 - `Papers/arxiv-2307.06305/Storage.lean`:
   - Diagonally-Addressed CSR (`Matrix.DACSR` and canonical `Matrix.StrictDACSR`), lossless equivalences `CSR.equivDACSR`, `StrictDACSR.equivStrictCSR`, and `StrictDACSR.equivMatrix`.
   - Pattern bandwidth vs numerical rectangular bandwidth, signed $b$-bit two's-complement representability (`Matrix.MemSignedTwosComp`), the sharp offset interval bound $w < 2^{b-1}$ (`forall_Icc_memSignedTwosComp_iff_lt`), symmetric necessity (`IsSymm.forall_toStrictDACSR_dcolids_memSignedTwosComp_iff`), and CSR column-index bounds (`HasFullStructuralRank.forall_toStrictCSR_colids_memSignedTwosComp_iff`).

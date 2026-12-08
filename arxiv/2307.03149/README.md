@@ -12,7 +12,7 @@ Three minor, locally repairable discrepancies in the compiled source (the non-st
 
 ## Module Organization
 
-All paper-specific declarations live inside `namespace Papers.arxiv_2307_03149` and are re-exported by `Papers/arxiv_2307_03149.lean`:
+All paper-specific declarations live inside `namespace Papers.arxiv_2307_03149` under `Papers/arxiv_2307_03149/`:
 
 - **`PaperLib/Analysis/IntegralEquation/Volterra/Bielecki.lean`**: Reusable, universe-polymorphic Bielecki exponentially weighted Banach spaces $C_\gamma^0(\mathbb{R}_{\ge 0}, X)$, the nonlinear Picard–Volterra fixed-point theorem, and anchored Lipschitz subsets $L_{k,\gamma}$ and $L_{\vec{k},\gamma}$ (Appendix A: Lemma A.1, Theorem A.1, Theorem A.2, Corollary A.1).
 - **`Papers/arxiv_2307_03149/ForceLaw.lean`**: $(1+1)$-dimensional Minkowski metric $\eta = \operatorname{diag}(1, -1)$, proper-time worldlines (`IsProperTimeWorldline`), dynamical mass and momentum, scalar energy-momentum tensor $T_S^{\mu\nu}$, tubular energy-momentum conservation (`HasTubularEnergyMomentumConservation`), and Theorem 2.1 (force-law identity Eq. (2.12)).

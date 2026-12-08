@@ -73,7 +73,7 @@ Because staged provenance records `arXiv:2310.19259` (submitted `2023-10-30`, `m
 
 | Module | Source Labels | Content |
 |:--- |:--- |:--- |
-| [Papers/arxiv_2310_19259.lean](Papers/arxiv_2310_19259/) | — | Public umbrella module re-exporting all formalizations |
+| [Papers/arxiv_2310_19259/](Papers/arxiv_2310_19259/) | — | Public umbrella module re-exporting all formalizations |
 | [BackgroundAndIDCritical.lean](Papers/arxiv_2310_19259/BackgroundAndIDCritical.lean) | , –,  | Hall/Tutte/$ID$-critical criteria, equitable quotients, Lin–Zhang lemmas,  refutation & sharp amended bound `ρ_D(G) < n + 1 - 4/n` |
 | [EdgeCountFactors.lean](Papers/arxiv_2310_19259/EdgeCountFactors.lean) | – | Edge-count criteria for fractional `[a, b]`-factors, fractional `[a, b]`-deleted graphs, `k`-factors, and Xing–Zhou–Li's bound on `μ₁(D^Q(G))` |
 | [ComplementDisproofs.lean](Papers/arxiv_2310_19259/ComplementDisproofs.lean) | (iii)–(iv), (iii)–(iv), (iii)–(iv) | Complement edge obstruction, true complement spectral lower bounds, `bipMinusThree` family, and six counterexamples |

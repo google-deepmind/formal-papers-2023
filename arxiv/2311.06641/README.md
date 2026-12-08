@@ -144,7 +144,7 @@ proved.
 
 ## Module Map
 
-- [Papers/arxiv_2311_06641.lean](Papers/arxiv_2311_06641/) — Umbrella module re-exporting all
+- [Papers/arxiv_2311_06641/](Papers/arxiv_2311_06641/) — Umbrella module re-exporting all
   twelve submodules.
 - [Defs.lean](Papers/arxiv_2311_06641/Defs.lean) — Preference relations, completions, strict and maximal completions,
   maximal/maximum elements, $d_{\mathrm{KSB}}$, top-difference semimetric $D$, `bcaSet`,

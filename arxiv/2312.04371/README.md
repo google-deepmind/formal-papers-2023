@@ -127,7 +127,7 @@ open-conjecture assumptions**.
 
 | Paper Section | Lean Module | Key Declarations |
 |:--- |:--- |:--- |
-| Umbrella export | `Papers/arxiv_2312_04371.lean` | Re-exports all modules under `namespace Papers.arxiv_2312_04371` |
+| Umbrella export | `Papers/arxiv_2312_04371/` | Re-exports all modules under `namespace Papers.arxiv_2312_04371` |
 | Section II (Networked MDP, Eqs. (1)–(3), Figs. 1–2) | `Papers/arxiv_2312_04371/NetworkedMDP.lean` | `hopNeighborhood`, `hopComplement`, `NetworkedMDP`, `LocalizedPolicy`, `globalTransKernel_apply_pi`, `discountedObjective`, `DGObservation`, `dgVoltageReward`, `four_le_edist_of_dg0_dg2`, `rkStep_dg0_invariant_of_dg2_perturbation`, `dgVoltageControlMDP`, `canonicalDGVoltageMDP` |
 | Section IV-A (Exponential Decay & Truncation, Eqs. (4)–(8), Prop. 1) | `Papers/arxiv_2312_04371/ExponentialDecay.lean` | `avgGlobalQ`, `HasExponentialDecay`, `NetworkedMDP.stateIndividualQ`, `NetworkedMDP.obsIndividualQ`, `NetworkedMDP.hasExponentialDecay_of_nonneg_and_le`, `NetworkedMDP.hasExponentialDecay_stateIndividualQ_of_oscillation_le`, `canonicalDGVoltageMDP_hasExponentialDecay`, `truncatedQ`, `abs_sub_truncatedQ_le`, `neighborCriticSum` |
 | Section IV-B & IV-C Gibbs/KL Core (Eqs. (9)–(16)) | `Papers/arxiv_2312_04371/GibbsKLDivergence.lean` | `squashedGaussianMap`, `squashedGaussianLaw`, `softTargetUpdate`, `sacCriticTarget`, `sacCriticLoss`, `snaActorPointObjective`, `snaActorObjective`, `partitionFunction`, `gibbsDistribution`, `gibbsKLReal`, `snaActorPointObjective_eq_gibbsKLReal`, `abs_gibbsKLReal_sub_le_two_step` |

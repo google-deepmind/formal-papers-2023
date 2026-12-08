@@ -22,7 +22,7 @@ This directory formalizes in Lean 4 the mathematical definitions, point canonica
 
 ## Module Map
 
-Root entry module: `Papers/arxiv_2309_11364.lean` (`Papers.arxiv_2309_11364`).
+Root entry module: `Papers/arxiv_2309_11364/` (`Papers.arxiv_2309_11364`).
 
 | Module | Paper Source | Key Formalized Content |
 |:--- |:--- |:--- |

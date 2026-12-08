@@ -66,7 +66,7 @@ Accordingly, left path-concatenation cosets and set products from the preprint c
 
 ## Section-to-Module Mapping
 
-All declarations reside in `namespace Papers.arxiv_2302_13746` and are re-exported by `Papers/arxiv_2302_13746.lean`:
+All declarations reside in `namespace Papers.arxiv_2302_13746` under `Papers/arxiv_2302_13746/`:
 
 | Source item (`main.tex`, `arXiv:2302.13746v1`) | Module | Primary Lean declaration(s) |
 |:--- |:--- |:--- |

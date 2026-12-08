@@ -39,7 +39,7 @@ The formalization builds directly on canonical carriers and theorems from `Mathl
 
 | Module | Contents |
 |---|---|
-| `Papers/arxiv_2303_07290.lean` | Thin public umbrella re-exporting all 27 submodules. |
+| `Papers/arxiv_2303_07290/` | Thin public umbrella re-exporting all 27 submodules. |
 | `Defs.lean` | Birkhoff's theorem, SFM distributive-lattice reduction, min-cut carriers, diversity measures (`d_sum`, `d_cov`, `d_min`, duals). |
 | `Lattice.lean` | Menger bridge, Escalante's distributive lattice `L`, left-right ordered lattice `L*`, Algorithm 2 (`LRO`), Proposition 3.1, Corollary 3.2. |
 | `Submodularity.lean` | Modularity of `μ_e`, interval property, submodularity of `d̂_sum` and `d̂_cov`, Picard–Queyranne & `J(L*)` size `O(k n)`. |

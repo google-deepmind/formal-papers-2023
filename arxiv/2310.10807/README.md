@@ -83,7 +83,7 @@ counterexample and amended identity below is formalized in
 
 ## Module Map
 
-- [Papers/arxiv_2310_10807.lean](Papers/arxiv_2310_10807/): root export module for `Papers.arxiv_2310_10807`.
+- [Papers/arxiv_2310_10807/](Papers/arxiv_2310_10807/): root export module for `Papers.arxiv_2310_10807`.
 - [Defs.lean](Papers/arxiv_2310_10807/Defs.lean): empirical adversarial risks (`advRisk`, `advRiskLinMap`, `proxyAdvRisk`), shrinkage/robust risks (`lassoRisk`, `ridgeRisk`, `sqrtLassoRisk`, `robustRisk`, `rowDisturbanceSet`, `colDisturbanceSet`), minimum-norm interpolator and dual predicates (`IsMinNormInterpolator`, `IsMinNormDualSol`, `IsMinNormLinMapInterpolator`, `IsMinNormLinMapDualSol`), and population risks (`popRisk`, `popAdvRisk`).
 - [GeneralLoss.lean](Papers/arxiv_2310_10807/GeneralLoss.lean): general convex-loss rewriting in normed spaces and coordinate spaces (`thm:rewriting-adv-error`), regression/classification specializations, closed-form empirical and population squared-error adversarial risks (`thm:advtraining-closeform`), linear-map rewriting (`thm:rewriting-adv-error-linmap`, `thm:advtraining-closeform-proj-linmap`), and finite-dimensional/Banach witnesses.
 - [Interpolators.lean](Papers/arxiv_2310_10807/Interpolators.lean): minimum-norm strong duality and KKT conditions (`thm:dual-equivalence`), repaired adversarial-radius interpolation thresholds (`thm:dual-minnormsol`, `thm:dual-minnormsol-linmap`), robustness gap bounds (`thm:robustness-gap-ratio`, `thm:robustness-gap-ratio-l2-linf`), Rayleigh and singular-value bounds on the threshold (`sec:bounds_on_bardelta`), and `Fin 2 × Fin 3` witnesses.

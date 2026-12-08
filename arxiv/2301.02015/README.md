@@ -110,4 +110,4 @@ Every definition, intermediate estimate, proposition, theorem, remark, nonvacuit
 - **Nonvacuity, remarks, and formalization notes counterexamples**:
   - `WitnessesAndRemarks.lean`, `ErrataBase.lean`, `Errata12.lean`, `Errata34.lean`.
 - **Umbrella**:
-  - `Papers/arxiv_2301_02015.lean` — Re-exports all 34 submodules.
+  - `Papers/arxiv_2301_02015/` — Re-exports all 34 submodules.

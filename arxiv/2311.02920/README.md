@@ -92,7 +92,7 @@ This formalization covers all definitions, lemmas, propositions, theorems, corol
 
 ### Paper Modules (`Papers.arxiv_2311_02920`)
 
-- `Papers/arxiv_2311_02920.lean` — Root import module re-exporting all sections below.
+- `Papers/arxiv_2311_02920/` — Root import module re-exporting all sections below.
 - `Papers/arxiv_2311_02920/TreeAlgorithm.lean` — Finite exhaustion (`fact:wlogFinite`), rooted-tree definitions (`def:trees`, `c_T`, `T(a)`), `p`-convex ball basis minimization (`lem:pConvexHullBall`), tree-basis classification (`lem:allBases`, plus `not_linearIndependent_unorderedTreeDiffSet_real`), telescoping coefficient formula (`lem:coefficients`), and main algorithm (`thm:algorithm`).
 - `Papers/arxiv_2311_02920/TreeApplications.lean` — Three-point norm formula (`cor:twoPointsFormula`), positive-coefficient `ℓ^p`-isometry equivalence (`thm:positiveCoef`), and discrete `0/1` metric specialization (`rem:amenability`).
 - `Papers/arxiv_2311_02920/Amenability.lean` — `p`-amenability and constants (`def:amen_p`), basepoint invariance (`fact:choiceOfZero`), attainment (`fact:attainMin`), and point-omission reductions (`lem:removeNullVertex`, `prop:omitPoints`).

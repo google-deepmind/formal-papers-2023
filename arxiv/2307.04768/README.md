@@ -12,7 +12,7 @@ Complete, `sorry`-free Lean 4 formalization of Matt DeVos and Kathryn Nurse, *A 
 - **Source**: [https://arxiv.org/abs/2307.04768](https://arxiv.org/abs/2307.04768) (`arXiv:2307.04768v1`; published in *The Electronic Journal of Combinatorics*, 2025-10-17, DOI: [https://doi.org/10.37236/14483](https://doi.org/10.37236/14483))
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) — [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The source material and adapted formalization are provided without warranties of any kind (see Section 5 of the CC BY 4.0 license at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2307_04768/`, `Papers/arxiv_2307_04768.lean`, and `README.md` are an AI-generated Lean 4 formalization adapted from the original preprint listed above. Mathematical definitions, statements, and proofs were translated and formalized in Lean 4; no endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2307_04768/`, `Papers/arxiv_2307_04768/`, and `README.md` are an AI-generated Lean 4 formalization adapted from the original preprint listed above. Mathematical definitions, statements, and proofs were translated and formalized in Lean 4; no endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope & Mathematical Content
 
@@ -34,7 +34,7 @@ All results in `short6flow.tex` are formalized without `sorry` and without exter
 
 | File | Role |
 |:--- |:--- |
-| `Papers/arxiv_2307_04768.lean` | Umbrella re-export module |
+| `Papers/arxiv_2307_04768/` | Umbrella re-export module |
 | `Papers/arxiv_2307_04768/Contraction.lean` | Contraction connectivity, induced orientation, and flow extension Observations 1 & 2 |
 | `Papers/arxiv_2307_04768/Main.lean` | Theorems 1 & 2, integer 6-flow corollary, non-vacuity and sharpness witnesses |
 | `Papers/arxiv_2307_04768/README.md` | Standalone documentation and source attribution |

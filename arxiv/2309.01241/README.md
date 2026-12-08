@@ -156,7 +156,7 @@ Lean axioms.
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2309_01241.lean` | Umbrella module re-exporting all six formalization modules |
+| `Papers/arxiv_2309_01241/` | Umbrella module re-exporting all six formalization modules |
 | `Papers/arxiv_2309_01241/Defs.lean` | Sections 2–3: root permutations `tauPerm`, `sigmaPerm`, `piPerm`; literal and Brunner–Sidki generators `paperT1`, `paperT2`, `paperS`, `bsT1`, `bsT2`, `bsS1`, `bsS2`; countability `countable_finiteStateSubgroup`; injective embedding `phiGL` (`phiFiniteStateGL`) and subgroup isomorphism `closureBsT1PaperSMulEquivGL`; factorization bound `stateCount_phiGL_listProd_le`; conjugation bridge `conjPaperAut` |
 | `Papers/arxiv_2309_01241/TransvectionStates.lean` | Section 3: Lemma 1 (`bsT1_commute_bsT2`, `paperT1_commute_paperT2`), Equation `(1)`, Lemma 2 (`stateSet_bsT1_pow_mul_bsT2_pow`, `stateSet_paperT1_pow_mul_paperT2_pow`, `stateCount_bsT1_pow`, `stateCount_paperT1_pow`), and Proposition 1 (`selfSimilarClosureBsT1MulEquiv`, `selfSimilarClosureBsT2MulEquiv`, `selfSimilarClosurePaperT1MulEquiv`, `selfSimilarClosurePaperT2MulEquiv`) |
 | `Papers/arxiv_2309_01241/ElementaryStateCounts.lean` | Section 3, Theorem 1(1)–(3): permutation matrices (`stateCount_phiGL_permutationGL`), sign-flip factorizations and sharp state count $2 \ne 8$ (`stateCount_phiGL_elemSignFlip_le_eight`, `stateCount_phiGL_elemSignFlip_eq_two`, `stateCount_phiGL_elemSignFlip_ne_eight`, `not_exists_hom_GL_paperT1_paperS`), and elementary transvections (`stateCount_phiGL_elemTransv`) |

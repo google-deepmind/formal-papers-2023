@@ -143,7 +143,7 @@ revision) in Lean 4 under standard Lean axioms.
   without warranties or representations of any kind (see Section 5 of CC BY 4.0,
   <https://creativecommons.org/licenses/by/4.0/legalcode>).
 - **Modifications / Adaptation Notice**: This directory (`Papers/arxiv_2312_13619/`, `README.md`,
-  `## Formalization Notes`) and `Papers/arxiv_2312_13619.lean` are an AI-generated Lean 4 mathematical
+  `## Formalization Notes`) and `Papers/arxiv_2312_13619/` are an AI-generated Lean 4 mathematical
   formalization adapted from `Bradley-Terry.tex`, translating the
   axiomatic, variational, discriminal-process, statistical-model, game-theoretic, quasi-symmetric
   spectral/MCMC, exponential-family, and benchmark-tournament derivations into Lean 4. No
@@ -151,7 +151,7 @@ revision) in Lean 4 under standard Lean axioms.
 
 ## Formalization Scope and Module Structure
 
-- Umbrella module: [`Papers/arxiv_2312_13619.lean`](Papers/arxiv_2312_13619/)
+- Package modules: [`Papers/arxiv_2312_13619/`](Papers/arxiv_2312_13619/)
   (`Papers.arxiv_2312_13619`, all declarations in `namespace Papers.arxiv_2312_13619`).
 - Every formalizable definition, derivation, characterization, estimator, exponential-family
   identity, and tournament example in `Bradley-Terry.tex` is proved

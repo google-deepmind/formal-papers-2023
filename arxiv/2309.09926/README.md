@@ -44,7 +44,7 @@ spatial convergence theorems) is verified here.
 
 ## Module Overview
 
-Entry module: [`Papers/arxiv_2309_09926.lean`](Papers/arxiv_2309_09926/).
+Entry module: [`Papers/arxiv_2309_09926/`](Papers/arxiv_2309_09926/).
 
 1. [`MeshAndSpaces.lean`](Papers/arxiv_2309_09926/MeshAndSpaces.lean) — Uniform mesh (`gridNode`, `gridInterface`,
    `gridCell`), triple sliding average `tripleAvg` and conservative third-derivative splitting via

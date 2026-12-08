@@ -54,7 +54,7 @@ The formalization builds directly on canonical `Mathlib`, `TauCeti`, and `PaperL
 
 | Module | Contents |
 | :--- | :--- |
-| [`Papers/arxiv_2308_03491.lean`](Papers/arxiv_2308_03491/) | Public entry-point module re-exporting all 12 submodules |
+| [`Papers/arxiv_2308_03491/`](Papers/arxiv_2308_03491/) | Public entry-point module re-exporting all 12 submodules |
 | [`AnalyticTools.lean`](Papers/arxiv_2308_03491/AnalyticTools.lean) | Lacunary Rademacher polynomials & Khintchine $L_4$–$L_2$ bound, dual-ball $\ell_\infty$ embedding & extension, weak-compactness pullback, lacunary $\ell_p(\mathbb{N})$ maps, $L_q(\mu)$ finite-partition contractions, Littlewood interpolation, countable geometric measure mixtures |
 | [`BlochSpace.lean`](Papers/arxiv_2308_03491/BlochSpace.lean) | `VectorBlochSpace` ($\mathcal{B}(\mathbb{D}, X)$), `NormBlochSpace` ($\widehat{\mathcal{B}}(\mathbb{D}, X)$), extremal test functions $f_z$, composition/tensor maps, (weakly) compact Bloch predicates, `BlochFreeSpace` ($\mathcal{G}(\mathbb{D})$), predual & linearization equivalences |
 | [`PSumming.lean`](Papers/arxiv_2308_03491/PSumming.lean) | `conjExponent` ($p^*$), `IsPSummingBloch`, `pSummingBlochConst` ($\pi_p^{\mathcal{B}}$), Proposition 1.1 inclusions, `PSummingBlochSpace` ($\Pi_p^{\mathcal{B}}(\mathbb{D}, X)$), and Banach spaces `NormPSummingBlochSpace` ($\Pi_p^{\widehat{\mathcal{B}}}(\mathbb{D}, X)$) |

@@ -71,7 +71,7 @@ The three infinitude theorems in Section 4 (Theorems 4.1, 4.4, and 4.5) are prov
 
 ## Module Structure
 
-- Export module: [`Papers/arxiv_2311_08012.lean`](Papers/arxiv_2311_08012/) (`Papers.arxiv_2311_08012`, with all paper declarations isolated inside `namespace Papers.arxiv_2311_08012`).
+- Export module: [`Papers/arxiv_2311_08012/`](Papers/arxiv_2311_08012/) (`Papers.arxiv_2311_08012`, with all paper declarations isolated inside `namespace Papers.arxiv_2311_08012`).
 - Shared mathematical foundations:
   - `PaperLib.NumberTheory.CarmichaelNumber.DigitSum`: base-$b$ digit sums `Nat.digitSum`, integer-coefficient polynomial digit-sum evaluation `Nat.digitSum_of_int_poly_sum`, modular congruences `Nat.digitSum_modEq` and `Nat.digitSum_succ_modEq_one_of_dvd`, R. D. Carmichael's divisor theorems, the Kellner–Sondow characterization `Nat.isCarmichael_iff_digitSum`, and `Nat.IsPrimaryCarmichael`.
   - `PaperLib.NumberTheory.PrimeTuples.Basic`: admissible linear tuples `PrimeTuples.IsAdmissibleLinearTuple`, finite-prime constant-term criterion, counting function `PrimeTuples.primeTupleCount`, canonical open conjectures `PrimeTuples.DicksonConjecture` and `PrimeTuples.PrimeKTuplesConjecture`, and arithmetic-progression infinitude `PrimeTuples.PrimeKTuplesConjecture.infinite_dvd_of_isAdmissibleLinearTuple`.

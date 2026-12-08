@@ -48,7 +48,7 @@ Lean 4 formalization of Alex Borisevich, *Optimal Modulation Current for Gain-Sw
 
 | Module | Source Section (`Notes_2023.tex`) | Key Declarations (`Papers.arxiv_2310_14613`) |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2310_14613.lean` | Root export | Re-exports all four paper modules |
+| `Papers/arxiv_2310_14613/` | Root export | Re-exports all four paper modules |
 | `Papers/arxiv_2310_14613/OptimalPrecharge.lean` | Sections 2.1–2.2 (`52–199`) | `mediumGain`, `SatisfiesLaserRateEquations`, `thresholdCarrierDensity`, `thresholdCurrent`, `SatisfiesLinearPrecharge`, `ohmicLoss`, `eulerLagrangeResidual`, `optimalCarrierDensity`, `optimalCurrent`, `eulerLagrange_iff_secondOrderODE`, `optimalCarrierDensity_unique_bvp`, `optimalCurrent_global_optimality`, `optimalCurrent_unique_minimizer` |
 | `Papers/arxiv_2310_14613/PulseDuration.lean` | Section 2.3 (`210–302`) | `optimalOhmicLoss`, `ohmicLoss_optimalCurrent_eq`, `optimalOhmicLoss_strictAnti`, `tendsto_optimalOhmicLoss_atTop`, `tendsto_optimalPeakCurrent_atTop`, `slewRateParameter`, `slewRate_iff_pulseDuration_ge_half_log`, `slewRate_of_pulseDuration_ge_paper_sqrt`, `slewRate_paper_sqrt_not_necessary` |
 | `Papers/arxiv_2310_14613/PulseShapeMetric.lean` | Sections 3.1–3.2 (`304–454`) | `pulseMetricOn`, `discretePulseMetric`, `pulseMetric`, `rectPulse`, `deltaApproxPulse`, `pulseMetricOn_rectPulse`, `tendsto_pulseMetricOn_deltaApproxPulse`, `pulseMetricOn_strictMono_peak`, `pulseMetricOn_strictAnti_energy`, `pulseMetric_smul`, `convolution_linfty_le` (Prop. 1), `convolution_l1_eq` (Prop. 2), `pulseMetric_convolution_le` (Thm. 1), `pulseMetric_lti_preserves_optimal` (Thm. 2) |

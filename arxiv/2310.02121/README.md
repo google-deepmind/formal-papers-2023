@@ -117,7 +117,7 @@ multi-agent maze exploration*, `arXiv:2310.02121v2`.
 
 ## Module Map
 
-- `Papers/arxiv_2310_02121.lean` — Top-level umbrella re-exporting all modules in
+- `Papers/arxiv_2310_02121/` — Top-level umbrella re-exporting all modules in
   `namespace Papers.arxiv_2310_02121`.
 - `Papers/arxiv_2310_02121/Defs.lean` — Grid maze and perfect maze predicates, cumulative coverage
   and discrete HEDAC source fields, second-order Neumann interface weights and degree bounds,

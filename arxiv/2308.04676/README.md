@@ -17,8 +17,8 @@ Lean 4 formalization of Hongyang Xiao and Xiwang Cao, *"New Constructions of Mut
 ## Scope & Module Map
 
 - **Axiomatic scope**: Every declaration in `Papers.arxiv_2308_04676` depends only on standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with zero additional axioms or open-conjecture hypotheses. Sections 5 and 6 of `arXiv:2308.04676v1` consist solely of literature-comparison summary tables (Tables 1 and 2) and concluding remarks with no additional definitions, lemmas, or theorems.
-- **Paper modules (`Papers/arxiv_2308_04676.lean` & `Papers/arxiv_2308_04676/`)**:
-  - `Papers/arxiv_2308_04676.lean`: top-level umbrella exporting all thirteen modules below.
+- **Paper modules (`Papers/arxiv_2308_04676/` & `Papers/arxiv_2308_04676/`)**:
+  - `Papers/arxiv_2308_04676/`: top-level umbrella exporting all thirteen modules below.
   - `Papers/arxiv_2308_04676/SequenceCorrelation.lean`: Section 2 $q$-ary complex phase character (`phaseChar`), aperiodic cross-correlation and auto-correlation (`aperiodicCrossCorr`, `aperiodicAutoCorr`), block-concatenated correlation decomposition (`aperiodicCrossCorr_blockConcat`), sequence-set correlations (`setCrossCorr`, `setAutoCorr`), and Golay complementary set, MOCS, CCC, and ZCCS predicates (`IsGolayComplementarySet`, `IsMOCS`, `IsCCC`, `IsZCCS`).
   - `Papers/arxiv_2308_04676/SequenceBounds.lean`: Section 2 Suehiro–Hatori MOCS bound (`mocs_card_le`), general ZCCS shift-embedding bound (`zccs_card_mul_le`, `zccs_card_le_div_add`) and divisibility specializations, and the senary $(3, 2, 3, 2)$-ZCCS counterexample (`zccsWitnessThreeTwoThreeTwo`).
   - `Papers/arxiv_2308_04676/ExtendedBoolean.lean`: base-$q$ digit extraction and evaluation (`qDigit`, `qDigits`, `qEval`), modular digit shifting (`qShiftDigit`), and truncated extended Boolean function sequences (`ExtendedBooleanFun`, `ebfSeq`).

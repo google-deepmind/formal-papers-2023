@@ -48,7 +48,7 @@ This formalization covers all definitions, examples, lemmas, theorems, and corol
 
 ### Paper Modules (`namespace Papers.arxiv_2304_00191`)
 
-- [`Papers/arxiv_2304_00191.lean`](Papers/arxiv_2304_00191/): root module re-exporting the formalization.
+- [`Papers/arxiv_2304_00191/`](Papers/arxiv_2304_00191/): root module re-exporting the formalization.
 - [`Papers/arxiv_2304_00191/PartialRep.lean`](Papers/arxiv_2304_00191/PartialRep.lean):
   - Definition 2.1 (`IsPartialRep`, `PartialRep`),
   - Remark 2.2 (`IsPartialRep.mul_dom`, `IsPartialRep.ran_mul`, `IsPartialRep.mul_eq_zero_of_not_comp`),

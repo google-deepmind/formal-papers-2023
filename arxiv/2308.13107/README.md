@@ -59,7 +59,7 @@ Notes below apply to the compiled source `DistinctTriangles.tex` (`arXiv:2308.13
 | Section 3 (`lem.rotatable-minimal` + disproofs) | [`RotatableMinimal.lean`](Papers/arxiv_2308_13107/RotatableMinimal.lean) | `not_diag_of_not_collinear`, `rotatable_minimal`, `card_minimalCongruencySet_eq_four_of_bb_two`, `card_minimalCongruencySet_eq_two_of_bb_three`, `not_lem_rotatable_minimal_literal`, `not_lem_rotatable_minimal_collinear` |
 | Section 3 (`lem.rotatable-points-easy` + origin disproof, `lem.rotatable-points-hard`) | [`RotatableLattice.lean`](Papers/arxiv_2308_13107/RotatableLattice.lean) | `isPointRotatableBy_pythagoreanAngle_iff`, `rotatable_points_easy`, `rotatable_points_easy_grid`, `not_lem_rotatable_points_easy_literal_with_origin`, `rotatable_points_hard`, `rotatable_points_hard_grid` |
 | Section 3 (`lem.rotatable-triangles`, `thm.triangle-grid`), Section 4 (collinear disproof) | [`GridTriangleBounds.lean`](Papers/arxiv_2308_13107/GridTriangleBounds.lean) | `rotatable_triangles_series`, `rotatable_triangles`, `card_collinear_or_isosceles_or_right_or_axis_le`, `bbPair`, `triangle_grid_N4`, `thm_triangle_grid`, `LiteralSquareLatticeMinDistinctTrianglesConjecture`, `not_literalSquareLatticeMinDistinctTrianglesConjecture` |
-| Root export module | [`../arxiv-2308.13107.lean`](Papers/arxiv_2308_13107/) | Exports all `Papers.arxiv_2308_13107.*` modules |
+| Root export module | [`Papers/arxiv_2308_13107/`](Papers/arxiv_2308_13107/) | Exports all `Papers.arxiv_2308_13107.*` modules |
 
 ## Verification Commands
 

@@ -56,7 +56,7 @@ The paper studies the annual multiplicity sequences $M(d, D)$ of length $400$ gi
 
 ## Module Structure
 
-- [`Papers/arxiv-2311.13646.lean`](Papers/arxiv_2311_13646/): Root module re-exporting all declarations in `namespace Papers.arxiv_2311_13646`.
+- [`Papers/arxiv_2311_13646/`](Papers/arxiv_2311_13646/): Root module re-exporting all declarations in `namespace Papers.arxiv_2311_13646`.
 - [`Papers/arxiv-2311.13646/Calendar.lean`](Papers/arxiv_2311_13646/Calendar.lean):
   - Gregorian leap-year predicate `isLeapYear`, indicator `leapIndicator`, month lengths `monthDays`, and admissible calendar dates `IsAdmissibleDate`.
   - Zeller-type day-of-week congruence `dayOfWeek : ℕ → ℕ → ℕ → Fin 7` (Equation (1.1)), rational floor equivalence `floor_rational_month_term`, Gregorian inception check `dayOfWeek_gregorian_start` (Friday, October 15, 1582), and year-`0` monthly first-day weekdays `yearZero_first_months`.

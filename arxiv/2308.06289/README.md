@@ -50,7 +50,7 @@ The notes below record two minor statement discrepancies observed while formaliz
 - **Source**: [https://arxiv.org/abs/2308.06289](https://arxiv.org/abs/2308.06289) (`arXiv:2308.06289v1`, `arXiv math.NT`, staged source dated `2023-08-10`).
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
 - **Disclaimer of Warranties**: The original preprint and this adapted formalization are provided on an "as-is" basis without warranties or conditions of any kind (see Section 5 of CC BY 4.0 at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2308_06289.lean` and `Papers/arxiv_2308_06289/*.lean`) and companion documents (`README.md`) are an AI-generated formalization adapted from the source preprint. The mathematical definitions, statements, and proofs have been translated and formalized in Lean 4, with explicit documentation and formal repairs for the two statement discrepancies catalogued in `## Formalization Notes`. No endorsement by or affiliation with the original author or copyright holder is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2308_06289/` and `Papers/arxiv_2308_06289/*.lean`) and companion documents (`README.md`) are an AI-generated formalization adapted from the source preprint. The mathematical definitions, statements, and proofs have been translated and formalized in Lean 4, with explicit documentation and formal repairs for the two statement discrepancies catalogued in `## Formalization Notes`. No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Scope
 
@@ -63,7 +63,7 @@ This formalization covers **all** formalizable theorems, lemmas, corollaries, nu
 
 | Module | Contents |
 |:--- |:--- |
-| [`Papers/arxiv_2308_06289.lean`](Papers/arxiv_2308_06289/) | Public umbrella re-exporting all submodules |
+| [`Papers/arxiv_2308_06289/`](Papers/arxiv_2308_06289/) | Public umbrella re-exporting all submodules |
 | [`RestrictedPartitions.lean`](Papers/arxiv_2308_06289/RestrictedPartitions.lean) | Elementary inequality $p(n) \le p(n-1) + p(n-2)$, restricted partition generating series `Nat.Partition.restrictedSeries`, excluded-residue triple-product factorizations, and formal/analytic Section 2 Jacobi triple-product specializations |
 | [`MainTheorems.lean`](Papers/arxiv_2308_06289/MainTheorems.lean) | Formal $(2m+1)$-residue splitting of Euler's pentagonal series, analytic $q$-series splittings on $\lVert q \rVert < 1$, generating-series identity, exact `ℤ`-extended recurrence, and all main restricted partition theorems (`m ≥ 1`, `m = 1`, `m = 2`, `m = 0`) |
 | [`ExamplesAndErrata.lean`](Papers/arxiv_2308_06289/ExamplesAndErrata.lean) | Exact partition values for $n < 30$, verification of the $n = 29$ numerical example ($4133 = 2701 + 1432$), non-vacuity witnesses, and compiling counterexamples for `## Formalization Notes` |

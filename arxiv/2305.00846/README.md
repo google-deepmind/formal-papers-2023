@@ -32,7 +32,7 @@ This Lean 4 formalization covers every mathematical definition, proposition, the
 
 ## Module Map
 
-- **`Papers/arxiv_2305_00846.lean`**: Public root umbrella re-exporting all submodules.
+- **`Papers/arxiv_2305_00846/`**: Public root umbrella re-exporting all submodules.
 - **`Papers/arxiv_2305_00846/Defs.lean`** (Sections 1–3):
   - Ordered simplex $\Delta_*^n$ and truncated ordered simplex $\Delta_*^n(z)$ (`orderedSimplex`, `orderedSimplexUpTo`).
   - Generalized incomplete beta function $B(a; b \mid z)$, generalized beta function $B(a; b) = B(a; b \mid 1)$, and normalized function $\beta(a; b \mid z) = z^{-\sum a_i} B(a; b \mid z)$ (`genIncompleteBeta`, `genBeta`, `genBetaReg`), including the $n = 0$ empty convention and $n = 1$ classical Beta reduction.

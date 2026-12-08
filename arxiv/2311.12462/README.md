@@ -58,7 +58,7 @@ Notice that the theorems of Sections 2–6 hold as stated even without requiring
 
 | Source section | Lean module | Key declarations |
 |:--- |:--- |:--- |
-| Umbrella re-export | [`Papers/arxiv_2311_12462.lean`](Papers/arxiv_2311_12462/) | Re-exports all 5 paper modules |
+| Umbrella re-export | [`Papers/arxiv_2311_12462/`](Papers/arxiv_2311_12462/) | Re-exports all 5 paper modules |
 | Sections 1–2, 3 (`relation-Si-Sj`) | [`ProthSemigroup.lean`](Papers/arxiv_2311_12462/ProthSemigroup.lean) | `prothNumber`, `IsProthNumber`, `prothGen`, `prothSemigroup`, `isNumericalSemigroup_prothSemigroup`, `prothSemigroup_eq_closure_Iic`, `minimalGenerators_prothSemigroup`, `embeddingDimension_prothSemigroup`, `prothGen_add_two_mul_eq`, `prothGen_add_two_mul_top_eq` |
 | Section 3 (tuples & forbidden layers) | [`AperySet.lean`](Papers/arxiv_2311_12462/AperySet.lean) | `aperyTupleSet`, `aperyTupleSet_ncard`, `injOn_aperyTupleSum_proth`, `aperySet_prothSemigroup_subset_image`, `aperySet_prothSemigroup_ne_image`, `exclAperySet`, `aperyLayerE`, `aperyForbiddenPaper`, `aperyForbidden` |
 | Section 3 (characterization & `r = 1` formalization note) | [`AperyCharacterization.lean`](Papers/arxiv_2311_12462/AperyCharacterization.lean) | `prothGen_add_top_sub_zero_eq`, `aperyForbidden_disjoint_aperySet`, `aperyForbidden_ncard`, `aperySet_prothSemigroup_eq`, `aperySet_prothSemigroup_eq_paper`, `counterexample_lemma_F_n3_r1`, `counterexample_card_F_n3_r1`, `counterexample_aperySet_n3_r1` |

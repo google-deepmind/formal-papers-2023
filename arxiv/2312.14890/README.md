@@ -27,7 +27,7 @@ Definitions and theorems are formulated on deterministic and nondeterministic mu
 
 ## Module Overview
 
-- `Papers/arxiv_2312_14890.lean` — Root export umbrella importing all six benchmark modules.
+- `Papers/arxiv_2312_14890/` — Root export umbrella importing all six benchmark modules.
 - `Papers/arxiv_2312_14890/Defs.lean` — Problem instance structures, binary encodings (`encSAS`,
   `encEDP`, `encSPP`, `encGCPD`, `encKSPOpt`, `encTSPOpt`, `encMSP`, `encMSPBudgeted`,
   `encMSPConflict`), objective functions, decision languages, and separation hypotheses.

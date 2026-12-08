@@ -76,7 +76,7 @@ The following discrepancies were identified while formalizing Aiden A. Bruen, *"
 
 ## Module Architecture
 
-Umbrella entry point: [Papers/arxiv_2302_03243.lean](Papers/arxiv_2302_03243/). All declarations lie strictly inside `namespace Papers.arxiv_2302_03243`.
+Umbrella entry point: [Papers/arxiv_2302_03243/](Papers/arxiv_2302_03243/). All declarations lie strictly inside `namespace Papers.arxiv_2302_03243`.
 
 | Module | Source Coverage | Key Formalized Results |
 |:--- |:--- |:--- |

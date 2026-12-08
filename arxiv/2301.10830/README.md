@@ -59,7 +59,7 @@ external axiom pillars.
 
 ### Paper Modules (`Papers.arxiv_2301_10830`)
 
-- `Papers/arxiv_2301_10830.lean` — Root umbrella exporting all four paper modules.
+- `Papers/arxiv_2301_10830/` — Root umbrella exporting all four paper modules.
 - `Papers/arxiv_2301_10830/Basic.lean` — Partial spot sums `partialSpotSum`, outcome maps
   `outcomePS` / `outcomePA`, outcome fibers `fiberPS` / `fiberPA`, single-car preference sets
   `prefSetPS` / `prefSetPA` (Definitions 1 and 3), Cartesian product decomposition

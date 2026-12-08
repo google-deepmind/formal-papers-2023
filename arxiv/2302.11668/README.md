@@ -21,7 +21,7 @@ Formalization in Lean 4 of *Graphs with minimum fractional domatic number* by Ma
 
 ## Module Structure
 
-- `Papers/arxiv_2302_11668.lean`: Public umbrella re-exporting the full formalization.
+- `Papers/arxiv_2302_11668/`: Public umbrella re-exporting the full formalization.
 - `Papers/arxiv_2302_11668/Defs.lean`: `(k, s)`-configurations, `fracDomaticNumber`, linear-programming attainment (`exists_isConfig_fracDomaticNumber_eq`), Suomela schedule formulation (`fracDomaticNumber_eq_iSup_maxDomConfigCard`), Ore's complement property (`isDominatingSet_compl_of_minimal`), cycle formula (`fracDomaticNumber_cycleGraph`), disjoint-union formula (`fracDomaticNumber_sum`, `fracDomaticNumber_sigmaGraph`), additivity and `(2k + 1, k)`-extension (`exists_forall_admitsConfig_two_mul_add_one`), `(x, y)`-nice configurations (`IsXYNice`, `AdmitsXYNice`), binary paths (`IsBinaryPath`), and `FractionalDomaticGapConjecture`.
 - `Papers/arxiv_2302_11668/EarExtension.lean`: Spanning monotonicity and isomorphism transfer for `(x, y)`-nice configurations, the binary-path ear extension lemma (`admitsConfig_of_admitsXYNice_of_isBinaryPath`, `admitsConfig_of_admitsXYNice_subgraph`), and the `(2k + 1, k)`-to-`(x, y)`-nice upgrade (`exists_admitsXYNice_of_admitsConfig`).
 - `Papers/arxiv_2302_11668/Dumbbells.lean`: Dumbbell decompositions (`IsDumbbellHandle`, `IsDumbbellSubgraphs`, `IsDumbbell`, `IsDumbbellGraph`), balanced multiset partitions (`IsBalancedMultisetPartition`, `exists_isBalancedMultisetPartition`), and the minimum-degree-two decomposition into `2`-vertex-connected graphs and dumbbells (`isVertexConnected_two_or_exists_isDumbbellSubgraphs`).

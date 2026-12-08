@@ -123,7 +123,7 @@ conditional or open-conjecture hypotheses:
 
 | File | Paper Sections | Key Declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2309_07785.lean` | Umbrella | Re-exports all seven modules under `namespace Papers.arxiv_2309_07785` |
+| `Papers/arxiv_2309_07785/` | Umbrella | Re-exports all seven modules under `namespace Papers.arxiv_2309_07785` |
 | `Papers/arxiv_2309_07785/BgRank.lean` | §1, §2.3 | `bgRank`, `partitionBgRank`, `vanderveldeChar`, `bgRank_eq_residueCount_sub`, `fig1Diagram`, `bgTriangularIndexEquiv`, `shiftedEquivValidColSeq`, `sum_alt_colLen_eq_neg_bgRank`, `fig4Shifted` |
 | `Papers/arxiv_2309_07785/ABSequences.lean` | §2.1, §2.2 | `seqAltSum`, `IsABSequence`, `ABSequence`, `IsFuTangSequence`, `example_s21_isABSequence`, `durfeeRectHeight`, `IsInPab`, `PabPartition`, `cellBlockEquiv`, `doublyCoveredCount` |
 | `Papers/arxiv_2309_07785/BlockBijection.lean` | §2.2, §3 | `diagramBlockCount`, `lastBlockIndex`, `phiMap`, `phiInv`, `phiEquiv`, `sum_eq_two_mul_card_phiEquiv`, `evenBlockCount`, `example_fig3_rowLens` |

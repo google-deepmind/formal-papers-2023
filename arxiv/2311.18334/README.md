@@ -25,7 +25,7 @@ collapse results of:
 - **Disclaimer of Warranties**: The original paper is provided by its authors "as-is" and without
   warranties of any kind, as set forth in Section 5 of CC BY 4.0
   (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv-2311.18334.lean` and
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2311_18334/` and
   `Papers/arxiv-2311.18334/*.lean`) and companion documentation (`README.md`) are an AI-generated
   formalization adapted from the source preprint `arXiv:2311.18334v1`, translating and formalizing
   its mathematical definitions, lemmas, and proofs in Lean 4. No endorsement by or affiliation with
@@ -154,4 +154,4 @@ throughout all downstream modules:
 | Section IV & Section V-B (`eq:dof`, `lm:Capacity_highSNR`, `eq:Capacity_highSNR`, `eq:op_sep_antenna`, `eq:alpha_3x3`–`eq:alpha_2x2`) | `Papers/arxiv-2311.18334/HighSnrCapacity.lean` | `waterfillCapacity_channelGramian_*`, `waterfillCapacity_eq_unitPower_achievableRate`, `tendsto_waterfillDoF_atTop`, `tendsto_nearFieldDoF_*_atTop`, `tendsto_nearFieldDoF_*_log_atTop`, `printedAchievableRate_eq_zero_of_le`, `exists_pos_printedAchievableRate_eq_zero`, `achievableRate_eq_waterfill_form`, `highSnrRate*_eq_baseRate*_add_alpha*`, `tendsto_waterfillCapacity*_sub_highSnr_atTop`, `tendsto_waterfillCapacity_channelGramian*_sub_highSnr_atTop`, `alpha2x2_zero`, `tendsto_alpha2x2_raw_nhdsWithin_zero`, `strictAntiOn_alpha2x2`, `optimalSpacing`, `ulaLength`, `ulaLength_optimalSpacing` |
 | Section II AWGN signal model (`eq:signal_model`) & Section IV precoding | `Papers/arxiv-2311.18334/GaussianChannel.lean` | `awgnMeasure`, `receivedSignal_hasLaw`, `receivedSignal_hasLaw_of_nonneg`, `gaussianMimoRate`, `gaussianMimoRate_eq_sum_eigenvalues`, `matchedFilterPrecoder`, `trace_matchedFilterPrecoder_waterfill`, `gaussianMimoRate_matchedFilterPrecoder_equalPower`, `gaussianMimoRate_matchedFilterPrecoder_waterfill`, `gaussianMimoRate_channelGramian_three_three`, `gaussianMimoRate_channelGramian_three_two`, `gaussianMimoRate_channelGramian_two_two` |
 | Lemma IV.2 (`lm:eigenvalues_FF`) | `Papers/arxiv-2311.18334/FarField.lean` | `tendsto_mul_sq_approxEig*_atTop`, `tendsto_approxEig*_div_first_atTop`, `rank_farFieldLimitMatrix*`, `tendsto_mul_sq_channelGramian*_atTop`, `tendsto_waterfillCapacity_mul_sq_channelGramian_*_atTop`, `eventually_activeModes_mul_sq_channelGramian_*_eq_two`, `tendsto_farFieldDoF_*_atTop`, `eventually_mode_cutoff_*` |
-| Paper Umbrella | `Papers/arxiv-2311.18334.lean` | Re-exports all eight modules |
+| Paper Umbrella | `Papers/arxiv_2311_18334/` | Re-exports all eight modules |

@@ -50,7 +50,7 @@ carriers from `Mathlib` and `PaperLib.Combinatorics.SimpleGraph.AvoidingEulerian
 
 ### Paper Modules (`Papers/arxiv-2304.11021`)
 
-- `Papers/arxiv_2304_11021.lean`: root umbrella importing all modules below.
+- `Papers/arxiv_2304_11021/`: root umbrella importing all modules below.
 - `Papers/arxiv_2304_11021/Defs.lean`: paper graph families (`consecutiveCirculant`,
   `completeMinusTrianglesGraph`, `cycleComplementGraph`, `doubledCycleComplement`,
   `multipartite4And6Cycle`, `gammaGraph`, `lambdaGraph`, `doubledCirculantGraph`) and explicit

@@ -53,7 +53,7 @@ This formalization builds directly on canonical upstream carriers from `Mathlib`
 
 ## Module Structure
 
-- `Papers/arxiv_2302_04747.lean`: Root export module re-exporting all 24 submodules.
+- `Papers/arxiv_2302_04747/`: Root export module re-exporting all 24 submodules.
 - `Papers/arxiv_2302_04747/Defs.lean`: Valid directed multigraphs, topological planarity (`IsPlanar`), directed walks/paths, arborescences, `DSTInstance`, `MRDSTInstance`, `NodeWeightedMRDSTInstance`, and the planarity-preserving node-weighted to edge-weighted reduction.
 - `Papers/arxiv_2302_04747/PlanarMinor.lean`, `PlanarTriangulation.lean`, `PlanarSeparator.lean`: Planarity preservation under edge deletion/contraction and vertex-splitting, triangulation, and the unconditional proof of Thorup's three-path planar separator (**Theorem 3**).
 - `Papers/arxiv_2302_04747/DirectedSeparator.lean`: Shortest-path arborescences, the directed separator (**Corollary 4**), and `MultiRootedPartialArborescence` (**Definition 9**).

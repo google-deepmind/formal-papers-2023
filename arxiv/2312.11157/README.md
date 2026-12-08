@@ -76,7 +76,7 @@ All mathematical definitions, objectives, subproblem derivations, Theorem 4.1, a
 
 All declarations live inside `namespace Papers.arxiv_2312_11157`:
 
-- [`Papers/arxiv_2312_11157.lean`](Papers/arxiv_2312_11157/): Top-level export module importing all five leaf modules.
+- [`Papers/arxiv_2312_11157/`](Papers/arxiv_2312_11157/): Top-level export module importing all five leaf modules.
 - [`Defs.lean`](Papers/arxiv_2312_11157/Defs.lean): Multi-view sample collections (`MultiviewSamples`), column sample extraction (`sampleCol`), pairwise squared Euclidean distances (`pairSqDist`), classical similarity kernels (`gaussianSimilarity`, `cosineSimilarity`, `euclideanDistanceMatrix`, `completeBinaryAffinity`), closed-form adaptive-neighbor row weights (`adaptiveNeighborRow`), affinity symmetrization and normalizations (`symmetrizeAffinity`, `normalizedAffinity`, `cglPrintedAffinity`), row-normalized spectral embeddings (`rowNormSq`, `rowNormInvDiag`, `normalizeEmbeddingRows`), and the third-order embedding tensor (`embeddingTensor`).
 - [`Model.lean`](Papers/arxiv_2312_11157/Model.lean): Joint `CGMVC-NC` objective (`cgmvcObjective`), `CGL` embedding objective (`cglObjective`), Stiefel manifold feasibility (`IsFeasibleEmbedding`), nonnegativity/coercivity bounds (`cgmvcPenalty_nonneg`, `neg_trace_le_cgmvcObjective`, `cglPenalty_nonneg`), viewwise decompositions (`tFrobNormSq_eq_sum_lateralSlice`, `cgmvcObjective_eq_sum_views`), and a non-degenerate `V = 2, n = 3, c = 2` witness (`cgmvcModel_nondegenerate_witness`).
 - [`Subproblems.lean`](Papers/arxiv_2312_11157/Subproblems.lean):

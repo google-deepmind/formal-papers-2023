@@ -36,7 +36,7 @@ Section 2; neither affects the validity of any numbered lemma or theorem in the 
 - **Source**: [https://arxiv.org/abs/2310.20313](https://arxiv.org/abs/2310.20313) (`arXiv:2310.20313v1`, `CC0-with_Tang-4.tex`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`, [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/); full legal text at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original work is provided on an "as-is" and "as-available" basis without warranties or conditions of any kind, as set forth in Section 5 of the `CC BY 4.0` legal code ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv-2310.20313.lean` and `Papers/arxiv-2310.20313/*.lean`) together with `README.md` constitute an AI-generated formal mathematical translation and adaptation of the preprint `arXiv:2310.20313v1` in Lean 4 (`v4.36.0`). No endorsement by, or affiliation with, the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2310_20313/` and `Papers/arxiv-2310.20313/*.lean`) together with `README.md` constitute an AI-generated formal mathematical translation and adaptation of the preprint `arXiv:2310.20313v1` in Lean 4 (`v4.36.0`). No endorsement by, or affiliation with, the original authors or copyright holders is implied.
 
 ## Scope
 
@@ -98,4 +98,4 @@ counterexamples in `Defs.lean`. All numbered lemmas and theorems hold as stated.
 | `Papers/arxiv-2310.20313/DihedralCriterion.lean` | Planar circle-to-$\mathcal{CC}_0$ reduction, regular $n$-gon existence, strict convexity and Cors–Hall–Roberts minimizer $\theta_{\mathbf{m}}$, Lemma 2, and Wang's criterion (Lemma 3) |
 | `Papers/arxiv-2310.20313/CyclicPolygon.lean` | Cyclic quadrilateral inequality (Lemma 4), Ptolemy proof ($0 < \alpha \le 1$), cyclic hexagon (Lemma 5) and $2k$-gon (Lemma 6) inequalities, and alternating-support quadratic-form bridge |
 | `Papers/arxiv-2310.20313/MainResults.lean` | Proofs of Theorem 1 ($n + 1 + 1$), Theorem 3 ($k = 3$), Theorem 2 (two-group mass systems), bidirectional characterization, and $5$-/$6$-/$7$-body benchmark witnesses |
-| `Papers/arxiv-2310.20313.lean` | Top-level paper umbrella re-exporting all modules |
+| `Papers/arxiv_2310_20313/` | Top-level paper umbrella re-exporting all modules |

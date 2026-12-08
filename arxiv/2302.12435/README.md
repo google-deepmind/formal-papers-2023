@@ -12,7 +12,7 @@ Lean 4 formalization of Masako Kishida's preprint *"Greedy Synthesis of Event- a
 - **Source Preprint**: <https://arxiv.org/abs/2302.12435> (`arXiv:2302.12435v1`, submitted 2023-02-23, `eess.SY` / `cs.RO` / `cs.SY` / `math.DS`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), canonical license URL <https://creativecommons.org/licenses/by/4.0/>, full legal code <https://creativecommons.org/licenses/by/4.0/legalcode>
 - **Disclaimer of Warranties**: The source work and this adapted formalization are provided without warranties of any kind (see Section 5 of `CC BY 4.0` at <https://creativecommons.org/licenses/by/4.0/legalcode>).
-- **Modifications / Adaptation Notice**: All Lean 4 modules (`Papers/arxiv_2302_12435.lean` and `Papers/arxiv_2302_12435/*.lean`) and `README.md` are an AI-generated Lean 4 formalization adapted from `arXiv:2302.12435v1`. Mathematical definitions, quadratic and linear programming formulations, event- and self-triggered inter-execution bounds, fixed-point arguments, and double-integrator benchmark calculations have been translated and proved under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with statement adjustments and explicit counterexamples documented in `## Formalization Notes`.
+- **Modifications / Adaptation Notice**: All Lean 4 modules (`Papers/arxiv_2302_12435/` and `Papers/arxiv_2302_12435/*.lean`) and `README.md` are an AI-generated Lean 4 formalization adapted from `arXiv:2302.12435v1`. Mathematical definitions, quadratic and linear programming formulations, event- and self-triggered inter-execution bounds, fixed-point arguments, and double-integrator benchmark calculations have been translated and proved under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with statement adjustments and explicit counterexamples documented in `## Formalization Notes`.
 - **Non-Endorsement**: No endorsement by or affiliation with Masako Kishida or any copyright holder is implied.
 
 ## Scope & Verification Summary
@@ -47,7 +47,7 @@ During formalization of `arXiv:2302.12435v1`, we observed three minor discrepanc
 
 | Preprint Section | Lean Module | Key Declarations (`Papers.arxiv_2302_12435.*`) |
 |:--- |:--- |:--- |
-| Umbrella export | `Papers/arxiv_2302_12435.lean` | Re-exports all six section modules |
+| Umbrella export | `Papers/arxiv_2302_12435/` | Re-exports all six section modules |
 | Section 2 (`sec:pre`) | `Papers/arxiv_2302_12435/Preliminaries.lean` | `lieDeriv` (`Dynamics.lieDeriv`), `lieDerivVec`, `ControlAffinePlant`, `safeSet`, `IsPosDefOn`, `IsCLFOn`, `IsCBFOn`, `isForwardInvariantOn_safeSet_of_linear_cbf`, `baselineQPMat`, `existsUnique_isQPPrimalOpt_baselineQP` |
 | Sections 3.2 & 3.5 | `Papers/arxiv_2302_12435/GreedyQP.lean` | `greedyQPMat`, `greedyQPRhs`, `exists_isQPPrimalOpt_greedyQP`, `control_eq_of_isQPPrimalOpt_greedyQP`, `guaranteedQPMat`, `exists_isQPPrimalOpt_guaranteedQP`, `reducedLPMat`, `repairedLPCost`, `exists_isQPPrimalOpt_and_dual_reducedLP`, `erratum_lp_objective_sign_counterexample` |
 | Sections 3.1, 3.3, 3.4, 3.5.1 | `Papers/arxiv_2302_12435/EventTriggered.lean` | `clfMargin`, `cbfMargin`, `EventTriggerCondition`, `nextEventTime`, `eventTimes`, `piecewiseConstantControl`, `cbfMargin_pos_on_Ico_of_eventTrigger`, `clfMargin_pos_on_Ico_of_eventTrigger`, `EventTriggerLipschitzBounds`, `mietLowerBound`, `mietLowerBound_le_eventTime_succ_sub`, `mietLowerBound_le_eventTimes_succ_sub`, `mul_mietLowerBound_le_eventTime`, `combinedTrigger_mietLowerBound_le` |

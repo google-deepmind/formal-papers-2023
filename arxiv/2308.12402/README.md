@@ -5,7 +5,7 @@
 **Title**: *Skew-convex function rings and evaluation of skew rational functions*
 **Author**: Masood Aryapoor
 **Source**: `SkewConvexFunctionRings.tex`
-**Umbrella module**: `Papers.arxiv_2308_12402` (`Papers/arxiv_2308_12402.lean`)
+**Umbrella module**: `Papers.arxiv_2308_12402` (`Papers/arxiv_2308_12402/`)
 
 ## Source & Attribution
 

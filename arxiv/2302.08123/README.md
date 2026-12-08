@@ -55,4 +55,4 @@ This formalization covers all definitions, lemmas, claims, propositions, and the
 | Sec. 3, 4 & 5, Lemma 6 | `Papers/arxiv_2302_08123/CodegreeLimBound.lean` | `integral_poly_hypergraphonSubDegree`, `penaltyPiecewise`, `lemma_codeg_lim`, `lemma_min_codeg_lim` |
 | Sec. 3, 4 & 5, Lemma 7 | `Papers/arxiv_2302_08123/SampleVertexExposure.lean`, `Papers/arxiv_2302_08123/CodegreeSampleBound.lean` | `sample_vertex_exposure_lower`, `sample_link_subDegree_lower`, `sample_link_subDegree_upper`, `lemma_codeg_sample`, `lemma_min_codeg_sample` |
 | Sec. 3 & 5, Theorem 5 & Theorem 8 | `Papers/arxiv_2302_08123/MainTheorem.lean` | `theorem_main`, `theorem_min_codegree_main`, `counterexample_edgeless_family`, `counterexample_theorem_main_edgeless`, `nonvacuity_extremal_triangle_free` |
-| Umbrella export | `Papers/arxiv_2302_08123.lean` | Re-exports all paper modules |
+| Umbrella export | `Papers/arxiv_2302_08123/` | Re-exports all paper modules |

@@ -223,7 +223,7 @@ Lean 4 theorem(s).
   <https://creativecommons.org/licenses/by/4.0/legalcode>).
 * **Disclaimer of Warranties**: Pursuant to Section 5 of CC BY 4.0, the source work is provided
   "as-is" and "as-available", without warranties or representations of any kind.
-* **Modification / Adaptation Notice**: All Lean 4 files under `Papers/arxiv-2309.14583.lean` and
+* **Modification / Adaptation Notice**: All Lean 4 files under `Papers/arxiv_2309_14583/` and
   `Papers/arxiv-2309.14583/`, together with `README.md`, constitute an
   AI-generated formal mathematical adaptation of the `arXiv:2309.14583v2` LaTeX preprint into
   Lean 4.

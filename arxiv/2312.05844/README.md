@@ -156,7 +156,7 @@ All paper-specific declarations live inside `namespace Papers.arxiv_2312_05844`.
 
 | Paper Section (`JRMS.tex`, `arXiv:2312.05844v2`) | Lean Module | Key Declarations |
 |:--- |:--- |:--- |
-| Umbrella export | `Papers/arxiv-2312.05844.lean` | Re-exports all five modules below |
+| Umbrella export | `Papers/arxiv_2312_05844/` | Re-exports all five modules below |
 | §1 Eqs. (1)–(2), §3 ($\nu = 1$), §4 $\tau$-shifts | `Papers/arxiv-2312.05844/ThetaDefs.lean` | `genThetaChar`, `genTheta`, `thetaChar`, `theta`, `summable_genThetaCharTerm`, `theta_eq_jacobiTheta₂`, `theta_zero_ne_zero`, `thetaChar_zero_half_zero_ne_zero`, `thetaChar_half_zero_zero_ne_zero` |
 | §2 (Theorem 2.1, Eq. (4)) & §3 (Lemmas 3.1, 3.2, 3.4, Remark 3.5, $n = 5, 6, 7, 8$, general $\nu$) | `Papers/arxiv-2312.05844/DFTEigenvectors.lean` | `posDFTMatrix_sq_apply`, `posDFTMatrix_pow_four`, `trace_posDFTMatrix`, `finrank_eigenspace_posDFTMatrix_one`, `finrank_eigenspace_posDFTMatrix_neg_one`, `finrank_eigenspace_posDFTMatrix_I`, `finrank_eigenspace_posDFTMatrix_neg_I`, `matveevVector`, `matveev_theorem`, `genTheta_identity_n2_one`, `theta_identity_n2_one`, `genTheta_identity_n4_one`, `theta_identity_n4_one`, `genTheta_identity_n_5678`, `theta_identity_n_5678` |
 | §4 (Lemmas 4.1, 4.2, 4.4, Eq. (6), Eq. (16), Remark 4.5, even-$n$ Landen) | `Papers/arxiv-2312.05844/ClassicalLanden.lean` | `theta_mul_thetaChar_zero_half`, `thetaChar_zero_half_zero_mul_theta`, `theta_mul_thetaChar_zero_third`, `theta_mul_thetaChar_zero_neg_third`, `theta_mul_thetaChar_third_zero`, `classical_second_order`, `classical_fourth_order_one`, `classical_fourth_order_two`, `classical_null_identity`, `landen_classical_odd`, `landen_classical_sq`, `landen_n3`, `landen_n4`, `landen_even` |

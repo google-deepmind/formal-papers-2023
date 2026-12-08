@@ -15,7 +15,7 @@ Pamela E. Harris, Jan Kretschmann, and J. Carlos Martínez Mori,
 - **Copyright**: Copyright © 2023–2024 Jennifer Elder, Pamela E. Harris, Jan Kretschmann, J. Carlos Mart\'inez Mori (retained by the original author(s) / copyright holder(s) under CC BY 4.0).
 - **Source Paper License**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_14734.lean` and `Papers/arxiv_2306_14734/**/*.lean`) and companion `README.md` (`## Formalization Notes`) are an AI-generated mathematical formalization adapted from the source preprint: informal definitions, lemmas, and theorems were translated into Lean 4 declarations with machine-checked proofs. Nothing in this formalization implies endorsement by, or affiliation with, the original authors or copyright holders.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_14734/` and `Papers/arxiv_2306_14734/**/*.lean`) and companion `README.md` (`## Formalization Notes`) are an AI-generated mathematical formalization adapted from the source preprint: informal definitions, lemmas, and theorems were translated into Lean 4 declarations with machine-checked proofs. Nothing in this formalization implies endorsement by, or affiliation with, the original authors or copyright holders.
 
 ## Formalization Notes
 
@@ -64,5 +64,5 @@ None.
 - `Papers.arxiv_2306_14734.RecurrenceAndEGF`: second-order recurrence and small-`n` table
   (`thm: rec`, `eq: rec`, `tab: UFR_n`), and closed-form bivariate exponential generating function
   (`eq:gen_fun`, `unnamedThm2`).
-- `Papers.arxiv_2306_14734` (`Papers/arxiv_2306_14734.lean`): umbrella module re-exporting the
+- `Papers.arxiv_2306_14734` (`Papers/arxiv_2306_14734/`): umbrella module re-exporting the
   entire formalization.

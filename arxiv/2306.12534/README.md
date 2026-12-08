@@ -30,7 +30,7 @@ Three two-sided concentration inequalities in Appendix A of `arXiv:2306.12534` o
 
 ## Architecture & Module Map
 
-All declarations live inside `namespace Papers.arxiv_2306_12534` and are re-exported by [Papers/arxiv_2306_12534.lean](Papers/arxiv_2306_12534/):
+All declarations live inside `namespace Papers.arxiv_2306_12534` under [Papers/arxiv_2306_12534/](Papers/arxiv_2306_12534/):
 
 - [Defs.lean](Papers/arxiv_2306_12534/Defs.lean): Finite uniform probability helpers, Euclidean unit ball/sphere, subdifferentials on the ball via `TauCeti.subdifferential`, deterministic and randomized memory-constrained convex optimization algorithms, Yao's minimax averaging principle, sign matrices, scaled Rademacher sphere vectors (`rademacherSphereVec`), deterministic `(k, n)`-COVG protocols, answer tables, `α`-covers, `γ`-RLI sequences, and 3-way row partitions.
 - [Concentration.lean](Papers/arxiv_2306_12534/Concentration.lean): Appendix A concentration inequalities (Lemmas A.1, A.2, A.3), Rademacher inner-product and vector-sum tails, Orlicz sub-Gaussian norm bridge to `HasSubgaussianMGF`, and counterexample witnesses for the omitted factor of `2`.

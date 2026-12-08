@@ -22,7 +22,7 @@ Seven statement discrepancies in `main.tex` (sign differences, omitted Reeb fact
 
 ## Module Map
 
-- [Papers/arxiv_2308_10336.lean](Papers/arxiv_2308_10336/): Root module publicly re-exporting all 18 formalization modules.
+- [Papers/arxiv_2308_10336/](Papers/arxiv_2308_10336/): Root module publicly re-exporting all 18 formalization modules.
 - [SymplecticAndJacobiFoundations.lean](Papers/arxiv_2308_10336/SymplecticAndJacobiFoundations.lean): Opposite-bracket `NegLieBracket`, Jacobi and almost-Poisson biderivation carriers (Appendix A.1–A.2), Lie–Poisson coadjoint action (Appendix A.3), and symplectic volume, `Ω_Q = -dΘ_Q`, `sympHamLieHom`, and Darboux model (§2.1).
 - [CosymplecticManifolds.lean](Papers/arxiv_2308_10336/CosymplecticManifolds.lean): Signed cosymplectic volume, cosymplectization, symplectization, and musical sharp maps `♯^{cs}` and `♯_{Λ^{cs}}` (§2.2).
 - [CosymplecticPoisson.lean](Papers/arxiv_2308_10336/CosymplecticPoisson.lean): Cosymplectic Poisson bracket `{·, ·}^{cs}`, Poisson morphism on symplectization, nonconstant time Casimirs, and Darboux coordinate formulas (§2.2).

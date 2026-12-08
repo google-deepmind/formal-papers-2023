@@ -22,7 +22,7 @@ All results are stated over an arbitrary scalar field `𝕜` satisfying `[RCLike
 
 | Module | Contents |
 | :--- | :--- |
-| [`Papers/arxiv_2303_16057.lean`](Papers/arxiv_2303_16057/) | Top-level entry point re-exporting all ten submodules. |
+| [`Papers/arxiv_2303_16057/`](Papers/arxiv_2303_16057/) | Top-level entry point re-exporting all ten submodules. |
 | [`Preliminaries.lean`](Papers/arxiv_2303_16057/Preliminaries.lean) | Section 1 preliminaries (Douglas factorization, Hilbert-space adjoints, $b$-dual product `bDual`, $b$-orthonormality, $b$-bases, $b$-completeness), Lemma 2.1 Parseval identities, and Proposition 1.2 counterexample/repair. |
 | [`FramePredicates.lean`](Papers/arxiv_2303_16057/FramePredicates.lean) | Core $b$-Bessel, $K$-$b$-Bessel, $b$-frame, $K$-frame, $K$-$b$-frame (global and subspace-restricted), tight/Parseval frame, and $b$-adjoint predicates (`IsBAdjoint`, `IsBAdjointOn`) with generalized-frame bridges. |
 | [`KBFrames.lean`](Papers/arxiv_2303_16057/KBFrames.lean) | Section 2.1–2.2 analysis (`bAnalysisCLM`), synthesis (`bSynthesisCLM`), and frame (`bFrameCLM`) operators, Bessel synthesis characterization (Theorem 2.1), Loewner bounds (Theorem 2.2), and closed-range Moore–Penrose reconstruction (Proposition 2.1, Remark 2.2). |

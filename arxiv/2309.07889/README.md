@@ -125,7 +125,7 @@ paper, together with the amended formulation.
 ## Overview
 
 - **Staged manuscript**: `main.tex`, `NOTICE` (revised 2024 *Bulletin of Mathematical Biology* publication text for `arXiv:2309.07889`)
-- **Root module**: [`Papers/arxiv_2309_07889.lean`](Papers/arxiv_2309_07889/) (`Papers.arxiv_2309_07889`)
+- **Package modules**: [`Papers/arxiv_2309_07889/`](Papers/arxiv_2309_07889/) (`Papers.arxiv_2309_07889`)
 - **Axioms**: Proved entirely under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`).
 
 ## Scope

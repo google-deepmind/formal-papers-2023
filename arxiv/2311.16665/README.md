@@ -48,7 +48,7 @@ and threshold repairs across Sections 1–7 and Appendices A.1–A.2 of
 
 - `PaperLib/Combinatorics/SimpleGraph/DeckReconstruction.lean`: paper-independent graph-deck,
   common-card, component-count, and Myrvold connectivity foundation.
-- `Papers/arxiv_2311_16665.lean`: root re-export module (`Papers.arxiv_2311_16665`).
+- `Papers/arxiv_2311_16665/`: root re-export module (`Papers.arxiv_2311_16665`).
 - `Papers/arxiv_2311_16665/Defs.lean`: shared graph invariants (`leafCount`, `maxPathEdges`,
   `maxPathVerts`, `maxCompSize`, `starOf`, `starOfMinusLeaf`, `IsCycleEdgeSet`,
   `HasAtLeastTwoCycles`) and Section 1 & 7 conjectures (Conjectures 3, 39, and 40).

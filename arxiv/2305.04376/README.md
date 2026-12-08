@@ -20,7 +20,7 @@ The formalization establishes the paper's main impossibility theorem uncondition
 
 ### Module Structure
 
-- `Papers/arxiv_2305_04376.lean`: top-level umbrella module exporting all submodules.
+- `Papers/arxiv_2305_04376/`: top-level umbrella module exporting all submodules.
 - `Papers/arxiv_2305_04376/Defs.lean`: non-adaptive binary interactive protocols (`InteractiveProtocol`, fixing deterministic `aliceSend` and deterministic `bobSend` functions of the transcript prefix), online adversaries (`OnlineAdversary`), execution semantics (`run`, `transcript`, `bobView`, `corruptions`), interactive error-correcting codes (`IECC`, pairing an `InteractiveProtocol` with randomized `PMF` decoding; `IsResilientGtHalf`, `IsErrorResilient`, `IsFamilyErrorResilient`), and two-section protocol splitting (`splitFirst`, `splitSecond`, `concatAdversary`).
 - `Papers/arxiv_2305_04376/Preliminaries.lean`: Plotkin bound (`exists_hammingDist_le_plotkin`), Turán edge lower bound via Mathlib's `SimpleGraph.card_edgeFinset_le_turan` (`exists_isNIndepSet_of_card_edgeFinset_lt_turan`, `card_close_pairs_ge`), unconditional triangle supersaturation via Turán + Cauchy–Schwarz (`exists_isNIndepSet_of_triangles_lt`, `card_close_triples_ge`), Ramsey bound via `CslibFrontier.Foundations.Combinatorics.SimpleGraph.Ramsey.Basic` (`ramsey_bound`), and adaptive Hoeffding concentration via `CslibFrontier.Probability.Concentration` and `CslibFrontier.Probability.PMF.UniformBridge` (`card_causal_hammingDist_gt_le_exp`).
 - `Papers/arxiv_2305_04376/Attack1.lean`: Section 4.1 majority-transcript attack (`exists_attack_one_third`, `attack1_succeeds`).

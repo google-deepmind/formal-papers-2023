@@ -73,4 +73,4 @@ This formalization establishes in Lean 4, using only the standard axioms (`prope
 | Section 1 (Theorem 1), Sections 2–5 assembly | [MainTheorem.lean](Papers/arxiv_2306_14315/MainTheorem.lean) | `theorem1` |
 | Section 6 (`Proof of the Corollaries`: slice bounds) | [ConvexSlices.lean](Papers/arxiv_2306_14315/ConvexSlices.lean) | `hausdorffMeasure_one_image_affineMap`, `volume_image_affineMap`, `hausdorffMeasure_one_frontier_inter_kSlice_ge`, `hausdorffMeasure_one_frontier_le_eight`, `arcLength_kSlice_bounds`, `volume_le_four_mul_width`, `volume_kSlice_ge`, `volume_kSlice_bounds` |
 | Section 1 (Corollaries 1–2), Section 6 | [Corollaries.lean](Papers/arxiv_2306_14315/Corollaries.lean) | `cor1Const`, `tendsto_cor1Const`, `cor2Const`, `tendsto_cor2Const`, `corollary1`, `corollary2`, `corollary2_volume`, `diamond_non_degenerate_witness`, Formalization notes 1–4 counterexamples |
-| Umbrella module | [../arxiv-2306.14315.lean](Papers/arxiv_2306_14315/) | Re-exports all eight modules above |
+| Umbrella module | [Papers/arxiv_2306_14315/](Papers/arxiv_2306_14315/) | Re-exports all eight modules above |

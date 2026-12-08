@@ -6,7 +6,7 @@
 - **Title:** *Perturbation Method in Orlicz Sequence Spaces*
 - **Source:** `arXiv:2304.11647v1` (*Set-Valued and Variational Analysis*, DOI:
   `10.1007/s11228-024-00715-5`)
-- **Umbrella module:** `Papers/arxiv_2304_11647.lean` (`Papers.arxiv_2304_11647`)
+- **Umbrella module:** `Papers/arxiv_2304_11647/` (`Papers.arxiv_2304_11647`)
 - **Formalization notes & notes:** `## Formalization Notes`
 
 ## Formalization Notes

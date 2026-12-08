@@ -69,7 +69,7 @@ During formalization of `supremal.tex` (`arXiv:2311.17623v1`), nine localized st
 
 ## Module Map
 
-- [`Papers/arxiv_2311_17623.lean`](Papers/arxiv_2311_17623/) — Root umbrella importing all modules in `Papers.arxiv_2311_17623`.
+- [`Papers/arxiv_2311_17623/`](Papers/arxiv_2311_17623/) — Root umbrella importing all modules in `Papers.arxiv_2311_17623`.
 - [`Basic.lean`](Papers/arxiv_2311_17623/Basic.lean) — Right and left derivatives (`rightDeriv`, `leftDeriv`), population and empirical M-estimation criteria (`criterionFun`, `empiricalCriterion`), differentiation under the integral sign (`rightDeriv_criterionFun`, `leftDeriv_criterionFun`), minimum sets (`argminSet`), extreme minimizers (`smallestArgmin`, `largestArgmin`, `smallestConvexMEstimator`, `largestConvexMEstimator`), and threshold equivalences (Sections 1–3, `(1)`–`(6)`, `(27)`–`(29)`).
 - [`ReverseMartingale.lean`](Papers/arxiv_2311_17623/ReverseMartingale.lean) — Reverse filtration and martingale structure of Cesàro averages (`cesaroAverage`, `martingale_reversedCesaro`), exponential and polynomial Doob maximal tail bounds (`(12)`–`(14)`, `(61)`), Hoeffding MGF bound (`(15)`), and Marcinkiewicz–Zygmund `L^s` moment inequality (`(63)`, `integral_abs_sum_rpow_le_mz`).
 - [`ShiftCriterion.lean`](Papers/arxiv_2311_17623/ShiftCriterion.lean) — Shift-invariant criterion `M(t) = ∫ (v(t - x) - v(-x)) dQ(x)` (`(30)`), coercivity (`tendsto_shiftCriterion_atTop`, `tendsto_shiftCriterion_atBot`), compactness and interval structure (`argminSet_shiftCriterion_eq_Icc`), symmetry (`mem_argminSet_of_symm`), differentiability integral equations (`(32)`–`(33)`), and strict-convexity uniqueness (Section 3).

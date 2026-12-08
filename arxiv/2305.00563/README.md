@@ -77,7 +77,7 @@ Every theorem is stated on canonical `Mathlib` and `PaperLib` carriers, includin
 
 ## Section-to-Module Map
 
-All declarations for this paper live inside `namespace Papers.arxiv_2305_00563` and are re-exported by `Papers/arxiv_2305_00563.lean`.
+All declarations for this paper live inside `namespace Papers.arxiv_2305_00563` under `Papers/arxiv_2305_00563/`.
 
 | Paper section / result (`whf19.tex`) | Lean module | Main declarations |
 |:--- |:--- |:--- |

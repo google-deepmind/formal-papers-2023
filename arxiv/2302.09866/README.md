@@ -16,7 +16,7 @@ Every compiled definition, lemma, proposition, theorem, corollary, and mathemati
 
 ## Module Map
 
-Exported via the umbrella module `Papers/arxiv-2302.09866.lean`:
+Exported via the umbrella module `Papers/arxiv_2302_09866/`:
 
 | Module | Contents |
 |:--- |:--- |

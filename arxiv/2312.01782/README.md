@@ -6,7 +6,7 @@ Lean 4 formalization of **Paul Hafemann and Boris Vertman**, *"Extremals of dete
 Laplacians on discrete surfaces"*, `arXiv:2312.01782` (`math.DG`, submitted 2023-12-04).
 
 All declarations live in `namespace Papers.arxiv_2312_01782`, are exported by
-`Papers/arxiv_2312_01782.lean`, and compile without `sorry` under **standard Lean axioms**
+`Papers/arxiv_2312_01782/`, and compile without `sorry` under **standard Lean axioms**
 (`propext`, `Classical.choice`, `Quot.sound`) with zero external megatheorems or unproved
 conjecture hypotheses.
 

@@ -53,7 +53,7 @@ Every mathematical definition, optimization formulation, analytical claim, theor
 | `Papers/arxiv_2305_01053/PrimalAscent.lean` | Sec. IV-B (Eqs. 15–18) | Joint & partial-maximization concavity, Heaviside multifunction, explicit stochastic supergradient theorem, primal ascent step, separated dual subproblem bridges |
 | `Papers/arxiv_2305_01053/TailWaterfilling.lean` | Sec. IV-C (Eqs. 19–20, Alg. 1) | Projected dual $\mu$ and $\Lambda$ updates, `TauCeti.subdifferential` membership, single-sample unbiasedness & expected constraint-gap subdifferential theorem, recursive `tailWaterfillingStep` & `tailWaterfillingSeq` |
 | `Papers/arxiv_2305_01053/CommonUtilities.lean` | Sec. IV-D, Fig. 2, Sec. V (Eq. 21) | Weighted sumrate & proportional fairness conjugate analysis and dual variable elimination, outage probability CDF, strict unit-scale Rayleigh CVaR ordering, 3-user network joint non-vacuity & strong duality |
-| `Papers/arxiv_2305_01053.lean` | All | Top-level umbrella re-exporting all modules |
+| `Papers/arxiv_2305_01053/` | All | Top-level umbrella re-exporting all modules |
 
 ## Verification
 

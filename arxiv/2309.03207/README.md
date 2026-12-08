@@ -64,7 +64,7 @@ All results are proved under **standard Lean axioms** (`propext`, `Classical.cho
 
 ## Module Map
 
-- [`Papers/arxiv-2309.03207.lean`](Papers/arxiv_2309_03207/): Root umbrella importing all six modules.
+- [`Papers/arxiv_2309_03207/`](Papers/arxiv_2309_03207/): Root umbrella importing all six modules.
 - [`Defs.lean`](Papers/arxiv_2309_03207/Defs.lean): Piecewise and complex Riemann–Liouville operators, Grünwald–Letnikov difference quotients, series terms, falling factorials, truncations, and growth-exponent sets.
 - [`SeriesIntegration.lean`](Papers/arxiv_2309_03207/SeriesIntegration.lean): Repeated integration by parts (`(1.5)`–`(1.8)`), Examples 1–3, and repeated integral series (`(1.9)`–`(1.10)`).
 - [`FractionalSeries.lean`](Papers/arxiv_2309_03207/FractionalSeries.lean): Real- and complex-order fractional integral and derivative series (`(1.11)`–`(1.13)`).

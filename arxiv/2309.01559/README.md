@@ -32,7 +32,7 @@ proved formally.
 
 ## Modules
 
-- [`Papers/arxiv-2309.01559.lean`](Papers/arxiv_2309_01559/): top-level re-export umbrella.
+- [`Papers/arxiv_2309_01559/`](Papers/arxiv_2309_01559/): top-level re-export umbrella.
 - [`Papers/arxiv-2309.01559/Defs.lean`](Papers/arxiv_2309_01559/Defs.lean): QP objective `qpObj`, gradient `qpGrad`,
   Definition 2.1 (`IsBetaSmooth`), Definition 2.2 (`IsAlphaStronglyConvex`), plaintext GD and
   Nesterov AGD recursions (`gdIter`, `agdIter`), negacyclic polynomial ring `CyclotomicPolyRing`

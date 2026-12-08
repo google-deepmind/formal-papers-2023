@@ -95,7 +95,7 @@ All proofs are verified **under standard Lean axioms** (`propext`, `Classical.ch
 | [`TrotterCircuit.lean`](Papers/arxiv_2312_08310/TrotterCircuit.lean) | Sec. 4, 4.1 (Theorem 5 / Eq. (81), modified Yoshida circuit) | Fourth-order Yoshida circuit $\Upsilon$ (`yoshidaOmegaStep`), merged Euler-factored modified Yoshida circuit $\widetilde{\Upsilon}$ (`modifiedYoshidaStep`, `modifiedYoshidaCircuit`, `exists_euler_modifiedYoshidaCircuit`), and **Theorem 5** global fourth-order propagator bounds in universal explicit-constant (`global_error_bound_universal`), fixed-Hamiltonian (`global_error_bound_fixed_hamiltonian`), and isotropic (`global_error_bound_isotropic`) forms. |
 | [`SpinExamples.lean`](Papers/arxiv_2312_08310/SpinExamples.lean) | Sec. 3.2, 4.3, 5.1–5.2 (Examples 1–2, Tables 3–4) | LCU effective Hamiltonian (`effectiveHam_eq_lcu`), dense $O(M^2)$ and sparse $O(M)$ spectral bounds, $C^\infty$ chirped and Gaussian pulses, and concrete three-spin isotropic and non-isotropic NMR benchmark systems jointly instantiating Theorems 1–5. |
 | [`Errata.lean`](Papers/arxiv_2312_08310/Errata.lean) | Sec. 2.1, 2.2, 3.1, 4, 4.1 (Formalization Notes counterexamples) | Compiling counterexamples on genuine multi-qubit Pauli carriers verifying all five statement discrepancies in `## Formalization Notes`. |
-| [`../arxiv_2312_08310.lean`](Papers/arxiv_2312_08310/) | Top-level paper export | Re-exports all eight paper modules. |
+| [`Papers/arxiv_2312_08310/`](Papers/arxiv_2312_08310/) | Top-level paper export | Re-exports all eight paper modules. |
 
 ### Shared Library Prerequisites Built in `PaperLib`
 

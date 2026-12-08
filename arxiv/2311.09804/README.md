@@ -102,7 +102,7 @@ Feng, Shuai Guo, and Zhishui Hu, `arXiv:2311.09804`, publication date 2024-02-26
 
 ## Section-to-Module Mapping
 
-- **Umbrella export** ([`Papers/arxiv_2311_09804.lean`](Papers/arxiv_2311_09804/)): Re-exports the
+- **Umbrella export** ([`Papers/arxiv_2311_09804/`](Papers/arxiv_2311_09804/)): Re-exports the
   public paper modules below.
 - **Section 2 — Graph indicators, Jaccard indices, and edge-block independence**
   ([`Basic.lean`](Papers/arxiv_2311_09804/Basic.lean)):

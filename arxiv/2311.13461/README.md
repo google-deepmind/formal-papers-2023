@@ -20,7 +20,7 @@ Every compiled definition, lemma, proposition, theorem, corollary, example, tran
 
 ## Module Overview
 
-- `Papers/arxiv-2311.13461.lean` — Top-level entry point re-exporting all modules of the formalization.
+- `Papers/arxiv_2311_13461/` — Top-level entry point re-exporting all modules of the formalization.
 - `Papers/arxiv-2311.13461/Defs.lean` — Section 2 definitions (`BAND_MR.tex:315-487`): admissible reward structures, continuous-time multi-armed diffusive bandits with frozen disengaged arms, single-arm stochastic Gittins index (`diffusionGittinsIndex`), scalar additive-noise diffusion arms (`diffusionArmProcess`), Wronskian, discounted generator $\mathcal{L}_\alpha$, Karatzas drift conditions, homogeneous boundary ODEs, and closed-form resolvent/Doob/Brownian/DMPS formulas.
 - `Papers/arxiv-2311.13461/ResolventODE.lean` — Section 2 deterministic ODE theory: maximum principle, Phragmén–Lindelöf decay, global existence and uniqueness of homogeneous boundary solutions, Lemma 2.3 (`resolventSolution_isBounded_and_solves`, `resolventSolution_unique_of_bounded`), Wronskian/integral equivalence (`gittinsWronskianFormula_resolventSolution_eq`), and Example 2.4 Brownian motion closed form (`gittinsAnalyticFormula_bm_eq`).
 - `Papers/arxiv-2311.13461/SmoothFitBarrier.lean` — Reward dominance $h < \alpha M_\alpha$, strict monotonicity of the analytic Gittins index, resolvent-sign errata counterexamples (`errata_paperSignedResolventCandidate_bm_ne`, `errata_neg_resolventSolution_bm_wronskian_neg`), uniform resolvent derivative bounds, and $C^2$-regularized smooth-fit barriers for the verification argument.

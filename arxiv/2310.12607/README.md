@@ -53,7 +53,7 @@ All references below are to the compiled text of `main.tex` (`arXiv:2310.12607v1
 - **Copyright**: Copyright © 2023 Ludwig Frank (retained under CC BY 4.0)
 - **License**: Creative Commons Attribution 4.0 International (CC BY 4.0) — canonical deed: <https://creativecommons.org/licenses/by/4.0/>, legalcode: <https://creativecommons.org/licenses/by/4.0/legalcode>
 - **Disclaimer of Warranties**: The source paper and this adapted formalization are provided "as-is" without warranties of any kind (Section 5 of CC BY 4.0; see <https://creativecommons.org/licenses/by/4.0/legalcode>).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2310_12607.lean` and `Papers/arxiv_2310_12607/*.lean`), supporting reusable library modules, and `README.md` are an AI-generated mathematical formalization adapted from the source preprint.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2310_12607/` and `Papers/arxiv_2310_12607/*.lean`), supporting reusable library modules, and `README.md` are an AI-generated mathematical formalization adapted from the source preprint.
 - **Non-Endorsement Notice**: No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Scope

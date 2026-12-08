@@ -16,7 +16,7 @@ Formalization in Lean 4 of Niklas Hahn and Michalis Xefteris, *The Covering Cana
 
 ## Module Overview
 
-All declarations live in `namespace Papers.arxiv_2304_14319` and are exported via `Papers/arxiv_2304_14319.lean`:
+All declarations live in `namespace Papers.arxiv_2304_14319` under `Papers/arxiv_2304_14319/`:
 
 | Module | Contents |
 | :--- | :--- |

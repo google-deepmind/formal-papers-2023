@@ -23,7 +23,7 @@ All mathematical definitions, intermediate propositions, main scaling-limit theo
 
 ## Module Architecture
 
-Top-level umbrella: [`Papers.arxiv_2309_12997`](Papers/arxiv_2309_12997/) (`Papers/arxiv_2309_12997.lean`).
+Top-level umbrella: [`Papers.arxiv_2309_12997`](Papers/arxiv_2309_12997/) (`Papers/arxiv_2309_12997/`).
 
 ### Paper Modules (`Papers.arxiv_2309_12997`)
 

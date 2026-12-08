@@ -42,7 +42,7 @@ theories from `Mathlib`, `TauCeti`, and `PaperLib` (`PaperLib.Optimization.Minim
 
 ## Module Structure
 
-- [`Papers/arxiv_2303_07175.lean`](Papers/arxiv_2303_07175/): root umbrella exporting all modules
+- [`Papers/arxiv_2303_07175/`](Papers/arxiv_2303_07175/): root umbrella exporting all modules
   below.
 - [`Basic.lean`](Papers/arxiv_2303_07175/Basic.lean) (§§1.1, 2.1–2.3): dissipation potentials `IsDissipPotential`, Fenchel
   conjugate `dissipConj`, dissipation rate `dissipRate`, port gradient flows `IsPortGradFlow`,

@@ -83,4 +83,4 @@ All definitions, lemmas, remarks, and theorems of `arXiv:2309.08901v1`—togethe
 | §3 Theorem 3.4 | `Papers/arxiv_2309_08901/PCalabiFlow.lean` | `pCalabiFlow_main_theorem`, `pCalabiFlow_global_unique_convergence_of_two_le` |
 | §1.3 Remark 1.6 | `Papers/arxiv_2309_08901/MainTheorem.lean` | `pCalabiFlowField_two_eq_calabiFlowField` |
 | §1.3 Theorem 1.7 & benchmarks | `Papers/arxiv_2309_08901/MainTheorem.lean` | `main_theorem_tfae`, `main_theorem_full_tfae`, `mixedTetrahedron_flows_converge`, `tetrahedron_const_four_no_calabiFlow_limit` |
-| Paper umbrella | `Papers/arxiv_2309_08901.lean` | Re-exports all modules above |
+| Paper umbrella | `Papers/arxiv_2309_08901/` | Re-exports all modules above |

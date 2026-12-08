@@ -43,7 +43,7 @@ accompanied by explicit counterexample theorems proved under standard Lean axiom
 
 ## Module Map
 
-Root umbrella: [`Papers/arxiv_2302_07997.lean`](Papers/arxiv_2302_07997/) (`Papers.arxiv_2302_07997`).
+Package modules: [`Papers/arxiv_2302_07997/`](Papers/arxiv_2302_07997/) (`Papers.arxiv_2302_07997`).
 
 | Module | Topic | Main Source Coverage |
 | :--- | :--- | :--- |

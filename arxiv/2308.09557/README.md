@@ -59,7 +59,7 @@ The notes below record two statement discrepancies identified during formalizati
 
 ## Formalization Scope
 
-- **Scope**: All compiled definitions, notations, propositions, lemmas, theorems, corollaries, examples, and mathematical remarks of Sections 2–9 of `paper.tex` (`arXiv:2308.09557v1`, including the three TikZ implication diagrams `fig:diag-1`, `fig:diag-2`, and `fig:diag-3`) are formalized under `namespace Papers.arxiv_2308_09557` and re-exported by [`Papers/arxiv_2308_09557.lean`](Papers/arxiv_2308_09557/).
+- **Scope**: All compiled definitions, notations, propositions, lemmas, theorems, corollaries, examples, and mathematical remarks of Sections 2–9 of `paper.tex` (`arXiv:2308.09557v1`, including the three TikZ implication diagrams `fig:diag-1`, `fig:diag-2`, and `fig:diag-3`) are formalized under `namespace Papers.arxiv_2308_09557` and re-exported by [`Papers/arxiv_2308_09557/`](Papers/arxiv_2308_09557/).
 - **Explicit conditional set-theoretic hypotheses**: Three independent set-theoretic statements take explicit hypotheses:
   - `Cardinal.ContinuumHypothesis` ($\mathsf{CH}$, Theorem 6.6(2) in `SierpinskiConvergence.lean`)
   - `Cardinal.addLebesgueNull < Cardinal.boundingNumber` ($\mathrm{add}(\mathcal{N}) < \mathfrak{b}$, Section 5.3 remark in `KnownIdeals.lean` and Proposition 9.1(1)(a) in `DistinguishingSpaces.lean`)

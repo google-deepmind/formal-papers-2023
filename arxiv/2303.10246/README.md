@@ -139,7 +139,7 @@ Both valid components of the proof of Theorem 0.2 are formalized in
   legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 - **Disclaimer of Warranties**: The source work and this adapted formalization are provided without
   warranties of any kind (see Section 5 of CC BY 4.0).
-- **Modifications**: The Lean 4 modules in `Papers/arxiv_2303_10246/` (and `Papers/arxiv_2303_10246.lean`),
+- **Modifications**: The Lean 4 modules in `Papers/arxiv_2303_10246/` (and `Papers/arxiv_2303_10246/`),
   together with `README.md`, are an AI-generated Lean 4 formalization adapted from
   the source preprint.
 - **Non-Endorsement**: No endorsement by the original author is implied.

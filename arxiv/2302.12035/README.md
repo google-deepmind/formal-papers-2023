@@ -57,7 +57,7 @@ During formalization of Marriaga, Vera de Salas, Latorre, and Muñoz Alcázar, *
 - **Source**: [https://arxiv.org/abs/2302.12035](https://arxiv.org/abs/2302.12035) (`arXiv:2302.12035v1`, 2023-02-23)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) ([Legal Code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The source work and this formalization are provided as-is without warranties of any kind; see Section 5 of the [CC BY 4.0 Legal Code](https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications & Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2302_12035/` and `Papers/arxiv_2302_12035.lean`, together with this `README.md`, are an AI-generated formalization adapted from the source preprint. Mathematical definitions, theorems, and proofs have been translated into Lean 4, and five statement discrepancies found during formalization are documented with explicit counterexamples and sharp hypotheses in `## Formalization Notes`. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications & Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2302_12035/` and `Papers/arxiv_2302_12035/`, together with this `README.md`, are an AI-generated formalization adapted from the source preprint. Mathematical definitions, theorems, and proofs have been translated into Lean 4, and five statement discrepancies found during formalization are documented with explicit counterexamples and sharp hypotheses in `## Formalization Notes`. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 
@@ -74,7 +74,7 @@ Non-vacuity witnesses are verified on the concrete second-kind Chebyshev moment 
 
 | Module | Paper Section(s) | Key Declarations |
 |:--- |:--- |:--- |
-| [Papers/arxiv_2302_12035.lean](Papers/arxiv_2302_12035/) | Root module | Re-exports all nine submodules |
+| [Papers/arxiv_2302_12035/](Papers/arxiv_2302_12035/) | Root module | Re-exports all nine submodules |
 | [Interlacing.lean](Papers/arxiv_2302_12035/Interlacing.lean) | Sec. 1 (Theorem 1.1) | `arrowheadMatrix`, `charpoly_arrowheadMatrix`, `exists_arrowheadMatrix_eigenvalues_eq` |
 | [Basic.lean](Papers/arxiv_2302_12035/Basic.lean) | Sec. 2–3 (Theorem 3.2) | `IsPositiveDefinite`, `IsMonicOrthogonalFamily`, `mulLeft`, `distDeriv`, `IsPearsonEquation`, `IsClassicalFunctional`, `SatisfiesMomentRecurrence`, `IsPreClassicalSeq`, `IsClassicalSeq`, `satisfiesMomentRecurrence_iff_pearson`, `isPreClassicalSeq_iff_pearson`, `chebyshevUSeq`, `diracSeq` |
 | [Cholesky.lean](Papers/arxiv_2302_12035/Cholesky.lean) | Sec. 4 (Theorem 4.2, Theorem 4.3) | `IsCholeskyFactorization`, `choleskyS`, `choleskyDiag`, `sCol`, `sHat_eq_adjugate_div_det`, `border_mul_eq_diagonal`, `isCholeskyFactorization_border`, `isCholeskyFactorization_choleskyS`, `hankelMatrix_posDef_iff_det_pos`, `choleskyPoly`, `choleskyPoly_succ_eq_det` |

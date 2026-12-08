@@ -131,7 +131,7 @@ expansions, and asymptotic formulas in `arXiv:2312.05081v1` under standard Lean 
 ## Module Map
 
 All declarations live inside `namespace Papers.arxiv_2312_05081` and are re-exported by
-[`Papers/arxiv_2312_05081.lean`](Papers/arxiv_2312_05081/):
+[`Papers/arxiv_2312_05081/`](Papers/arxiv_2312_05081/):
 
 | Module | Paper Section | Main Declarations |
 |:--- |:--- |:--- |

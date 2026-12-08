@@ -157,7 +157,7 @@ counterexamples, and amended theorems.
   permutation-model construction and Hall marriage verification establishing
   `SimpleGraph.exists_robustlyMatchableBipartite` for all $0 < \beta \le 1$.
 
-### Paper Modules (`Papers/arxiv_2310_04138/`, exported by `Papers/arxiv_2310_04138.lean`)
+### Paper Modules (`Papers/arxiv_2310_04138/`)
 
 | Module | Paper correspondence | Key declarations |
 |:--- |:--- |:--- |

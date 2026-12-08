@@ -54,7 +54,7 @@ All declarations live in `namespace Papers.arxiv_2303_14532` and operate on Math
 
 | Module | Contents |
 |:--- |:--- |
-| [`Papers/arxiv_2303_14532.lean`](Papers/arxiv_2303_14532/) | Root export module re-exporting all formalization leaves |
+| [`Papers/arxiv_2303_14532/`](Papers/arxiv_2303_14532/) | Root export module re-exporting all formalization leaves |
 | [`EulerProductBounds.lean`](Papers/arxiv_2303_14532/EulerProductBounds.lean) | Proposition 1.1 (`(1.11)`–`(1.12)`), `(1.4)`, `(1.7)`, `(1.13)`–`(1.14)`, Proposition 2.1 (`(2.1)`–`(2.3)`), Remark 2.2 (`(2.4)`), Proposition 2.3, Corollary 2.4 (`(2.5)`), and Remark 2.5 (`(2.6)`) |
 | [`SievedZetaAsymptotics.lean`](Papers/arxiv_2303_14532/SievedZetaAsymptotics.lean) | Prime-sieved zeta function $\zeta_m(x) = \prod_{n=0}^{m-1}(1 - p_n^{-x})\zeta(x)$, exact value $\zeta_m(2)$, asymptotics as $x \to \infty$, logarithmic derivative $\zeta_m'(x)/\zeta_m(x)$, and tail bounds |
 | [`SievedZetaSmallPrimeCert.lean`](Papers/arxiv_2303_14532/SievedZetaSmallPrimeCert.lean) | Certified rational partial-sum bounds proving the logarithmic-derivative sign inequality for $2 \le m \le 134$ |

@@ -30,7 +30,7 @@ both its literal exponent-$1$ statement and its proof's exponent-$2$ form).
 
 ### Paper Modules (`Papers.arxiv_2308_02523`)
 
-- [`Papers/arxiv_2308_02523.lean`](Papers/arxiv_2308_02523/): Umbrella export importing all five
+- [`Papers/arxiv_2308_02523/`](Papers/arxiv_2308_02523/): Umbrella export importing all five
   paper modules.
 - [`OrderedPartialMetric.lean`](Papers/arxiv_2308_02523/OrderedPartialMetric.lean): Section 1 definitions, examples,
   Dorić control functions, and literature fixed-point theorems (Zhang–Song, Aydi, Abbas–Nazir).

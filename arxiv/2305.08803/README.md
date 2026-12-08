@@ -24,7 +24,7 @@ Lean 4 formalization of Gerhard Kirsten and Luca Saluzzi, *A multilinear HJB-POD
 
 | Module | Sections Covered | Contents |
 | :--- | :--- | :--- |
-| `Papers/arxiv-2305.08803.lean` | All | Public umbrella re-exporting all 11 modules |
+| `Papers/arxiv_2305_08803/` | All | Public umbrella re-exporting all 11 modules |
 | [`Defs.lean`](Papers/arxiv_2305_08803/Defs.lean) | Secs. 2, 2.1, 3.2–3.3, 4.3, 6 | Continuous OC problem, TSA trees & `discreteHJB`, tensor/HO-POD-DEIM operators, semi-implicit steps, Rayleigh log-norm |
 | [`TensorMOR.lean`](Papers/arxiv_2305_08803/TensorMOR.lean) | Secs. 3.1–3.3, 4.1–4.3, 7 | Kronecker/unfolding identities, POD-DEIM & HO-POD-DEIM compression, STHOSVD criterion, Tucker storage, `arraySemiImplicitStep`, Section 7 PDE models |
 | [`TreeAndPruning.lean`](Papers/arxiv_2305_08803/TreeAndPruning.lean) | Secs. 2.1, 3.3.4, 5.1–5.3 | TSA branch bijection, Bellman optimality, geometric & statistical pruning, Algorithm 1 convergence & witness, monotone tree Prop. 1 & Figure 2 |

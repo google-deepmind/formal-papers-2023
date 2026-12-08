@@ -43,7 +43,7 @@ The formalization builds directly on `Cslib.Logic.PL` carriers and results from 
 | `Papers/arxiv_2307_12098/WSR.lean` | Sections 4, 5.2–5.3 (`sec:extensions`, `ssc:wsr`) | Definition 2 (WSR), Theorem 5, Corollary 1, WSR proof system, single-pass backwards checking, RAT non-contagion, interference-free lemmas |
 | `Papers/arxiv_2307_12098/Pigeonhole.lean` | Section 5.1, Figure 3 (`ssc:php`, `fig:php`) | Pigeonhole formula `Πₙ`, swap `σ_{in}`, `O(n²)` WSR refutation `πₙ` of exact length `n(n - 1)`, unsatisfiability of `Πₙ` |
 | `Papers/arxiv_2307_12098/Examples.lean` | Sections 5.2–5.3 (`ssc:cores`, `ssc:lemmas`, `exp:lemmas`) | Full verification of Example 1 (smaller unsatisfiable cores) and Example 2 (interference-free lemmas) |
-| `Papers/arxiv_2307_12098.lean` | All | Umbrella module re-exporting the entire formalization |
+| `Papers/arxiv_2307_12098/` | All | Umbrella module re-exporting the entire formalization |
 
 ## Main Results
 

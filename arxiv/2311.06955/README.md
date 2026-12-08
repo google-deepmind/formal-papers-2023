@@ -47,7 +47,7 @@ Factual record of statement discrepancies identified in A. V. Rybalko, D. M. Sem
 * **Source**: https://arxiv.org/abs/2311.06955 (`arXiv:2311.06955v1`, `math.OC`, submitted 2023-11-12)
 * **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — https://creativecommons.org/licenses/by/4.0/ (legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 * **Disclaimer of Warranties**: The original preprint is provided "as-is" and without warranties of any kind, as set forth in Section 5 of CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode).
-* **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv-2311.06955.lean` and `Papers/arxiv-2311.06955/*.lean`) together with `README.md` constitute an AI-generated formalization adapted from `arXiv:2311.06955v1`, translating the paper's differential equations, speed-gradient control synthesis, synchronization claims, and benchmark configurations into machine-checked definitions and proofs. No endorsement by or affiliation with the original authors or copyright holders is implied.
+* **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2311_06955/` and `Papers/arxiv-2311.06955/*.lean`) together with `README.md` constitute an AI-generated formalization adapted from `arXiv:2311.06955v1`, translating the paper's differential equations, speed-gradient control synthesis, synchronization claims, and benchmark configurations into machine-checked definitions and proofs. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 

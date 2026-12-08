@@ -18,7 +18,7 @@ While formalizing the intermediate generating-function steps in Sections 4 and 5
 - **Copyright:** Copyright © 2023 James A. Sellers (retained under CC BY 4.0)
 - **Source Paper License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`), canonical URL [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/), legal code [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties:** Provided without warranties under Section 5 of CC BY 4.0 ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice:** The Lean 4 formalization modules (`Papers/arxiv_2306_15130.lean`, `Papers/arxiv_2306_15130/*.lean`, and supporting infrastructure in `PaperLib/Combinatorics/DesignatedPartition/` and `PaperLib/NumberTheory/QSeries/TwoDissection.lean`) together with `README.md` are an AI-generated formalization adapted from the source preprint.
+- **Modifications / Adaptation Notice:** The Lean 4 formalization modules (`Papers/arxiv_2306_15130/`, `Papers/arxiv_2306_15130/*.lean`, and supporting infrastructure in `PaperLib/Combinatorics/DesignatedPartition/` and `PaperLib/NumberTheory/QSeries/TwoDissection.lean`) together with `README.md` are an AI-generated formalization adapted from the source preprint.
 - **Non-Endorsement Notice:** No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Scope
@@ -43,7 +43,7 @@ While formalizing the intermediate generating-function steps in Sections 4 and 5
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2306_15130.lean` | Umbrella module re-exporting all five paper modules |
+| `Papers/arxiv_2306_15130/` | Umbrella module re-exporting all five paper modules |
 | `Papers/arxiv_2306_15130/Defs.lean` | Transparent aliases and 1-to-1 recalls in `namespace Papers.arxiv_2306_15130` for Section 1 definitions/examples and Section 2 generating functions (Eq. (1)), $2$-dissections (Lemmas 2.1–2.3), and prime-power Frobenius congruences (Lemma 2.4) |
 | `Papers/arxiv_2306_15130/Dissections.lean` | Section 2 exact formal power-series $2$-dissections (Theorem 2.5) and $4$-dissections (Theorem 2.6 and Eq. (2)) of `kRegularDesignatedSeries R 2` over arbitrary commutative rings `R`, nested dissection composition lemmas, and modular congruence extraction helpers |
 | `Papers/arxiv_2306_15130/CongruencesMod4.lean` | Sections 1, 3, and 5 modulo-$4$ dissections over `ZMod 4`, direct proof of $\sum PD_2(n) X^n \equiv (f_2^3 / f_6)^2 + X f_{12}^2 \pmod{4}$ and the internal congruence $PD_2(4n) \equiv PD_2(n) \pmod{4}$, infinite families $PD_2(2^\alpha(4n + 3)) \equiv 0 \pmod{4}$ and $PD_2(4^\alpha(6n + 5)) \equiv 0 \pmod{4}$, closing congruence $PD_2(48n + 26) \equiv 0 \pmod{4}$, reduction of `HerdenConjecture` to `25n + 5`, and non-vacuity checks |

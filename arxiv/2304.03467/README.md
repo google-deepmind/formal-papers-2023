@@ -52,7 +52,7 @@ Two minor formula discrepancies in `arXiv:2304.03467v5` are documented with expl
 
 ## Module Map
 
-All declarations live strictly inside `namespace Papers.arxiv_2304_03467` and are exported through [Papers/arxiv_2304_03467.lean](Papers/arxiv_2304_03467/).
+All declarations live strictly inside `namespace Papers.arxiv_2304_03467` under [Papers/arxiv_2304_03467/](Papers/arxiv_2304_03467/).
 
 | Module | Main content | Key declarations |
 |:--- |:--- |:--- |

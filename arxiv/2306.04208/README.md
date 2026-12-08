@@ -72,7 +72,7 @@ Four mathematical statement discrepancies in `ABPLM.tex` (`arXiv:2306.04208v1`) 
 
 ## Module Map
 
-- [`Papers/arxiv_2306_04208.lean`](Papers/arxiv_2306_04208/): Root umbrella module re-exporting all submodules below.
+- [`Papers/arxiv_2306_04208/`](Papers/arxiv_2306_04208/): Root umbrella module re-exporting all submodules below.
 - [`Papers/arxiv_2306_04208/Basic.lean`](Papers/arxiv_2306_04208/Basic.lean): Euclidean $\ell_2$ product helpers, effective domains, Fréchet/limiting subdifferentials, Fermat's rule, descent lemma, and uniformized KŁ calculus (Section 2.1–2.2).
 - [`Papers/arxiv_2306_04208/Defs.lean`](Papers/arxiv_2306_04208/Defs.lean): Strong convexity, Bregman distances, Problem `(1.1)`, and Assumptions 3.1–3.2 (Section 2.3, Section 3).
 - [`Papers/arxiv_2306_04208/Traces.lean`](Papers/arxiv_2306_04208/Traces.lean): Remark 3.6 consequences, subproblem objectives, and Algorithm 1–2 trace predicates.

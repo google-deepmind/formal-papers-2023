@@ -28,7 +28,7 @@ This directory contains a Lean 4 formalization of Jihao Xin, Ivan Ilin, Shunkang
 | Section 3.2 (Eqs. (2)–(3)) & Appendix C (Algorithm 3) | `Papers/arxiv_2312_08053/KimadPlus.lean` | `layerNormSqError_eq_sum`, `IsFeasibleAllocation`, `totalAllocationError`, `kimadPlusDPValue`, `kimadPlusOptChoice`, `kimadPlusOptChoice_feasible`, `kimadPlusOptChoice_optimal`, `kimadPlusDP_transition_count_le`, `kimadPlus_topK_optimal`, `exists_kimadPlus_strictly_better_than_uniform` |
 | Section 3.3 (Eqs. (4)–(8), Theorem 1) & Appendices D–F (Assumptions 1–2, Lemmas 1–3) | `Papers/arxiv_2312_08053/LayerEF21.lean` | `HasLayerSmoothness`, `HasGlobalSmoothness`, `HasGlobalSmoothness.hasLayerSmoothness`, `layerEF21DetIter`, `layerEF21Iter`, `young_sq_norm_add_le`, `lem_relation`, `lem_descent`, `lem_theta_beta`, `SatisfiesMainStepsize`, `exists_mainStepsize`, `thm_main`, `thm_main_prod`, `thm_main_det` |
 | Section 4.1 (Eq. (9), Synthetic Quadratic Experiments) | `Papers/arxiv_2312_08053/SyntheticQuadratic.lean` | `syntheticQuadObj`, `syntheticQuadGrad`, `layerQuadObj`, `hasLayerSmoothness_layerQuadObj`, `hasGlobalSmoothness_layerQuadObj`, `exists_synthetic_topK_ef21_convergence_witness`, `exists_synthetic_bernoulli_ef21_prod_witness`, `single_worker_kimad_synthetic_eq_ef21` |
-| Root umbrella export | `Papers/arxiv_2312_08053.lean` | Re-exports all four paper modules |
+| Root umbrella export | `Papers/arxiv_2312_08053/` | Re-exports all four paper modules |
 
 ## Statement-by-Statement Correspondence
 

@@ -33,4 +33,4 @@ This formalization covers all theoretical definitions, assumptions, lemmas, theo
 | Section III-B (Lemmas 1–2) | `Papers/arxiv_2306_05187/Projection.lean` | `projLevel`, `projLevelGrad`, `projOp`, `lemma1_proj_ineq`, `lemma2_proj_invariant` |
 | Section III-A–B (Theorem 1 & CBF-QP) | `Papers/arxiv_2306_05187/AdaptiveCBF.lean` | `thetaBar`, `thetaStar`, `collisionBarrier`, `thetaUpdateRHS`, `distWeightUpdateRHS`, `adaptiveCBFSet`, `augBarrier`, `theorem1_safe_adaptive_cbf`, `theorem1_collision_avoidance`, `cbfQPControl`, `cbfQPControl_mem_adaptiveCBFSet`, `cbfQPControl_norm_sq_le` |
 | Section IV (Case Study) | `Papers/arxiv_2306_05187/CaseStudy.lean` | `bivariateNormalDensity`, `caseDensity`, `caseDisturbance1D`, `caseDisturbance`, `caseStudy_gain_bounds_valid`, `caseStudy_collision_avoidance` |
-| Umbrella | `Papers/arxiv_2306_05187.lean` | Re-exports all four modules above |
+| Umbrella | `Papers/arxiv_2306_05187/` | Re-exports all four modules above |

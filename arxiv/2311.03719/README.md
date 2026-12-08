@@ -26,7 +26,7 @@ scope of pure mathematical proof and are not formalized.
 
 ## Modules
 
-- `Papers/arxiv_2311_03719.lean` — Top-level umbrella importing all submodules.
+- `Papers/arxiv_2311_03719/` — Top-level umbrella importing all submodules.
 - `Papers/arxiv_2311_03719/NestedCommutator.lean` — Section 3.2: nested commutators in general
   associative rings, Propositions 1 and 2 (`prop:zero_or_not`, `prop:zero_iff`), Hermitian and
   weighted multi-qubit Pauli strings built on `Cslib.Quantum.pauliString`, norm dichotomy,

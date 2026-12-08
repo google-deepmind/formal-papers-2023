@@ -22,7 +22,7 @@ Non-vacuity is witnessed across both the classical measure-theoretic setting (`b
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2312_12454.lean` | Root module re-exporting the entire paper formalization |
+| `Papers/arxiv_2312_12454/` | Root module re-exporting the entire paper formalization |
 | `Papers/arxiv_2312_12454/ClassicalErgodicity.lean` | Theorem 5 (Section 3): classical measure-space characterizations of ergodicity + `Bool` non-vacuity witness |
 | `Papers/arxiv_2312_12454/Preliminaries.lean` | Section 2 preliminaries (`CondExpPreservingSystem`), Definition 1 (`IsErgodic`), Lemma 2 (component characterization of ergodicity), Lemma 3 (`ST = T`), Lemma 4 (`Tp = p` for component `Tp`), `fin2SwapSystem`, and `fin2IdSystem` |
 | `Papers/arxiv_2312_12454/ConditionalErgodicity.lean` | Theorem 7 (Section 3) and Remark 8(1) symmetric-difference comparison |

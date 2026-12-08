@@ -77,7 +77,7 @@ The notes below record the verified mathematical discrepancies encountered in th
 - **Source**: https://arxiv.org/abs/2309.00427 (`arXiv:2309.00427v1`, submitted `2023-09-01`); *Int. J. Number Theory*, 2023
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2309_00427/` and `Papers/arxiv_2309_00427.lean`) and companion `README.md` constitute an AI-generated mathematical formalization adapted from the source preprint, translating and formally proving its definitions, generating-function identities, parametric solutions, infinitude statements, and repaired variants in Lean 4, together with formal counterexamples for statement discrepancies. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2309_00427/` and `Papers/arxiv_2309_00427/`) and companion `README.md` constitute an AI-generated mathematical formalization adapted from the source preprint, translating and formally proving its definitions, generating-function identities, parametric solutions, infinitude statements, and repaired variants in Lean 4, together with formal counterexamples for statement discrepancies. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 
@@ -91,7 +91,7 @@ All theorems, generating-function identities, parametric formulas, numerical exa
 
 | Module | Contents & Source Correspondence |
 |:--- |:--- |
-| [`Papers/arxiv_2309_00427.lean`](Papers/arxiv_2309_00427/) | Umbrella module exporting all seven formalization modules |
+| [`Papers/arxiv_2309_00427/`](Papers/arxiv_2309_00427/) | Umbrella module exporting all seven formalization modules |
 | [`ParametricCubes.lean`](Papers/arxiv_2309_00427/ParametricCubes.lean) | Ramanujan and Hirschhorn–Craig two-parameter cubic identities (Equations (1.4) and (1.5)), four-variable parametric cubic family (Theorem 2.1), six-variable five-cube parametric family and square-root coherence analysis (Theorem 2.2) |
 | [`GeneratingFunctions.lean`](Papers/arxiv_2309_00427/GeneratingFunctions.lean) | Cassini identity for `homBinaryRec`, Fibonacci correspondence, bilateral recurrence extension `bilateralBinaryRec`, denominator-clearing identities, formal power/Laurent series and analytic `HasSum` equivalences at $0$ and $\infty$ |
 | [`CubicFamilies.lean`](Papers/arxiv_2309_00427/CubicFamilies.lean) | Ramanujan's lost-notebook cubic family (Theorem 1.1) at both positive and negative indices, and the Fibonacci cubic family (Theorem 2.3) with shift relation $d_n = -a_{n + 1}$ |

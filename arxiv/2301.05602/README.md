@@ -52,7 +52,7 @@ See [Formalization Notes](#formalization-notes) for detailed statements, mathema
 | Section 3.3 (L418–512) | Hybrid Hole-Effect–Matérn ($\mathcal{HM}$), Props. `\label{new_thm}` & `\label{botellazo3}`, Eq. `(\ref{lower_bound})` repairs & disproofs | [`HoleEffectMatern.lean`](Papers/arxiv_2301_05602/HoleEffectMatern.lean) |
 | Section 4 (L523–655) | Empirical simulation studies & Colombian nickel dataset tables/plots (no formal theorems) | — |
 | Section 5 (`\label{sec5}`, L666–688) | Multivariate hybrid matrix kernels & spherical Schoenberg hybrid models (`\widetilde{\beta}_\ell`) | [`Perspectives.lean`](Papers/arxiv_2301_05602/Perspectives.lean) |
-| Umbrella re-export | Re-exports all six modules under `namespace Papers.arxiv_2301_05602` | [`Papers/arxiv_2301_05602.lean`](Papers/arxiv_2301_05602/) |
+| Umbrella re-export | Re-exports all six modules under `namespace Papers.arxiv_2301_05602` | [`Papers/arxiv_2301_05602/`](Papers/arxiv_2301_05602/) |
 
 ## Verification
 

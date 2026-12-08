@@ -33,7 +33,7 @@ Lean 4 formalization of the hypergraph covering degree and codegree threshold re
 
 ## Module Structure
 
-- [`Papers/arxiv_2307_01647.lean`](Papers/arxiv_2307_01647/): Top-level umbrella re-exporting all
+- [`Papers/arxiv_2307_01647/`](Papers/arxiv_2307_01647/): Top-level umbrella re-exporting all
   six submodules.
 - [`Defs.lean`](Papers/arxiv_2307_01647/Defs.lean): Core covering predicates (`HasCoveringAt`, `HasCovering`), thresholds
   $c_1(n, F)$ (`coveringDegThreshold`) and $c_2(n, F)$ (`coveringCodegThreshold`), pattern

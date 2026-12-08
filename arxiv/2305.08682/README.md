@@ -85,7 +85,7 @@ Sections 2–4 of `arXiv:2305.08682` are formally proved **under standard Lean a
 
 | Module | Contents |
 |:--- |:--- |
-| [`Papers/arxiv_2305_08682.lean`](Papers/arxiv_2305_08682/) | Root export importing all nine paper modules |
+| [`Papers/arxiv_2305_08682/`](Papers/arxiv_2305_08682/) | Root export importing all nine paper modules |
 | [`Languages.lean`](Papers/arxiv_2305_08682/Languages.lean) | Sorts $\mathsf{i}, \mathsf{list}$; languages $\mathcal{L}_0, \mathcal{L}_A, \mathcal{L}_1$; terms $\mathrm{cons}(\vec{t}; T), \frown$; fragments $\mathrm{Open}, \forall_1, \forall_1\mathrm{Clause}$ |
 | [`InductionSchemas.lean`](Papers/arxiv_2305_08682/InductionSchemas.lean) | One-step, $m$-step big-step, double, and multivariate big-step induction schemas and semantic characterizations |
 | [`Theories.lean`](Papers/arxiv_2305_08682/Theories.lean) | Theories $T_0, T_1$, target sentences, and standard `List ℕ` non-vacuity witnesses (`natListCarrier`) |

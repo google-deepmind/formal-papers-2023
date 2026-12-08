@@ -71,7 +71,7 @@ the system diagram in `Fig_model.eps` / `Fig_model.eps.png` and the appendix pro
 
 | Module | Source File(s) | Contents |
 | :--- | :--- | :--- |
-| `Papers/arxiv_2307_03962.lean` | All compiled `.tex` | Top-level re-export umbrella module |
+| `Papers/arxiv_2307_03962/` | All compiled `.tex` | Top-level re-export umbrella module |
 | `Papers/arxiv_2307_03962/Model.lean` | `model.tex`, `Fig_model.eps.png` | Shared/non-shared $\epsilon$-LDP mechanisms, worst-case $\ell_2^2$ risk, unbiasedness, isomorphism transport |
 | `Papers/arxiv_2307_03962/PutEquivalence.lean` | `model.tex` | Optimal PUT equivalence (Remark 1), channel flattening, uncoded communication cost $C(P_U, Q)$ and base-$2$ Shannon entropy, binary RR |
 | `Papers/arxiv_2307_03962/OptimalThresholds.lean` | `block.tex`, `Dec_SS.tex` | Block design risk formula, optimal SS size $k^*$, regime characterization (Proposition 5), even-$v$ thresholds |

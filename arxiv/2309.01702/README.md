@@ -16,7 +16,7 @@ for inhomogeneous nonlinear moment partial differential equations* (`arXiv:2309.
   Section 6.3 Cauchy–Kovalevskaya comparison example. Every theorem is proved under standard Lean
   axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`s.
 - **Namespace**: All declarations are placed inside `namespace Papers.arxiv_2309_01702` and
-  exported through `Papers/arxiv_2309_01702.lean`.
+  exported through `Papers/arxiv_2309_01702/`.
 - **Formalization notes**: Eight minor source discrepancies in the literal compiled LaTeX are documented in
   `## Formalization Notes`, each paired with a counterexample proved under standard Lean
   axioms and the sharp amended statement used to complete all downstream results.
@@ -25,7 +25,7 @@ for inhomogeneous nonlinear moment partial differential equations* (`arXiv:2309.
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2309_01702.lean` | Umbrella module re-exporting all 16 submodules. |
+| `Papers/arxiv_2309_01702/` | Umbrella module re-exporting all 16 submodules. |
 | `Papers/arxiv_2309_01702/Polydisc.lean` | Holomorphic functions on open polydiscs $D_{\rho_1,\ldots,\rho_N}$, Taylor expansions, Cauchy estimates, and restriction maps. |
 | `Papers/arxiv_2309_01702/SpacetimeDeriv.lean` | Analytic functions on $D_{\rho_0,\rho_1,\ldots,\rho_N}$, embedding into $\mathcal{O}(D_{\rho_1,\ldots,\rho_N})[[t]]$, and partial derivatives. |
 | `Papers/arxiv_2309_01702/FussCatalan.lean` | Fuss–Catalan tree identities and convergence of nonlinear majorant fixed-point series. |

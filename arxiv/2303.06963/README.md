@@ -120,7 +120,7 @@ logic and MV-algebras"*, `arXiv:2303.06963` (`main.tex`).
 
 Every compiled definition, proposition, lemma, theorem, corollary, and proof in
 `main.tex` (`arXiv:2303.06963`) is formalized inside
-`namespace Papers.arxiv_2303_06963` and exported via `Papers/arxiv_2303_06963.lean`. All proofs
+`namespace Papers.arxiv_2303_06963` and exported via `Papers/arxiv_2303_06963/`. All proofs
 rely solely on standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with no
 external axioms or unproved hypotheses. Four minor statement or proof-step discrepancies identified
 during formalization are documented with counterexamples and adjusted formulations in

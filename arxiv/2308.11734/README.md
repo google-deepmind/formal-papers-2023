@@ -16,7 +16,7 @@ Lean 4 formalization of Luiz Fernando Afra Brito, Marcelo Keese Albertini, Bruno
 
 ## Module Overview
 
-All declarations live in `namespace Papers.arxiv_2308_11734` and are re-exported by [`Papers/arxiv_2308_11734.lean`](Papers/arxiv_2308_11734/).
+All declarations live in `namespace Papers.arxiv_2308_11734` under [`Papers/arxiv_2308_11734/`](Papers/arxiv_2308_11734/).
 
 | Module | Summary |
 | :--- | :--- |

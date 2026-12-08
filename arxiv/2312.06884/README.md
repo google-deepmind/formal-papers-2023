@@ -20,7 +20,7 @@ All declarations live in `namespace Papers.arxiv_2312_06884` and depend only on 
 
 | File | Main Contents |
 | :--- | :--- |
-| `Papers/arxiv_2312_06884.lean` | Umbrella module exporting all eleven submodules |
+| `Papers/arxiv_2312_06884/` | Umbrella module exporting all eleven submodules |
 | `Papers/arxiv_2312_06884/GivensElimination.lean` | Augmented block identity and Givens rank-one $LDL^T$ elimination (Sec. 2.1) |
 | `Papers/arxiv_2312_06884/RankOneUpdate.lean` | Algorithm C1 $LDL^T$ update and upper-triangular $TGT^T$ rank-one update (Secs. 2.1, 2.6, 3) |
 | `Papers/arxiv_2312_06884/MoreSorensen.lean` | Trust-region KKT characterization, Cauchy bound, and Algorithm 1 Newton step (Sec. 2.2) |

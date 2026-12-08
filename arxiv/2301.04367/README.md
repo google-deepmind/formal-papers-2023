@@ -106,7 +106,7 @@ Statement discrepancies in `arXiv:2301.04367v1` (together with compiling counter
 
 | Module | Source Coverage | Key Declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2301_04367.lean` | Umbrella re-export | Re-exports all five modules under `Papers.arxiv_2301_04367` |
+| `Papers/arxiv_2301_04367/` | Umbrella re-export | Re-exports all five modules under `Papers.arxiv_2301_04367` |
 | `Papers/arxiv_2301_04367/TokenGraph.lean` | Sections 1, 2, 4, 5 & Appendix B (`montecarlo_PIDS.tex`, `montecarlo_AAG.tex`, `montecarlo_ALG.tex`, `montecarlo_Proofs.tex`, `montecarlo_appendix.tex:31–50`) | `subgraphDensity`, `IsDensestKSubgraph`, `tokenGraph`, `tokenGraphTopIsoJohnson`, `degree_tokenGraph_eq_real`, `connected_tokenGraph`, `card_edgeFinset_tokenGraph_real`, `avgDegree_tokenGraph_div`, `vertexConnectivity_tokenGraph_le_minDegree` |
 | `Papers/arxiv_2301_04367/ExclusionProcess.lean` | Sections 2, 3 & 5 (`montecarlo_AAG.tex`, `montecarlo_RES.tex:1–8`, `montecarlo_Proofs.tex:1–11`, Figure 1) | `ParticleConfig`, `IsSingleParticleJump`, `gepMatrix`, `loopedBipartiteEdges`, `gepLoopedMatrix`, `figOneGraph`, `tokenChainMatrix`, `reindex_gepLoopedMatrix_eq_tokenChainMatrix`, `tokenStationaryDist`, `tokenChain_ergodic_reversible_stationary` |
 | `Papers/arxiv_2301_04367/SamplingAndClassical.lean` | Sections 1, 3, 4 & Appendix A (`montecarlo_ALG.tex`, `montecarlo_appendix.tex:1–30`, Algorithm 1 & Figure 2) | `tokenChainMatrix_eq_tokenGraph_piecewise`, `tokenStationaryDist_eq_degree_div_edges`, `tokenStationaryDist_compl_lt_iff_subgraphDensity_lt`, `forall_tokenStationaryDist_compl_le_iff_isDensestKSubgraph`, `mcmcEmpiricalLaw`, `tendsto_mcmcEmpiricalLaw_compl`, `classicalTokenMatrix`, `eq_uniformTokenDist_of_isStationaryMeasure_classicalTokenMatrix` |

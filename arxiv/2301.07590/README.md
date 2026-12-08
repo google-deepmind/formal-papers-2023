@@ -18,7 +18,7 @@ A line-by-line audit of `main.tex` (Piotr Mizerka and Piotr W. Nowak, *On order 
 - **Source**: https://arxiv.org/abs/2301.07590 (`arXiv:2301.07590v2`); DOI: https://doi.org/10.1090/proc/16699; *Proceedings of the American Mathematical Society* (2024-03-01)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2301_07590.lean` and `Papers/arxiv_2301_07590/*.lean`) and companion `README.md` is an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2301_07590/` and `Papers/arxiv_2301_07590/*.lean`) and companion `README.md` is an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 

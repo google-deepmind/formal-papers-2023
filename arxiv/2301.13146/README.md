@@ -130,7 +130,7 @@ explicit quietly and are not listed below.
   conditions of any kind, as set forth in Section 5 of CC BY 4.0
   (https://creativecommons.org/licenses/by/4.0/legalcode).
 - **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv-2301.13146/` (and
-  `Papers/arxiv-2301.13146.lean`) together with `README.md` constitute an
+  `Papers/arxiv_2301_13146/`) together with `README.md` constitute an
   AI-generated formal mathematical adaptation and translation of statements, constructions, and
   proofs from `arXiv:2301.13146v1` into Lean 4. No endorsement by, or affiliation with, the
   original author or copyright holder is implied.

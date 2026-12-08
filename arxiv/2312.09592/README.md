@@ -40,7 +40,7 @@ Source: Xiaozhou Li, *"Efficient Time Discretization for Exploring Spatial Super
 
 ## Scope & Foundations
 
-All declarations in `Papers/arxiv-2312.09592.lean` and `Papers/arxiv-2312.09592/` are verified under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero external megatheorems and zero open-conjecture hypotheses:
+All declarations in `Papers/arxiv_2312_09592/` and `Papers/arxiv-2312.09592/` are verified under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero external megatheorems and zero open-conjecture hypotheses:
 
 - **Spatial DG discretization, SIAC post-processing & Theorem 3.1**: Full formalization of the uniform-mesh piecewise polynomial DG space $V_h$, Lax–Friedrichs flux, Shu–Osher TVD-RK3 and classical RK4 schemes, accuracy-matched step-size restriction $\Delta t_{\mathrm{acc}} = O(\Delta x^{(2p+1)/3})$, central B-spline and SIAC convolution kernels, polynomial reproduction up to degree $2p$, and the Cockburn–Luskin–Shu–Süli $O(h^{2p+1})$ $L^2([a, b])$ superconvergence theorem (`linearAdvection_postProcessed_l2_error_le`).
 - **Temporal `ExSDG` & `ExSDC` schemes, Theorems 4.1–4.2, Remarks 4.1–4.4 & Adaptive Indicator**: Full formalization of the temporal DG weak formulation on right Legendre–Gauss–Radau nodes, the weak-form defect derivation of Algorithm 1 (`ExSDG`), the implicit SDG sweep characterization (Remark 4.1), endpoint superconvergence $O(\Delta t^{2p+2})$ on right Gauss–Radau nodes together with Remark 4.2 order-reduction barriers (`lobattoCollocation_exact_order_two_mul`, `uniformCollocation_not_superconvergent_two_mul_add_one`: exact global order $2p$ on Gauss–Lobatto nodes for all $p \ge 1$, strict order reduction below $2p+1$ on uniform nodes for all $p \ge 1$, exact order $p+1$ on odd-degree benchmarks $p = 1, 3$, and parity-cancelled exact order $p+2 = 4 < 2p+1 = 5$ on Simpson uniform nodes $p = 2$), Algorithm 2 (`ExSDC`) with both a counterexample to the literal unshifted line-479 initial-node assignment and the repaired initial-subinterval quadrature rule (documented in `## Formalization Notes`), global $\min\{2p+1, K+1\}$-order convergence on $\mathbb{R}^{n_s}$ without global Lipschitz assumptions (`exSDG_global_error_le`, `exSDC_global_error_le`), per-step evaluation-count parity (Remarks 4.3 & 5.1), and asymptotic bounds for the iteration-stopping indicator $|u_{n,p}^K - u_{n,p}^{K-1}| < \varepsilon$.
@@ -50,7 +50,7 @@ All declarations in `Papers/arxiv-2312.09592.lean` and `Papers/arxiv-2312.09592/
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv-2312.09592.lean` | Top-level umbrella re-exporting all modules of the formalization. |
+| `Papers/arxiv_2312_09592/` | Top-level umbrella re-exporting all modules of the formalization. |
 | `Papers/arxiv-2312.09592/DiscontinuousGalerkin.lean` | Section 2 umbrella (`Spaces`, `SpatialRK`). |
 | `Papers/arxiv-2312.09592/DiscontinuousGalerkin/Spaces.lean` | Scalar conservation laws, uniform meshes, $V_h$, periodic DG spaces, traces, and orthonormal modal coordinates (`dgModalEquiv`). |
 | `Papers/arxiv-2312.09592/DiscontinuousGalerkin/SpatialRK.lean` | Lax–Friedrichs flux, DG weak form, modal operator `dgSpatialOp`, TVD-RK3, RK4, and CFL vs accuracy step scaling. |

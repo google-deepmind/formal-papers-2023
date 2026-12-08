@@ -53,7 +53,7 @@ This formalization covers all definitions, theorems, and corollaries in `DONOHO-
 
 ## Module Map
 
-- `Papers/arxiv_2304_03324.lean`: root module importing all six submodules.
+- `Papers/arxiv_2304_03324/`: root module importing all six submodules.
 - `Papers/arxiv_2304_03324/Defs.lean`: `IsPSchauderFrame`, `analysisOp`, `stdBasisLp`, `coordFunctionalLp`, `supportCard`, and `crossCoherence`.
 - `Papers/arxiv_2304_03324/Characterization.lean`: Holub-type characterization (`Theorem \label{THAFSCHAR}`) and Parseval frame / orthonormal basis bridges.
 - `Papers/arxiv_2304_03324/Uncertainty.lean`: `functional_donoho_stark`, `ricaud_torresani_uncertainty`, `elad_bruckstein_uncertainty`, and `donoho_stark_uncertainty`.

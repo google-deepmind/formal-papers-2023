@@ -69,7 +69,7 @@ The notes below record eight statement discrepancies observed while formalizing 
 
 | Module | Paper Coverage | Key Declarations |
 |:--- |:--- |:--- |
-| [`Papers/arxiv_2304_11471.lean`](Papers/arxiv_2304_11471/) | Umbrella export | Re-exports all 14 modules |
+| [`Papers/arxiv_2304_11471/`](Papers/arxiv_2304_11471/) | Umbrella export | Re-exports all 14 modules |
 | [`Defs.lean`](Papers/arxiv_2304_11471/Defs.lean) | Sections 1–4 (Lemmas 3–6, (2.2), (2.6)) | `pi1`, `pi3`, `genU`, `romikU`, `genRecV`, `romikV`, `legendre_formula`, `kummer_theorem`, `carries_eq_digits_sum` |
 | [`PartitionsAndMatrices.lean`](Papers/arxiv_2304_11471/PartitionsAndMatrices.lean) | Sections 1–2 (partition tuples, (2.9)–(2.11)) | `partitionTuples`, `oddPartitionTuples`, `partitionProdFactorial_dvd`, `romikROf`, `romikRInvOf`, `romikR`, `romikRInv`, `romikr`, `romikD` |
 | [`GeneratingSeries.lean`](Papers/arxiv_2304_11471/GeneratingSeries.lean) | Sections 1–2 formal EGFs | `seriesUOf`, `seriesU`, `seriesF1`, `seriesF3`, `seriesVOf`, `seriesV`, `seriesF3_mul_seriesU`, `seriesVOf_sq` |

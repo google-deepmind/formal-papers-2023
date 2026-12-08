@@ -74,7 +74,7 @@ Every definition, combinatorial bijection, sign-reversing involution, generating
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2303_06764.lean` | Top-level umbrella exporting the full formalization (`Papers.arxiv_2303_06764`). |
+| `Papers/arxiv_2303_06764/` | Top-level umbrella exporting the full formalization (`Papers.arxiv_2303_06764`). |
 | `Papers/arxiv_2303_06764/Defs.lean` | Core statistics $a_{r,m}(n)$, $s_m(n)$, $p_e(n)$, $p_o(n)$, $p_{e,o}(n)$, $\overline{p}_e(n)$, $\overline{p}_o(n)$, $\overline{p}_{e,o}(n)$, $q(n)$, $q_{\mathrm{odd}}(n)$, $q_{\mathrm{even}}(n)$, Dyson rank $r(\lambda)$, $N(n)$, $R(n)$, Garden of Eden predicate and $G(n)$, Andrews–Garvan crank $cr(\lambda)$, $C(n)$, $D(n)$, single-overlined bijection $\mathcal{A}_{r,j,m}(n) \simeq \mathcal{P}(n - mj - r)$, Merca's Theorem 1.3, and linear transfer lemmas. |
 | `Papers/arxiv_2303_06764/QSeriesIdentities.lean` | Ballantine's involution $\psi$ on $\mathcal{PQ}(n)$, part-halving bijection $q_{\mathrm{even}}(n) = q(n/2)$, Andrews' overpartition identity, odd/even part-splitting bijection and Gupta's identity $p_e(n, 2) - p_o(n, 2) = q_{\mathrm{odd}}(n)$, Andrews' $\mathrm{ped}_{e,o}(n)$ signed-triangular identity, and Ballantine–Welch Proposition 4. |
 | `Papers/arxiv_2303_06764/MercaThetaCorollaries.lean` | Merca's Corollaries 4.2, 4.4(i), 4.6, 4.7(i), 4.9, and 4.10, Ballantine's $(n = 10, m = 3)$ evaluation remark (`merc_cor_4_10_example_10_3`), and formalization notes counterexamples. |

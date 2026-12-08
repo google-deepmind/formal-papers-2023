@@ -57,7 +57,7 @@ All references below are to the compiled LaTeX source `main_part_1.tex` (`arXiv:
 - **Source**: [arXiv:2302.13411v2](https://arxiv.org/abs/2302.13411) (`arXiv:2302.13411v2`, submitted 2023-02-26).
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
 - **Disclaimer of Warranties**: The source preprint and this formalization are provided "as is", without warranties of any kind (see Section 5 of CC BY 4.0 at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2302_13411.lean`, `Papers/arxiv_2302_13411/*.lean`, and `README.md`) is an AI-generated adaptation translated from the source preprint into Lean 4 (`v4.36.0`), including repaired hypotheses and pseudocode details documented in [Formalization Notes](#formalization-notes).
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2302_13411/`, `Papers/arxiv_2302_13411/*.lean`, and `README.md`) is an AI-generated adaptation translated from the source preprint into Lean 4 (`v4.36.0`), including repaired hypotheses and pseudocode details documented in [Formalization Notes](#formalization-notes).
 - **Non-Endorsement Notice**: No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
@@ -69,7 +69,7 @@ All references below are to the compiled LaTeX source `main_part_1.tex` (`arXiv:
 
 ## Module Map
 
-- Umbrella module: [`Papers/arxiv_2302_13411.lean`](Papers/arxiv_2302_13411/) (`'Papers.arxiv_2302_13411'`, namespace `Papers.arxiv_2302_13411`).
+- Package modules: [`Papers/arxiv_2302_13411/`](Papers/arxiv_2302_13411/) (`'Papers.arxiv_2302_13411'`, namespace `Papers.arxiv_2302_13411`).
 
 | Module | Source section (`main_part_1.tex`) | Key Lean declarations |
 |:--- |:--- |:--- |

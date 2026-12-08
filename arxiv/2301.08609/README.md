@@ -10,7 +10,7 @@ A Tensor Network based approach"* (`arXiv:2301.08609v2`, preprint 2023 / revised
 2025, DOI: `10.1145/3731251`).
 
 All definitions and proofs live under `namespace Papers.arxiv_2301_08609`, are exported via
-`Papers/arxiv_2301_08609.lean`, contain zero `sorry`, and depend only on standard Lean axioms
+`Papers/arxiv_2301_08609/`, contain zero `sorry`, and depend only on standard Lean axioms
 (`propext`, `Classical.choice`, `Quot.sound`). Empirical 100-qubit Qiskit MPS simulation
 benchmarks (§4, Fig. 9) are outside formal-proof scope; two mathematical clarifications to the
 compiled source text are documented in `## Formalization Notes` below alongside compiling Lean
@@ -30,7 +30,7 @@ theorems.
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2301_08609.lean` | Public umbrella re-exporting all submodules. |
+| `Papers/arxiv_2301_08609/` | Public umbrella re-exporting all submodules. |
 | `Papers/arxiv_2301_08609/Defs.lean` | Spin-1/2 operators, 1D XYZ Hamiltonian, exact & Suzuki–Trotter evolution, open-boundary MPS, parameterized CNOT-block circuits, brickwork & staircase layouts, circuit depth, and state-preparation cost functions. |
 | `Papers/arxiv_2301_08609/Trotter.lean` | Spin-1/2 `su(2)` algebra, Hermiticity and splitting of `H_XYZ`, XXZ/XXX specializations, Schrödinger ODE, five-exponential form & half-step fusion of `U_trott(dt)`, and `O(dt³)` local / `O(t³/r²)` global Suzuki–Trotter bounds. |
 | `Papers/arxiv_2301_08609/MPS.lean` | Product/Néel/zero MPS, universal exact MPS representation (`χ_k = 2^{min(k, n-k)}`), bipartite unfolding rank bound, tensor-network inner-product & transfer-matrix contraction, fidelity bounds, and single-qubit / adjacent CNOT MPS updates. |

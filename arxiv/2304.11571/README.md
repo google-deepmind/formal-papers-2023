@@ -14,7 +14,7 @@ Baleanu.
 - **Copyright**: Copyright © 2023 Hari Mohan Srivastava, Pishtiwan Othman Sabir, Sevtap Sümer Eker, Abbas Kareem Wanas, Pshtiwan Othman Mohammed, Nejmeddine Chorfi, and Dumitru Baleanu
 - **License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — https://creativecommons.org/licenses/by/4.0/ (full legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Pursuant to Section 5 of `CC BY 4.0` (*Disclaimer of Warranties and Limitation of Liability*), the licensed source work and this adaptation are provided "as-is" and "as-available", without warranties or representations of any kind.
-- **Modification / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2304_11571.lean` and `Papers/arxiv_2304_11571/*.lean`) together with `README.md` (`## Formalization Notes`) constitute an AI-generated formalization adapted and modified from the source preprint `arXiv:2304.11571v4`.
+- **Modification / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2304_11571/` and `Papers/arxiv_2304_11571/*.lean`) together with `README.md` (`## Formalization Notes`) constitute an AI-generated formalization adapted and modified from the source preprint `arXiv:2304.11571v4`.
 - **Non-Endorsement Notice**: Nothing in this adaptation constitutes or implies permission, attribution, or endorsement by the original authors or licensors.
 
 ## Mathematical Scope

@@ -197,4 +197,4 @@ axioms or megatheorems:
 - `Papers/arxiv_2308_08189/ConjectureSection.lean`: Section 4 Conjecture 1 subscript analysis,
   totalization-free boundary extension, exact open-regime equivalence, and complete proofs of
   Remarks 5, 6, and 7.
-- `Papers/arxiv_2308_08189.lean`: top-level umbrella module exporting all paper modules.
+- `Papers/arxiv_2308_08189/`: top-level umbrella module exporting all paper modules.

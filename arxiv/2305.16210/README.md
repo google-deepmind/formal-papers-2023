@@ -203,7 +203,7 @@ corrected `Complex.mccartyExtremal` constructions):
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2305_16210.lean` | Root umbrella module exporting all paper modules |
+| `Papers/arxiv_2305_16210/` | Root umbrella module exporting all paper modules |
 | `Papers/arxiv_2305_16210/Defs.lean` | `InClassK1`, `InClassK2`, `InClassK3` (Definitions 2.1–2.3), Carathéodory factorizations (Eqs. (3.13), (3.26), (3.40)), disc bounds (Eqs. (3.12), (3.14), (3.27), (3.42)), non-emptiness |
 | `Papers/arxiv_2305_16210/KernelBounds.lean` | Sign-flipped root lemmas, real-axis boundary criteria, generic disc-to-radius bridges |
 | `Papers/arxiv_2305_16210/Theorem1.lean` | Theorem 3.1 polynomials, universal lower bounds, `b = 0` & real right-boundary sharpness |

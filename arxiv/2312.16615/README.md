@@ -71,7 +71,7 @@ Every section of `arXiv:2312.16615v2` is formalized unconditionally under standa
 
 | Paper Section | Items in `arXiv:2312.16615v2` | Lean Module |
 |:--- |:--- |:--- |
-| Umbrella | Full re-export and overview | `Papers/arxiv_2312_16615.lean` |
+| Umbrella | Full re-export and overview | `Papers/arxiv_2312_16615/` |
 | Sections 1–2 (setup) | Eq. (1), $D(P)$, quantization coefficient, $\triangle OAB$, uniform measure $P$, density $f$, reflection symmetry | `Papers/arxiv_2312_16615/Defs.lean` |
 | Section 2 (Voronoi) | Voronoi regions, canonical equation, Note 1, Proposition 2, Remark 3 | `Papers/arxiv_2312_16615/Preliminaries.lean` |
 | Section 3 (single-side) | Midpoint grid optimality on $[0, d]$ and single-side uniform midpoint grids on $S_1$ and $S_2$ | `Papers/arxiv_2312_16615/SingleSide.lean` |

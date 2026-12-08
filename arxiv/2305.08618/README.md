@@ -28,7 +28,7 @@ This formalization covers all definitions, lemmas, propositions, and theorems in
 | Section 4 (lines 1332–1473) — Proposition 4.1 `1)` ($S$-transformations) and `2)` ($T$-transformations) | [`Papers/arxiv_2305_08618/ModularTransformations.lean`](Papers/arxiv_2305_08618/ModularTransformations.lean) | `wakimotoF1_S`..`wakimotoH4_S`, `wakimotoF1_T`..`wakimotoH4_T` |
 | Section 4 — Proposition 4.2 small-$\tau$ asymptotics along `UpperHalfPlane.resToImagAxis` | [`Papers/arxiv_2305_08618/SmallTauAsymptotics.lean`](Papers/arxiv_2305_08618/SmallTauAsymptotics.lean) | `isEquivalent_wakimotoF1_resToImagAxis`..`isEquivalent_wakimotoH4_resToImagAxis` |
 
-All declarations in `Papers/arxiv_2305_08618/` live inside `namespace Papers.arxiv_2305_08618` and are re-exported via [`Papers/arxiv_2305_08618.lean`](Papers/arxiv_2305_08618/).
+All declarations in `Papers/arxiv_2305_08618/` live inside `namespace Papers.arxiv_2305_08618` under [`Papers/arxiv_2305_08618/`](Papers/arxiv_2305_08618/).
 
 ## Formalization Notes
 

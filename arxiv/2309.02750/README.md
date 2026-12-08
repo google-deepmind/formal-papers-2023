@@ -42,7 +42,7 @@ quantale hierarchy (`Mathlib.Algebra.Order.Quantale`, `TauCeti.Algebra.Order.Qua
   reverse-automaton incomparability between right and left reductions, a sharpness witness
   showing `0`-equivalence does not imply `1`-equivalence, and a non-Boolean, non-idempotent
   Łukasiewicz lattice (`Luk3`) witness.
-- `Papers/arxiv_2309_02750.lean`: root export module.
+- `Papers/arxiv_2309_02750/`: root export module.
 
 ## Main Results
 

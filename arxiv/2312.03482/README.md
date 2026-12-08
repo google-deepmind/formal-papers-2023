@@ -65,7 +65,7 @@ The following proof-level adjustments in `main.tex` preserve every stated theore
 
 This formalization covers all definitions, propositions, lemmas, theorems, corollaries, and separating witnesses in `main.tex` (Sections 1–6 and the Appendix), verified completely under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`s and zero additional axioms.
 
-- **Umbrella module**: `Papers/arxiv_2312_03482.lean` (`Papers.arxiv_2312_03482`).
+- **Package modules**: `Papers/arxiv_2312_03482/` (`Papers.arxiv_2312_03482`).
 - **Namespace**: All paper-specific declarations live inside `namespace Papers.arxiv_2312_03482`.
 
 ## Reusable Background Infrastructure (`PaperLib/Analysis/Complex/WeightedHardy/`)

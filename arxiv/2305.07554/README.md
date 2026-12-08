@@ -5,7 +5,7 @@
 - **Authors**: Keenan J. A. Down, Pedro A. M. Mediano
 - **Title**: *A Logarithmic Decomposition for Information*
 - **Source**: [`arXiv:2305.07554v1`](https://arxiv.org/abs/2305.07554) (`arXiv` cs.IT, 2023)
-- **Umbrella Module**: `Papers/arxiv_2305_07554.lean`
+- **Umbrella Module**: `Papers/arxiv_2305_07554/`
 - **Namespace**: `Papers.arxiv_2305_07554`
 
 ## Scope
@@ -229,5 +229,5 @@ repaired Lean 4 statements in `namespace Papers.arxiv_2305_07554`.
 - **Source**: [`https://arxiv.org/abs/2305.07554`](https://arxiv.org/abs/2305.07554) (`arXiv:2305.07554v1`, submitted 12 May 2023)
 - **License**: Creative Commons Attribution 4.0 International ([`CC BY 4.0`](https://creativecommons.org/licenses/by/4.0/); full legal code at [`https://creativecommons.org/licenses/by/4.0/legalcode`](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: Pursuant to Section 5 of the `CC BY 4.0` license, the original work and this adaptation are provided "as-is" and "as-available", without representations or warranties of any kind.
-- **Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2305_07554.lean` and `Papers/arxiv_2305_07554/` together with this `README.md` constitute an AI-generated formalization adapted from `arXiv:2305.07554v1` by translating the paper's mathematical definitions, statements, examples, and proofs into Lean 4.
+- **Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2305_07554/` and `Papers/arxiv_2305_07554/` together with this `README.md` constitute an AI-generated formalization adapted from `arXiv:2305.07554v1` by translating the paper's mathematical definitions, statements, examples, and proofs into Lean 4.
 - **Non-Endorsement Notice**: Nothing in this formalization constitutes or implies permission to assert or imply that the original authors or attribution parties endorse this adaptation or its use.

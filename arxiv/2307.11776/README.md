@@ -2,7 +2,7 @@
 
 > This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
 
-This directory contains a Lean 4 formalization of **Raghavendra N. Bhat, Cristian Cobeli, and Alexandru Zaharescu**, *On Quasi-Periodicity in Proth-Gilbreath Triangles* (`arXiv:2307.11776v1`, `ACR_periodicity_arxiv.tex`), re-exported by `Papers.arxiv_2307_11776` (`Papers/arxiv_2307_11776.lean`).
+This directory contains a Lean 4 formalization of **Raghavendra N. Bhat, Cristian Cobeli, and Alexandru Zaharescu**, *On Quasi-Periodicity in Proth-Gilbreath Triangles* (`arXiv:2307.11776v1`, `ACR_periodicity_arxiv.tex`), re-exported by `Papers.arxiv_2307_11776` (`Papers/arxiv_2307_11776/`).
 
 ## Formalization Notes
 

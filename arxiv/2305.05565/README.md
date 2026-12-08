@@ -45,7 +45,7 @@ Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2305_05565.lean` | Root umbrella importing all 17 leaf modules |
+| `Papers/arxiv_2305_05565/` | Root umbrella importing all 17 leaf modules |
 | `Papers/arxiv_2305_05565/Defs.lean` | Binary hitting-set LP/IP programs, `dMax`, `circulantTwoThree`, `bernoulliMatrixMeasure`, `expectedDMax`, `IsBernoulliHSRegime`, `HoldsWHP`, regime witnesses |
 | `Papers/arxiv_2305_05565/GreedyDefs.lean` | `Greedy` (`valGr`), `BlockGreedy` (`valBGr`), deterministic prefix coupling, `uniformPermMeasure` |
 | `Papers/arxiv_2305_05565/ProgramBounds.lean` | Deterministic degree lower bounds (`lemma:lp_lb`), LP upper bound & IP feasibility (`lemma:lp_ub`), Hoorfar–Hassani & variational Lambert `W` lemmas (`lambert*`) |

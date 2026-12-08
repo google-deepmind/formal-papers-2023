@@ -150,7 +150,7 @@ Entropic Mirror Descent* (`arXiv:2310.11914v3`).
 
 | Module | Contents |
 |:--- |:--- |
-| [`Papers/arxiv_2310_11914.lean`](Papers/arxiv_2310_11914/) | Root export module importing all submodules |
+| [`Papers/arxiv_2310_11914/`](Papers/arxiv_2310_11914/) | Root export module importing all submodules |
 | [`Defs.lean`](Papers/arxiv_2310_11914/Defs.lean) | Core definitions and `@[simp]` / `_def` APIs |
 | [`MirrorDescentRate.lean`](Papers/arxiv_2310_11914/MirrorDescentRate.lean) | Mirror descent geometry, Lemma 1, Appendix A.1–A.3, Appendix C, Proposition 1 |
 | [`TemperingFDivergence.lean`](Papers/arxiv_2310_11914/TemperingFDivergence.lean) | Tempering exponential family, schedule bijection, Proposition 2, Section 5 & Appendix B/E KL identities |

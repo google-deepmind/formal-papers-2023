@@ -210,7 +210,7 @@ amended theorem proved under standard Lean axioms ([RobustnessStealthiness.lean]
 
 | Module | Source section / items | Mathematical contents |
 |:--- |:--- |:--- |
-| [Papers/arxiv_2304_01134.lean](Papers/arxiv_2304_01134/) | Umbrella | Public re-export of all 10 submodules |
+| [Papers/arxiv_2304_01134/](Papers/arxiv_2304_01134/) | Umbrella | Public re-export of all 10 submodules |
 | [System.lean](Papers/arxiv_2304_01134/System.lean) | Sec. III-A (Eqs. (1)–(8)) | `ControlSystem`, `IsControlSystem`, `refMeasure`, `controlledMeasure`, `dmCost`, `dmCostRef`, `infoStateUpdate`, `infoStateSeq`, `infoStateCost` |
 | [InformationStateEquiv.lean](Papers/arxiv_2304_01134/InformationStateEquiv.lean) | Sec. III-A (Eq. (8)) | Unconditional proof of `dmCost_eq_infoStateCost` ($J(u) = \mathcal{J}(u)$) |
 | [GaslightingGame.lean](Papers/arxiv_2304_01134/GaslightingGame.lean) | Sec. III-B & IV-A (Eqs. (9)–(19), Lemmas 1–2, Theorem 1) | `GaslightingEffort`, `gaslightUpdate`, `gaslightSeq`, `gaslightDMCost`, `gaslighterCost`, $L^1$ metric `l1Dist`/`infoStateDist`, Lemmas 1–2, Theorem 1 (`infoState_deviation_bound`) |

@@ -187,7 +187,7 @@ standard Lean axioms:
 
 | File | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2303_13376.lean` | Top-level umbrella re-exporting all modules for `arXiv:2303.13376v1`. |
+| `Papers/arxiv_2303_13376/` | Top-level umbrella re-exporting all modules for `arXiv:2303.13376v1`. |
 | `Papers/arxiv_2303_13376/Basic.lean` | Definition 1.1 (`Copartition`, `cp`, `cpByParts`), `Nat.Partition` triple equivalence, computable evaluator `copartitionCount`, and Example 1.1 (`cp 1 3 4 12 = 7`). |
 | `Papers/arxiv_2303_13376/EOStar.lean` | Andrews' $\mathscr{EO}^*(n)$ predicate and counting function, and combinatorial bijection proving Theorem 1.1 (`cp_one_one_two_eq_eoStar`). |
 | `Papers/arxiv_2303_13376/SpecialCases.lean` | Partition generating-series reciprocity, Durfee-hook bijection, and Theorems 1.3, 1.4, and 1.5 (`cp_one_one_one`, `cp_zero_one_one`, `cp_zero_zero_one`). |

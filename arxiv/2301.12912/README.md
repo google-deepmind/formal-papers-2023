@@ -16,7 +16,7 @@ Complete, `sorry`-free Lean 4 (`v4.36.0`) formalization of *A PBPO+ Graph Rewrit
 
 ## Overview & Module Structure
 
-All declarations live inside `namespace Papers.arxiv_2301_12912` and are re-exported by `Papers/arxiv_2301_12912.lean`. The formalization covers all definitions (Definitions 1–17), theorems (Proposition 4.1, Lemma 5.1), footnotes, caveats, comparison observations, exercises (Exercises 1–3), and worked examples (Examples 1–9) from the tutorial:
+All declarations live inside `namespace Papers.arxiv_2301_12912` under `Papers/arxiv_2301_12912/`. The formalization covers all definitions (Definitions 1–17), theorems (Proposition 4.1, Lemma 5.1), footnotes, caveats, comparison observations, exercises (Exercises 1–3), and worked examples (Examples 1–9) from the tutorial:
 
 | Module | Contents |
 | :--- | :--- |

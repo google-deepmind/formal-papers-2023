@@ -20,7 +20,7 @@ under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with ze
 ## Module Structure
 
 All declarations live inside `namespace Papers.arxiv_2310_01008` and are exported via
-`Papers/arxiv_2310_01008.lean`:
+`Papers/arxiv_2310_01008/`:
 
 - `Papers/arxiv_2310_01008/Defs.lean`: Discounted payoff games (`DiscountedPayoffGame`), infinite
   plays and discounted outcomes (`Play`, `Play.outcome`), positional strategies (`MinStrategy`,

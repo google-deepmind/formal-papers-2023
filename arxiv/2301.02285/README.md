@@ -69,7 +69,7 @@ The statement of Theorem 2.2 itself is false for $t = 2$:
 
 | Module | Contents | Paper Correspondence |
 | --- | --- | --- |
-| [`Papers/arxiv_2301_02285.lean`](Papers/arxiv_2301_02285/) | Umbrella re-export module | `arXiv:2301.02285v1` |
+| [`Papers/arxiv_2301_02285/`](Papers/arxiv_2301_02285/) | Umbrella re-export module | `arXiv:2301.02285v1` |
 | [`SharpsLemma.lean`](Papers/arxiv_2301_02285/SharpsLemma.lean) | `IdealAnnihilatesMap`, `moduleAnnihilator`, `homQuotEquivModuleAnnihilator`, Artin–Rees lemma for principal ideals, amended Lemma 2.1 (`sharps_lemma_of_isSMulRegular`, `sharps_lemma_of_isInjectiveEnvelope`), counterexample to literal non-unit statement (`not_sharps_lemma_literal`), non-vacuity (`sharps_lemma_hypotheses_nonvacuous`) | `Main.tex:134`, Lemma 2.1 (`Main.tex:136-192`) |
 | [`RegularSequenceColon.lean`](Papers/arxiv_2301_02285/RegularSequenceColon.lean) | Multi-index notation (`seqPow`, `seqPowIdeal`, `basisVec`, `onesVec`, `vecAbs`, `vecDot`, `replaceCoordOne`), `IsPermutableRegular` / `IsPermutableWeaklyRegular`, power regularity, colon identity `seqPowIdeal_add_basisVec_colon_singleton`, short exact sequence (`seqPowMulMap`, `seqPowQuotMap`, `exact_seqPowMulMap_seqPowQuotMap`), and combined embedding (`combinedEmbeddingMap`, `combinedEmbeddingMap_injective`) | `Main.tex:195-203`, `Main.tex:224-235` |
 | [`PrincipalEmbedding.lean`](Papers/arxiv_2301_02285/PrincipalEmbedding.lean) | $P$-primary kernel lemmas (`isPPrimary_ker_of_to_injectiveEnvelope_of_isPPrimary`, `isPPrimary_ker_of_to_injectiveEnvelope`) and the valid $t = 1$ special cases (`embedding_regular_element_into_injective_modules`, `swanson_theorem_for_regular_element`) | `Main.tex:253-260`; $t = 1$ cases of Theorem 2.2, Corollary 2.3, and Theorem 1.1 |

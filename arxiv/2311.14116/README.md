@@ -38,4 +38,4 @@ This Lean 4 formalization covers all definitions, algorithms, lemmas, theorems, 
 | Section II-A, Alg. 1 | `Papers/arxiv_2311_14116/LayeredCode.lean` | `numLayers`, `numPartitions`, `subpacketization`, `layerSet`, `layeredClientCode`, `layeredClientCode_injective` |
 | Section II-B, Alg. 2 | `Papers/arxiv_2311_14116/Aggregation.lean` | `edgePartition`, `edgeCandidate`, `layerBeta`, `layeredAggregationStrategy`, `layeredScheme_isValid` |
 | Section I-C, II-A.1, II-B.1, III | `Papers/arxiv_2311_14116/CommunicationCosts.lean` | `commCostEH_layeredScheme`, `commCostHMWorst_layeredAggregationStrategy_le`, `commCostHMWorst_layeredAggregationStrategy_eq`, `arc_commCostEH`, `amc_commCostEH`, `reedSolomon_layeredScheme_isValid` |
-| Entrypoint | `Papers/arxiv_2311_14116.lean` | Re-exports all modules in `Papers.arxiv_2311_14116` |
+| Entrypoint | `Papers/arxiv_2311_14116/` | Re-exports all modules in `Papers.arxiv_2311_14116` |

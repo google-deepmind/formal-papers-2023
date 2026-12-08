@@ -110,7 +110,7 @@ formal counterexamples and amended statements in `namespace Papers.arxiv_2306_08
 
 This directory formalizes the mathematical definitions, constructions, intermediate lemmas,
 propositions, theorems, corollaries, and analytical appendices of `arXiv:2306.08353v3` inside
-`namespace Papers.arxiv_2306_08353` (exported via `Papers/arxiv_2306_08353.lean`).
+`namespace Papers.arxiv_2306_08353` (exported via `Papers/arxiv_2306_08353/`).
 
 - **Version**: Formalized against `arXiv:2306.08353v3` (compiled root `main.tex`
   and its active `\input` files `header.tex`, `abstract.tex`, `section1.tex`, `section2-1.tex`,

@@ -54,5 +54,5 @@ Lean 4 formalization of Daniil A. Ilyukhin, *"The Fermat--Torricelli problem in 
   - Regular dodecahedron normed space `DodecahedronSpace` (Proposition 4.5, built on Mathlib's `Real.goldenRatio`, with facet-norm certification `norm_dodecahedronNormalDual_eq_one` and `dodecahedronNormal_euclidSq_eq`), explicit three-point non-uniqueness (`exists_injective_not_subsingleton_fermatTorricelli_dodecahedron_three`, `exists_not_subsingleton_fermatTorricelli_dodecahedron_three`, `exists_not_subsingleton_fermatTorricelliFinset_dodecahedron_three`), and segment rigidity for three points (`isNondegenerateSegment_of_not_subsingleton_fermatTorricelli_dodecahedron_three`, `isNondegenerateSegment_fermatTorricelliFinset_of_not_subsingleton_dodecahedron_three`).
 - **`Papers/arxiv_2304_00550/Witnesses.lean`**:
   - Unconditional non-degenerate joint-hypothesis witness theorems (`witness_consistent_segmentFaces_plane_four`, `witness_consistent_collinear_pointFaces_plane_four`, `witness_consistent_one_pointFace_plane_three`, `witness_threeDim_criterion_cube_three`) verifying non-vacuity of the planar and three-dimensional face-family criteria.
-- **`Papers/arxiv_2304_00550.lean`**:
+- **`Papers/arxiv_2304_00550/`**:
   - Top-level umbrella importing all modules above.

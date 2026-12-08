@@ -10,7 +10,7 @@ formalization notes counterexample, and concrete non-vacuity producer witness un
 ## Module Architecture & Paper Correspondence
 
 All declarations reside in `namespace Papers.arxiv_2301_08137` and are re-exported by the root
-umbrella module `Papers/arxiv_2301_08137.lean`.
+umbrella module `Papers/arxiv_2301_08137/`.
 
 | Paper Section / Result | Submodule (`Papers/arxiv_2301_08137/`) | Key Public Declarations (`Papers.arxiv_2301_08137.*`) |
 |:--- |:--- |:--- |
@@ -194,6 +194,6 @@ empirical measurements and are not re-executed.
   https://creativecommons.org/licenses/by/4.0/legalcode). The original work is provided without
   warranties of any kind.
 - **Modifications:** Adapted into a machine-checked Lean 4 formalization in
-  `Papers/arxiv_2301_08137.lean` and `Papers/arxiv_2301_08137/*.lean` (including repaired
+  `Papers/arxiv_2301_08137/` and `Papers/arxiv_2301_08137/*.lean` (including repaired
   formulations and counterexample witnesses documented in `## Formalization Notes`);
   no endorsement by the original author is implied.

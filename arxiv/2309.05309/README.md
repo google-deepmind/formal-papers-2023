@@ -73,7 +73,7 @@ All formalized definitions and theorems are verified in Lean 4 (`v4.36.0`, `modu
 | §3 (Thms. 3.4 & 3.5, adaptive switching) | [`Convergence.lean`](Papers/arxiv_2309_05309/Convergence.lean) | `coarse_steps_linear_convergence`, `coarse_steps_ceil_accuracy`, `fine_steps_linear_convergence`, `fine_steps_ceil_accuracy`, `fineContractionFactor_lt_coarseContractionFactor`, `simbaAdaptiveIter`, `adaptive_steps_linear_convergence`, `adaptive_steps_eventually_fine` |
 | §3 (randomized expectation convergence) | [`Randomized.lean`](Papers/arxiv_2309_05309/Randomized.lean) | `simbaCoarseIter_expected_suboptimality_le`, `CoordDraw`, `simbaRandomMeasure`, `simbaUniformRandomIter_expected_suboptimality_le`, `simbaUniformRandomIter_expected_tendsto` |
 | §§2–4 witnesses & formalization notes disproofs | [`Witnesses.lean`](Papers/arxiv_2309_05309/Witnesses.lean) | `witness_coarse_steps_linear_convergence`, `witness_fine_steps_linear_convergence`, `witness_uniform_random_expected_convergence`, `witness_adaptive_steps_convergence`, `assumption_coarse_unsatisfiable_global`, `not_coarseContractionFactor_le_fineContractionFactor` |
-| Public export | [`../arxiv_2309_05309.lean`](Papers/arxiv_2309_05309/) | Re-exports all modules in `Papers.arxiv_2309_05309` |
+| Public export | [`Papers/arxiv_2309_05309/`](Papers/arxiv_2309_05309/) | Re-exports all modules in `Papers.arxiv_2309_05309` |
 
 ## Build and Verification
 

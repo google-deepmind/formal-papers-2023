@@ -145,7 +145,7 @@ amended formulations and machine-checked counterexamples in `namespace Papers.ar
 
 This directory contains a complete, `sorry`-free Lean 4 formalization of `arXiv:2307.04966v1`
 (`2023-07-10`) inside `namespace Papers.arxiv_2307_04966` (exported via
-`Papers/arxiv-2307.04966.lean`), verified entirely **under standard Lean axioms** (`propext`,
+`Papers/arxiv_2307_04966/`), verified entirely **under standard Lean axioms** (`propext`,
 `Classical.choice`, `Quot.sound`) with **zero** external megatheorems and **zero** conditional
 conjecture hypotheses.
 

@@ -48,7 +48,7 @@ and Hensel-criterion (`lemma_2_1`) proofs.
 
 - `PaperLib/NumberTheory/NumberField/HenselCriterion.lean` — reusable library formalization of
   the field index $i(K)$ and Hensel's 1894 criterion for common index divisors (both directions).
-- `Papers/arxiv_2301_00365.lean` — umbrella module re-exporting the paper formalization.
+- `Papers/arxiv_2301_00365/` — umbrella module re-exporting the paper formalization.
 - `Papers/arxiv_2301_00365/Defs.lean` — trinomial $x^7 + ax + b$, Assumption (1.2), discriminant
   identity $D = -7^7 b^6 - 6^6 a^7$, prime valuations, norm formulas, and the literal conditions of
   Theorems 1.1 and 1.5.

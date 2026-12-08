@@ -45,7 +45,7 @@ Rystsov (2000).
 
 ## Module Structure
 
-- `Papers/arxiv_2307_01302.lean` — Top-level entry module re-exporting all submodules.
+- `Papers/arxiv_2307_01302/` — Top-level entry module re-exporting all submodules.
 - `Papers/arxiv_2307_01302/Defs.lean` — Core definitions and API lemmas: letter/word
   transformations, transition monoids, rank, deficiency, permutational/semiconstant/unitary maps,
   synchronizing and compressible pairs, Černý's criterion, invariant relations, congruences,

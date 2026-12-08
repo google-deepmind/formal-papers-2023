@@ -24,7 +24,7 @@ None.
 
 | Module | Paper Section | Contents |
 | :--- | :--- | :--- |
-| `Papers/arxiv_2305_11945.lean` | Sections 1–3 | Top-level entry point importing all twelve paper modules. |
+| `Papers/arxiv_2305_11945/` | Sections 1–3 | Top-level entry point importing all twelve paper modules. |
 | `Papers/arxiv_2305_11945/Defs.lean` | Sections 2–3 | Shared definitions: Ptolemy flip map `ptolemyTransform`, five-step pentagon composition `pentagonFiveFlips`, `IdealBoundary`, `Horocycle`, `memHorocycle`, `PolygonChord`, `LabelledTriangulation`, `areaFlipMatrix`, `korepanovMatrix`, and `BigonEdge`. |
 | `Papers/arxiv_2305_11945/PtolemyPentagon.lean` | Section 2 (`\eqref{eq:Ptolemy}`, Lemma `\ref{lm1}`) | Ptolemy diagonal-flip map `(a * c + b * d) / x`, dihedral symmetries and involutivity, Euclidean cospherical Ptolemy identity, closed forms for the five pentagon flip steps, algebraic five-flip periodicity (`pentagonFiveFlips_eq_self`), ordered-field and rational-function specializations, and Laurent polynomial membership. |
 | `Papers/arxiv_2305_11945/HyperbolicHorocycle.lean` | Section 2 | Upper half-plane $\mathbb{H}^2$, Cayley transform to the Poincaré unit disk, horocycle membership, ideal geodesics, signed horocycle distance $l_{AB}$ tied directly to hyperbolic distance (`abs_signedHorocycleDist_eq_dist`), and $\mathrm{SL}(2, \mathbb{R})$ action and invariance (`signedHorocycleDist_smul`). |

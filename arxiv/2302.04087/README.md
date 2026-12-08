@@ -23,7 +23,7 @@ sharp multi-initial-state characterization (see [Formalization Notes](#formaliza
 ## Architecture & Upstream Reuse
 
 All declarations live in `namespace Papers.arxiv_2302_04087` and are re-exported by the barrel
-module `Papers/arxiv_2302_04087.lean`. Rather than re-defining standard automata or formal-language
+module `Papers/arxiv_2302_04087/`. Rather than re-defining standard automata or formal-language
 primitives, the formalization builds directly on `Cslib` and `Mathlib`:
 
 - **Cslib carriers and theorems**: `Cslib.ωSequence` (`get`, `take`, `drop`, `extract`, `const`,

@@ -29,7 +29,7 @@ pinch-force / orthosis illustrations and contain no additional mathematical theo
 
 ## Module Structure
 
-All paper declarations are re-exported by `Papers/arxiv_2310_02968.lean` under
+All paper declarations live under `Papers/arxiv_2310_02968/` under
 `namespace Papers.arxiv_2310_02968`:
 
 - `Papers/arxiv_2310_02968/Model.lean` — Continuous-time two-level hierarchical Bayesian

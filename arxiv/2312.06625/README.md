@@ -66,7 +66,7 @@ The notes below record three mathematical statement discrepancies identified whi
 
 ## Module Guide & Source Correspondence
 
-All declarations reside inside `namespace Papers.arxiv_2312_06625` and are re-exported by `Papers/arxiv_2312_06625.lean`.
+All declarations reside inside `namespace Papers.arxiv_2312_06625` under `Papers/arxiv_2312_06625/`.
 
 | Module | Source Section (`main.tex`) | Key Formalized Results |
 |:--- |:--- |:--- |

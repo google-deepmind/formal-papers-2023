@@ -100,13 +100,13 @@ Every mathematical repair hypothesis added in `Papers/arxiv_2306_01946/` (`names
 
 - **Source paper**: Dirk A. Lorenz, Felix Schneppe, and Lionel Tondji, *Linearly convergent adjoint free solution of least squares problems by random descent*, `arXiv:2306.01946v3` (<https://arxiv.org/abs/2306.01946>), *Inverse Problems* (2023), DOI: <https://doi.org/10.1088/1361-6420/ad08ed>.
 - **Source license**: Public domain dedication under CC0 1.0 (<https://creativecommons.org/publicdomain/zero/1.0/>; legal code: <https://creativecommons.org/publicdomain/zero/1.0/legalcode>), provided without warranties per Section 4(b) of CC0 1.0.
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_01946.lean` and `Papers/arxiv_2306_01946/**`) together with `README.md` are an AI-generated formalization adapted from `arXiv:2306.01946v3`. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_01946/` and `Papers/arxiv_2306_01946/**`) together with `README.md` are an AI-generated formalization adapted from `arXiv:2306.01946v3`. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Module Architecture
 
 | Module | Scope & Key Contents |
 |:--- |:--- |
-| `Papers/arxiv_2306_01946.lean` | Umbrella module re-exporting all 22 leaf modules inside `namespace Papers.arxiv_2306_01946`. |
+| `Papers/arxiv_2306_01946/` | Umbrella module re-exporting all 22 leaf modules inside `namespace Papers.arxiv_2306_01946`. |
 | `Papers/arxiv_2306_01946/StochasticIter.lean` | Prefix trajectories (`trajRec`, `seqIter`), i.i.d. Fubini disintegration, inductive `L²` integrability (`memLp_two_seqIter_of_sq_bound`), and scalar telescoping/contraction lemmas. |
 | `Papers/arxiv_2306_01946/Sampling/Defs.lean` | Adjoint-sampling unbiasedness (Lemma 1.1), standing assumption `IsIsotropicSampling` (Assumption 3.1), `IsUnitDirectionIsotropic`, and unit-direction second-moment formulas. |
 | `Papers/arxiv_2306_01946/Sampling/ContinuousLaws.lean` | Continuous sampling laws `scaledSphereMeasure` and `stdGaussian` with `IsIsotropicSampling` and `IsUnitDirectionIsotropic` instances. |

@@ -4,7 +4,7 @@
 
 Complete, `sorry`-free Lean 4 (`v4.36.0`) formalization of Josh Alman and Jarosław Błasiok, *"Matrix Multiplication and Number On the Forehead Communication"* (`arXiv:2302.11476`), proved unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero megatheorem axioms.
 
-Every compiled definition, fact, lemma, proposition, theorem, and corollary in `{main,intro,math}.tex` (excluding the inactive `\iffalse...\fi` block at `math.tex:347-360`) is formalized in `namespace Papers.arxiv_2302_11476` and re-exported from [`Papers/arxiv_2302_11476.lean`](Papers/arxiv_2302_11476/), including complete unconditional proofs of all cited external pillars used by the paper (the Egorychev–Falikman proof of the van der Waerden permanent conjecture, Fox's quantitative Ruzsa–Szemerédi theorem, Strassen's matrix multiplication subrank lower bound, and Tao's slice-rank / cap-set bound over $\mathbb{F}_3^N$).
+Every compiled definition, fact, lemma, proposition, theorem, and corollary in `{main,intro,math}.tex` (excluding the inactive `\iffalse...\fi` block at `math.tex:347-360`) is formalized in `namespace Papers.arxiv_2302_11476` and re-exported from [`Papers/arxiv_2302_11476/`](Papers/arxiv_2302_11476/), including complete unconditional proofs of all cited external pillars used by the paper (the Egorychev–Falikman proof of the van der Waerden permanent conjecture, Fox's quantitative Ruzsa–Szemerédi theorem, Strassen's matrix multiplication subrank lower bound, and Tao's slice-rank / cap-set bound over $\mathbb{F}_3^N$).
 
 ## Source & Attribution
 
@@ -31,7 +31,7 @@ The formalization builds directly on canonical upstream libraries rather than du
 
 | Module | Summary |
 | :--- | :--- |
-| [`Papers/arxiv_2302_11476.lean`](Papers/arxiv_2302_11476/) | Top-level entry point re-exporting all 14 submodules |
+| [`Papers/arxiv_2302_11476/`](Papers/arxiv_2302_11476/) | Top-level entry point re-exporting all 14 submodules |
 | [`Defs.lean`](Papers/arxiv_2302_11476/Defs.lean) | Promise problems, colored communication tensors, Kronecker products/powers, independent sets, `Q_zo`, `χ`, injection/permutation problems, `⟨N, N, N⟩`, NOF lift, and tensor rank |
 | [`Communication.lean`](Papers/arxiv_2302_11476/Communication.lean) | Deterministic & public-coin 3-party blackboard protocols, `CslibFrontier` NOF protocol bridge, `commComplexity`, and `asympCommComplexity` |
 | [`ColoringAndHypergraph.lean`](Papers/arxiv_2302_11476/ColoringAndHypergraph.lean) | `O(1)` public-coin protocol, `CC(I, P) = ⌈log₂ χ(I, P)⌉`, communication hypergraph `H(I)`, Strassen's `Q_zo` lower bound, automorphism symmetry coloring, and `χ(⟨N, N, N⟩)` |

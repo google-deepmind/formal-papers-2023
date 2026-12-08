@@ -128,7 +128,7 @@ All definitions, constructions, lemmas, propositions, theorems, corollaries, rem
 
 | Module | Lines | Mathematical Contents |
 |:--- | ---: |:--- |
-| `Papers/arxiv-2310.17613.lean` | 75 | Top-level umbrella re-exporting all seven modules in `namespace Papers.arxiv_2310_17613`. |
+| `Papers/arxiv_2310_17613/` | 75 | Top-level umbrella re-exporting all seven modules in `namespace Papers.arxiv_2310_17613`. |
 | `Papers/arxiv-2310.17613/StaircaseGraph.lean` | 1,123 | Triangular numbers, `IsStaircase`, `staircasePartition`, Proposition 2.1, Eq. (2.1), grid/Ferrers graphs `natGridGraph`, `ferrersGraph`, `partitionGraph`, `staircaseGraph` on `Combinatorics.Grid.gridGraphZ2`, anti-diagonal layers `diagonalLayer` (Eq. (2.3)), and `edgeMissingPoly` (Eqs. (2.4)–(2.5)). |
 | `Papers/arxiv-2310.17613/ReducedWords.lean` | 1,440 | Permutation family `zPerm` (`r ≥ 4`) on `TauCeti.permCoxeterSystem`, Coxeter length $r + 1$ (Lemma 2.2), explicit inductive reduced words `tCellWord` / `zCellWord`, and the $5$-vertex/$5$-edge graph $\mathcal{G}_{35124}$ on `CoxeterSystem.reducedWordGraph` (Figure 2). |
 | `Papers/arxiv-2310.17613/ReducedWordGraph.lean` | 1,419 | Bijection between `(TauCeti.permCoxeterSystem r).ReducedWord (zPerm r hr)` and staircase Ferrers cells (Proposition 2.3), graph isomorphism `reducedWordGraphIsoStaircaseGraph`, family bijection `staircaseFamilyEquivZIndex` with pairwise non-isomorphism (Propositions 2.4–2.5 & Figures 3–4), and exact length-three braid-move edge count $r - 2$ on `CoxeterSystem.IsBraidMoveOfLen` (Theorem 2.7). |

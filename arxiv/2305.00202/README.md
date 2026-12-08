@@ -226,7 +226,7 @@ General, paper-independent infrastructure resides in `PaperLib`:
 
 ## Module Map (`Papers/arxiv_2305_00202/`)
 
-Root umbrella: [`Papers/arxiv_2305_00202.lean`](Papers/arxiv_2305_00202/)
+Package modules: [`Papers/arxiv_2305_00202/`](Papers/arxiv_2305_00202/)
 (`Papers.arxiv_2305_00202`).
 
 | Module | Source Coverage | Key Results |

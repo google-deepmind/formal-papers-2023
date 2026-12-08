@@ -45,7 +45,7 @@ All definitions, intermediate lemmas, main theorems, examples, and cited discret
 
 ## Module Map
 
-- [`Papers/arxiv_2302_12703.lean`](Papers/arxiv_2302_12703/): Umbrella module exporting all paper modules.
+- [`Papers/arxiv_2302_12703/`](Papers/arxiv_2302_12703/): Umbrella module exporting all paper modules.
 - [`DiscretePolymatroid.lean`](Papers/arxiv_2302_12703/DiscretePolymatroid.lean): Discrete polymatroids (`IsDiscretePolymatroid`), ground set rank (`groundRank`), maximal bases (`discreteBases`), stepwise base exchange (`IsDiscretePolymatroid.basis_exchange_step`), submodularity (`IsDiscretePolymatroid.groundRank_submod`), and rank-inequality membership recovery (`IsDiscretePolymatroid.mem_of_forall_sum_le_groundRank`).
 - [`PolymatroidBridge.lean`](Papers/arxiv_2302_12703/PolymatroidBridge.lean): Equivalence with `Polymatroid (Fin d)` and `BasePolymatroid (Fin d)` (`toPolymatroid`, `ofPolymatroid`, `toBasePolymatroid`), simultaneous chain tightness (`IsDiscretePolymatroid.exists_base_forall_sum_eq_chain`), and symmetric base exchange (`IsDiscretePolymatroid.isBasePolymatroidSet`).
 - [`PolymatroidPolytope.lean`](Papers/arxiv_2302_12703/PolymatroidPolytope.lean): Independence polytopes (`independencePolytope`), V=H rank characterization (`IsDiscretePolymatroid.mem_independencePolytope_iff`), full-dimensionality (`isFullDimensional_independencePolytope`, `finrank_vectorSpan_independencePolytope`), interior characterization (`IsDiscretePolymatroid.mem_interior_independencePolytope_iff`), vertex-integrality bridge (`isLatticePolytope_iff_isPolytope_extremePoints`), polar reflexivity (`isReflexivePolytope_iff_oneSidedPolar`), and shift-invariant reflexivity (`IsReflexiveUpToShift`).

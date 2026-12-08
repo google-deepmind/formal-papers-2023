@@ -77,7 +77,7 @@ logarithmic bound, Theorem 1.1, Remark 1.1, Yang--Qu's multiplicative-dependence
 
 ## Section-to-Module Mapping & Main Results
 
-- **Umbrella module**: `Papers.arxiv_2306_16820` (`Papers/arxiv_2306_16820.lean`)
+- **Umbrella module**: `Papers.arxiv_2306_16820` (`Papers/arxiv_2306_16820/`)
 
 1. **`PaperLib.Combinatorics.Additive.WeightedRepresentation` (reusable additive-combinatorial infrastructure)**:
    - Sárközy--Sós self-representation counts (`Set.strictSumRepCount`, `Set.weakSumRepCount`) and diagonal parity identities bridging to `Set.sumRepCount`.

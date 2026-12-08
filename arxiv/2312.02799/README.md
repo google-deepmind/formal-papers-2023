@@ -81,7 +81,7 @@ All results in `Papers.arxiv_2312_02799` are proved with zero `sorry`s on canoni
 
 ## Module Guide
 
-- `Papers/arxiv_2312_02799.lean` — top-level umbrella re-exporting all submodules.
+- `Papers/arxiv_2312_02799/` — top-level umbrella re-exporting all submodules.
 - `Papers/arxiv_2312_02799/BitboardWitness.lean` — short-circuiting bitboard trace verifiers for
   oscillators and strict volatility.
 - `Papers/arxiv_2312_02799/GalleryLow.lean` — Gallery oscillators for periods `1–20`.

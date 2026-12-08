@@ -16,7 +16,7 @@ Formalization in Lean 4 of Kalle Koskinen, *"Infinite volume Gibbs states of the
 
 ## Modules
 
-Root module: [`Papers/arxiv_2310_02899.lean`](Papers/arxiv_2310_02899/), exporting all 20 modules under `namespace Papers.arxiv_2310_02899`:
+Package modules: [`Papers/arxiv_2310_02899/`](Papers/arxiv_2310_02899/), exporting all 20 modules under `namespace Papers.arxiv_2310_02899`:
 
 - `Papers.arxiv_2310_02899.Defs`: macrostate domain `domainA` ($\mathcal{A}$), boundary/closure sets, magnetization and particle number, zero-padding/coordinate projections, local weak convergence `LocallyWeaklyConverges`, `limitingStates`, flag-simplex measures, `microMeasureRaw`, `microPartitionFn`, `microProb`.
 - `Papers.arxiv_2310_02899.SimplexBasic`: flag-simplex change of variables, Lebesgue volume, coarea & $\delta$-approximation characterization of `simplexMeasure`, explicit formula and scaling for `microPartitionFn`, boundary magnetization counterexample.

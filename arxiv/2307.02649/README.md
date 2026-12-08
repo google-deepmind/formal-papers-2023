@@ -68,7 +68,7 @@ and Yuta Ogata, *Periodic discrete Darboux transforms*, `arXiv:2307.02649v1`
 ## Module Map
 
 All declarations reside in `namespace Papers.arxiv_2307_02649` and are exported by
-`Papers/arxiv_2307_02649.lean`:
+`Papers/arxiv_2307_02649/`:
 
 | Module | Source Section | Mathematical Content |
 |:--- |:--- |:--- |

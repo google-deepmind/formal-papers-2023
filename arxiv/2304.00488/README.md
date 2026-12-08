@@ -50,7 +50,7 @@ The following four minor repairable statement or proof discrepancies in the comp
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2304_00488.lean` | Root umbrella re-exporting all 16 leaf modules. |
+| `Papers/arxiv_2304_00488/` | Root umbrella re-exporting all 16 leaf modules. |
 | `Papers/arxiv_2304_00488/Setup.lean` | Euclidean carriers (`WeightSpace d`), quadratic loss `quadLoss`, DLN loss `dlnLoss`, `GeneralPosition`, hyperbolic entropy `hypEntropy` / `rescaledHypEntropy`, convexity, and Bregman divergence `bregmanDiv`. |
 | `Papers/arxiv_2304_00488/CriticalPoints.lean` | Inverse reparameterization `dlnInverseReparam`, Proposition 1 (`criticalPoint_dlnLoss_saddle_and_constrained_min`), repaired subspace-uniqueness, interpolation, `< n` support, and finiteness theorems (`unique_subspaceMin_of_linIndep_le`, `quadLoss_eq_zero_of_isMinOn_of_linIndep_le`, `support_card_lt_of_isMinOn_of_pos_loss`, `unique_subspaceMin_of_pos_loss_of_linIndep_le`, `unique_subspaceMin_of_dim_le_of_linIndep_le`, `finite_pos_loss_subspaceMin_of_linIndep_le`, `finite_pos_loss_critical_beta_of_linIndep_le`), and `< min(n, d)` counterexample (`erratum_strict_lt_min_counterexample`). |
 | `Papers/arxiv_2304_00488/ConstrainedMin.lean` | Sign-constrained cone `algConstraintSet`, equicorrelation set `equicorrSet`, KKT optimality (`isMinOn_algConstraintSet_iff_kkt`), `ℓ₁` subdifferential characterization, row-span invariance, and `constrainedQuadMin`. |

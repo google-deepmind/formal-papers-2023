@@ -65,5 +65,5 @@ All citations below refer to the compiled LaTeX source `main.tex` of `arXiv:2305
 - **Source Location**: [https://arxiv.org/abs/2305.12666](https://arxiv.org/abs/2305.12666) (`arXiv:2305.12666v1`)
 - **License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), canonical deed at [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/), full legal code at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The source work and this adapted formalization are provided without warranties of any kind (see Section 5 of the CC BY 4.0 legal code).
-- **Modification / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2305_12666.lean`, `Papers/arxiv_2305_12666/*.lean`, and `README.md`) is an AI-generated adaptation translating the definitions, lemmas, theorems, and proofs of `arXiv:2305.12666v1` into Lean 4.
+- **Modification / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2305_12666/`, `Papers/arxiv_2305_12666/*.lean`, and `README.md`) is an AI-generated adaptation translating the definitions, lemmas, theorems, and proofs of `arXiv:2305.12666v1` into Lean 4.
 - **Non-Endorsement**: Neither Xiaoyan Li nor Ryo Ikehata endorses this formalization or its adaptation.

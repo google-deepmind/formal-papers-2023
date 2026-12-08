@@ -181,7 +181,7 @@ generality.
 
 ### Paper Modules (`Papers/arxiv_2309_06338*`)
 
-- `Papers/arxiv_2309_06338.lean`: Umbrella module re-exporting all seven paper modules.
+- `Papers/arxiv_2309_06338/`: Umbrella module re-exporting all seven paper modules.
 - `Papers/arxiv_2309_06338/Defs.lean`: Section 1 definitions (`distanceMatrix`, `eccentMatrix`,
   Equation (1), `IsEccentricPath`, `IsDiametricalPath`, `HasUniqueDiametricalPath`, `IsC4Free`,
   `oddPathEccentricModel`, `disjointEdgesGraph`, `disjointCyclesGraph`) and the `E(P_n)` and

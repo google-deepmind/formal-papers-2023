@@ -26,7 +26,7 @@ equivalence remark (`LOCALIZED.tex:148`) do not hold as stated and are formally 
 - **Disclaimer of Warranties**: The underlying source work and this adapted formalization are
   provided as-is, without warranties of any kind (see Section 5 of CC BY 4.0).
 - **Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2301_03365/`,
-  `Papers/arxiv_2301_03365.lean`, and this `README.md` are an AI-generated formalization adapted
+  `Papers/arxiv_2301_03365/`, and this `README.md` are an AI-generated formalization adapted
   from the original preprint `LOCALIZED.tex`.
 - **Non-Endorsement**: No endorsement by the original author is stated or implied.
 
@@ -149,4 +149,4 @@ All declarations below live in `namespace Papers.arxiv_2301_03365`:
 | Section 2, Theorem  & Hilbert bridge | `Papers/arxiv_2301_03365/LocalizedASF.lean` | `localized_boundedBelow_asf_isApproxRieszSequence*`, `localized_boundedBelow_asf_*mod_margin`, `localized_boundedBelow_asf_*both`, `localized_hilbert_asf_isFiniteUnionOfRieszSequences`, `standing_hypotheses_nonvacuity_witness`, `lpTwoDup*_joint_localized_asf_witness` |
 | Blockwise Walsh–Hadamard Riesz basis | `Papers/arxiv_2301_03365/WalshHadamard.lean` | `bitDot`, `walshEntry`, `whBasis`, `whBasis_isRieszBasis`, `whBasis_isUnconditionalApproxSchauderFrame`, `whBasis_isBoundedBelowPair`, `whBasis_offDiag_pigeonhole_gt`, `whBasis_not_isFiniteUnionOfDiagDominantPairs` |
 | Line 148 remark,  refutation, & Line 201 step | `Papers/arxiv_2301_03365/Errata.lean` | `erratum_line148_mp_counterexample`, `erratum_line148_repaired_mp`, `erratum_line148_mpr_counterexample`, `erratum_line148_repaired_mpr`, `erratum_conjecture_refutation*`, `erratum_line201_counterexample`, `erratum_line201_repaired_iInf_sub` |
-| Umbrella module | `Papers/arxiv_2301_03365.lean` | Re-exports `Feichtinger`, `LocalizedASF`, `WalshHadamard`, and `Errata` |
+| Umbrella module | `Papers/arxiv_2301_03365/` | Re-exports `Feichtinger`, `LocalizedASF`, `WalshHadamard`, and `Errata` |

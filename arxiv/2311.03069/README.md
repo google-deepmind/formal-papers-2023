@@ -95,7 +95,7 @@ All declarations live in `namespace Papers.arxiv_2311_03069` and are proved unde
 
 ## Module & Source Mapping
 
-- [`Papers/arxiv_2311_03069.lean`](Papers/arxiv_2311_03069/): Umbrella module publicly exporting all nine submodules.
+- [`Papers/arxiv_2311_03069/`](Papers/arxiv_2311_03069/): Umbrella module publicly exporting all nine submodules.
 - [`Papers/arxiv_2311_03069/Basic.lean`](Papers/arxiv_2311_03069/Basic.lean) (Sections 1–2, Eqs. (1.3) and (2.1)): Transcendental equation $x - \ln x = y - \ln y$, scaled form $x - a \ln x = y - a \ln y$, auxiliary function $Z(z) = (\ln z)/z$, and strictly decreasing factor $z(y) = e^{x(y)} = x(y) / (y e^{-y}) \in (1, e)$ for $y > 1$.
 - [`Papers/arxiv_2311_03069/FirstOrderPade.lean`](Papers/arxiv_2311_03069/FirstOrderPade.lean) (Section 2, Theorem 2.1): First-order rational Padé approximations $f_0, f_1, f_2$ to $\ln z$ on $(1, e)$ and two-sided bounds $1 < z_1(Y) < z(y) < z_2(Y) < z_0(Y) < e$ for $Y = y e^{-y} \in (0, e^{-1})$.
 - [`Papers/arxiv_2311_03069/HigherOrderPade.lean`](Papers/arxiv_2311_03069/HigherOrderPade.lean) (Section 2, Theorem 2.2): Higher-order rational Padé approximations $f_1, f_2, f_3$ to $\ln z$ on $(1, e)$, regularized quadratic root formulas removing the $0/0$ indeterminacies at $c_i Y = a_i$ ($i = 1, 2, 3$), and two-sided bounds $1 < \tilde{z}_1^{\mathrm{reg}}(Y) < z(y) < \tilde{z}_j^{\mathrm{reg}}(Y) < e$ ($j = 2, 3$).

@@ -48,7 +48,7 @@ motivated by string theory"* (`arXiv:2307.03144`, 2023-07-06 arXiv preprint, unv
 
 ### Paper Modules (`Papers.arxiv_2307_03144`)
 
-- `Papers/arxiv-2307.03144.lean`: umbrella exporting all paper modules.
+- `Papers/arxiv_2307_03144/`: umbrella exporting all paper modules.
 - `Papers/arxiv-2307.03144/Defs.lean`: complex integer divisor sums `intSigma`, parity/divisibility
   indicators `evenDelta`, `evenDeltaCont`, `evenDeltaCosCont`, `dvdDelta`, Diophantine coset
   `diophantineCoset`, choice-free minimal-modulus representatives `minBStar`, `aStar`, shift/scale

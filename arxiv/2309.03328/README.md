@@ -46,4 +46,4 @@ All refutation and repaired theorems are proved under standard Lean axioms (`pro
   - `MainResults.lean` — Section 3 NN Fourier law, NNN conductivity enhancement (`c_{λ ν} = 0`, invariant under `ν ↦ -ν`), NESS `cutFlux` conservation.
   - `ThermalRectification.lean` — graded-mass profile, discrete Dirichlet existence/uniqueness/maximum principle, zero thermal rectification theorems, `N = 16` refutation, and `N = 32` table checks.
   - `AppendixDimless.lean` — Hamiltonian partial derivatives, dimensionless rescaling, Brownian time change, and `isRotorLangevinSolution_dimless`.
-  - `Papers/arxiv-2309.03328.lean` — package umbrella re-exporting all 21 modules.
+  - `Papers/arxiv_2309_03328/` — package umbrella re-exporting all 21 modules.

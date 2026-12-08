@@ -16,7 +16,7 @@ Lean 4 (`v4.36.0`) formalization of Ziming Liu, Patrick Obin Sturm, Saketh Bhara
 
 ## Scope
 
-All declarations in `Papers/arxiv_2305_19525.lean` and `Papers/arxiv_2305_19525/*.lean` reside inside `namespace Papers.arxiv_2305_19525` and are proved with zero `sorry`s under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), reusing canonical carriers from `Mathlib` together with:
+All declarations in `Papers/arxiv_2305_19525/` and `Papers/arxiv_2305_19525/*.lean` reside inside `namespace Papers.arxiv_2305_19525` and are proved with zero `sorry`s under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), reusing canonical carriers from `Mathlib` together with:
 
 - `PaperLib.Analysis.Matrix.CompactSVD` (`Matrix.FullSVD`, `Matrix.canonicalFullSVD`, `IsOrderedThinSVD.card_pos_eq_rank`)
 - `PaperLib.Dynamics.LotkaVolterra.Basic` (`Dynamics.lotkaVolterraField`)
@@ -39,7 +39,7 @@ The formalization covers all analytical definitions, mathematical claims, conser
 | [`Fluid3DRank.lean`](Papers/arxiv_2305_19525/Fluid3DRank.lean) | Section 3.2, App. C.2.2, C.3.2 (line 865) | `fluid3DAll16`, `fluid3DBasis14`, global rank bound `rank_gradMatrix_fluid3D_all16_le` (`≤ 14`), `fluid3DWitness` (`V = 1, Q = 6, D = 0, w_{cm} = 1/4`), `gradMatrix_fluid3D_rank_fourteen`, `gradMatrix_fluid3D_all16_rank_fourteen` |
 | [`Errata.lean`](Papers/arxiv_2305_19525/Errata.lean) | Eqs. (6), (9), App. C.3.1–C.3.2 | Counterexamples (`hoH2Literal_ne_hoH2`, `not_isConservedAt_hoH2Literal`, `cq3LiteralWeights_fails_five_of_last_five`, `not_isConservedAlong_cq3Literal_socal`, `fluid2D_literal_syzygy_false`, `fluid3DOmegaXLiteral_ne_fluid3DOmegaX`, `fluid3DOmegaYLiteral_ne_fluid3DOmegaY`, `fluid3DKzyLiteral_ne_fluid3DKzy`) and sharp repairs |
 
-Root umbrella: [`../arxiv_2305_19525.lean`](Papers/arxiv_2305_19525/).
+Package modules: [`Papers/arxiv_2305_19525/`](Papers/arxiv_2305_19525/).
 
 ## Verification
 

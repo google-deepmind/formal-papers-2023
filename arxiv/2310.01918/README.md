@@ -71,7 +71,7 @@ Four statement-level regularity conditions that are left implicit in `aism.tex` 
 | [PrpsWCond1Remainder.lean](Papers/arxiv_2310_01918/PrpsWCond1Remainder.lean) | PRPS `wCe*` hypothesis check & remainder order `o_P` | `wCe_satisfies_stated_hypotheses`, `wCe_good_event_tail_ge`, `wCe_eps_isBigO`, `wCe_prps_bounds`, `wCe_frobNormSq_est_sub_lead_isLittleO` |
 | [PrpsWCond1Counterexample.lean](Papers/arxiv_2310_01918/PrpsWCond1Counterexample.lean) | Refutation of PRPS Thm 2 & Cor 1 without `hW_cond1` | `wCe_lead_k1_sub_W_alpha_ge`, `wCe_prob_frob_est2_lt_est1_eventually`, `not_prps_thm2_and_cor1_wCe`, `exists_eigendecomp_not_wCe` |
 | [NonVacuity.lean](Papers/arxiv_2310_01918/NonVacuity.lean) | Joint hypothesis & conclusion non-vacuity witnesses | `thm1Counterexample_satisfies_exact_conditionIII`, `standard_ruv_joint_nonvacuity`, `prps_joint_nonvacuity` |
-| [../arxiv-2310.01918.lean](Papers/arxiv_2310_01918/) | Root umbrella export | Re-exports all modules above |
+| [Papers/arxiv_2310_01918/](Papers/arxiv_2310_01918/) | Root umbrella export | Re-exports all modules above |
 
 ## Dependencies & Verification
 

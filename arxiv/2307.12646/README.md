@@ -41,7 +41,7 @@ In addition, the package formalizes the Section 2 analysis of the Alqahtani–Er
 | `Papers/arxiv_2307_12646/HamiltonianReduction.lean` | Exactness, optimality, and polynomial-time certificate for §3 Corollary 1 (`admitsPolyTimeExactAug_of_threeCost`) and Theorem 1 part 1 (`admitsPolyTimeExactAug`) |
 | `Papers/arxiv_2307_12646/ApproxTwoDP.lean` | Reusable endpoint-zeroing reduction and §1 Lemma 1 (`admitsPolyTimeApproxTwoDP_of_aug`) |
 | `Papers/arxiv_2307_12646/ApproxTwoEDP.lean` | §1 Lemma 2 (`admitsPolyTimeApproxTwoEDP_of_twoDP`), Theorem 1 (`theorem_1`), and non-degenerate joint-hypothesis non-vacuity witnesses |
-| `Papers/arxiv_2307_12646.lean` | Top-level package entry point re-exporting all submodules |
+| `Papers/arxiv_2307_12646/` | Top-level package entry point re-exporting all submodules |
 
 ## Formalized Results Correspondence
 

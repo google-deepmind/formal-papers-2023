@@ -45,7 +45,7 @@ Empirical validation experiments on pretrained image models (CIFAR-10, FFHQ-64, 
 
 ## Module Overview
 
-- [`Papers/arxiv_2311_10892.lean`](Papers/arxiv_2311_10892/): Root umbrella module exporting all declarations in `Papers.arxiv_2311_10892`.
+- [`Papers/arxiv_2311_10892/`](Papers/arxiv_2311_10892/): Root umbrella module exporting all declarations in `Papers.arxiv_2311_10892`.
 - [`Defs.lean`](Papers/arxiv_2311_10892/Defs.lean): Semi-orthogonal factors and compact eigendecompositions (`IsSemiOrthogonal`, `IsCompactEigendecomp`), Woodbury spectral filters, Gaussian/isotropic/GMM/point-cloud scores, EDM and VP-SDE closed-form trajectories and ideal denoisers, empirical moments, EDM noise schedule, and the hybrid teleportation Heun sampler.
 - [`GaussianScoreODE.lean`](Papers/arxiv_2311_10892/GaussianScoreODE.lean): Woodbury matrix inversion identities for $\sigma^2 I + S$, identification of `gaussianScore` with $\nabla_{\mathbf{x}} \log \mathcal{N}(\mathbf{x}; \mu, \sigma^2 I + S)$, orthogonal subspace decomposition, closed-form solution and uniqueness for the EDM probability flow ODE (Section 3, Eqs. 3–5; Appendix A.1), and ideal denoiser trajectory.
 - [`VPSDEGaussianODE.lean`](Papers/arxiv_2311_10892/VPSDEGaussianODE.lean): Differential schedule identity $\sigma_t \dot{\sigma}_t = \beta_t \alpha_t^2$, Woodbury inverse for $\sigma^2 I + \alpha^2 S$, closed-form solution and uniqueness for the VP-SDE probability flow ODE, and VP-SDE ideal denoiser trajectory (Appendix A.2).

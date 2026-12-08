@@ -81,7 +81,7 @@ Several equations and side conditions in `arXiv:2307.06539v1` contain minor sign
 
 | Module | Contents | Key Declarations |
 |:--- |:--- |:--- |
-| [`Papers/arxiv_2307_06539.lean`](Papers/arxiv_2307_06539/) | Umbrella export module | Re-exports all eight modules |
+| [`Papers/arxiv_2307_06539/`](Papers/arxiv_2307_06539/) | Umbrella export module | Re-exports all eight modules |
 | [`Defs.lean`](Papers/arxiv_2307_06539/Defs.lean) | Radicals, 2D gauge quantities, self-dual ODE, shooting sets | `IsAdmissibleBornParam`, `bornInfeldPotential`, `IsBogomolnyiSystem`, `IsCompressedBogomolnyi`, `domainWallRHS`, `domainWallPhaseDomain`, `domainWallField`, `domainWallPotential`, `IsDomainWallODE`, `IsHiggsToMagneticWall`, `IsMagneticToMagneticWall`, `shootingNeg`, `shootingZero`, `shootingPos` |
 | [`Section1.lean`](Papers/arxiv_2307_06539/Section1.lean) | Bogomol'nyi completion of squares, curl identity, virial identity, 1D ansatz | `covDeriv_norm_sq_decomp`, `bornInfeldHamiltonian_bogomolnyi_decomp`, `vorticityTerm_sub_fieldStrength_eq_curl`, `bogomolnyi_energy_lower_bound`, `bogomolnyi_energy_eq_iff_isBogomolnyiSystem`, `derrick_pohozaev_virial_identity`, `derrick_pohozaev_bornInfeld`, `isBogomolnyiSystem_iff_isCompressedBogomolnyi`, `isDomainWallODE_of_ansatz`, `isBogomolnyiSystem_of_isDomainWallODE` |
 | [`Section1Variational.lean`](Papers/arxiv_2307_06539/Section1Variational.lean) | Integrated vorticity vanishing from current decay; Born–Infeld Euler–Lagrange equations | `integral_vorticityTerm_sub_fieldStrength_eq_zero`, `bogomolnyi_energy_lower_bound_of_decay`, `bogomolnyi_energy_eq_iff_isBogomolnyiSystem_of_decay`, `hasDerivAt_bornInfeldPotential`, `IsBornInfeldEulerLagrange`, `isBornInfeldEulerLagrange_of_isBogomolnyiSystem` |

@@ -24,7 +24,7 @@ All mathematical statements in Nasser Heydari and Kazuo Muroi, *Similarity of Tr
 
 | Module | Paper Section | Summary |
 |:--- |:--- |:--- |
-| [`Papers/arxiv_2310_06997.lean`](Papers/arxiv_2310_06997/) | Overview | Root export module re-exporting all formalization modules |
+| [`Papers/arxiv_2310_06997/`](Papers/arxiv_2310_06997/) | Overview | Root export module re-exporting all formalization modules |
 | [`SimilarityAndIntercept.lean`](Papers/arxiv_2310_06997/SimilarityAndIntercept.lean) | Sections 2–5 | Triangle similarity (SSS, unit-ratio congruence, AAA, SAS, equilateral similarity, non-similar isosceles counterexample), both cases of Thales's intercept theorem and converse, triangle transversals, and indirect height/width surveying |
 | [`TrapezoidBisector.lean`](Papers/arxiv_2310_06997/TrapezoidBisector.lean) | Section 6 (`eq-a`, SMT No. 23 & 25) | Planar Euclidean trapezoid decomposition, triangle-similarity transversal height interpolation, and the area-bisecting transversal length formula $d = \sqrt{(a^2 + b^2)/2}$ |
 | [`SMT18.lean`](Papers/arxiv_2310_06997/SMT18.lean) | Section 6.1 (SMT No. 18) | Base-60 sexagesimal positional and fractional evaluations, planar right-triangle and transversal geometry, two-step elimination and completing-the-square derivation of the unique solution $(x, y, z, w) = (20, 30, 30, 18)$, and an explicit planar realization |

@@ -41,7 +41,7 @@ including:
 
 ### Paper Modules (`namespace Papers.arxiv_2304_01868`)
 
-- `Papers/arxiv_2304_01868.lean`: umbrella re-exporting all 11 paper modules below.
+- `Papers/arxiv_2304_01868/`: umbrella re-exporting all 11 paper modules below.
 - `Papers/arxiv_2304_01868/Defs.lean`: symmetric combinatorial permutations (`IsSymmetricPermPair`,
   `stdSymmPerm`), invertible IET permutations on `ℝ` and `[0, 1)` (`ietRealPerm`, `unitIETMap`,
   `unitIETMeasurableEquiv`, `unitIntervalMeasure`), interval involutions (`intervalInvolution`,

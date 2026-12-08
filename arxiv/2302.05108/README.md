@@ -16,7 +16,7 @@ Lean 4 formalization of Yoshimasa Matsuno, *"Multiphase solutions and their redu
 
 ## Scope
 
-- **Namespace**: All declarations are placed inside `namespace Papers.arxiv_2302_05108` and re-exported by [`Papers/arxiv_2302_05108.lean`](Papers/arxiv_2302_05108/).
+- **Namespace**: All declarations are placed inside `namespace Papers.arxiv_2302_05108` and re-exported by [`Papers/arxiv_2302_05108/`](Papers/arxiv_2302_05108/).
 - **Canonical shared carriers**: Built on `Mathlib` matrices, polynomials, complex analysis, `HasDerivAt`/`deriv`, Bochner integrals, and `CompactlySupportedContinuousMap ℝ ℝ`, together with `PaperLib` Cauchy determinant identities (`PaperLib.LinearAlgebra.Determinant.{Condensation,Cauchy,CauchyInverse}`) and the Cauchy principal-value Hilbert transform (`PaperLib.Analysis.Complex.HilbertTransform.Basic`).
 - **Source discrepancies**: Fourteen localized typographical discrepancies in `preprintR.tex` (`arXiv:2302.05108v2`) are explicitly refuted by standard-Lean-axioms counterexample theorems in `ErrataCounterexamples.lean` and `PoleHilbertBridge.lean`; their corrected statements and all downstream results are proved in full. See [Formalization Notes](#formalization-notes).
 - **Figures and concluding remarks**: Figures 1–6 in `preprintR.tex` are numerical plots illustrating modulus profiles (`|u|`) of `(3.10b)`, `(3.11b)`, `(3.12b)`, `(3.14b)`, `(4.15a)`, `(4.16a)`, `(4.7)`, and `(4.13)`; Section 5 (*Concluding remarks*) states prose research directions rather than numbered theorems.
@@ -25,7 +25,7 @@ Lean 4 formalization of Yoshimasa Matsuno, *"Multiphase solutions and their redu
 
 | Module | Source Coverage | Key Lean Declarations |
 | :--- | :--- | :--- |
-| [`Papers/arxiv_2302_05108.lean`](Papers/arxiv_2302_05108/) | Root export | Public import of all 23 leaf modules |
+| [`Papers/arxiv_2302_05108/`](Papers/arxiv_2302_05108/) | Root export | Public import of all 23 leaf modules |
 | [`DeterminantIdentities.lean`](Papers/arxiv_2302_05108/DeterminantIdentities.lean) | Sec. 1.4 (`(1.8)`–`(1.10)`), App. B (`(B.1)`–`(B.5)`) | `hirotaDt_def`, `hirotaDx_def`, `hirotaDxx_def`, `borderedMatrix`, `doubleBorderedMatrix_def`, `hasDerivAt_det`, `det_borderedMatrix`, `det_doubleBorderedMatrix_mul_det` |
 | [`Integrability.lean`](Papers/arxiv_2302_05108/Integrability.lean) | Sec. 1.1–1.2 (`(1.1a)`, `(1.2)`, `(1.3)`–`(1.6)`), App. A (`(A.1)`–`(A.30)`) | `hilbertTransform`, `hardyProjPlus`, `fnnlsResidual`, `IsFnnlsSolution`, `compatibility_fnnls_of_linearSystem`, `compatibility_conj_fnnls_of_linearSystem`, `conservedIntegral_zero_eq_A16`–`A18`, `linLaxL_eq_glLaxL`, `linLaxB_eq_glLaxB`, `conservedIntegral_eq_pow_glLaxL` |
 | [`TauFunctions.lean`](Papers/arxiv_2302_05108/TauFunctions.lean) | Sec. 2 (`(2.1)`–`(2.4)`), Lemma 2.1 first derivatives (`(2.8a)`–`(2.8b)`) | `NPhaseParams`, `IsAdmissibleNPhaseParams`, `matrixF`, `matrixG`, `tauF`, `tauG`, `nPhaseSol`, `hasDerivAt_tauF_x`, `hasDerivAt_tauF_t` |

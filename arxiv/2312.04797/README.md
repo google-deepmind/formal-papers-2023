@@ -20,7 +20,7 @@ Four statement or proof-step discrepancies found in the literal preprint text ar
 
 ## Module Map
 
-Root umbrella: [`Papers/arxiv_2312_04797.lean`](Papers/arxiv_2312_04797/) (`Papers.arxiv_2312_04797`).
+Package modules: [`Papers/arxiv_2312_04797/`](Papers/arxiv_2312_04797/) (`Papers.arxiv_2312_04797`).
 
 - [`Defs.lean`](Papers/arxiv_2312_04797/Defs.lean): Complete graph minus one edge (`completeGraphMinusEdge`), extremal diameter families $G_{n, d, r, a}$ (`graphGndra`) and $G_{n, d, t}$ (`graphGndt`), longest path length (`longestPathLength`), and diametral paths (`IsDiametralPath`, `exists_diametral_path`), together with symmetry, connectedness, diameter, and edge-deletion isomorphisms.
 - [`EquitableAndDiamThree.lean`](Papers/arxiv_2312_04797/EquitableAndDiamThree.lean): Matrix and signless Laplacian interlacing (`weyl_inequality`, `cauchy_interlacing`, `signlessLap_edge_interlacing`, `signlessLap_vertex_delete_bound`), equitable quotient matrices (`signlessQuotientMatrix`, `IsEquitableSignlessPartition`, `equitable_quotient_spectrum_subset`, and the `pawGraph` counterexample to strictly upper-triangular equitability), $G_{6, 3, 1, 1}$, $G_{6, 3, 2, 1}$, $G_{n, 3, 2, a}$, and $G_{n, 3, 2}$ spectral analyses, and the diameter-three theorem (`signlessLapEigenvalueCount_diam_three_ge_two`) with $7$-vertex sharpness witnesses (`exists_diam_three_fin_seven_sharpness_witnesses`).

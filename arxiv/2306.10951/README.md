@@ -153,7 +153,7 @@ standard Lean axioms in `Papers/arxiv_2306_10951/Tightness.lean` and
 ## Module Structure
 
 All declarations live in `namespace Papers.arxiv_2306_10951` and are exported by
-`Papers/arxiv_2306_10951.lean`:
+`Papers/arxiv_2306_10951/`:
 
 | Module | Contents |
 |:--- |:--- |

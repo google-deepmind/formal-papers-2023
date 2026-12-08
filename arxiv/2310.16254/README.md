@@ -60,7 +60,7 @@ Four minor statement discrepancies in the source preprint are documented with co
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv-2310.16254.lean` | Root umbrella module re-exporting all submodules |
+| `Papers/arxiv_2310_16254/` | Root umbrella module re-exporting all submodules |
 | `Papers/arxiv-2310.16254/Defs.lean` | Core definitions (`metricProj`, `HasGateauxDirDerivAt`, `internalPoints`, `cuticlePoints`, `IsConeAt`, `dualConeAt`, `outwardDirs`, `inwardDirs`) and `Proposition 1.1` |
 | `Papers/arxiv-2310.16254/InverseAndGeneral.lean` | Section 1 (`(1.1)`–`(1.3)`), Section 2 (`Lemma 2.1`–`Corollary 2.1`), Section 3 (`Proposition 3.1`–`Proposition 3.3`) |
 | `Papers/arxiv-2310.16254/BallsAndBases.lean` | Section 4 (`Lemma 4.1`, `Theorem 4.1`, `Corollary 4.1`) and Section 5 (`Proposition 5.1`, `Lemma 5.1`, `Lemma 5.2`, `Corollary 5.1`, `Theorem 5.1`) |

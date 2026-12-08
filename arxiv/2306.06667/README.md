@@ -28,7 +28,7 @@ Minor typographical and computational discrepancies found in `arXiv:2306.06667v2
 
 ## Module Map
 
-- `Papers/arxiv_2306_06667.lean`: umbrella module re-exporting all ten submodules.
+- `Papers/arxiv_2306_06667/`: umbrella module re-exporting all ten submodules.
 - `Papers/arxiv_2306_06667/Defs.lean`: Calabi--Yau weights, monomials, resonance transformations, weight-one multiplicity, distinct-weight graded invertibility, Jacobian resonance generators, and `SatisfiesWeakKeyEquation`.
 - `Papers/arxiv_2306_06667/Orbifold.lean`: `weightedHypersurface`, graded scheme isomorphisms, diagonal symmetries, `IsAdmissibleOrbifoldGroup`, glued quotient `calabiYauOrbifold`, equivariant orbifold descent, `torusChartOpen`, and torus-chart birationality.
 - `Papers/arxiv_2306_06667/BivariateLoop.lean`: general Fermat Key-equation equivalence, parameter-to-equation count, and general bivariate loop-to-Fermat existence for all $n \ge 3$.

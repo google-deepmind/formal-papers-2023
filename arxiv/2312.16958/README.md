@@ -57,7 +57,7 @@ All results in `Papers.arxiv_2312_16958` are proved unconditionally under standa
 
 ## Module Overview
 
-All declarations are exported via `Papers/arxiv_2312_16958.lean` inside `namespace Papers.arxiv_2312_16958`:
+All modules live under `Papers/arxiv_2312_16958/` inside `namespace Papers.arxiv_2312_16958`:
 
 - `Papers/arxiv_2312_16958/Defs.lean`: Linear pentagon equation $S_{12} S_{13} S_{23} = S_{23} S_{12}$, Kashaev–Sergeev pullback equivalence on $F^{X \times X} \simeq F^X \otimes_F F^X$, set-theoretical pentagon equation $s_{23} s_{13} s_{12} = s_{12} s_{23}$ and semigroup characterization `(P1)`/`(P2)`, isomorphisms (`PESolution.Equiv`, `PESolution.Isomorphic`), opposite bijective PE solutions $s^{\mathrm{op}} = \tau \circ s^{-1} \circ \tau$, foundational examples (Militaru maps, idempotent endomorphisms, three-element null semigroup, permutation–group solutions), elementary monoid identities (Lemma 1.7), and commutative/cocommutative PE definitions.
 - `Papers/arxiv_2312_16958/GroupsAndMatchedProduct.lean`: Zakrzewski–Baaj–Skandalis bijective PE solutions on exact group factorizations $G = HK$ and their left-group semigroup isomorphisms, Kashaev–Sergeev subsemigroup construction (Proposition 1.4), normal-subgroup/transversal classification of PE solutions on groups (Theorem 1.5), uniqueness of the Kac–Takesaki solution among bijective group PE solutions, the $\mathrm{Sym}_n / A_n$ example (Example 1.6), matched quadruples and matched products $s \bowtie t$ (Definition 1.8 and Theorem 1.9), and the three-element monoid matched-product analysis (Example 1.10).

@@ -12,7 +12,7 @@ All definitions, constructions, classifications, group-chain theorems, subspace 
 
 ### `Papers/arxiv-2303.06467/`
 
-- [`Papers/arxiv-2303.06467.lean`](Papers/arxiv_2303_06467/) — root umbrella module re-exporting all submodules below.
+- [`Papers/arxiv_2303_06467/`](Papers/arxiv_2303_06467/) — root umbrella module re-exporting all submodules below.
 - [`Defs.lean`](Papers/arxiv_2303_06467/Defs.lean) — named permutations in `Equiv.Perm (Fin 4)`, `permMatrices`, `onePlusPermThree`, `symbolicPermutativeFour`, block templates `opmBlock*`/`opmMat*`, parametric families `opmFourX`, `opmFourY`, `opmFourZ` and subfamilies `opmFour{X,Y,Z}_{1..4}`, and trigonometric families `opmFour{X,Y,Z}₁Trig`.
 - [`PermSubspace.lean`](Papers/arxiv_2303_06467/PermSubspace.lean) — normalized `4 × 4` Hadamard matrix `hadamardFour`, six-fold Hadamard-orthogonal partition `permPartitionSix`, 10-element basis `permBasisB`, direct-sum decomposition `⨆ k : Fin 5, permSubspaceL R k = permSpan (Fin 4) R`, block direct sums `blockOneThree` and `blockTwoTwo`, exceptional orthogonal classes `opmClassC₁`/`opmClassC₂`/`opmClassCBar₁`/`opmClassCBar₂`, and Conclusion matrix `conclusionMatrixM`.
 - [`SymbolicReduction.lean`](Papers/arxiv_2303_06467/SymbolicReduction.lean) — reduced four-permutation Latin-square patterns `matPatternK`/`matPatternX`/`matPatternY`/`matPatternZ`, commutative-ring backward soundness, polynomial varieties, marginal column-sum identities, and repeated-entry row reductions.

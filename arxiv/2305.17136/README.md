@@ -25,7 +25,7 @@ Lean 4 formalization of **A simple approach to nonlinear nonholonomic systems wi
 
 | File | Scope & Source Sections |
 | :--- | :--- |
-| [`Papers/arxiv_2305_17136.lean`](Papers/arxiv_2305_17136/) | Root export module importing all 15 leaf modules |
+| [`Papers/arxiv_2305_17136/`](Papers/arxiv_2305_17136/) | Root export module importing all 15 leaf modules |
 | [`AmbientMechanics.lean`](Papers/arxiv_2305_17136/AmbientMechanics.lean) | §2.1 ambient $\mathbb{R}^{3N}$ particle system (Eqs. (1), (41)), holonomic parametrization (Eqs. (5)–(6)), constraint independence (Eqs. (3), (9)), §2.3 linear constraints (Eqs. (31)–(32)), Remark 4 degree-$p$ affine constraints (Eqs. (38)–(39)) |
 | [`VirtualDisplacements.lean`](Papers/arxiv_2305_17136/VirtualDisplacements.lean) | §3 d'Alembert's principle (Eq. (40)), ideal constraints (Eq. (42)), `(HC)`/`(LNC)`/`(NNC)` virtual displacements (Eq. (43)), Četaev subspace pushforward/lift correspondence, Remark 5 (Eq. (44)), projected equations (Eq. (45)) |
 | [`KineticProjection.lean`](Papers/arxiv_2305_17136/KineticProjection.lean) | §3.1 kinetic energy (Eq. (46), Remark 6 Eqs. (49)–(50)), restricted kinetic energy $T^*$ (Eqs. (48), (51)), Lagrangian projection identity (Eq. (47)) |

@@ -42,7 +42,7 @@ where $p > 1$, $R \ge 1$, $(f, g) \in C^2(\mathbb{R}) \times C^1(\mathbb{R})$ ar
 
 | Module | Source Correspondence | Key Declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2306_07070.lean` | Root umbrella | Re-exports all 14 formalization modules |
+| `Papers/arxiv_2306_07070/` | Root umbrella | Re-exports all 14 formalization modules |
 | `Papers/arxiv_2306_07070/SlabDomains.lean` | Eqs. (1.1), (2.1)–(2.2) | `slab`, `waveCone`, `tsupport_subset_abs_le_iff`, `IsClassicalSolution`, `IsClassicalSolution.comp_sub_space` |
 | `Papers/arxiv_2306_07070/SlabCalculus.lean` | Sections 2–3 regularity | `contDiffOn_one_slab_iff_partials`, `contDiffOn_two_slab_of_c1_partials`, `deriv_derivWithin_slab_comm`, `IsClassicalSolution.pde_eq_Icc` |
 | `Papers/arxiv_2306_07070/FreeWave.lean` | Eqs. (2.4), (2.7), (2.10), (2.13) | `freeWave`, `freeWave_eq_dAlembert`, `freeWaveT`, `freeWaveX`, `freeWaveXT`, `deriv_deriv_freeWave` |

@@ -29,7 +29,7 @@ General conforming planar Sobolev and nodal-interpolation prerequisites extracte
 
 ## Module Structure
 
-- [`Papers/arxiv-2309.09660.lean`](Papers/arxiv_2309_09660/): Root module re-exporting all formalization modules under `Papers.arxiv_2309_09660`.
+- [`Papers/arxiv_2309_09660/`](Papers/arxiv_2309_09660/): Root module re-exporting all formalization modules under `Papers.arxiv_2309_09660`.
 - [`MacroElement.lean`](Papers/arxiv_2309_09660/MacroElement.lean): Hsieh–Clough–Tocher (HCT) 3-split (`hctSubTriangle`, `hctMesh`, `hctRefinedMesh`), boundary trace space $\mathbb{B}_k(\partial K)$ (`boundaryPolySpace`, Eq. (1.3)), local HCT space $\mathbb{V}_k(K)$ (`hctLocalSpace`, Eq. (1.7), Figure 1), barycentric center hat $\phi_{\mathbf{x}_0}$ (`hctBarycenterHat`, `hctBarycenterMul`, Eq. (2.6), Figure 2), and local gradient projection $\Pi^\nabla_K$ (`localHctGradInterp`, Eq. (1.8), Eq. (2.1)).
 - [`BoundaryElimination.lean`](Papers/arxiv_2309_09660/BoundaryElimination.lean): Simplicial frontier and facet traces, weak Laplacian `HasWeakLaplacian`, local virtual element space $\tilde{V}_k(K)$ (`localVemSpace`, `localVemSpaceEquiv`), and local injectivity of $\Pi^\nabla_K$ (`localHctGradInterp_injective_on_localVemSpace`).
 - [`GlobalHctMesh.lean`](Papers/arxiv_2309_09660/GlobalHctMesh.lean): Global HCT macro-mesh (`globalHctMesh`), conforming zero-boundary HCT space (`globalHctZeroSpace`), canonical Sobolev/L² embeddings (`globalHctZeroToW1p`, `globalHctZeroToW1p0`, `globalHctZeroToL2`), Lagrange inclusion (`lagrangeZeroToGlobalHctZero`), and edge-compatible gluing (`globalHctZeroOfLocalFamily`).

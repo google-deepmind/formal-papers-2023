@@ -240,7 +240,7 @@ Kara, *"Singular Minimal Ruled Surfaces"* (`arXiv:2308.05499v1`,
 
 | Module | Source Section | Key Declarations |
 |:--- |:--- |:--- |
-| [`../arxiv_2308_05499.lean`](Papers/arxiv_2308_05499/) | Umbrella | Exports all 11 modules below |
+| [`Papers/arxiv_2308_05499/`](Papers/arxiv_2308_05499/) | Umbrella | Exports all 11 modules below |
 | [`EuclideanPrelim.lean`](Papers/arxiv_2308_05499/EuclideanPrelim.lean) | Sec. 1 & Sec. 2 (Euclidean) | `euclideanHalfSpace`, `potentialAlphaEnergy`, `IsSingularMinimalOn`, `IsPlanarAlphaCatenary`, `IsAlphaCatenaryInPlane`, `ruledSurface`, `IsAlphaCatenaryCylinderOn`, `isSingularMinimalOn_catenaryCylinder` |
 | [`LorentzPrelim.lean`](Papers/arxiv_2308_05499/LorentzPrelim.lean) | Sec. 2 ($\mathbb{L}^3$ vectors/subspaces) | `lorentzInner`, `lorentzNorm`, `lorentzHalfSpace`, `IsSpacelikeVec3`, `IsTimelikeVec3`, `IsLightlikeVec3`, `timelikeCone`, `hyperbolicAngle`, `lorentzOrthogonal`, subspace duality |
 | [`LorentzSurfaces.lean`](Papers/arxiv_2308_05499/LorentzSurfaces.lean) | Sec. 2 ($\times_L$, $I, II$, $H$, Eq. (3)) | `det3`, `lorentzCross`, `lorentzE`/`F`/`G`, `lorentzMeanCurvature`, `IsAlphaSingularMaximalOn`, `SatisfiesLorentzAuxEqOn`, `isAlphaSingularMaximalOn_iff_satisfiesLorentzAuxEqOn`, `isSingularMinimalOn_iff_euclideanAuxEqOn`, `not_isAlphaSingularMaximalOn_one_lorentzCatenaryCylinder` |

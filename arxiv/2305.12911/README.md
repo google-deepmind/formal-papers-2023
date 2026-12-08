@@ -56,7 +56,7 @@ A few typographical symbol slips in `template.tex` carry unambiguous mathematica
 
 ## Scope
 
-This formalization covers all analytical mathematical content of Sections 2–6.2 in compiled `template.tex` (`\end{document}` at line 1073), proved under standard Lean axioms inside `namespace Papers.arxiv_2305_12911` and exported by [`Papers/arxiv_2305_12911.lean`](Papers/arxiv_2305_12911/):
+This formalization covers all analytical mathematical content of Sections 2–6.2 in compiled `template.tex` (`\end{document}` at line 1073), proved under standard Lean axioms inside `namespace Papers.arxiv_2305_12911` and exported by [`Papers/arxiv_2305_12911/`](Papers/arxiv_2305_12911/):
 
 - **Axiom profile**: Standard Lean axioms only (`propext`, `Classical.choice`, `Quot.sound`); zero custom or external axioms are introduced.
 - **Unformalized numerical plots**: Section 6.1 references two MATLAB-generated numerical plots (`Figure1.png`, `Figure2.png`) and an inline author icon (`orcid.png`) that are absent from the source distribution. The numerical figures themselves are not formalized, while every analytical equation and boundary limit discussed in Section 6.1 (eqs. 44–55) is formalized.

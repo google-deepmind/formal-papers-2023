@@ -31,7 +31,7 @@ None.
 
 ## Module Map
 
-- [Papers/arxiv_2311_16178.lean](Papers/arxiv_2311_16178/) — root export module (`Papers.arxiv_2311_16178`).
+- [Papers/arxiv_2311_16178/](Papers/arxiv_2311_16178/) — root export module (`Papers.arxiv_2311_16178`).
 - [Papers/arxiv_2311_16178/DomainOptimization.lean](Papers/arxiv_2311_16178/DomainOptimization.lean) — definitions and optimization of $\Phi$ on $\Omega$ and $\Psi$.
 - [Papers/arxiv_2311_16178/GrunskyReductions.lean](Papers/arxiv_2311_16178/GrunskyReductions.lean) — Taylor/Lebedev specializations and Grunsky modulus reductions for $\gamma_2, \gamma_3, \gamma_4$.
 - [Papers/arxiv_2311_16178/MainResults.lean](Papers/arxiv_2311_16178/MainResults.lean) — main bounds (`theorem_one`), conjecture reduction (`logCoeffDiffConjecture_iff_ge_five`), and intended-domain / non-univalent benchmarks.

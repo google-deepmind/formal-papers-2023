@@ -76,7 +76,7 @@ counterexamples and adjusted formulations in [Formalization Notes](#formalizatio
 
 ## Module Map
 
-- [`Papers/arxiv_2309_04365.lean`](Papers/arxiv_2309_04365/): root module re-exporting the formalization.
+- [`Papers/arxiv_2309_04365/`](Papers/arxiv_2309_04365/): root module re-exporting the formalization.
 - [`Papers/arxiv_2309_04365/Spaces.lean`](Papers/arxiv_2309_04365/Spaces.lean): rod geometry constants, pinned Hilbert Sobolev spaces `V₁`, `V₂`, product space `V`, and endpoint trace bounds.
 - [`Papers/arxiv_2309_04365/ModelAndSpaces.lean`](Papers/arxiv_2309_04365/ModelAndSpaces.lean): Carathéodory elasticity and spring hypotheses, variational operators, strong Problem `𝒫`, and integration-by-parts derivation of `𝒫_V`.
 - [`Papers/arxiv_2309_04365/WellPosedness.lean`](Papers/arxiv_2309_04365/WellPosedness.lean): linear elasticity and piecewise-linear spring realizations, Theorem 4, weak solvability of `𝒫`, and product-coercivity counterexample.

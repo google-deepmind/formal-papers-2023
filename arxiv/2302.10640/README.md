@@ -55,4 +55,4 @@ All declarations live strictly inside `namespace Papers.arxiv_2302_10640` and ar
 6. **[`Papers/arxiv_2302_10640/ProjectiveModel.lean`](Papers/arxiv_2302_10640/ProjectiveModel.lean)** — Section 2 (`main.tex` lines 96–120):
    - Closed immersion of the projective Weierstrass cubic `W.projModel` into `ℙ²_R` (`projModelGradedHom`, `ker_projModelGradedHom`, `projModelClosedImmersion`), geometric elliptic-curve predicate `IsEllipticCurveOver`, **Proposition 1** (`prop_weierstrass_forward`, `prop_weierstrass_converse`, `prop_weierstrass`), discriminant smoothness criterion `isEllipticCurveOver_projModel_iff_Δ_ne_zero`, and witnesses in characteristics `2`, `3`, and `0`.
 
-7. **[`Papers/arxiv_2302_10640.lean`](Papers/arxiv_2302_10640/)** — root re-export module `Papers.arxiv_2302_10640`.
+7. **[`Papers/arxiv_2302_10640/`](Papers/arxiv_2302_10640/)** — root re-export module `Papers.arxiv_2302_10640`.

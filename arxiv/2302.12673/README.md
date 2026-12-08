@@ -36,7 +36,7 @@ This formalization establishes the complete phase-space theory of the one-dimens
 ## Modules
 
 ### Paper Modules (`Papers/arxiv_2302_12673/`)
-- `Papers/arxiv_2302_12673.lean` — Top-level umbrella re-exporting all modules in `namespace Papers.arxiv_2302_12673`.
+- `Papers/arxiv_2302_12673/` — Top-level umbrella re-exporting all modules in `namespace Papers.arxiv_2302_12673`.
 - [`WignerTransform.lean`](Papers/arxiv_2302_12673/WignerTransform.lean) — Configuration-space Wigner transform, uniform bound, and Weyl characteristic equivalence.
 - [`WignerGaussian.lean`](Papers/arxiv_2302_12673/WignerGaussian.lean) — Momentum representation, `TauCeti.Symbol.wignerTau` bridge, marginals, and Gaussian Wigner functions.
 - [`CanonicalOscillator.lean`](Papers/arxiv_2302_12673/CanonicalOscillator.lean) — Canonical harmonic oscillator eigenfunctions, Wigner distributions, and Hermite differential operators.

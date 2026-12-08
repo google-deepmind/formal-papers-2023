@@ -51,7 +51,7 @@ In Example 4.6 (`main.tex`), the text specifies $r = 6, u = 2, l = 0, s = 10$, w
 
 | Module | Source Section | Contents |
 |:--- |:--- |:--- |
-| [Papers/arxiv_2310_20497.lean](Papers/arxiv_2310_20497/) | Root export | Re-exports all modules of `Papers.arxiv_2310_20497` |
+| [Papers/arxiv_2310_20497/](Papers/arxiv_2310_20497/) | Root export | Re-exports all modules of `Papers.arxiv_2310_20497` |
 | [CanonicalBasis.lean](Papers/arxiv_2310_20497/CanonicalBasis.lean) | Section 2 | GRS duality, Patterson squaring, Bardet–Mora–Tillich decomposition, scalar-extension commutation, congruence invariance, matrix-code dimension, MinRank predicates, block decomposition, canonical basis $\mathcal{A}$ |
 | [GoppaRepresentation.lean](Papers/arxiv_2310_20497/GoppaRepresentation.lean) | Section 3 | `IsGoppaRepresentation`, Lagrange interpolation criterion, Proposition 3.3 (affine characterization of Möbius pairs), full-support invariance, normalized affine orbit ratio $q^{-m}$ |
 | [StructuredMatrices.lean](Papers/arxiv_2310_20497/StructuredMatrices.lean) | Section 4 | Types 1–4 structured matrices in $\mathscr{C}_{\mathrm{mat}}(\mathcal{A})$, exact rank formulas, and linear dependency remarks (Remarks 4.2, 4.3, 4.4) |

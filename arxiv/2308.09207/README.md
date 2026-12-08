@@ -50,7 +50,7 @@ The items below record mathematical discrepancies in `main_aos.tex` (`arXiv:2308
 
 | Source section / appendix | Module | Key declarations |
 |:--- |:--- |:--- |
-| Root export | [`Papers/arxiv_2308_09207.lean`](Papers/arxiv_2308_09207/) | Re-exports all 21 paper modules |
+| Root export | [`Papers/arxiv_2308_09207/`](Papers/arxiv_2308_09207/) | Re-exports all 21 paper modules |
 | Sec. 1.1 | [`StochasticOrder.lean`](Papers/arxiv_2308_09207/StochasticOrder.lean) | `IsLittleOUniform`, `IsBigOUniform`, `IsLittleORateUniform`, `IsBigORateUniform`, `ENNReal` variants |
 | App. A, Sec. 5 theory | [`UniformLimitTheorems.lean`](Papers/arxiv_2308_09207/UniformLimitTheorems.lean) | `TendstoUniformStdNormalCdf`, `tendstoUniformStdNormalCdf_inv_sqrt_smul_sum`, `isLittleOUniform_inv_mul_sum`, `TendstoUniformStdNormalCdf.inv_matrix_mul_of_isLittleOUniform`, `opNorm_cfc_sqrt_sub_le` |
 | App. D, Sec. 4.2.2 | [`ScoreDensityBounds.lean`](Papers/arxiv_2308_09207/ScoreDensityBounds.lean) | `univariateScore`, `le_two_mul_sqrt_two_mul_of_abs_deriv_univariateScore_le`, `hasSubgaussianMGF_integral_abs_rpow_le_mul_Gamma`, `hasSubgaussianMGF_integral_exp_sq_div_le` |

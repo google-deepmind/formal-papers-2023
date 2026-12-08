@@ -68,7 +68,7 @@ Minor statement/proof-bound discrepancies in the preprint (use of wide vs. prope
 
 | Module | Source Coverage | Key Public Declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2301_05431.lean` | Root umbrella | Re-exports all eight submodules |
+| `Papers/arxiv_2301_05431/` | Root umbrella | Re-exports all eight submodules |
 | `Papers/arxiv_2301_05431/Defs.lean` | `eq.1.2`, `eq.2.32`, §1/§2/§4 class numbers | `IsSol`, `isSol_terai_base`, `properClassNumber`, `wideClassNumber`, `properClassNumber_eq_wideClassNumber_or_two_mul`, `fundOne_isLeast_pell` |
 | `Papers/arxiv_2301_05431/PolyBounds.lean` | `lem.2.1`, `eq.2.1`, `lem.2.2` | `lemma2_1`, `polyPosThreshold`, `lem22Bound`, `lemma2_2` |
 | `Papers/arxiv_2301_05431/PolyEquations.lean` | `lem.2.3` (`eq.2.15`–`eq.2.22`) | `eq2_15_no_sol`–`eq2_22_no_sol`, `lemma2_3`, `eq2_15_lem22Bound`–`eq2_22_lem22Bound`, `eq2_16_twoG_sub_R_threshold_ne_one`–`eq2_22_twoG_sub_R_threshold_ne_one` |

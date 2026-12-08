@@ -61,7 +61,7 @@ Under Definition 1.1, a $k$-isospectral subgraph $\tilde{G} = ([n], \tilde{E}, \
 
 ## Mathematical Scope & Verification
 
-This directory formalizes the definitions, lemmas, propositions, theorems, corollaries, spectral tables, and worked examples of *"Spectrahedral Geometry of Graph Sparsifiers"* (`arXiv:2306.06204v1`) in Lean 4 inside `namespace Papers.arxiv_2306_06204`, exported via `Papers/arxiv-2306.06204.lean`.
+This directory formalizes the definitions, lemmas, propositions, theorems, corollaries, spectral tables, and worked examples of *"Spectrahedral Geometry of Graph Sparsifiers"* (`arXiv:2306.06204v1`) in Lean 4 inside `namespace Papers.arxiv_2306_06204`, exported via `Papers/arxiv_2306_06204/`.
 
 - **Axiomatic foundation**: All declarations are proved under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero custom axioms, zero megatheorems, and zero `sorry`s.
 - **Canonical carriers**: Graph Laplacians, conic PSD geometry, polyhedral faces, and graph families are stated on shared upstream carriers:

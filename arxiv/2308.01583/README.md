@@ -157,7 +157,7 @@ literal unedited formulas, and documents each discrepancy in `## Formalization N
 
 ## Module Map
 
-- `Papers/arxiv_2308_01583.lean` — root umbrella module re-exporting all 16 submodules.
+- `Papers/arxiv_2308_01583/` — root umbrella module re-exporting all 16 submodules.
 - `Papers/arxiv_2308_01583/Defs.lean` — core integral family $I(a, p, q, r)$ (`paperI`), polylog
   constant $W(3)$ (`paperW3`), fractional harmonic numbers $H_x$ (`fracHarmonic`), and Section 1
   identities (`1-6.05.tex`, lines 125–180).

@@ -121,7 +121,7 @@ the similarity identity) are stated explicitly where needed.
 
 ## Module Map
 
-- [`Papers/arxiv_2309_12663.lean`](Papers/arxiv_2309_12663/): top-level umbrella importing all six
+- [`Papers/arxiv_2309_12663/`](Papers/arxiv_2309_12663/): top-level umbrella importing all six
   paper modules.
 - [`Papers/arxiv_2309_12663/GeneralAlgebra.lean`](Papers/arxiv_2309_12663/GeneralAlgebra.lean): Section 2 — completely antisymmetric 3-tensor
   `IsCompletelyAntisym`, position-dependent commutator `HasPositionDepCommutator`, $D$-dimensional

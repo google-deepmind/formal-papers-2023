@@ -120,7 +120,7 @@ This note documents mathematical discrepancies between the compiled LaTeX source
 
 ## Module Overview
 
-- **`Papers/arxiv_2305_18168.lean`**: Root import module exporting all six sections under `namespace Papers.arxiv_2305_18168`.
+- **`Papers/arxiv_2305_18168/`**: Root import module exporting all six sections under `namespace Papers.arxiv_2305_18168`.
 - **`Papers/arxiv_2305_18168/LaxSystem.lean`**:
   - Definitions: `spatialLaxMatrix`, `temporalLaxMatrix`, `oneParamDiscreteCMEq`, `standardDiscreteCMEq`, `continuousRationalCMEq`, `continuousRationalRSEq`, `discreteRationalRSEq`, `forwardSeparationParam`, `backwardSeparationParam`.
   - Theorems: `lax_compat_iff_separation`, `lax_compat_imp_separationParam`, `lax_compat_twoStep_imp_oneParamDiscreteCM`, `rigidShift_lax_compat_of_nonvanishing`, `temporal_commutativity_iff_separation`, `forwardCornerEq_of_separationParams`, `backwardCornerEq_of_separationParams`, `repaired_corner_compat`, `oneParamDiscreteCMEq_compat`, `literal_corner_eqs_force_param_eq`, `rs_interaction_kernel_eq`, `tendsto_oneParamDiscreteCM_zero`, `tendsto_continuousRationalRS_zero`, `continuousRationalRS_unscaled_limit_free`.

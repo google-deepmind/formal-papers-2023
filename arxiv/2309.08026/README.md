@@ -2,7 +2,7 @@
 
 > This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
 
-Lean 4 formalization of Longmei Shu and Feng Fu, *Determinants of successful mitigation in coupled social-climate dynamics* (`arXiv:2309.08026v1`, `elsarticle-template-num.tex`), housed in `namespace Papers.arxiv_2309_08026` and exported by `Papers/arxiv_2309_08026.lean`.
+Lean 4 formalization of Longmei Shu and Feng Fu, *Determinants of successful mitigation in coupled social-climate dynamics* (`arXiv:2309.08026v1`, `elsarticle-template-num.tex`), housed in `namespace Papers.arxiv_2309_08026` and exported by `Papers/arxiv_2309_08026/`.
 
 ## Source & Attribution
 
@@ -35,7 +35,7 @@ This formalization establishes the analytical model, equilibrium formulas, bifur
 
 | Module | Role |
 | :--- | :--- |
-| `Papers/arxiv_2309_08026.lean` | Umbrella export importing all 9 modules below |
+| `Papers/arxiv_2309_08026/` | Umbrella export importing all 9 modules below |
 | `Papers/arxiv_2309_08026/Defs.lean` | Physical/social parameters, vector fields, equilibria, two-phase trajectory predicate `IsCoupledTrajectory`, and outcome predicates |
 | `Papers/arxiv_2309_08026/HumanReplicator.lean` | Replicator payoffs, canonical bridge to `GameTheory.replicatorVecField`, perceived temperature rise, and steady-state equilibrium $x^*(T_c)$ |
 | `Papers/arxiv_2309_08026/UncoupledForest.lean` | Constant-growth forest dieback ODE (`Eq. (forest)`), Figure 1 equilibria/stability, and cubic level-set API for $\phi(v, T_v) = c$ |

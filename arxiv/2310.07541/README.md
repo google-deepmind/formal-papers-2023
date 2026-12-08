@@ -90,4 +90,4 @@ The notes below record five localized typographical or algebraic discrepancies i
 | Section 4 & Section 6 | `Papers/arxiv-2310.07541/DiskZernike.lean` | Classical and scaled disk Zernike polynomials, unit-disk orthogonality, lowering $R^{(2)}_{m,(0)}$, single-band Laplacian $\tilde{D}^{(2)}_{m,(0)}$ |
 | Section 6 (spectral element $A_m$ and Lanczos tau) | `Papers/arxiv-2310.07541/SpectralElement.lean` | Two-element matrix $A_m$ ($j=1$ repair), Lanczos tau elimination, strong-form PDE soundness, nonsingularity |
 | Section 7 (Sections 7.2–7.4) | `Papers/arxiv-2310.07541/ManufacturedSolutions.lean` | Gaussian bump and piecewise $C^1$ manufactured solutions for discontinuous Poisson/Helmholtz benchmarks |
-| Top-level re-export | `Papers/arxiv-2310.07541.lean` | Re-exports all paper modules under `Papers.arxiv_2310_07541` |
+| Top-level re-export | `Papers/arxiv_2310_07541/` | Re-exports all paper modules under `Papers.arxiv_2310_07541` |

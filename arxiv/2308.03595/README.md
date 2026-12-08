@@ -23,7 +23,7 @@ Formalized in Lean 4 (`v4.36.0`, `module` system) under `namespace Papers.arxiv_
 
 ## Module Map
 
-- [`Papers/arxiv_2308_03595.lean`](Papers/arxiv_2308_03595/) — Umbrella re-export module.
+- [`Papers/arxiv_2308_03595/`](Papers/arxiv_2308_03595/) — Umbrella re-export module.
 - [`Defs.lean`](Papers/arxiv_2308_03595/Defs.lean) — CSP instances (`CspInstance`), conflict graphs (`ConflictSpec`), valid patterns (`ValidPattern`), Set Covering Formulation (`SCF`), weak Subset-Row Inequalities (`sriTriples`, `sriPatterns`), Master LP (`LM`) weak/strong duality, Rank-1 Chvátal–Gomory closure membership, reduced costs, Ryan–Foster affinity (`affinity`), Vance et al. (1994) binary integrality, and a non-binary fractional counterexample.
 - [`ConflictPropagation.lean`](Papers/arxiv_2308_03595/ConflictPropagation.lean) — Swap equivalence (`SolutionEquiv`, `definition::equivalance`), grouped-by-size left/right conflict propagation (`groupedBranchLeft`, `groupedBranchRight`, `definition::scheme`), Claims 1–3, conflict propagation soundness (`conflict_propagation_soundness`, `lemma::propagation`), and a concrete same-size superitem collision witness.
 - [`NumericSafetyAndCRG.lean`](Papers/arxiv_2308_03595/NumericSafetyAndCRG.lean) — Scaled integer and diminished duals (`scaledDual`, `diminishedDual`), numerically safe lower bound `zSafe`, 64-bit integer overflow guard (`overflow_guard_pricer`, `overflow_guard_literal_16384_unsound`), KP-T-C pricing equivalence (`kptc_min_eq_min_reducedCost`), KP dynamic programming bound and multiple-pattern enumeration (`alg::enumeration`), SRI clique-cut bound lemma (`lemma:clique`), and root waste optimality (`rule::root`, `lemma:root`).

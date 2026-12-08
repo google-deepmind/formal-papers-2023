@@ -85,7 +85,7 @@ Regression for High-Dimensional Data* (`arXiv:2312.00130v2`).
   (`theorem1_joint_nonvacuity_witness`), and Case-1 positivity counterexamples
   (`theorem1_cTh1Main_not_pos_without_two_mul_lt`,
   `theorem1_cTh1WithExactRem_not_pos_without_two_mul_lt`).
-- [../arxiv_2312_00130.lean](Papers/arxiv_2312_00130/): Top-level module re-exporting all six
+- [Papers/arxiv_2312_00130/](Papers/arxiv_2312_00130/): Top-level module re-exporting all six
   submodules.
 
 ## Formalization Notes

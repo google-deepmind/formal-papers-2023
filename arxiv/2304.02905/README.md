@@ -91,7 +91,7 @@ Notes on literal discrepancies and MATLAB-tabulated observation refutations disc
 
 ## Module Map
 
-- [`Papers/arxiv_2304_02905.lean`](Papers/arxiv_2304_02905/) — root export importing all nine formalization modules.
+- [`Papers/arxiv_2304_02905/`](Papers/arxiv_2304_02905/) — root export importing all nine formalization modules.
 - [`Defs.lean`](Papers/arxiv_2304_02905/Defs.lean) — `unitaryAdditionCayleyGraph`, `alphaEnergy`, `IsAlphaBorderenergeticAt`/`IsAlphaBorderenergetic`, `IsAlphaHyperenergeticAt`/`IsAlphaHyperenergetic`/`IsStrictAlphaHyperenergetic`, regularity/complete-graph/isomorphism energy APIs, and Figure 1 ($G_9$) edge checks.
 - [`BasicGraphProps.lean`](Papers/arxiv_2304_02905/BasicGraphProps.lean) — regularity of `unitaryCayleyGraph` (Definition 2.1), Theorem 2.1 ($G_n \simeq X_n \iff$ even $n$), Theorem 2.2 (degrees), Corollary 2.3 (edge counts), connectedness of $G_n$ and disconnectedness of $\overline{G_{p^m}}$, Zagreb indices, squared Frobenius norms, and refutation of the complement Zagreb index formula in `UACG.tex:720`.
 - [`IlicPrelims.lean`](Papers/arxiv_2304_02905/IlicPrelims.lean) — Theorems 2.4–2.5 (Ilić's energy formulas for $X_n$ and $\overline{X_n}$), Theorem 2.6 (descending Weyl inequalities), left-circulant DFT spectrum, Schur complements (Lemma 2.9), coronals (Definition 2.3 and Lemma 2.10), and Bapat's Kronecker polynomial formula (Lemma 2.11).

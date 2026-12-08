@@ -57,7 +57,7 @@ The formalization states all results on shared carriers from `Mathlib`, `TauCeti
 
 ## Module Map & Source Correspondence (`arXiv:2303.15129v1`)
 
-- `Papers/arxiv_2303_15129.lean`: Root export module for `Papers.arxiv_2303_15129`.
+- `Papers/arxiv_2303_15129/`: Root export module for `Papers.arxiv_2303_15129`.
 - `Papers/arxiv_2303_15129/Basic.lean` — **Section 2 (Preliminaries)**:
   - Classical frame reconstruction, canonical dual bounds, tight frames, and painless RKHS multiplier bounds (`hasSum_frame_reconstruction_left`, `hasSum_frame_reconstruction_right`, `canonicalDualFrame_bounds`, `frameOperator_canonicalDualFrame`, `IsDualFrame`, `painlessFrame_exists_real_multiplier`).
   - Theorem 2.1: `hilbertFrame_char_tfae`, `rieszBasis_char_tfae`, `moorePenrose_frameSynthesis`, `moorePenrose_frameAnalysis`, `rieszBasis_synthesis_inv`, `rieszBasis_analysis_inv`.

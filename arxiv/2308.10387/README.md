@@ -88,7 +88,7 @@ setting. Shoji's basis theorem (cited as Theorem 2.3 in the paper) is also prove
 scratch via the Sakamoto-Shoji representation.
 
 All declarations live strictly inside `namespace Papers.arxiv_2308_10387` and are exported by
-`Papers/arxiv_2308_10387.lean`.
+`Papers/arxiv_2308_10387/`.
 
 ## Module Map
 

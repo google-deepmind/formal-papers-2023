@@ -33,7 +33,7 @@ This formalization covers the algebraic and variational geometry of cyclic homog
 
 | Module | Paper Section | Key Declarations |
 |:--- |:--- |:--- |
-| [`Papers/arxiv_2304_01034.lean`](Papers/arxiv_2304_01034/) | Umbrella | Re-exports all eight paper modules |
+| [`Papers/arxiv_2304_01034/`](Papers/arxiv_2304_01034/) | Umbrella | Re-exports all eight paper modules |
 | [`Basic.lean`](Papers/arxiv_2304_01034/Basic.lean) | Section 2 | `fundamentalTensor`, `cartanTensor`, `IsMinkowskiNorm`, `IsNaturallyReductiveFinsler`, `sprayVector`, `connectionOp`, `riemannCurvature` |
 | [`FlatRegularity.lean`](Papers/arxiv_2304_01034/FlatRegularity.lean) | Section 3 | `sprayVector_eq_inverse`, `connectionCLM`, `berwaldConnLie`, `contDiffOn_berwaldConnLie`, `riemannCurvature_eq_of_berwaldConnLie_const` |
 | [`FlatBerwald.lean`](Papers/arxiv_2304_01034/FlatBerwald.lean) | Section 3 | `berwaldCurvLie`, `berwaldRiemCurvLie`, `landsbergLie`, `covDerivCartanLie`, `berwaldCurvLie_eq_zero_of_landsberg_of_covDerivCartanLie` |

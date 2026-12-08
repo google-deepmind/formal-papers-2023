@@ -33,7 +33,7 @@ All declarations live in `namespace Papers.arxiv_2303_07630` and use canonical `
 
 | Module | Contents | Source Location |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2303_07630.lean` | Root re-export module | — |
+| `Papers/arxiv_2303_07630/` | Root re-export module | — |
 | `Papers/arxiv_2303_07630/BasicIso.lean` | `basic1`, `basic2`, uniqueness-free isolated/universal cancellation, `addIsolatedAndUniversal` | `main.tex:110-186` |
 | `Papers/arxiv_2303_07630/DegreeSeqOps.lean` | `RealizesDegSeq`, `UnlabeledRealizesDegSeq`, `realizesCount`, `connectedRealizesCount`, `stepDegSeq`, step bijection | `main.tex:93-97, 218-244` |
 | `Papers/arxiv_2303_07630/MainResults.lean` | `iterDegSeq`, `main`, `infinitelyMany_realizesCount`, `imoDegreeSeq`, `main2` (with `Even n`), `k = 2` (`[1, 1, 2, 2, 2]`) and `k = 1` (`[1, 2, 2, 3]`) witnesses | `main.tex:191-257` |

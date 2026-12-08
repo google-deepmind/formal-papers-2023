@@ -112,7 +112,7 @@ This formalization covers all analytical results, algebraic decompositions, algo
 
 ## Module Map
 
-- `Papers/arxiv_2304_12597.lean`: root umbrella importing all modules below.
+- `Papers/arxiv_2304_12597/`: root umbrella importing all modules below.
 - `Papers/arxiv_2304_12597/FourierDFT.lean`: DFT identities, circulant diagonalization, and roots-of-unity resolvent identities.
 - `Papers/arxiv_2304_12597/ParaDiagSMW.lean`: Sections 1–2 backward Euler all-at-once system, SMW reduction, and Algorithm 2.1.
 - `Papers/arxiv_2304_12597/InnerSpectral.lean`: Theorem 3.1, spectral bounds on `J_ℓ`, and Section 6.1 2D Dirichlet heat-equation application.

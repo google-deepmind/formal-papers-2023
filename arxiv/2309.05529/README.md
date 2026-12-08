@@ -78,7 +78,7 @@ formalized.
 
 ## Module Map
 
-- `Papers/arxiv_2309_05529.lean` — Root umbrella re-exporting all modules for `arXiv:2309.05529v1`.
+- `Papers/arxiv_2309_05529/` — Root umbrella re-exporting all modules for `arXiv:2309.05529v1`.
 - `Papers/arxiv_2309_05529/GeneralisedBayes.lean` — Section 2.1 Generalised Bayesian Inference,
   proper scoring divergences, $\beta$-divergence, and Section 2.2 linear-pool / BMA / stacking
   model synthesis.

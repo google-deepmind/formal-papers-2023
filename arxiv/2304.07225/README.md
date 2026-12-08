@@ -205,4 +205,4 @@ megatheorems, or unproved conjecture hypotheses.
 | `Papers/arxiv_2304_07225/LaplacianConsensus.lean` | Xiao–Boyd Laplacian consensus matrix $W = I_N - (\lambda_2 + \lambda_N)^{-1}\mathcal{L}$ (`Assumption2`), `SimpleGraph.pathGraph 3` sparsity witness, and canonical infinite-product standard Gaussian WGN measure |
 | `Papers/arxiv_2304_07225/DCLevelExample.lean` | End-to-end ARMA RCD synthesis (combining Theorems 1–4 & Section VI-C detector muting), Section VII DC-level ARMA(1,1) regimes (a) and (b), and unconditional $N = 3$ path-graph witnesses |
 | `Papers/arxiv_2304_07225/SourceErrata.lean` | Compiling genuine-carrier counterexamples and sharp amended statements for all four discrepancies in `## Formalization Notes` |
-| `Papers/arxiv_2304_07225.lean` | Top-level umbrella re-exporting all modules of the formalization |
+| `Papers/arxiv_2304_07225/` | Top-level umbrella re-exporting all modules of the formalization |

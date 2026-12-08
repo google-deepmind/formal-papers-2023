@@ -175,4 +175,4 @@ are formalized under standard Lean axioms inside `namespace Papers.arxiv_2305_13
 | `Papers/arxiv_2305_13720/Automorphisms.lean` | Section 2 descriptions of automorphisms of $\mu_0$ (Theorem 2.1) and $\mu_{1,1}, \mu_{1,2}, \mu_{1,3}, \mu_{1,4}$ (Theorems 2.2–2.5) |
 | `Papers/arxiv_2305_13720/LocalAutomorphisms.lean` | Section 3 descriptions of local automorphisms (Theorems 3.1–3.5) and Remark 3.6 proper local automorphisms |
 | `Papers/arxiv_2305_13720/TwoLocalAutomorphisms.lean` | Section 4 characterizations of $2$-local automorphisms of $\mu_0$ (Theorem 4.1) and $\mu_{1,1}, \mu_{1,2}, \mu_{1,3}, \mu_{1,4}$ (Theorems 4.2–4.3) |
-| `Papers/arxiv_2305_13720.lean` | Top-level umbrella export |
+| `Papers/arxiv_2305_13720/` | Top-level umbrella export |

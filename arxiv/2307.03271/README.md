@@ -41,7 +41,7 @@ normal discrete Hausdorff operators"* (`arXiv:2307.03271v2`, 2023-07-06).
 
 ### Paper Formalization (`Papers/arxiv_2307_03271/`)
 
-- `Papers/arxiv_2307_03271.lean`: Root export importing all 11 paper modules.
+- `Papers/arxiv_2307_03271/`: Root export importing all 11 paper modules.
 - [Basic.lean](Papers/arxiv_2307_03271/Basic.lean): Discrete Hausdorff operators $\mathcal{H}_{c, A}$ on
   $L^p(\mathbb{R}^d)$ ($1 \le p \le \infty$), Hausdorff weight $N_p(c, A)$, boundedness Lemma 2.2(i),
   truncations $\mathcal{H}_{c, A}^{(n)}$, normality, and parity involution $J$.

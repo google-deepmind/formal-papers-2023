@@ -8,7 +8,7 @@ Formalization under standard Lean axioms of:
 - **Title**: *Finding roots of complex analytic functions via generalized colleague matrices*
 - **Publication**: *Advances in Computational Mathematics* **50**, 71 (2024), DOI `10.1007/s10444-024-10174-z`
 - **Source**: `arXiv:2307.14494v4` (`main.tex`)
-- **Entry module**: [`Papers/arxiv_2307_14494.lean`](Papers/arxiv_2307_14494/)
+- **Entry module**: [`Papers/arxiv_2307_14494/`](Papers/arxiv_2307_14494/)
 
 ## Formalization Notes
 

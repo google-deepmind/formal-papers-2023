@@ -28,7 +28,7 @@ Formalization in Lean 4 of *Trace Monomial Boolean Functions with Large High-Ord
 
 | Module | Paper Section / Content |
 | :--- | :--- |
-| `Papers/arxiv-2309.11229.lean` | Umbrella re-exporting all 15 modules |
+| `Papers/arxiv_2309_11229/` | Umbrella re-exporting all 15 modules |
 | `Papers/arxiv-2309.11229/Defs.lean` | Binary weight, `absTrace`, `relTrace`, derivatives `deriv`/`iterDeriv`, `rmCodeOver`, `nonlinearityOrder`, `walshTransform`, `linearKernel` (Definition 1) |
 | `Papers/arxiv-2309.11229/ReedMullerDegree.lean` | Affine invariance of Reed–Muller codes, algebraic degree bounds for trace monomials and derivatives, symplectic polar form `polarBilin`, repaired kernel scaling law (Proposition 2) |
 | `Papers/arxiv-2309.11229/Preliminary.lean` | Quadratic Walsh spectrum (Lemma 1), kernel dimension parity (Lemma 2), Carlet's recursive bounds (Proposition 1, Proposition 3, Proposition 4) |

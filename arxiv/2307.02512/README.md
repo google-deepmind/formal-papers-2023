@@ -60,7 +60,7 @@ See [Formalization Notes](#formalization-notes) for details regarding regime-wis
 
 ## Module Structure
 
-- `Papers/arxiv_2307_02512.lean`: Top-level umbrella module re-exporting all submodules.
+- `Papers/arxiv_2307_02512/`: Top-level umbrella module re-exporting all submodules.
 - `Papers/arxiv_2307_02512/Basic.lean`:
   - Section 1 original Deffuant opinion step (`deffuantStep`, `sum_deffuantStep`, `deffuantStep_mem_Icc`; Equation (1)).
   - Section 1 update graphs (`updateGraph`) and componentwise $\delta$-triviality (`IsDeltaTrivial`, `AllComponentsDeltaTrivial`; Definitions 1–2).

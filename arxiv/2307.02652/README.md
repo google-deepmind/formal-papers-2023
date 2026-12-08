@@ -29,7 +29,7 @@ Complete, `sorry`-free formalization under standard Lean axioms of Rebecca Bourn
 
 All declarations in the paper modules reside in `namespace Papers.arxiv_2307_02652`.
 
-- [`Papers/arxiv_2307_02652.lean`](Papers/arxiv_2307_02652/): Umbrella export module.
+- [`Papers/arxiv_2307_02652/`](Papers/arxiv_2307_02652/): Umbrella export module.
 - [`GeneratingSeries.lean`](Papers/arxiv_2307_02652/GeneratingSeries.lean): Generating series `(1.1)`, `(2.1)`, `(1.2)`, numerator polynomials `W_{pq}` `(2.2)` (with Remark 2.1 North-to-East turn enumeration `neTurnCount` and `coeff_WpqPoly_eq_card_neTurnCount`) and `N_{pq}` `(2.3)`, proof under standard Lean axioms of `[BW, Prop. 6]`, and evaluations `N_1..N_4`.
 - [`Palindromicity.lean`](Papers/arxiv_2307_02652/Palindromicity.lean): Section 2.2 recalls (`card_boxDiagram`, `symmDiffCard_example`, `symmDiffSum_conjugate` for Lemma 2.2, `symmDiffSum_construction` for Lemma 2.3), Theorem 3.1 (`NpqPoly_eq_sum_symmDiffSum`), Corollary 3.2 (palindromicity `isPalindromicAt_NPoly` and `NPoly_palindromic_totalDegree`), and Example 3.3 (`n = 4`).
 - [`ExplicitFormulas.lean`](Papers/arxiv_2307_02652/ExplicitFormulas.lean): Theorem 4.1 (`mul_NPoly_eq_sum_choose`, `NPoly_map_eq_div_sum`, `N_5..N_8`), Corollary 4.2 (`strictMonoOn_coeff_NPoly`, `isUnimodalFin_coeff_NPoly`, `isLefschetzAt_NPoly`, and Theorem 1.1 `main_conjecture_settled`), Theorem 4.3 (`emdExpVal_eq`), and Remark 4.4 (`gamma_formula_eq_fv_factorial`, `tendsto_inv_mul_emdExpVal`).

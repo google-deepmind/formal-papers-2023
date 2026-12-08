@@ -48,7 +48,7 @@ Canonical upstream carriers reused directly from `CslibFrontier`:
 | `Papers/arxiv_2304_08308/DivideAndConquer.lean` | `prefixWidth`, `conventionalSubproblems`, `intSplitSubproblems`, `takeByDepth`/`dropByDepth`, same-quantifier permutation invariance, `sortByEfficiency`, pruning-ratio monotonicity & equal-width optimality of `η`, Section 4.2 examples |
 | `Papers/arxiv_2304_08308/SplittingAndMerging.lean` | `MultiConstraint`, implicit bit-width `Nat.clog 2 v`, unit-clause existential rewrite soundness and necessity, `offlineSplit`, `mergeLayer`/`mergeTree`, end-to-end soundness `offlineSplit_merge_sound` and `offlineSplit_merge_sound_of_correct` |
 | `Papers/arxiv_2304_08308/ExtendedDimacs.lean` | Appendix A `(Q)DIMACS` AST (`DimacsIntSplit`, `DimacsSplitDirective`, `DimacsPreambleLine`, `ExtQDimacs`), `toExtDimacs`, backward compatibility `ofDIMACS_toExtDimacs_eq`, joint non-vacuity witness `nonvacuity_end_to_end_intSplit` |
-| `Papers/arxiv_2304_08308.lean` | Top-level re-export module |
+| `Papers/arxiv_2304_08308/` | Top-level re-export module |
 
 ## Source-to-Lean Correspondence
 

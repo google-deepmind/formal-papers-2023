@@ -23,7 +23,7 @@ Complete Lean 4 formalization of D. Asrorov, U. Bekbaev, and I. Rakhimov, *Class
 
 | Module | Contents |
 |---|---|
-| `Papers/arxiv_2308_05246.lean` | Umbrella export for all 14 leaf modules. |
+| `Papers/arxiv_2308_05246/` | Umbrella export for all 14 leaf modules. |
 | `Papers/arxiv_2308_05246/Defs.lean` | `IsFrobeniusPair`, `FrobeniusPairEquiv` (`σ ≃ₚ[F] τ`), `mat2`, `bilinOfMatrix`, `form2Cond`, `congMat`, `BilinOrbitEquiv`, `gl2Neg`, `gl2_eq_mk_entries`, `AlgPairCong`, `AlgPairOrbit`, `IsAssocStruct`, `IsUnitalAlg`, `autSubgroup`, `AlgAut`. |
 | `Papers/arxiv_2308_05246/CanonicalModels.lean` | Canonical structure-constants matrices (`algA3_100`–`algA13_3`), characteristic helpers, subgroup predicates `G₁`–`G₈`, `isInAutA4_2`, `isInAutA11_2`, orbit-representative types, and `GF4`. |
 | `Papers/arxiv_2308_05246/FrobeniusTFAE.lean` | Equivalence of the four characterizations of finite-dimensional unital Frobenius algebras (`frobenius_tfae`), `IsFrobeniusPair` invariance under `≃ₚ[F]`, and the non-unital annihilator remark (`algA3_100_nonunital_fails_annihilator_duality`). |

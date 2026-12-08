@@ -20,7 +20,7 @@ Physics* (DOI: `10.1063/5.0173787`).
 ## Modules
 
 All declarations live inside `namespace Papers.arxiv_2308_12809`, exported through
-`Papers/arxiv_2308_12809.lean`:
+`Papers/arxiv_2308_12809/`:
 
 - `Papers/arxiv_2308_12809/Defs.lean` — Canonical carriers (`LieAlgebra.SpecialLinear.sl (Fin 3) K`, `UniversalEnvelopingAlgebra`, `Matrix.specialOrthogonalGroup (Fin 3) ℝ`, `Sl3Weight`, `Sl3GTPattern`), Gelfand–Tsetlin matrices, Krawtchouk and Racah polynomials (`Hypergeometric.terminatingGeneralized`, `Hypergeometric.racahPolynomial`), and change-of-basis matrices `rhoMat`, `tauMat`, `tauInvMat`, `sigmaMat`.
 - `Papers/arxiv_2308_12809/GTBasis.lean` — Sections 2–3: `sl₃` Gelfand–Tsetlin representation (`gtLieHom`, `gtUsl3Rep`), equivalence with `TauCeti.GTPattern 3`, weighted `⋆`-transposition (`weightedStar`), quadratic and cubic Casimirs `C₂`, `C₃`, Schur's lemma (`schur_gtRep`), `SO(3)` automorphisms `psiR`, and Euler decomposition `rotZ χ * rotT * rotZ θ * rotT⁻¹ * rotZ φ`.

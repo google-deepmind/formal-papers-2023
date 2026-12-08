@@ -106,7 +106,7 @@ bodies `ConvexBody (EuclideanSpace ℝ (Fin n))`, proved under standard Lean axi
 
 ## Module Map
 
-- `Papers/arxiv-2304.01361.lean` — Top-level umbrella module exporting all paper modules.
+- `Papers/arxiv_2304_01361/` — Top-level umbrella module exporting all paper modules.
 - `Papers/arxiv-2304.01361/Measures.lean` — Orlicz functions $\Phi$, $V_\varphi$, $dv$, $d\bar{V}$,
   $dv_\varphi$, and $d\bar{V}_\varphi$.
 - `Papers/arxiv-2304.01361/AreaMeasureSupport.lean` — Slope monotonicity, Chebyshev association,

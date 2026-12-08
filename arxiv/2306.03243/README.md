@@ -49,7 +49,7 @@ All definitions, intermediate lemmas, propositions, and main theorems of `arXiv:
 
 ## Module Map
 
-- [`Papers/arxiv_2306_03243.lean`](Papers/arxiv_2306_03243/): Top-level module re-exporting all eight submodules.
+- [`Papers/arxiv_2306_03243/`](Papers/arxiv_2306_03243/): Top-level module re-exporting all eight submodules.
 - [`Papers/arxiv_2306_03243/Model.lean`](Papers/arxiv_2306_03243/Model.lean): Binary strategies, update rules, opponent-coordination payoffs, utilities, asynchronous dynamics, equilibrium/persistence/eventual-periodicity predicates, and `IsSparseTree` (over `SimpleGraph.IsBranchVertex` and `SimpleGraph.IsStarlike`).
 - [`Papers/arxiv_2306_03243/CoreLemmas.lean`](Papers/arxiv_2306_03243/CoreLemmas.lean): Strategy-swap symmetry, graph-isomorphism transport, Appendix Lemma `lem_impossible`, and Lemma `lem_periodic_activation_seq`.
 - [`Papers/arxiv_2306_03243/Sections.lean`](Papers/arxiv_2306_03243/Sections.lean): Border agents, sections, Figure 1 verification, `AdmitsLinearGraph`, Lemma `lem_numberOfSectionsDoesNotIncrease`, amended Lemma `lem_SectionReduction_in_general_paths`, and counterexample `exists_counterexample_interior_sectionReduction`.

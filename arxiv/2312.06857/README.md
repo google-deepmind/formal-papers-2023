@@ -21,7 +21,7 @@ All definitions, intermediate lemmas, propositions, theorems, remarks, corollari
 
 | Module | Contents |
 |:--- |:--- |
-| [`Papers/arxiv_2312_06857.lean`](Papers/arxiv_2312_06857/) | Root export barrel re-exporting all nine formalization modules. |
+| [`Papers/arxiv_2312_06857/`](Papers/arxiv_2312_06857/) | Root export barrel re-exporting all nine formalization modules. |
 | [`SmoluchowskiKinetics.lean`](Papers/arxiv_2312_06857/SmoluchowskiKinetics.lean) | Symmetric/homogeneous kernels, infinite discrete Smoluchowski equations, mass conservation, and `M(t) = t + 1` with monomer source. |
 | [`TruncatedSmoluchowski.lean`](Papers/arxiv_2312_06857/TruncatedSmoluchowski.lean) | Smoluchowski's exact unit-kernel solution, truncated `N`-cluster systems, exact mass-flux defect, mass dissipation bounds, and `N = 1` solutions. |
 | [`KnowledgeInformedNet.lean`](Papers/arxiv_2312_06857/KnowledgeInformedNet.lean) | Endogenous logarithmic cutoff transform & inverse, 1- and 2-neuron ReLU parametrizing networks (`ANN`) + expressivity separation, bijective parameter transforms, `HasAlternatingThreeDerivsOn`, and integral losses. |

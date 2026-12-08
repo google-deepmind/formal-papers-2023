@@ -92,7 +92,7 @@ Leibniz algebras*, `arXiv:2305.00592v1`.
   https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The original paper is provided without warranties of any kind, as
   set forth in Section 5 of CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2305_00592.lean` and
+- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2305_00592/` and
   `Papers/arxiv_2305_00592/*.lean`, together with `README.md`, are an AI-generated
   formalization adapted from `arXiv:2305.00592v1`, translating and formalizing its definitions,
   lemmas, structural classifications, and main automorphism-group theorem in Lean 4. No
@@ -120,4 +120,4 @@ counterexamples and sharp amended statements in `## Formalization Notes`.
 | 3D nilpotent classifications and semidirect decomposition (Section 2, lines 101–143) | `Papers.arxiv_2305_00592.Classification` (`Papers/arxiv_2305_00592/Classification.lean`) | Isomorphism classification theorems for `Lei1 F`, `Lei2 F`, and `Lei3 F` over an arbitrary field `F`, semidirect decomposition `Lei3 F = A ⊕ B`, and joint satisfiability check |
 | Explicit matrix subgroups and endomorphism bijectivity (Section 3, lines 150–264) | `Papers.arxiv_2305_00592.MatrixSubgroups` (`Papers/arxiv_2305_00592/MatrixSubgroups.lean`) | Matrix subgroups `G`, `S₃(L, F)`, `D₃(L, F)`, `T₃(L, F)`, `J₃(L, F)`, and `UT₃(F)` of `GL₃(F)`, faithful representations `Lei3.xiHom` and `Lei3.xiAutHom` (`Lei3.autMulEquivMatrixG`), endomorphisms `Lei3.vEnd` and `Lei3.zEnd`, and bijectivity criteria with counterexamples |
 | Structure of $\mathrm{Aut}_{[,]}(L_3)$ (Section 3, lines 145–376, ) | `Papers.arxiv_2305_00592.MainResult` (`Papers/arxiv_2305_00592/MainResult.lean`) | Automorphism subgroups $S, D, T, J$, normality of $S$ and $T$, semidirect products $G \cong S \rtimes D$ (`Lei3.autSemidirectEquivSD`, `Lei3.matrixGSemidirectEquivS3D3`) and $S \cong T \rtimes J$ (`Lei3.autSSemidirectEquivTJ`, `Lei3.matrixS3SemidirectEquivT3J3`), factor isomorphisms $D \cong F^\times$, $T \cong F_+ \times F_+$, $J \cong F^\times$, combined theorem `Lei3.autLei3_structure`, and non-abelian witnesses over $\mathbb{Q}$ |
-| Paper umbrella | `Papers.arxiv_2305_00592` (`Papers/arxiv_2305_00592.lean`) | Re-exports all paper modules |
+| Paper umbrella | `Papers.arxiv_2305_00592` (`Papers/arxiv_2305_00592/`) | Re-exports all paper modules |

@@ -176,4 +176,4 @@ are documented with explicit dual-quaternion counterexamples and amended theorem
 | §2.2 Dual-Quaternion Power, ScLERP & DLB (Eqs. 6–8) | [`Sclerp.lean`](Papers/arxiv_2303_14765/Sclerp.lean) | `dualAngle`, `dualCos`, `dualSin`, `dualVec`, `dualPolarForm`, `screwToDualQuat_eq_dualPolarForm`, `unitDualQuatPow`, `val_unitDualQuatPow_eq_dualPolarForm`, `sclerp`, `sclerp_mul_left`, `sclerp_pure_translation`, `primalPart_slerp_pure_rotation_eq_slerp`, `dlb`, `dlb_mem_unitary`, `sclerp_helical_midpoint_benchmark` |
 | §3.2.1 Dual-Quaternions' Limitations (Rigidity) | [`Algebra.lean`](Papers/arxiv_2303_14765/Algebra.lean) | `isometry_transformPoint`, `cross3_transformPoint_sub`, `not_exists_unitDualQuat_scale`, `not_exists_unitDualQuat_shear` |
 | §1, §2.3, §3.1, §3.2.2, §3.3, §4, §5 (Survey Prose & Bibliometrics) | — | Narrative literature review, timeline charts, and runtime commentary (no formal theorems) |
-| Root umbrella module | [`../arxiv-2303.14765.lean`](Papers/arxiv_2303_14765/) | Re-exports `Algebra`, `Screw`, and `Sclerp` |
+| Root umbrella module | [`Papers/arxiv_2303_14765/`](Papers/arxiv_2303_14765/) | Re-exports `Algebra`, `Screw`, and `Sclerp` |

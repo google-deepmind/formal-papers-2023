@@ -27,7 +27,7 @@ All definitions, propositions, lemmas, corollaries, and theorems from `main.tex`
 
 ## Module Map
 
-- `Papers/arxiv-2301.05788.lean` — Top-level umbrella re-exporting all seven modules.
+- `Papers/arxiv_2301_05788/` — Top-level umbrella re-exporting all seven modules.
 - `Papers/arxiv-2301.05788/Defs.lean` — Matrix bilinear pairings (`matrixPairing`, `tensorMapPairing`, `mapPairing`), Choi matrix correspondence (using `Matrix.choiMatrix`), elementary maps `adMap` ($\mathrm{Ad}_s$), `transposeMap` ($\mathbf{t}$), `adjointMap` ($\phi^*$), cones `positiveMapCone` ($\mathbb{P}_1$) and `superpositiveMapCone` ($\mathbb{SP}_1$), `IsBlockPositive`, `IsSeparableMatrix`, `dualFace` ($\phi'$), `bidualFace` ($\phi''$), `IsExposedPositiveMap`, block maps `embedMap` ($S$) and `compressMap` ($T$), and Woronowicz's `woronowiczHat` ($\hat\phi$) and `woronowiczSubspace` ($N_\phi$).
 - `Papers/arxiv-2301.05788/BlockPos.lean` — Jamiołkowski block-positivity equivalence (`isPositiveMap_iff_choiMatrix_isBlockPositive`), Hermiticity preservation, rank-one characterization of superpositive maps (`mem_superpositiveMapCone_iff_sum_rank_one`), and the first half of cone duality (`mem_positiveMapCone_iff_forall_superpositive_nonneg`).
 - `Papers/arxiv-2301.05788/Duality.lean` — Closedness of separable matrices and $\mathbb{SP}_1$ via Carathéodory compactness (`isClosed_superpositiveMapCone`), bipolar cone duality (`mem_superpositiveMapCone_iff_forall_positive_nonneg`), exposed-ray characterization via bi-dual faces (`isExposedPositiveMap_iff_bidualFace_eq_ray`), and bi-dual criteria eqs. (5)–(6) (`mem_bidualFace_iff_rankOne_adMap`, `mem_bidualFace_iff_posSemidef_vec`).

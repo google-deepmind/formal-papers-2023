@@ -45,7 +45,7 @@ The notes below record two statement omissions identified while formalizing `arX
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2312_02024.lean` | Top-level barrel module re-exporting all twelve submodules |
+| `Papers/arxiv_2312_02024/` | Top-level barrel module re-exporting all twelve submodules |
 | `Papers/arxiv_2312_02024/Basic.lean` | Rectangular hyperbola predicates, sub-orthocenters $H_A, H_B, H_C$, orthocenter triangles $\triangle_A, \triangle_B, \triangle_C$, Nagel/Feuerbach/Euler-reflection points, Fuhrmann and Anti-Fuhrmann triangles and circles |
 | `Papers/arxiv_2312_02024/CoordCharts.lean` | Euclidean coordinate charts (`P ≃ᵃⁱ[ℝ] EuclideanSpace ℝ (Fin 2)`) and affine-isometry invariance |
 | `Papers/arxiv_2312_02024/ConcyclicCentroids.lean` | Poncelet nine-point circle membership and Theorem 3.1 (`concyclic_centroids`) |

@@ -24,7 +24,7 @@ Every compiled theorem, lemma, remark, and worked example in Sections 1–3 of `
 
 ## Module Map
 
-- `Papers/arxiv-2312.15677.lean`: Umbrella export module.
+- `Papers/arxiv_2312_15677/`: Umbrella export module.
 - `Papers/arxiv-2312.15677/Defs.lean`: Section 1 classical partition theorems (`euler_partition_theorem`, `rogers_ramanujan_first`, `rogers_ramanujan_second`, `rogers_ramanujan_gordon`, `andrews_gordon_formal`, `andrews_gordon_analytic`, `andrews_gordon_k_eq_three_exp`), concrete partition examples (`partitionCount_four`, `rogers_ramanujan_first_five`, `rogers_ramanujan_gordon_three_three_seven`), length-refined counts `rrgCount`, bivariate series `TSeries`, base weights `baseWeight1`/`2`/`3`, and the pair–singleton decomposition (`pairParts`, `singletonParts`, `IsValidPairSingleton`, `partitionOfPairSingleton`).
 - `Papers/arxiv-2312.15677/BaseAndMoves.lean`: Base partitions `basePartition3`, `basePartition1`, `basePartition2`, reduced coordinates (`redPair3`/`redSingleton3` for $a \in \{1, 3\}$ and `redPair2`/`redSingleton2` for $a = 2$), exact weight conservation (`weightOfPairSingleton_red3`, `weightOfPairSingleton_red2`), and Lemma 3.2 (`lem:shape`, `lemma_shape_base3`, `lemma_shape_partition3`, `lemma_shape_base1`, `lemma_shape_base2`).
 - `Papers/arxiv-2312.15677/Moves3.lean`: Contiguous singleton runs (`fwdRunLen3`, `bwdRunLen3`), single-step forward and backward pair moves (`forwardPairMove3`, `backwardPairMove3`), invariance and invertibility (`forwardPairMove3_spec`, `backwardPairMove3_spec`), the full move bijection for $a \in \{1, 3\}$ (`existsUnique_of_isValidRed3`), and explicit verification of Example 2.1 (`ex:a=3`, `example_a_eq_three`).

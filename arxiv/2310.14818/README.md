@@ -67,7 +67,7 @@ repaired statements, are documented in [Formalization Notes](#formalization-note
 | Module | Contents |
 | :--- | :--- |
 | `PaperLib/LinearAlgebra/Determinant/RowReplacement.lean` | Reusable row-replacement determinant and adjugate-exchange identities over commutative rings, `Matrix.minRowDeletionRank`, and codimension-one hyperplane invariance over fields |
-| `Papers/arxiv_2310_14818.lean` | Top-level umbrella exporting all formalization modules in `namespace Papers.arxiv_2310_14818` |
+| `Papers/arxiv_2310_14818/` | Top-level umbrella exporting all formalization modules in `namespace Papers.arxiv_2310_14818` |
 | `Papers/arxiv_2310_14818/Definitions.lean` | `jacobianMap`, `bDetSeq`, `bDet`, `augSystem`, `gDetSeq`, `gDet`, `subrank`, `HasFullSubrankAt`, `IsUnderlyingCatastropheAt`, `IsFullUnderlyingCatastropheAt` |
 | `Papers/arxiv_2310_14818/DefinitionWitnesses.lean` | Non-vacuity witnesses and the Section 5 family `secConcField` separating `HasFullSubrankAt` from `IsUnderlyingCatastropheAt` and $\mathcal{G}$-nondegeneracy |
 | `Papers/arxiv_2310_14818/ReactionDiffusion.lean` | Section 2 vector fields `rdPreShiftField`, `rdField`, `rdParamField`, shift identity, zero-diffusion stream function and steady-state stability, and $\mathcal{B}_1$–$\mathcal{B}_4$ formulas |

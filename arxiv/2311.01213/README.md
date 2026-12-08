@@ -44,7 +44,7 @@ and `Cslib.Probability.PMF.toOuterMeasure_bind_toReal_le_mul_add_mul`).
 
 ## Module Layout
 
-- `Papers/arxiv_2311_01213.lean` — Root export umbrella for `namespace Papers.arxiv_2311_01213`.
+- `Papers/arxiv_2311_01213/` — Root export umbrella for `namespace Papers.arxiv_2311_01213`.
 - `Papers/arxiv_2311_01213/Defs.lean` — Binary word encodings (`wordVal`, `binRep`), text
   vocabularies (`vocabOfString`, `OccursUniquely`), first `d` primes (`firstPrimes`), Freivalds
   hash family (`freivaldsFamily`), strongly `(n, ε)`-universal hash families

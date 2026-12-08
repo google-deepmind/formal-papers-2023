@@ -23,7 +23,7 @@ Every compiled definition, fact, lemma, theorem, remark, and corollary in
 ## Module Structure
 
 All declarations live in `namespace Papers.arxiv_2304_01283` and are re-exported by
-`Papers/arxiv_2304_01283.lean`:
+`Papers/arxiv_2304_01283/`:
 
 | Module | Contents |
 | :--- | :--- |

@@ -39,7 +39,7 @@ XP-HARQ* (`arXiv:2310.10964v1`).
 
 ## Module Structure and Source Correspondence
 
-Umbrella module: [`Papers/arxiv-2310.10964.lean`](Papers/arxiv_2310_10964/).
+Package modules: [`Papers/arxiv_2310_10964/`](Papers/arxiv_2310_10964/).
 
 | Source section & topic | Mathematical content | Module & main declarations |
 | :--- | :--- | :--- |

@@ -17,7 +17,7 @@ mappings in ordered metric spaces"* (`arXiv:2305.09570v1`).
   https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Pursuant to Section 5 of CC BY 4.0, the original work is provided
   "as-is" and "as-available", without warranties or representations of any kind.
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2305_09570.lean` and
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2305_09570/` and
   `Papers/arxiv_2305_09570/*.lean`) together with `README.md` constitute an AI-generated
   formalization adapted from the source preprint `arXiv:2305.09570v1`. No endorsement by the
   original authors is implied.
@@ -86,4 +86,4 @@ omitted sections, reusing canonical shared carriers from `PaperLib`:
 | `Papers/arxiv_2305_09570/Corollaries.lean` | Section 2 (`\label{CorollaryNazSe:4}`–`\label{CorollaryNazSe:6}`) | Rational $\frac{d(x, y)}{d(x, y) + 1}$ corollaries for correspondences and dominated self-maps via $T(x) = \{f(x), g(x)\}$, plus non-degenerate joint-hypothesis witnesses for Corollaries 1–6. |
 | `Papers/arxiv_2305_09570/SquareDomain.lean` | Section 2 | Planar square $X = [0, 1/4]^2 \subset \mathbb{R}^2$ (`UnitQuarterSquare`), line-segment and rectangle correspondences $S \ne T$, and contractive gauge bounds. |
 | `Papers/arxiv_2305_09570/SquareExample.lean` | Section 2 | Jump analysis of $\psi_{\mathrm{raw}}$ at $t = 1/2$, continuous repair $\psi \in \Upsilon$, unique common end point $(0, 0)$, and dual partially dominating model on `UnitQuarterSquareᵒᵈ`. |
-| `Papers/arxiv_2305_09570.lean` | Full paper (`arXiv:2305.09570v1`) | Top-level module re-exporting all eight modules above. |
+| `Papers/arxiv_2305_09570/` | Full paper (`arXiv:2305.09570v1`) | Top-level module re-exporting all eight modules above. |

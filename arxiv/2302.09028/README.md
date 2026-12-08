@@ -54,7 +54,7 @@ This directory contains a Lean 4 formalization of Peter Bradshaw, *Fractional co
 
 ## Module Structure
 
-- [`Papers/arxiv_2302_09028.lean`](Papers/arxiv_2302_09028/): Root entry point importing all formalization modules.
+- [`Papers/arxiv_2302_09028/`](Papers/arxiv_2302_09028/): Root entry point importing all formalization modules.
 - [`Papers/arxiv_2302_09028/OnlineGame.lean`](Papers/arxiv_2302_09028/OnlineGame.lean): Finite-step clique attachment `attachFinCliqueGraph`, online coloring game predicates (`IsValidGamePosition`, `IsLegalBobMove`, `IsLegalAliceResponse`, `AliceWinsFrom`, `AliceHasWinningStrategy`), non-vacuity step witness (`exists_nontrivial_onlineGame_step`), and small-clique padding (`tTree_clique_subset_nClique`, `aliceWinsFrom_of_smallClique`).
 - [`Papers/arxiv_2302_09028/UniversalTree.lean`](Papers/arxiv_2302_09028/UniversalTree.lean): $N$-depth universal red-blue $t$-tree construction (`exists_universalBlueGraph`, `exists_universalBlueGraph_cliqueNum_le`).
 - [`Papers/arxiv_2302_09028/GameEquivalence.lean`](Papers/arxiv_2302_09028/GameEquivalence.lean): Bradshaw's game-to-graph reduction, cumulative-volume transport, full game equivalence (`fractionalChromaticNumber_le_of_aliceHasWinningStrategy`, `onlineGame_equiv`, `onlineGame_equiv_exists_colorSet`, `onlineGame_equiv_fixedColorSet`, `onlineGame_equiv_nat`, `onlineGame_equiv_type`), and winning/non-winning game witness (`exists_winning_and_not_winning_onlineGame`).

@@ -30,7 +30,7 @@ None.
 
 | Module | Summary |
 |:--- |:--- |
-| [Papers/arxiv-2306.02056.lean](Papers/arxiv_2306_02056/) | Root export module importing all paper submodules |
+| [Papers/arxiv_2306_02056/](Papers/arxiv_2306_02056/) | Root export module importing all paper submodules |
 | [Defs.lean](Papers/arxiv_2306_02056/Defs.lean) | Generating sets `IsFinSymmGen`, Cayley distance vs word metric, `IsGraphDeltaHyperbolic`, `VisualBoundary`, `rayType`/`rayOfType`, `schreierGraph`, `borelAsymptoticDim`, `actionBorelAsymptoticDim` |
 | [HyperbolicGraphRays.lean](Papers/arxiv_2306_02056/HyperbolicGraphRays.lean) | Visual/Gromov boundary bijection (`visualToGromovEquiv`), Lemma 2.1 (`dist_le_two_mul_of_mem_cgrSet_delta`, `tubular_lemma_cgrSet`), and Lemma 2.2 (`substituteRayWalk`) |
 | [CayleyBoundary.lean](Papers/arxiv_2306_02056/CayleyBoundary.lean) | `CayleyBoundary` Polish/StandardBorel instances, Proposition 3.1 (`isCompact_cayleyCGRSet_one`), and compactness of `cgrIncidenceSet` |

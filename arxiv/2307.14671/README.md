@@ -27,7 +27,7 @@ This formalization covers every mathematical definition, algorithm, soundness le
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2307_14671.lean` | Root umbrella re-exporting all modules of the formalization. |
+| `Papers/arxiv_2307_14671/` | Root umbrella re-exporting all modules of the formalization. |
 | `Papers/arxiv_2307_14671/Terms.lean` | `Term`, `Term.size`, `Subterm`, `Term.subst`, `TermContext`, `IsReductionPair`, `IsPrecedence`, `LexExtStrict`, `LexExtWeak`, `lexExt`. |
 | `Papers/arxiv_2307_14671/WPO.lean` | Relational `wpoProp`/`wpoStrict`/`wpoWeak`, executable `wpo`, `wpo_spec`, RPO (`rpoProp`/`rpoStrict`/`rpoWeak`/`rpo`), and RPO-as-WPO identification. |
 | `Papers/arxiv_2307_14671/ReductionPair.lean` | Yamada's reduction pair theorem (`wpo_isReductionPair`, `wpoStrict_terminating`, `wpo_upTo_le`, `wpo_subst_closed`, `wpoWeak_context_closed`), `rpo_isReductionPair`, and necessity counterexample `wpo_isReductionPair_requires_gt_le_ge`. |

@@ -18,7 +18,7 @@ A Lean 4 formalization of Andrzej Pelc, *"Explorable families of graphs"* (`arXi
 
 This formalization models finite connected undirected port-numbered graphs directly over `Cslib.Distributed.LocalGraph.PortNumbering` and `PortCovering` (from `CslibFrontier.Computability.Distributed.LocalGraph.Basic`), Mathlib's `SimpleGraph`, `SimpleGraph.Connected`, and `SimpleGraph.IsTree`, and Mathlib's computability framework (`Primcodable`, `Primrec`, `Computable`, `ComputablePred`, and Kleene's Recursion Theorem `Nat.Partrec.Code.fixed_point₂`).
 
-All definitions, lemmas, examples, theorems, and Section 4 undecidability remarks in `main.tex` are proved unconditionally under standard Lean axioms inside `namespace Papers.arxiv_2303_10394` and exported via [Papers/arxiv_2303_10394.lean](Papers/arxiv_2303_10394/).
+All definitions, lemmas, examples, theorems, and Section 4 undecidability remarks in `main.tex` are proved unconditionally under standard Lean axioms inside `namespace Papers.arxiv_2303_10394` and exported via [Papers/arxiv_2303_10394/](Papers/arxiv_2303_10394/).
 
 ## Module Structure
 

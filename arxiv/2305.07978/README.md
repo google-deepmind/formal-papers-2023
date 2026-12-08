@@ -72,7 +72,7 @@ All declarations live inside `namespace Papers.arxiv_2305_07978` and are verifie
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2305_07978.lean` | Root umbrella importing all 13 paper modules |
+| `Papers/arxiv_2305_07978/` | Root umbrella importing all 13 paper modules |
 | `Papers/arxiv_2305_07978/PathGraphWiener.lean` | Section 3.3 path-graph distance sum and Wiener upper bound `(n + 1) / 3` |
 | `Papers/arxiv_2305_07978/MinPlusPathLength.lean` | Section 1 weight matrices, `tropAdjMatrix`, `pathLengthMatrix`, `arrowWalkWeight`, `reciprocalPathLengthMatrix` |
 | `Papers/arxiv_2305_07978/BellmanFordAndGraphDist.lean` | Section 1 Algorithm 1 (`pathlengthMatrixAlg`), `unweightedDiamAlg`, `SimpleGraph` distance/stabilization bridges |

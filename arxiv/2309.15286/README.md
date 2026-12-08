@@ -120,7 +120,7 @@ counterexamples, as all five affected claims are directly disproved below.
 
 ## Module Structure & Upstream Reuse
 
-- [`Papers/arxiv_2309_15286.lean`](Papers/arxiv_2309_15286/): Top-level export module.
+- [`Papers/arxiv_2309_15286/`](Papers/arxiv_2309_15286/): Top-level export module.
 - [`Papers/arxiv_2309_15286/Defs.lean`](Papers/arxiv_2309_15286/Defs.lean): Parallelotope volume/determinant (`finsetVol`,
   `finsetDet`, `maxVol`, `maxDet`), local optimality, greedy and local-search algorithms,
   termination, and Gram–Schmidt notation. Reuses `PaperLib.Geometry.Euclidean.MinHeight`.

@@ -22,7 +22,7 @@ clarified non-emptiness hypothesis noted in [Formalization Notes](#formalization
 ## Module Overview
 
 All declarations live inside `namespace Papers.arxiv_2309_02758` and are exported by
-`Papers/arxiv_2309_02758.lean`:
+`Papers/arxiv_2309_02758/`:
 
 - `Papers/arxiv_2309_02758/Defs.lean` — Core definitions and API: `BooleanSemiring`,
   `semimoduleLength` (via `Order.height (⊤ : Submodule S M)`, agreeing with `Module.length` for

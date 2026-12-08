@@ -66,4 +66,4 @@ This formalization establishes the theoretical results of Chor, Sefidgaran, and 
 | `Papers/arxiv_2304_12216/MultiRounds.lean` | Section II-B (Theorem 1, Eq. (9)), Section IV-A (Lemma 5), Section IV-B(iii) | `repairedMultiRoundCoeff`, `sgdStep_bregman_sub_norm_le`, `localSgdIter_sub_norm_le`, `localSgdRun_sub_norm_le`, `lemma_term_B1`, `multiRound_coupling_bound`, `th_multi_rounds`, `th_multi_rounds_euclidean` |
 | `Papers/arxiv_2304_12216/Errata.lean` | Section II-B (Theorem 1), Section IV-A (Lemma 3), Section IV-B(iii) | `paperUnamplifiedCoeff`, `erratum_lemma_term_A_counterexample`, `erratum_th_multi_rounds_round1_init_counterexample`, `erratum_th_multi_rounds_b_factor_counterexample` |
 | `Papers/arxiv_2304_12216/Witnesses.lean` | Section II-C, Section III | Non-degenerate `EuclideanSpace ℝ (Fin 2)` and OLS quadratic loss witnesses, `R = 1` vs. `R ≥ 2` coupling comparison |
-| `Papers/arxiv_2304_12216.lean` | Root re-export | Publicly re-exports all formalization modules |
+| `Papers/arxiv_2304_12216/` | Root re-export | Publicly re-exports all formalization modules |

@@ -46,7 +46,7 @@ This directory formalizes the results and proofs of `arXiv:2312.10956v1` in Lean
 
 | Module | Contents |
 |:--- |:--- |
-| [`Papers/arxiv_2312_10956.lean`](Papers/arxiv_2312_10956/) | Top-level re-export umbrella for the formalization |
+| [`Papers/arxiv_2312_10956/`](Papers/arxiv_2312_10956/) | Top-level re-export umbrella for the formalization |
 | [`Papers/arxiv_2312_10956/Introduction.lean`](Papers/arxiv_2312_10956/Introduction.lean) | Section 1 definitions, residual-path equivalence, Lemma 1.1, permutation/chain inclusions, Observation 1.2, Theorem 1.3, distance-$3$ counterexamples & adjusted formulation for Theorem 1.4, AT-free spanning caterpillars + $7$-vertex biconvex non-AT-free witness, and Figure 1 (`subdividedClaw`) convex non-biconvex example |
 | [`Papers/arxiv_2312_10956/SpanningCaterpillar.lean`](Papers/arxiv_2312_10956/SpanningCaterpillar.lean) | Section 2 complete case analysis (`n ≤ 6`, singleton part, Cases 2.1.1–2.1.2, Cases 2.2.1–2.2.2 with $G_0 = G - A_1$, $G_1 = G - A_0$, claim $y_0 <_B y_1$, and double replacement), proving `thm_BiconBipCaterpillar` and bipartite permutation / chain corollaries |
 | [`Papers/arxiv_2312_10956/BurningBound.lean`](Papers/arxiv_2312_10956/BurningBound.lean) | Section 3 Burning Number Conjecture (`conj_BurningNumber`), caterpillar bound (`thm_BurningBoundCaterpillar`), spanning transfer (`lem_burningNumber_le_of_isSpanning`), Corollary 3.3 (`cor_BiconBipBound`), subclass transfer, and joint intended-domain non-vacuity witness |

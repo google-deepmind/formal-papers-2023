@@ -24,7 +24,7 @@ Background remarks not formulated as mathematical theorems (the prose citation t
 
 ## Module Structure
 
-- [`Papers/arxiv_2305_19777.lean`](Papers/arxiv_2305_19777/): Root umbrella importing all 10 leaf modules.
+- [`Papers/arxiv_2305_19777/`](Papers/arxiv_2305_19777/): Root umbrella importing all 10 leaf modules.
 - [`LqNormMod.lean`](Papers/arxiv_2305_19777/LqNormMod.lean) (`main.tex` §2.1): $\ell^q$ norms `lqNorm`, open $\ell^q$ balls `lqOpenBall`, modular scalar distance `absMod`, and modular $\ell^q$ norm `lqNormMod` with distance-to-$m\mathbb{Z}^n$ characterizations (`lqNormMod_eq_sInf_dist`, `lqNormMod_eq_lqNorm_iff`, `lqNormMod_intCast_eq_lqNorm_iff`).
 - [`LatticeBases.lean`](Papers/arxiv_2305_19777/LatticeBases.lean) (`main.tex` §2.2): column-generated lattices `colSubmodule`, matrix bases `IsLatticeBasis`, $\mathrm{GL}_k(\mathbb{Z})$ equivalence (`colSubmodule_eq_iff_exists_gl`), shortest basis objective `IsShortestBasis` / `shortestBasisLength` (`exists_isShortestBasis`), $\ell^{q'}$ basis length `lqBasisLength` / `IsMinLqBasis` (`exists_isMinLqBasis`), and $\ell^q$ successive minima `lqSuccessiveMin` with simultaneous attainment (`exists_linearIndependent_lqNorm_eq_lqSuccessiveMin`).
 - [`NonStandard.lean`](Papers/arxiv_2305_19777/NonStandard.lean) (`main.tex` §3): $\ell^q$-standard lattices `IsLqStandard`, van der Waerden's counterexample (`vanDerWaerdenLattice`, `not_isLqStandard_vanDerWaerdenLattice`), characterization of non-standard lattices (`exists_scaled_span_of_not_isLqStandard`), and Babai nearest-plane Euclidean covering bound (`exists_scaled_span_of_not_isLqStandard_two_le`).

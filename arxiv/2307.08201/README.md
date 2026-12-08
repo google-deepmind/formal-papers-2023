@@ -21,7 +21,7 @@ and `CslibFrontier`.
 ## Scope and Structure
 
 All declarations live inside `namespace Papers.arxiv_2307_08201` and are exported via
-`Papers/arxiv_2307_08201.lean`:
+`Papers/arxiv_2307_08201/`:
 
 | Module | Contents |
 | :--- | :--- |

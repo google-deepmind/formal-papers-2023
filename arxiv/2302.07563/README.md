@@ -20,7 +20,7 @@ Six localized source equations (`eq7.22`, `eq8.3`/`eq8.11`, `eq8.12`, `eq9.5`, t
 
 ## Module Map
 
-- [Papers/arxiv_2302_07563.lean](Papers/arxiv_2302_07563/): Root re-export module for `Papers.arxiv_2302_07563`.
+- [Papers/arxiv_2302_07563/](Papers/arxiv_2302_07563/): Root re-export module for `Papers.arxiv_2302_07563`.
 - [Defs.lean](Papers/arxiv_2302_07563/Defs.lean): Single-mode ladder and number operators (`a`, `a†`, `n̂`), number states `|n⟩`, stretched coherent states `|ζ⟩_σ` (`eq7.17`), covering-space lift `|r, φ⟩_σ` (`eq8.4`), photon probabilities `P_σ(n, ζ)` (`eq8.1`), covering-space weight `W_σ` (`eq8.9a`), harmonic evolution (`eq8.12`), moments and Mandel parameter `Q_σ` (`eq8.13`–`eq8.15`), and stretched/modified displacement operators (`eq7.24`, `eq10.3a`, `eq10.7`, `eq10.8`).
 - [ResolutionOfUnity.lean](Papers/arxiv_2302_07563/ResolutionOfUnity.lean): Cesàro angular orthogonality (`eq8.5`), radial weight-moment identity (`eq8.7a`, `eq8.9a`), Fock completeness (`eq8.8`), and full-space Klauder covering-space resolution of unity on `SymFock ℂ` (`eq8.4`, `eq8.6`, `eq8.11`).
 - [StretchedCoherent.lean](Papers/arxiv_2302_07563/StretchedCoherent.lean): Section 2–3 Fock expansions (`eq7.17`–`eq7.18`), ladder and commutation relations (`eq7.18a`), eigenvalue property (`eq7.20`, `eq.7.20a`), iterated-creation identities (`eq7.21` and repaired `eq7.22`), Poisson photon-number statistics (`eq8.1`–`eq8.2`), temporal stability (`eq8.12`), photon-number moments (`eq8.13`–`eq8.14`), and vanishing Mandel parameter (`eq8.15`).

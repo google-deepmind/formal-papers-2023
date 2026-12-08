@@ -31,7 +31,7 @@ This directory formalizes the mathematical framework of *Oracle-Preserving Laten
 
 ## Module Structure
 
-- `Papers/arxiv_2302_00806.lean` — Root export module re-exporting both submodules.
+- `Papers/arxiv_2302_00806/` — Root export module re-exporting both submodules.
 - `Papers/arxiv_2302_00806/LossFunctionals.lean` — Symmetries, finite and infinitesimal invariance losses, ReLU network realization, directional limit, normalization and orthogonality losses, Frobenius closure loss, and concrete `SO(2)` / matrix closure witnesses (Sections 2–3).
 - `Papers/arxiv_2302_00806/LatentFlows.lean` — Prediction (`argmax`) vs. logit symmetry, ignorable (cyclic) coordinates, autoencoder encoder-decoder symmetry transfer, and level-set tangent dimension bounds for $\ell = 2$ and $\ell = 3$ (Sections 4–5).
 - `## Formalization Notes` — Formalization notes and source correspondence.

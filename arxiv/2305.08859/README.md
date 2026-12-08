@@ -8,7 +8,7 @@ standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) on top of Mat
 `Configuration.ProjectivePlane` and `PaperLib.Combinatorics.Configuration.{AffinePlane,Desargues}`.
 
 All declarations live inside `namespace Papers.arxiv_2305_08859` and are re-exported by
-[`Papers/arxiv_2305_08859.lean`](Papers/arxiv_2305_08859/).
+[`Papers/arxiv_2305_08859/`](Papers/arxiv_2305_08859/).
 
 ## Scope
 

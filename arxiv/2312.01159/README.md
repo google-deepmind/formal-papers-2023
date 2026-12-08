@@ -28,7 +28,7 @@ This formalization covers all definitions, theoretical theorems, corollaries, CN
 
 The paper's procedural DPLL and WalkSAT search heuristics (Sections 3 and 5) are formalized via their exact propositional CNF encodings (`lNumberCnf` and `powDiffCnf`), complete equisatisfiability theorems (`lNumberCnf_satisfiable_iff` and `powDiffCnf_satisfiable_iff`), and kernel-checked constructive witnesses and binary-branching UNSAT refutation certificates (`checkRefuteFast_unsat`).
 
-All declarations reside in `namespace Papers.arxiv_2312_01159` and are exported by `Papers/arxiv-2312.01159.lean`.
+All declarations reside in `namespace Papers.arxiv_2312_01159` under `Papers/arxiv_2312_01159/`.
 
 ---
 

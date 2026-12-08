@@ -34,7 +34,7 @@ Every finite directed planar graph $G = (V, E)$ admits a universal single-vertex
 
 ## Module Structure
 
-- [`Papers/arxiv_2307_07222.lean`](Papers/arxiv_2307_07222/): Barrel module exporting the full formalization.
+- [`Papers/arxiv_2307_07222/`](Papers/arxiv_2307_07222/): Barrel module exporting the full formalization.
 - [`Defs.lean`](Papers/arxiv_2307_07222/Defs.lean): Canonical carriers (`IsDirectedPlanar`, `ReachableIn`, `FTReachable`, `DirectedPath`, `firstReach`, `lastReach`, `PolylogFTReachabilityScheme`) and reachability splitting lemmas.
 - [`SinglePathAux.lean`](Papers/arxiv_2307_07222/SinglePathAux.lean): Section 4.1 auxiliary data structure, strictly laminar detour chains, `claim_HP`, `claim_detour_noncrossing`, `auxQuery_correct`, reversed variant `auxRevQuery_correct`, and `counterexample_literal_L430`.
 - [`SinglePathLabeling.lean`](Papers/arxiv_2307_07222/SinglePathLabeling.lean): Section 4.2 secondary labeling on a known dipath (`SinglePathEmbed`, `maxBypass_dominates`, `minByway_dominates`, `secondaryQuery_correct`).

@@ -74,7 +74,7 @@ Source corrections in Subsection 2.2 (negated modal consequents in the printed F
 
 ## Module Structure
 
-All declarations live inside `namespace Papers.arxiv_2309_04115` and are re-exported by [`Papers/arxiv_2309_04115.lean`](Papers/arxiv_2309_04115/):
+All declarations live inside `namespace Papers.arxiv_2309_04115` under [`Papers/arxiv_2309_04115/`](Papers/arxiv_2309_04115/):
 
 | Module | Paper Section | Key Declarations |
 | --- | --- | --- |

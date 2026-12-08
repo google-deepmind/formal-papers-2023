@@ -94,7 +94,7 @@ During formalization of Wenhao Zhan, Masatoshi Uehara, Nathan Kallus, Jason D. L
 
 ### Paper Modules (`Papers.arxiv_2305_14816`)
 
-- [Papers/arxiv_2305_14816.lean](Papers/arxiv_2305_14816/): root export module importing all submodules below.
+- [Papers/arxiv_2305_14816/](Papers/arxiv_2305_14816/): root export module importing all submodules below.
 - [Defs.lean](Papers/arxiv_2305_14816/Defs.lean): preference models (`prefPMF`, `prefClass`, `actionPrefPMF`, `advPrefClass`, `initClass`, `transClass`), sample laws (`trajDatasetMeasure`, `actionDatasetMeasure`), concentrability coefficients (`rewardConc`, `empRewardConc`, `linearConc`, `trajConc`, `stepConc`, `transConc`, `actionConc`), extended log-likelihoods (`WithBot ℝ`), confidence sets, and algorithms (`IsFreehandPolicy`, `IsFreehandUnknownPolicy`, `IsGreedyAdvPolicy`).
 - [LinearBracketing.lean](Papers/arxiv_2305_14816/LinearBracketing.lean): linear reward BTL bracketing number bounds (`prop_bracket_linear`, `prop_bracket_linear_asymptotic`) and boundary witness (`prop_bracket_linear_unoffset_boundary_witness`).
 - [KnownTransition.lean](Papers/arxiv_2305_14816/KnownTransition.lean): literal Lemma 1 / Lemma 2 disproofs (`lem_mle_literal_false`, `lem_tv_literal_false`), repaired MLE/TV bounds (`lem_mle_repaired`, `lem_tv_repaired`, `lem_emp_tv_repaired`), `FREEHAND` PAC bounds (`thm_main_repaired`, `thm_main_repaired_ennreal`, `thm_main_of_le_half`), reference dominance (`freehand_reference_dominance`), `rewardConc ≤ √trajConc` (`rewardConc_le_sqrt_trajConc`), empirical linear comparison (`empRewardConc_le_linearConc`, `thm_main_emp_confSet`), and joint non-vacuity witness (`exists_freehand_known_nonvacuous_witness`).

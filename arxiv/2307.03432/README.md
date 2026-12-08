@@ -57,7 +57,7 @@ with formal counterexamples and amended statements in `## Formalization Notes`.
 
 ## Module Map
 
-- `Papers/arxiv_2307_03432.lean` — Root umbrella exporting all modules of the formalization.
+- `Papers/arxiv_2307_03432/` — Root umbrella exporting all modules of the formalization.
 - `Papers/arxiv_2307_03432/Defs.lean` — Cayley trees (`IsCayleyTree`, `CayleyTreeVertex`,
   `cayleyTreeGraph`), the countable $\mathrm{wand}$ graph (`wandAdj`, `IsWandAdmissible`),
   Hamiltonian (`hamiltonian`), general and specialized boundary laws (`IsBoundaryLaw`,

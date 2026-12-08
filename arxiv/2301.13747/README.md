@@ -22,7 +22,7 @@ Two printed factor omissions in the preprint (Identity 2.5 / Equation (1.2) and 
 
 ## Module Overview
 
-- `Papers.arxiv_2301_13747` ([Papers/arxiv_2301_13747.lean](Papers/arxiv_2301_13747/)): Public root module re-exporting all three paper sub-modules.
+- `Papers.arxiv_2301_13747` ([Papers/arxiv_2301_13747/](Papers/arxiv_2301_13747/)): Public root module re-exporting all three paper sub-modules.
 - `Papers.arxiv_2301_13747.ConfluentQBinomial` ([ConfluentQBinomial.lean](Papers/arxiv_2301_13747/ConfluentQBinomial.lean)):
   Confluent partial fractions via complete exponential Bell polynomials (`Combinatorics.completeBellPoly`), specialization to geometric nodes $\alpha_i = q^{-i}$, double-pole and simple-pole partial fractions, asymptotic residue extraction at degree $m(n+1) - 1$, $q$-Euler alternating sums and their $q \to 1$ limit over $\mathbb{R}$, and a joint non-vacuity check (`confluentQBinomial_nonvacuity_witness`).
 - `Papers.arxiv_2301_13747.QAperyIdentities` ([QAperyIdentities.lean](Papers/arxiv_2301_13747/QAperyIdentities.lean)):

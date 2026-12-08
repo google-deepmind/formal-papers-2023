@@ -42,7 +42,7 @@ All results in Sections 2–5 are mathematically sound and hold without modifica
 - **Source**: [https://arxiv.org/abs/2305.18195](https://arxiv.org/abs/2305.18195) (`arXiv:2305.18195v1`, 2023-05-29)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: Provided on an "as-is" basis without warranties or representations of any kind (see Section 5 of CC BY 4.0 at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2305_18195.lean`, the modules under `Papers/arxiv_2305_18195/`, and `README.md`) is an AI-generated adapted work translating the definitions, theorems, and proofs of `arXiv:2305.18195v1` into Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2305_18195/`, the modules under `Papers/arxiv_2305_18195/`, and `README.md`) is an AI-generated adapted work translating the definitions, theorems, and proofs of `arXiv:2305.18195v1` into Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 
@@ -61,7 +61,7 @@ Section 6 (`Numerical results`, lines 727–923) consists of floating-point nume
 
 ## Umbrella & Module Dependency Structure
 
-- Root umbrella: [`Papers/arxiv_2305_18195.lean`](Papers/arxiv_2305_18195/) (`Papers.arxiv_2305_18195`)
+- Package modules: [`Papers/arxiv_2305_18195/`](Papers/arxiv_2305_18195/) (`Papers.arxiv_2305_18195`)
 - Submodules (all declarations in `namespace Papers.arxiv_2305_18195`):
   1. [`Defs.lean`](Papers/arxiv_2305_18195/Defs.lean) (314 lines) — `IsGeneralizedSBP`, `IsGeneralizedSBPOp`, `varCoeffStiffness`, `varCoeffDiff`, `boundaryProj1D`, `IsGeneralizedSBP1D`, `TensorFace`, `tensorFaceEquiv`, `instFintypeTensorFace`, `blockRestr`, `vertStack`, `globalDiag`, `globalBlockDiag`, `globalBoundaryOp`, `coupledQ`, `IsIPP`.
   2. [`GeneralizedSBP.lean`](Papers/arxiv_2305_18195/GeneralizedSBP.lean) (662 lines; imports `Defs`) — `IsGeneralizedSBP.eq_mul_diagonal`, `IsGeneralizedSBP.discrete_ibp`, `IsGeneralizedSBPOp.eq_inv_diagonal_mul_Q`, `IsGeneralizedSBPOp.discrete_ibp`, `isGeneralizedSBPOp_of_isGeneralizedSBP`, `naiveVarCoeff_eq`, `naiveVarCoeff_sbp`, `naiveVarCoeff_ibp`, `varCoeff_boundary_split`, `varCoeffStiffness_sbp`, `varCoeffDiff_ibp`, `varCoeffStiffness_one_right`, `varCoeffStiffness_one_left`, `isGeneralizedSBP1D_iff`, `lagrangeBoundaryProj`, `lagrangeBoundaryProj_eq_single_of_node_eq`, `pseudoSpectralQ`, `pseudoSpectralQ_sbp`, `isGeneralizedSBPOp_gl`, `isGeneralizedSBPOp_gll`.

@@ -35,4 +35,4 @@ Lean 4 formalization of Hristina Topalova and Nadia Zlateva, *"Simultaneous pert
 | Section 1 (Fréchet-smooth corollary) & Section 3 ($\mathcal{P}_1$) | `Papers/arxiv_2310_19749/SmoothPerturbationSpace.lean` | `BoundedLipschitzFDerivFunction`, `iSup_norm_fderiv_eq_lipschitzSeminorm`, `isPerturbationSpace_of_bump`, `isPerturbationSpace` |
 | Section 3 ($\mathcal{P}_1^G$) | `Papers/arxiv_2310_19749/GateauxPerturbationSpace.lean` | `BoundedLipschitzGDerivFunction`, `iSup_norm_gateauxDeriv_eq_lipschitzSeminorm`, `isPerturbationSpace_of_bump`, `isPerturbationSpace` |
 | Section 1 (Theorem 1.1, smooth corollary, examples) & Section 4 | `Papers/arxiv_2310_19749/Main.lean` | `dense_isGδ_tendsto_strongMin`, `exists_fderiv_lt_tendsto_strongMin`, `indicatorEReal`, `convergesCond2_indicatorIcc`, `not_thm_minconv_rockafellarWets`, `exists_fderiv_lt_tendsto_strongMin_doubleWell` |
-| Paper umbrella export | `Papers/arxiv_2310_19749.lean` | Re-exports all six paper modules |
+| Paper umbrella export | `Papers/arxiv_2310_19749/` | Re-exports all six paper modules |

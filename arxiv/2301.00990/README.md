@@ -75,7 +75,7 @@ global smooth non-constant `T`-periodic classical solutions on `ℝ`.
 
 | Source section (`main.tex`) | Module | Main formalized content |
 |:--- |:--- |:--- |
-| Umbrella export | `Papers/arxiv_2301_00990.lean` | Public re-export of all paper modules |
+| Umbrella export | `Papers/arxiv_2301_00990/` | Public re-export of all paper modules |
 | Section 1 (`lines 187–241`), nonlocal systems (`lines 318–325, 365–369, 425–487`) | `Papers/arxiv_2301_00990/Equations.lean` | Master family Eq. (1.1) (`IsThirdOrderDispersiveSol`); specializations to KdV Eq. (1.2), Camassa--Holm Eq. (1.3), Degasperis--Procesi Eq. (1.4), and Remark 1 general KdV; BBM Eq. (3.1), RLW Eq. (3.4), and Rosenau Eq. (3.7) predicates; equivalences with nonlocal resolvent systems Eqs. (2.9)–(2.10), (2.14)–(2.15), (3.2)–(3.3), (3.5)–(3.6), and (3.8)–(3.9) |
 | Section 2.1 (`lines 245–276`) & Remark 1 (`lines 277–313`) | `Papers/arxiv_2301_00990/KdVInvariants.lean` | Periodic KdV invariants `kdvM1`–`kdvM4`; integration-by-parts identities Eqs. (2.2)–(2.8) and energy identity Eq. (2.1); conservation theorems `kdvM1_conserved`–`kdvM4_conserved`; Remark 1 invariant `generalKdVM`, compatibility conditions `5a = 3Ab`, `12Bb = Aa`, `A² = 20B`, specialization `(a, b) = (-6, -1)`, and non-constant periodic KdV witnesses |
 | Section 2.2 (`lines 315–360`) | `Papers/arxiv_2301_00990/CamassaHolm.lean` | Periodic Camassa--Holm invariants `camassaHolmE1`–`camassaHolmE3`; energy split Eq. (2.11) and term identities Eqs. (2.12) and (2.13); conservation theorems `camassaHolmE1_conserved`–`camassaHolmE3_conserved` and non-constant periodic Camassa--Holm witness |

@@ -25,7 +25,7 @@ All analytical definitions, transmission algorithms, zero-forcing decoding proof
 
 | Module | Contents | Source Correspondence |
 | :--- | :--- | :--- |
-| [Papers/arxiv_2304_11623.lean](Papers/arxiv_2304_11623/) | Public umbrella exporting all paper modules | `arXiv:2304.11623v1` |
+| [Papers/arxiv_2304_11623/](Papers/arxiv_2304_11623/) | Public umbrella exporting all paper modules | `arXiv:2304.11623v1` |
 | [Basic.lean](Papers/arxiv_2304_11623/Basic.lean) | Shared-cache model, hockey-stick & Pascal identities, ZF precoders on `EuclideanSpace ℂ (Fin L)`, parameter bounds, greedy UC round count | Sections 2, 3, 3.C; Remark 1; Lemma 1 |
 | [StrategyAElevation.lean](Papers/arxiv_2304_11623/StrategyAElevation.lean) | Strategy A elevation blocks $R_{p,j}$, padded slots $S_{p,j}$, profile groups, ZF signal & decoding | Section 3.A |
 | [StrategyACounting.lean](Papers/arxiv_2304_11623/StrategyACounting.lean) | Strategy A service multiplicity and uncached mini-file delivery bijection | Appendix D.1 |

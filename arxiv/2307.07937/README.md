@@ -28,7 +28,7 @@ All proofs are completely self-contained and verified under standard Lean axioms
 
 ## Module Structure
 
-- `Papers/arxiv_2307_07937.lean`: Top-level re-export umbrella.
+- `Papers/arxiv_2307_07937/`: Top-level re-export umbrella.
 - `Papers/arxiv_2307_07937/Defs.lean`: Metric signature predicates (`IsDefinite`, `IsRiemannianMetric`, `IsLorentzMetric`, `IsTransLorentzMetric`), `IsGeodesicOrbit`, `IsAdInvariant`, Remark `rem:adhinv`, Remark `rem:n'def`, Gordon's theorem, Frattini generation, quadratic non-null density, Witt inequalities, equations `eq:gonondeg1`–`eq:AYX1`, and `IsDoubleExtensionPair` / `doubleExtQuotient` / `doubleExtQuotientForm`.
 - `Papers/arxiv_2307_07937/SkewTriangularLorentz.lean`: Definite skew-nilpotent vanishing, Engel's common-kernel theorem, hyperbolic complements, signed orthonormal bases, simultaneous triangularization in $\mathfrak{so}(m-1, 1)$, and orthogonal dimension-$\le 2$ decomposition for abelian skew subalgebras.
 - `Papers/arxiv_2307_07937/SkewTriangularTransLorentz.lean`: Simultaneous triangularization in $\mathfrak{so}(m-2, 2)$ (`eq:ip'ug1`).

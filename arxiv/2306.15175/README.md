@@ -22,7 +22,7 @@ Note: The numerical examples section (`sinc-coll-initval.tex` lines 950–1025) 
 
 | File | Contents |
 |:--- |:--- |
-| `Papers/arxiv-2306.15175.lean` | Umbrella module importing all 15 formalization modules |
+| `Papers/arxiv_2306_15175/` | Umbrella module importing all 15 formalization modules |
 | `Papers/arxiv-2306.15175/Defs.lean` | Sinc basis, strip domains, SE/DE transforms, Nyström & collocation operators, explicit constants |
 | `Papers/arxiv-2306.15175/DEStripBounds.lean` | Complex DE strip bounds (Lemma 5.10 / Lemma 4.22 in Okayama et al. 2013, Lemma 5.4, Lemma 5.12, Lemma 5.9) |
 | `Papers/arxiv-2306.15175/SEStripBounds.lean` | Complex SE strip bounds (Lemma 6.3, Lemma 6.5, Lemma 6.2) |

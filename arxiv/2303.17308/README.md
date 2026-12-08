@@ -49,7 +49,7 @@ All definitions, constructions, lemmas, and proofs in Sections 2–5 of `main.te
 
 | Module | Paper Section | Key Contents |
 |:--- |:--- |:--- |
-| `Papers/arxiv-2303.17308.lean` | Umbrella | Publicly re-exports all paper modules |
+| `Papers/arxiv_2303_17308/` | Umbrella | Publicly re-exports all paper modules |
 | `SemigroupBounds.lean` | Analytical tools | Duhamel–Grönwall stability persistence, exponential Lipschitz bound, Neumann inverse `(1 + A)⁻¹` |
 | `PowerSeries.lean` | Analytical tools | Catalan-majorant geometric bounds, vector `AnalyticAt ℝ`, Cauchy products, truncation estimates |
 | `FrobeniusAdjoint.lean` | Section 2.2 | `frobeniusAdjoint`, `gklsAdjoint`, `frobeniusAdjoint_gklsGenerator`, `superopExp_frobeniusAdjoint` |

@@ -23,7 +23,7 @@ Complete, `sorry`-free Lean 4 (`v4.36.0`) formalization of Aljoscha Meyer, *"SoK
 
 ## Module Architecture
 
-Exported via `Papers/arxiv_2308_13836.lean` under `namespace Papers.arxiv_2308_13836`:
+Exported via `Papers/arxiv_2308_13836/` under `namespace Papers.arxiv_2308_13836`:
 
 | Module | Scope (`main.tex`) |
 | :--- | :--- |

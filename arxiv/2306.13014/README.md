@@ -20,7 +20,7 @@ with zero `sorry`s under standard Lean axioms (no external megatheorems or conje
 ## Module Structure
 
 All declarations live in `namespace Papers.arxiv_2306_13014` and are re-exported by
-`Papers/arxiv_2306_13014.lean`:
+`Papers/arxiv_2306_13014/`:
 
 | Module | Contents |
 | --- | --- |

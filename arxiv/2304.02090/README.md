@@ -50,7 +50,7 @@ standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
 | File | Description |
 | :--- | :--- |
-| `Papers/arxiv_2304_02090.lean` | Umbrella module re-exporting all 14 submodules. |
+| `Papers/arxiv_2304_02090/` | Umbrella module re-exporting all 14 submodules. |
 | `Papers/arxiv_2304_02090/Defs.lean` | $L_2(0, \pi; \mathbb{C})$ potential carrier `PotentialL2`, trigonometric modes $\varphi_\gamma$, asymptotic nodes $z_n$, index sets $\Omega$ and $\overline{\Omega}$, Fourier coefficients $\xi_n$, and weighted norm $\|\cdot\|_{\mathbf{a}}$. |
 | `Papers/arxiv_2304_02090/OperatorDefs.lean` | Complex Sobolev carrier $W^{2,2}(0, \pi; \mathbb{C})$, boundary domain `bvpDomain`, nonlocal operator `frozenSLOp`, eigenvalues, root subspaces, and `algebraicMultiplicity`. |
 | `Papers/arxiv_2304_02090/CharFunDefs.lean` | Entire square-root kernels `cosSqrt` and `sincSqrt`, characteristic function `charFun`, spectral predicates `IsSpectralRootSeq` and `IsSpectrumSeq`, and weighted-to-unweighted $\ell_2$ bounds. |

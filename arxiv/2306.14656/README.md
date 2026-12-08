@@ -69,7 +69,7 @@ This note records the statement discrepancies identified while formalizing `main
 
 | Module | Paper Section(s) | Main Contents |
 | :--- | :--- | :--- |
-| `Papers/arxiv_2306_14656.lean` | All | Public entry point re-exporting all formalization submodules. |
+| `Papers/arxiv_2306_14656/` | All | Public entry point re-exporting all formalization submodules. |
 | `Papers/arxiv_2306_14656/QuadraticHypergeom.lean` | §1.1, §2.1 | Principal-branch analytic continuation `quadraticHypergeom` and `hypergeomHalfShift` of ${}_2F_1(a, a + 1/2; c; z)$ to $\mathbb{C} \setminus [1, \infty)$ via Gauss's quadratic transformation. |
 | `Papers/arxiv_2306_14656/Defs.lean` | §1.1–§1.2, §2.3, §5 | Forward and backward difference operators (`fwdDiffOp`, `backDiffOp`), discrete Bessel functions (`discreteJ`, `discreteI`, `backDiscreteJ`, `backDiscreteI`), discrete Laplace transforms (`laplaceForward`, `laplaceBackward`), and wave equation predicates (`IsFwdWaveSol`, `IsBackWaveSol`). |
 | `Papers/arxiv_2306_14656/Properties.lean` | §2.1, §3, §4.1 | Gauss contiguous relations (Lemma 2.1), reflection and imaginary-parameter identities, finite polynomial sums (Proposition 3.1), backward difference recurrences (Lemma 3.2), and backward discrete Bessel difference equations (Theorem 1.1). |

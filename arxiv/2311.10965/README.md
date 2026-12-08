@@ -20,7 +20,7 @@ Sections 3–4 and Appendix A) are formalized and proved unconditionally under s
 ## Module Structure
 
 All declarations live inside `namespace Papers.arxiv_2311_10965` and are re-exported by
-[`Papers/arxiv_2311_10965.lean`](Papers/arxiv_2311_10965/):
+[`Papers/arxiv_2311_10965/`](Papers/arxiv_2311_10965/):
 
 - [`Quickselect.lean`](Papers/arxiv_2311_10965/Quickselect.lean) — Three-way partitioning quickselect (`leProps`,
   `partitionSmEqLg`, `qsp`, `quickSelect`, `medianPartition`), full correctness

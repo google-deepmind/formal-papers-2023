@@ -90,7 +90,7 @@ Equation `(eqn:p)` and Section 6 (`main.tex`, lines 50–52 and 462–514) speci
 
 ## Module Map
 
-- `Papers/arxiv_2306_16137.lean`: root module re-exporting all formalization components.
+- `Papers/arxiv_2306_16137/`: root module re-exporting all formalization components.
 - `Papers/arxiv_2306_16137/Defs.lean`: localization coefficient `locCoeff`, weak/classical eigenpairs (`IsWeakEigenpair`, `IsClassicalEigenpair`), Liouville coordinate/potential/mode definitions, `boundA`, `boundB`, `betaCoeff`, `gammaCoeff`, `volterraApply`, `eigenspaceProj`, and iterated operator domains.
 - `Papers/arxiv_2306_16137/Liouville.lean`: regularity of `liouvilleCoord` and `liouvilleInv`, continuity of `liouvillePotential`, norm distortion inequalities, Liouville normal form reduction, and the Volterra integral equation.
 - `Papers/arxiv_2306_16137/NonAsymptotic.lean`: $L^2$ and $L^4$ Volterra bounds (`lemma:norms`), non-asymptotic localization bounds (`thm:non-asymptotic`), and closed-form/asymptotic properties of `modelMode` (Remarks 1 and 3).

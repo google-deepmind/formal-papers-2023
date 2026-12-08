@@ -16,7 +16,7 @@ Lean 4 formalization of László Györfi, Attila Lovas, and Miklós Rásonyi, *O
 
 ## Scope & Coverage
 
-- All paper declarations live strictly inside `namespace Papers.arxiv_2304_04657`, exported through [Papers/arxiv_2304_04657.lean](Papers/arxiv_2304_04657/), and every theorem in this formalization and in `PaperLib.Probability.Ergodic.TwoSidedProcess` is proved under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`).
+- All paper declarations live strictly inside `namespace Papers.arxiv_2304_04657`, exported through [Papers/arxiv_2304_04657/](Papers/arxiv_2304_04657/), and every theorem in this formalization and in `PaperLib.Probability.Ergodic.TwoSidedProcess` is proved under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`).
 - **Coverage and statement repairs**: All compiled mathematical definitions, propositions, theorems, corollaries, and formal mathematical remarks in Sections 1–6 of `main.tex` are formalized, accompanied by non-degenerate concrete probability witnesses. Five statements in Section 2 (`Theorem 1`, `Remark 2`, `Remark 3`, `Proposition 2`, `Remark 4`) contain discrepancies in the compiled source as stated; each has a formally verified counterexample and a sharp repaired theorem documented in [Formalization Notes](#formalization-notes). Pure literature remarks and open commentary (the Győrfi–Walk least-squares bias survey at `main.tex:676–693`, the Diaconis–Freedman ergodic conjecture note at `main.tex:729–734`, and the dissipativity remark `Remark 7` at `main.tex:876–882`) are non-theorem context and impose no standalone theorem obligations.
 
 ## Reusable Foundation (`PaperLib`)
@@ -26,7 +26,7 @@ Lean 4 formalization of László Györfi, Attila Lovas, and Miklós Rásonyi, *O
 
 ## Module Map
 
-- [../arxiv_2304_04657.lean](Papers/arxiv_2304_04657/): Top-level umbrella exporting all 13 paper modules below.
+- [Papers/arxiv_2304_04657/](Papers/arxiv_2304_04657/): Top-level umbrella exporting all 13 paper modules below.
 - [Defs.lean](Papers/arxiv_2304_04657/Defs.lean): State space `NonnegOrthant d` ($\mathbb{R}_+^d$), finite-dimensional norm `lpNorm p x`, integer embeddings `natVecToEuclidean` / `natVecToNonneg` / `IsIntValuedVec`, extended Lipschitz seminorm `lipSeminorm`, and extended logarithm `ennrealLog`.
 - [Basic.lean](Papers/arxiv_2304_04657/Basic.lean): Multi-step compositions `iterSteps`, forward iterations `forwardIter` / `forwardIterRand` (Eq. (1)), backward iterations `backwardIter` and distributional identity `identDistrib_forwardIter_backwardIter`, negative-start iterations `negIter` (Eq. (2)), and past filtration `pastFiltration`.
 - [StrongStability.lean](Papers/arxiv_2304_04657/StrongStability.lean): `IsStrongIterSolution`, `IsWeakIterSolution`, strong stability `IsStronglyStable` (Definition 1), invariant-law uniqueness, forward coupling `IsForwardCoupled` and its integer-valued deduction, and SLLN definitions (`SatisfiesSLLN`, `SatisfiesSLLNMap`, Definition 2, Remark 1).

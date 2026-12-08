@@ -25,7 +25,7 @@ Formalization in Lean 4 of Anders Rantzer, *Linear Quadratic Dual Control* (`arX
 
 | Module | Contents |
 | --- | --- |
-| [`Papers/arxiv_2312_06014.lean`](Papers/arxiv_2312_06014/) | Public root module re-exporting all formalization submodules. |
+| [`Papers/arxiv_2312_06014/`](Papers/arxiv_2312_06014/) | Public root module re-exporting all formalization submodules. |
 | [`Papers/arxiv_2312_06014/Defs.lean`](Papers/arxiv_2312_06014/Defs.lean) | Quadratic forms, Schur complements, standard and Q-Riccati equations, model class $\mathcal{M}_\beta$, empirical covariances, and data-driven Riccati equation. |
 | [`Papers/arxiv_2312_06014/RiccatiPerturbation.lean`](Papers/arxiv_2312_06014/RiccatiPerturbation.lean) | Appendix Lemma 3 (`riccati_perturbation_bound`), spectral-norm covariance bound (`tildeSigma_transpose_mul_self_le`), and Appendix Lemma 4 (`existsUnique_qRiccatiSol_of_matrix_ineq`). |
 | [`Papers/arxiv_2312_06014/MainResults.lean`](Papers/arxiv_2312_06014/MainResults.lean) | Theorem 1 (`dataDriven_riccati_single_step_bound`), Remarks 1–2, Corollary 2 (`adaptive_lqr_finite_l2_gain`), and Section 6 parameter existence (`exists_robust_gain_parameters`). |

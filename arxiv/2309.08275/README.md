@@ -28,7 +28,7 @@ All formalizable definitions, equations, lemmas, remarks, optimization formulati
 
 Note that prose remarks citing external algorithms without proof details (such as the $K=1$ geometry-based solver and interior-point solver runtime complexity bounds) and Monte Carlo simulation curves in Section IV-C are not formal deterministic theorems in the source paper; all deterministic equations, geometry, Rician multipath power identities, and benchmark algorithms from Section IV-A and Section IV-B are formalized and verified.
 
-- **Top-level umbrella**: [`Papers/arxiv_2309_08275.lean`](Papers/arxiv_2309_08275/) (`'Papers.arxiv_2309_08275'`)
+- **Top-level umbrella**: [`Papers/arxiv_2309_08275/`](Papers/arxiv_2309_08275/) (`'Papers.arxiv_2309_08275'`)
 - **Formalization notes**: None (see `## Formalization Notes`).
 
 ## Section-to-Module Mapping

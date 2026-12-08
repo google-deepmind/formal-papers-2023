@@ -5,7 +5,7 @@
 - **Authors**: Hyung-Joo Moon, Chan-Byoung Chae, Mohamed-Slim Alouini
 - **Source**: `arXiv:2303.09151v1` ([https://arxiv.org/abs/2303.09151](https://arxiv.org/abs/2303.09151))
 - **Publication**: *IEEE Transactions on Vehicular Technology*, DOI: [`10.1109/TVT.2023.3255894`](https://doi.org/10.1109/TVT.2023.3255894)
-- **Umbrella Module**: `Papers.arxiv_2303_09151` (`Papers/arxiv_2303_09151.lean`)
+- **Umbrella Module**: `Papers.arxiv_2303_09151` (`Papers/arxiv_2303_09151/`)
 
 ## Overview & Mathematical Scope
 
@@ -48,5 +48,5 @@ Five display discrepancies in `arXiv:2303.09151v1` (`VT-2022-01863.tex`) were id
 - **Source Preprint & Version**: `arXiv:2303.09151v1` ([https://arxiv.org/abs/2303.09151](https://arxiv.org/abs/2303.09151)), submitted 2023-03-16; published in *IEEE Transactions on Vehicular Technology*, DOI: [`10.1109/TVT.2023.3255894`](https://doi.org/10.1109/TVT.2023.3255894).
 - **License**: Creative Commons Attribution 4.0 International ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); full legal code at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
 - **Disclaimer of Warranties**: Pursuant to Section 5 of the CC BY 4.0 legal code ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)), the original work and this adaptation are provided "as-is" and "as-available", without representations or warranties of any kind.
-- **Modification / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2303_09151.lean` and `Papers/arxiv_2303_09151/*.lean`) and companion documentation (`README.md`) are an AI-generated mathematical formalization adapted from `arXiv:2303.09151v1`.
+- **Modification / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2303_09151/` and `Papers/arxiv_2303_09151/*.lean`) and companion documentation (`README.md`) are an AI-generated mathematical formalization adapted from `arXiv:2303.09151v1`.
 - **Non-Endorsement Notice**: Nothing in this formalization constitutes or implies endorsement by the original authors or by IEEE.

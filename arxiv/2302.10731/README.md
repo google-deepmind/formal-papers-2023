@@ -61,7 +61,7 @@ theorem in [`ConvexQuartic.lean`](Papers/arxiv_2302_10731/ConvexQuartic.lean).
 - **Disclaimer of Warranties**: The source work is provided as-is without warranties of any kind
   (see Section 5 of CC BY 4.0 at
   [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2302_10731.lean`,
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2302_10731/`,
   `Papers/arxiv_2302_10731/*.lean`, `Papers/arxiv_2302_10731/README.md`, and
   `## Formalization Notes`) is an AI-generated adaptation translating and formalizing
   the mathematical definitions, propositions, theorems, corollaries, and examples of the preprint
@@ -95,5 +95,5 @@ generalizing real Hilbert spaces without requiring completeness.
 | §6 | [`ParabolaEpigraphProj.lean`](Papers/arxiv_2302_10731/ParabolaEpigraphProj.lean) | Closedness, convexity, unique nearest point, and explicit cubic/trigonometric Euclidean projection onto `epi(α‖·‖²)`. |
 | §7 | [`HyperbolicParaboloidProj.lean`](Papers/arxiv_2302_10731/HyperbolicParaboloidProj.lean) | Weighted Hilbert product norm on `X × X × ℝ` and explicit singleton projections `P_S(z, -z, γ)` and `P_S(z, z, γ)`. |
 | §8 | [`PerspectiveProx.lean`](Papers/arxiv_2302_10731/PerspectiveProx.lean) | Conjugate/biconjugate identification of `perspectiveClosureFun` and closed-form proximal mapping across all parameter regimes. |
-| Umbrella | [`../arxiv-2302.10731.lean`](Papers/arxiv_2302_10731/) | Public re-export of all ten paper modules. |
+| Umbrella | [`Papers/arxiv_2302_10731/`](Papers/arxiv_2302_10731/) | Public re-export of all ten paper modules. |
 | Formalization Notes | `## Formalization Notes` | Statement discrepancies in Section 4 (`230220.tex`), compiling counterexamples, and amended statements. |

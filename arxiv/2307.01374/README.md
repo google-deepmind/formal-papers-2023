@@ -23,7 +23,7 @@ and Rao) are proved unconditionally under standard Lean axioms (`propext`, `Clas
 ## Module Structure
 
 All paper-specific declarations live in `namespace Papers.arxiv_2307_01374` and are exported by
-`Papers/arxiv_2307_01374.lean`:
+`Papers/arxiv_2307_01374/`:
 
 - [`Papers/arxiv_2307_01374/Defs.lean`](Papers/arxiv_2307_01374/Defs.lean): Core definitions (`HasRSunflower`,
   `IsRSunflowerFree`, `IsDIntersecting`, `IsKappaSpread`, `IsWeightFunction`, `WeightProfile`,

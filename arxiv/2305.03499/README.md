@@ -35,7 +35,7 @@ Three minor algebraic and typographical discrepancies in `article_arxiv_v3.tex` 
 
 ## Module Map
 
-- [`Papers/arxiv_2305_03499.lean`](Papers/arxiv_2305_03499/): root module exporting all formalization files.
+- [`Papers/arxiv_2305_03499/`](Papers/arxiv_2305_03499/): root module exporting all formalization files.
 - [`Papers/arxiv_2305_03499/Defs.lean`](Papers/arxiv_2305_03499/Defs.lean): thermodynamic definitions, 2D Euler fluxes and Jacobians, generic `8 × 8` block Cauchy matrices and `7 × 7` minors, characteristic slopes and differential forms, and nozzle integrals.
 - [`Papers/arxiv_2305_03499/CauchySystem.lean`](Papers/arxiv_2305_03499/CauchySystem.lean): block Cauchy determinants, Euler characteristic dispersion, minor proportionality, direct and adjoint rank-7 / rank-1 adjugate theorems along $C^\pm$, and direct and adjoint rank-6 / null adjugate theorems along streamtraces $S$.
 - [`Papers/arxiv_2305_03499/CofactorFormulas.lean`](Papers/arxiv_2305_03499/CofactorFormulas.lean): generic `4 × 4` block cofactor reduction, Cramer's rule compatibility equations, and explicit polynomial formulas for all 16 $x$-derivative Euler cofactors $K^l_{mx}$.

@@ -4,7 +4,7 @@
 
 - **Author**: David Dolžan
 - **Source**: `arXiv:2311.08018v1` (submitted 2023-11-14)
-- **Umbrella module**: `Papers.arxiv_2311_08018` (`Papers/arxiv_2311_08018.lean`)
+- **Umbrella module**: `Papers.arxiv_2311_08018` (`Papers/arxiv_2311_08018/`)
 - **Axioms**: Verified sorry-free under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`)
 
 All paper-specific Lean declarations live in `namespace Papers.arxiv_2311_08018` across the modules

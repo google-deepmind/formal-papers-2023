@@ -177,7 +177,7 @@ The general complex-analytic proof of the Karp--Prilepkina unit-argument hyperge
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2310_18294.lean` | Public root re-exporting all 6 paper modules. |
+| `Papers/arxiv_2310_18294/` | Public root re-exporting all 6 paper modules. |
 | `Defs.lean` | Multi-index norm `multiIndexNorm`, coordinate-omission maps `removeIndex`/`removeEntry`, `onesVec`, continuous multiple orthogonality predicates `IsTypeIIOrthogonal` and `IsTypeIOrthogonal`, AT-system parameter condition `IsATParams` (with `p = 3` positive and `p = 2` negative witnesses), and `terminatingGeneralizedPoly`. |
 | `Weights.lean` | Jacobi--Piñeiro weights `jacobiPineiroWeight`, density measure `jacobiPineiroMeasure`, exact Beta/Gamma moment evaluations, Laguerre of the first kind weights `laguerreIWeight` and Gamma moment evaluations, and explicit polynomial definitions `jacobiPineiroTypeIPoly` and `laguerreITypeIPoly`. |
 | `KarpPrilepkina.lean` | Hypergeometric parameter-reindexing invariance, multi-index norm forms of Karp--Prilepkina summation (regularized and quotient forms), intermediate unreversed block formula, Slater-reversed Karp--Prilepkina reformulation over `ℂ` and `ℝ`, and compiling counterexamples for three omitted regularity hypotheses. |

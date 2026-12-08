@@ -56,5 +56,5 @@ All paper declarations live in `namespace Papers.arxiv_2302_00403` and reuse the
 
 ## Verification
 
-- Umbrella target: `Papers.arxiv_2302_00403` (`Papers/arxiv_2302_00403.lean`)
+- Umbrella target: `Papers.arxiv_2302_00403` (`Papers/arxiv_2302_00403/`)
 - All 8 paper modules (plus the 4 reusable `PaperLib` modules `PaperLib.Algebra.TransposedPoisson.ExtensionMutation`, `PaperLib.Algebra.Lie.WittAlgebra.WittType`, `PaperLib.Algebra.Lie.WittAlgebra.GeneralizedWitt`, and `PaperLib.Algebra.Lie.BlockLieAlgebra`) compile with zero `sorry`s, pass Lean 4 linters and `module-system` checks, and depend only on standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).

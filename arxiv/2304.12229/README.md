@@ -24,7 +24,7 @@ compiled-source discrepancies explicitly counterexemplified and sharply repaired
 ## Architecture & Module Map
 
 Every declaration for this paper lives inside `namespace Papers.arxiv_2304_12229` and is
-re-exported through [`Papers/arxiv_2304_12229.lean`](Papers/arxiv_2304_12229/):
+re-exported through [`Papers/arxiv_2304_12229/`](Papers/arxiv_2304_12229/):
 
 | Module | Scope (`main.tex`) | Key Formalized Results |
 | :--- | :--- | :--- |

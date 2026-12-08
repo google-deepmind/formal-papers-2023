@@ -21,7 +21,7 @@ This formalization covers all mathematical definitions, observations, propositio
 corollaries, examples, and exercises in `arXiv:2306.01490v1` (Sections 2–4; Section 1 is
 introductory prose), proved under standard Lean axioms (`propext`, `Classical.choice`,
 `Quot.sound`) and zero external axioms or unformalized sections. All declarations reside in
-`namespace Papers.arxiv_2306_01490` and are exported through `Papers/arxiv-2306.01490.lean`.
+`namespace Papers.arxiv_2306_01490` under `Papers/arxiv_2306_01490/`.
 
 Dydak's paper develops determinant theory from a single vector-expansion identity ("the main
 equation"):
@@ -60,7 +60,7 @@ compiling counterexamples on canonical carriers) are documented in [Formalizatio
 | Section 4 (*Determinants of square matrices*, opening–Ex 4.5) | `Papers/arxiv-2306.01490/SquareMatrices.lean` | Recursive `paperDet` and `paperDet_eq_det`, normalized uniqueness on $\mathbb{F}^n$, diagonal determinants (`paperDet_diagonal`), tuple multiplication (`matrixTupleMul`, `IsNDeterminant.apply_matrixTupleMul`), `paperDet_mul`, and `ElementaryMatrix` bridged to `Matrix.swapRows`/`scaleRow`/`addRow`. |
 | Section 4 (Obs 4.6, Cor 4.7, Cor 4.8) | `Papers/arxiv-2306.01490/ElementaryFactorizations.lean` | Elementary swap/scale indicators, sharp elementary factorizations (`exists_elementary_mul_diagonal_mul_elementary`, `exists_elementary_mul_diagonal_of_paperDet_ne_zero`, `exists_elementary_mul_upperTriangular`), one- and two-sided determinant formulas, `singularNonDiagWitness` and `scalingElemWitness` counterexamples, and `paperDet_transpose`. |
 | Section 4 (Cor 4.9 & witnesses) | `Papers/arxiv-2306.01490/CofactorExpansion.lean` | Row and column Laplace cofactor expansions (`paperDet_eq_sum_row_cofactor`, `paperDet_eq_sum_col_cofactor`) via `Matrix.cofactor`, plus $3 \times 3$ rational benchmark witnesses (`ratThreeWitnessMatrix`). |
-| Umbrella | `Papers/arxiv-2306.01490.lean` | Re-exports all five section modules. |
+| Umbrella | `Papers/arxiv_2306_01490/` | Re-exports all five section modules. |
 
 ## Formalization Notes
 

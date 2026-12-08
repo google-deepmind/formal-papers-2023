@@ -36,7 +36,7 @@ carriers with zero `sorry`s under standard Lean axioms.
 
 ## Modules
 
-- `Papers/arxiv_2312_13636.lean` — Umbrella re-export module (`Papers.arxiv_2312_13636`).
+- `Papers/arxiv_2312_13636/` — Umbrella re-export module (`Papers.arxiv_2312_13636`).
 - `Papers/arxiv_2312_13636/QuantumAnnealing.lean` — Section 2.1 (Eqs. 1–6): Schrödinger
   evolution, unitary propagator `U(t) = exp((-i t / ħ) H)`, energy-eigenbasis expansion,
   variational ground-state bound, spectral gap, linear adiabatic interpolation, uniform

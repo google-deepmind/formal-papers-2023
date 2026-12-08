@@ -31,7 +31,7 @@ All results are proved unconditionally under standard Lean axioms (`propext`, `C
 
 ## Modules
 
-- Umbrella module: [Papers/arxiv_2312_05007.lean](Papers/arxiv_2312_05007/) (`Papers.arxiv_2312_05007`)
+- Package modules: [Papers/arxiv_2312_05007/](Papers/arxiv_2312_05007/) (`Papers.arxiv_2312_05007`)
 - Section 2 formalization: [Preliminaries.lean](Papers/arxiv_2312_05007/Preliminaries.lean) (`Papers.arxiv_2312_05007.Preliminaries`)
 - Section 3 formalization & `[0, 1]` Cantor IFS witnesses: [InvariantMeasures.lean](Papers/arxiv_2312_05007/InvariantMeasures.lean) (`Papers.arxiv_2312_05007.InvariantMeasures`)
 - Formalization notes: `## Formalization Notes` (`None.`)

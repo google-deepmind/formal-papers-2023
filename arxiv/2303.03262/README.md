@@ -346,7 +346,7 @@ theorem.
 
 Every theorem, lemma, construction, and asymptotic criterion across Sections I–IV of
 `arXiv:2303.03262v1` (`main.tex`) is formalized inside
-`namespace Papers.arxiv_2303_03262` (exported via `Papers/arxiv_2303_03262.lean`).
+`namespace Papers.arxiv_2303_03262` (exported via `Papers/arxiv_2303_03262/`).
 
 Several compiled formulas and convergence or minimality criteria in `arXiv:2303.03262v1` contain
 sign, index-shift, equivalence-scaling, or oscillatory-regime statement discrepancies under the

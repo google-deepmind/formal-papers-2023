@@ -14,7 +14,7 @@ Lean 4 formalization of the paper:
 - **Copyright**: Copyright © 2023 J. Leaños, Christophe Ndjatchi, and L. M. Ríos-Castro, retained under the Creative Commons Attribution 4.0 International license.
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — https://creativecommons.org/licenses/by/4.0/ (full legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Pursuant to Section 5 of `CC BY 4.0`, the original work is provided "as-is" and "as-available", without representations or warranties of any kind.
-- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2303_16700/`, the umbrella module `Papers/arxiv_2303_16700.lean`, and the accompanying `README.md` (`## Formalization Notes`) are an AI-generated formalization adapted from the `arXiv:2303.16700v2` preprint. No endorsement by, or affiliation with, the original authors is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2303_16700/`, the umbrella module `Papers/arxiv_2303_16700/`, and the accompanying `README.md` (`## Formalization Notes`) are an AI-generated formalization adapted from the `arXiv:2303.16700v2` preprint. No endorsement by, or affiliation with, the original authors is implied.
 
 ## Mathematical Scope & Verification Status
 
@@ -73,4 +73,4 @@ All paper declarations live inside `namespace Papers.arxiv_2303_16700`.
 | Section 1 & 2.3 (Lem 11, Thm 1, Cor 2) | `Papers/arxiv_2303_16700/MainTheorem.lean` | Combined `Lemma 11`, `Theorem 1` (`hasSpanningCycle_segmentDisjointnessGraph_iff`), `Corollary 2` (`natCard_nonHamiltonianPlanarOrderTypes = 8`, `nonHamiltonianOrderTypeEquiv`), non-convex $6$-point positive witness `interiorHexagon` |
 | Section 3 (Stat 12 & cuts) | `Papers/arxiv_2303_16700/PlotnikovCriterion.lean` | `pathEndpointsVertexSet`, `IsPlotnikovSeparator`, `SatisfiesPlotnikovBound`, `PlotnikovCriterion`, $C_3$ singleton boundary witness, sufficiency criterion |
 | Section 3 (Thm 13 & $D(C_6)$ minor) | `Papers/arxiv_2303_16700/PlotnikovCounterexample.lean` (with `GraphMinor` & `Contraction`) | Faithful $9$-vertex, $15$-edge Figure 2 counterexample `plotnikovGraph`, `not_plotnikovCriterion_fin_nine`, $9$-bag `IsMinorModel`/`IsMinor`/`IsStepMinor` and spanning `deleteEdges`/`quotientGraph` minor of $D(C_6)$ |
-| Umbrella export | `Papers/arxiv_2303_16700.lean` | Re-exports all modules of the formalization |
+| Umbrella export | `Papers/arxiv_2303_16700/` | Re-exports all modules of the formalization |

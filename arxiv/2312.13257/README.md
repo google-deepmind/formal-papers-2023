@@ -6,7 +6,7 @@
 unregularized robust M-estimator"*, `arXiv:2312.13257v2` (December 20, 2023; JMLR 26 (2025), 1–50,
 paper ID `24-0060`).
 **Original language**: English.
-**Umbrella module**: [`Papers/arxiv_2312_13257.lean`](Papers/arxiv_2312_13257/) (`namespace Papers.arxiv_2312_13257`).
+**Package modules**: [`Papers/arxiv_2312_13257/`](Papers/arxiv_2312_13257/) (`namespace Papers.arxiv_2312_13257`).
 
 ## Scope & Overview
 

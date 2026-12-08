@@ -55,7 +55,7 @@ Four mathematical discrepancies in `arXiv:2312.01586v1` (`Max_CVaR_v17.tex`) wer
 
 ## Module Map
 
-Root entry point: [`Papers/arxiv-2312.01586.lean`](Papers/arxiv_2312_01586/).
+Root entry point: [`Papers/arxiv_2312_01586/`](Papers/arxiv_2312_01586/).
 
 1. [`MDPModel.lean`](Papers/arxiv_2312_01586/MDPModel.lean): Finite admissible MDPs (`FiniteAdmMDP`), bounded reward intervals, projected kernels (`extKernel`, `extReward`), and policy classes (`HistoryPolicy`, `MarkovPolicy`, `StationaryPolicy`, `DeterministicPolicy`).
 2. [`RiskCriteria.lean`](Papers/arxiv_2312_01586/RiskCriteria.lean): Left/right expected shortfall and CVaR symmetry, `finCVaR`–Rockafellar–Uryasev variational representation on bounded reward intervals (`Section 2.1`).

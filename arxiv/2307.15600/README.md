@@ -12,7 +12,7 @@ Lean 4 formalization of Mike Day, *"Generalising the Fast Reciprocal Square Root
 - **Source**: https://arxiv.org/abs/2307.15600 — formalized version `arXiv:2307.15600v1` (2023-07-28, `math.NA`).
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), https://creativecommons.org/licenses/by/4.0/ (full legal code: https://creativecommons.org/licenses/by/4.0/legalcode).
 - **Disclaimer of Warranties**: Pursuant to Section 5 of `CC BY 4.0` (https://creativecommons.org/licenses/by/4.0/legalcode), the original preprint is licensed "as-is" and "as-available" without representations or warranties of any kind.
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2307_15600.lean` and `Papers/arxiv_2307_15600/*.lean`) together with `README.md` (including `README.md#formalization-notes`) are an AI-generated mathematical formalization adapted from `arXiv:2307.15600v1`, translating its definitions, algorithms, theorems, and proofs into Lean 4. No endorsement by or affiliation with the original author is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2307_15600/` and `Papers/arxiv_2307_15600/*.lean`) together with `README.md` (including `README.md#formalization-notes`) are an AI-generated mathematical formalization adapted from `arXiv:2307.15600v1`, translating its definitions, algorithms, theorems, and proofs into Lean 4. No endorsement by or affiliation with the original author is implied.
 
 ## Scope
 

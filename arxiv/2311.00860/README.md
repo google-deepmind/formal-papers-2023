@@ -70,7 +70,7 @@ verified.
 
 | Module | Contents |
 |:--- |:--- |
-| [Papers/arxiv_2311_00860.lean](Papers/arxiv_2311_00860/) | Public umbrella module re-exporting all submodules |
+| [Papers/arxiv_2311_00860/](Papers/arxiv_2311_00860/) | Public umbrella module re-exporting all submodules |
 | [Defs.lean](Papers/arxiv_2311_00860/Defs.lean) | Forward passes, scalarized ZCS root `zcsOmega`, 2D partials, Algorithm 1 defs |
 | [FirstOrder.lean](Papers/arxiv_2311_00860/FirstOrder.lean) | PINN/PINO baselines, first-order ZCS (`eq:zcs`), reverse-mode factorization (`eq:zcs_a`) |
 | [HigherOrder.lean](Papers/arxiv_2311_00860/HigherOrder.lean) | Scalar & Fréchet higher-order ZCS (`eq:high`), Appendix A, nonlinear product rule (`eq:mul`) |

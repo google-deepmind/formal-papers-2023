@@ -106,7 +106,7 @@ All counterexamples and adjusted formulations below are proved under standard Le
   `Complex.deriv_riemannZeta_neg_two`, and `Complex.deriv_riemannZeta_neg_one_eq_log_glaisher`.
 
 ### Paper Modules (`Papers/arxiv_2306_12565/`)
-- `Papers/arxiv_2306_12565.lean`: Umbrella module re-exporting all fourteen leaves below.
+- `Papers/arxiv_2306_12565/`: Umbrella module re-exporting all fourteen leaves below.
 - `Papers/arxiv_2306_12565/Basic.lean`: `csec`, `ccsc`, `catalanConstant`,
   `catalanConstant_eq_expZeta`, Example 2 (`sum_alternating_csec`), and `-1`-base
   `hurwitzLerchCont` evaluations and derivatives.

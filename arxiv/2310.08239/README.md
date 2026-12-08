@@ -54,7 +54,7 @@ explicit Lean counterexamples and repaired theorems.
 
 ### Paper Formalization (`Papers.arxiv_2310_08239`)
 
-- [`Papers/arxiv_2310_08239.lean`](Papers/arxiv_2310_08239/): top-level umbrella importing all
+- [`Papers/arxiv_2310_08239/`](Papers/arxiv_2310_08239/): top-level umbrella importing all
   modules below.
 - [`Defs.lean`](Papers/arxiv_2310_08239/Defs.lean): bivariate polynomials `MvPolynomial (Fin 2) ℝ`, variable swap
   `swapVars`, canonical basis `canonicalBasisVec`, reflexive polynomial vectors and systems

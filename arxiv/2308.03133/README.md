@@ -6,7 +6,7 @@
 **Author**: François Golse
 **Venue**: *La Matematica* (2024), DOI `10.1007/s44007-023-00082-x`, `arXiv:2308.03133`
 **Source**: `main.tex`
-**Umbrella module**: `Papers.arxiv_2308_03133` ([`Papers/arxiv-2308.03133.lean`](Papers/arxiv_2308_03133/))
+**Umbrella module**: `Papers.arxiv_2308_03133` ([`Papers/arxiv_2308_03133/`](Papers/arxiv_2308_03133/))
 
 ## Formalization Notes
 

@@ -28,7 +28,7 @@ Lean 4 formalization of *Stability and Approximations for Decorated Reeb Spaces*
 
 | Module | Source Coverage (`socg_submission.tex`) | Key Formalized Results |
 | :--- | :--- | :--- |
-| [`Papers/arxiv_2312_01982.lean`](Papers/arxiv_2312_01982/) | Full paper umbrella | Publicly re-exports all eight modules below. |
+| [`Papers/arxiv_2312_01982/`](Papers/arxiv_2312_01982/) | Full paper umbrella | Publicly re-exports all eight modules below. |
 | [`ReebSpace.lean`](Papers/arxiv_2312_01982/ReebSpace.lean) | Sec. 2.1–2.4 (Def. 1, Thm. 2, Lem. 3, Prop. 4, Rmk. 5, Def. 6, Fig. 2) | `TopologicalField`, `ReebSpace`, `ThickenedSpace`, `ReebSmoothing`, `reebRadius`, `bauerReebDist`, Lemma 3, Theorem 2, Proposition 4, `instMetricSpaceReebSpace`, bi-Lipschitz equivalence with `bauerReebMetric`, `filtrationDecorationTop`, asymmetry witness. |
 | [`PersistenceSlice.lean`](Papers/arxiv_2312_01982/PersistenceSlice.lean) | Sec. 2.4 Rmk. 9 & Sec. 3.3 (Defs. 17–18, Prop. 19, Def. 20, Prop. 21) | `twoParamVRFiltration`, `SimplicialHomotopyInterleaving`, `simplicialHomotopyInterleavingOfCorrespondence`, singular homology homotopy invariance bridge, `PersistenceModule1D`, `sliceBarcode`, `edist_sliceBarcode_le`, `oneParamVRSublevelPH_eq_sliceBarcode`, sharpness and 2-point benchmarks. |
 | [`MetricFields.lean`](Papers/arxiv_2312_01982/MetricFields.lean) | Sec. 2.4 Def. 7 & Sec. 3.1 (Defs. 10–12) | `MetricField`, `IsFieldCorrespondence`, `fieldEGHDist`/`fieldGHDist`, singleton reduction to `GromovHausdorff.ghDist`, `filtrationDecoration`, `IsTripleCorrespondence`, `hatEGHDist`/`hatGHDist`. |

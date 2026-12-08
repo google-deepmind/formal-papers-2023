@@ -15,7 +15,7 @@
 ## Summary & Scope
 
 - **Source**: `p.tex` and `aaax.m`
-- **Root umbrella**: `Papers/arxiv_2305_03677.lean` (`Papers.arxiv_2305_03677`)
+- **Package modules**: `Papers/arxiv_2305_03677/` (`Papers.arxiv_2305_03677`)
 - **Paper Modules**:
   - `Papers/arxiv_2305_03677/IntervalAAA.lean` (`Papers.arxiv_2305_03677.IntervalAAA`)
   - `Papers/arxiv_2305_03677/IntervalAAAWitnesses.lean` (`Papers.arxiv_2305_03677.IntervalAAAWitnesses`)

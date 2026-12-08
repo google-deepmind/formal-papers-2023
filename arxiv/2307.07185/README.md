@@ -107,7 +107,7 @@ on canonical `Mathlib` and `PaperLib` carriers (`ProperCone`, `Metric.setExcess`
 `SetValuedMap.conicUpperFrechetSubdiff`, `SetValuedMap.IsKLipschitzAt`, `tangentConeAt`, and
 `ProperCone.rotatedSecondOrderCone`):
 
-- [`Papers/arxiv_2307_07185.lean`](Papers/arxiv_2307_07185/): root export module importing all
+- [`Papers/arxiv_2307_07185/`](Papers/arxiv_2307_07185/): root export module importing all
   five formalization modules below.
 - [`Papers/arxiv_2307_07185/Cancellation.lean`](Papers/arxiv_2307_07185/Cancellation.lean):
   Section 2 infinite-dimensional conic Rådström cancellation laws (Propositions 2.1–2.3,

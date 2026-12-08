@@ -56,7 +56,7 @@ Every compiled definition, identity, proposition, theorem, and corollary in `Lom
 
 ## Architecture & Modules
 
-The package root [Papers/arxiv_2312_00426.lean](Papers/arxiv_2312_00426/) re-exports 11 modules inside `namespace Papers.arxiv_2312_00426`:
+The package root [Papers/arxiv_2312_00426/](Papers/arxiv_2312_00426/) re-exports 11 modules inside `namespace Papers.arxiv_2312_00426`:
 
 | Module | Summary |
 | :--- | :--- |

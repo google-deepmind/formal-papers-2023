@@ -15,7 +15,7 @@
 ## Overview & Scope
 
 - **Compiled Source**: `revised_version.tex`
-- **Root Umbrella**: `Papers/arxiv_2312_16035.lean` (`Papers.arxiv_2312_16035`)
+- **Root Umbrella**: `Papers/arxiv_2312_16035/` (`Papers.arxiv_2312_16035`)
 - **New `PaperLib` Foundation**: `PaperLib.Logic.ManyValued.ThreeValued`
 - **Reused Upstream Foundations**: `Mathlib` finite types, cardinals (`Nat.card`, `Fintype.card`), finite sets/orders, and `PaperLib.Order.Lattice.BelnapBilattice` (`KleeneThreeChain`).
 - **Verification Scope**: Complete formalization of all compiled theorems, lemmas, and corollaries under standard Lean axioms (`[propext, Classical.choice, Quot.sound]`; zero megatheorems, zero open conjectures).
@@ -67,7 +67,7 @@ All declarations defined in `Papers/arxiv_2312_16035/*.lean` live inside `namesp
 | `Papers/arxiv_2312_16035/GentzenRegularity.lean` | 1,002 |
 | `Papers/arxiv_2312_16035/StandardLK.lean` | 831 |
 | `Papers/arxiv_2312_16035/ConstantExpressiveLK.lean` | 914 |
-| `Papers/arxiv_2312_16035.lean` *(umbrella)* | 123 |
+| `Papers/arxiv_2312_16035/` *(umbrella)* | 123 |
 | **Total (`Papers/arxiv_2312_16035*`)** | **5,923** |
 | **Total including `ThreeValued.lean`** | **6,934** |
 

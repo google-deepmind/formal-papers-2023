@@ -22,7 +22,7 @@ The formalization builds directly on canonical upstream abstractions in `Cslib` 
 - Dependency graphs and finite bit-vector projection graphs use `Mathlib.Combinatorics.Digraph.Basic` (`Digraph`).
 - Fixed-width bit-vector arithmetic uses `Mathlib.Data.BitVec` (`BitVec`, `BitVec.ult`, `BitVec.ule`, `BitVec.slt`, `BitVec.sle`) and `Mathlib.Logic.Relation` (`Relation.ReflTransGen`, `Relation.TransGen`).
 
-All declarations in this paper live under `namespace Papers.arxiv_2307_14094` and are exported via `Papers/arxiv_2307_14094.lean`.
+All declarations in this paper live under `namespace Papers.arxiv_2307_14094` under `Papers/arxiv_2307_14094/`.
 
 ## Module Structure
 

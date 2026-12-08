@@ -27,7 +27,7 @@ All declarations in `Papers/arxiv_2309_07787/` reside strictly inside `namespace
 
 | File | Summary of Formalized Content | Source Correspondence (`TOM.tex`, `arXiv:2309.07787v1`) |
 | :--- | :--- | :--- |
-| [`../arxiv-2309.07787.lean`](Papers/arxiv_2309_07787/) | Umbrella module re-exporting all paper leaves | Full paper |
+| [`Papers/arxiv_2309_07787/`](Papers/arxiv_2309_07787/) | Umbrella module re-exporting all paper leaves | Full paper |
 | [`Defs.lean`](Papers/arxiv_2309_07787/Defs.lean) | Dominance relations, `IsDescendingRank`, `descendingRank`, cutoff sets ($\oplus, \mathcal{T}, \ominus$), separable allocation | Sec. 1.4, Sec. 3.2.1 |
 | [`MasterProblem.lean`](Papers/arxiv_2309_07787/MasterProblem.lean) | `IsMonotoneLinearBound`, `IsTunableOracleCost`, `invOracleDeriv`, `accuracyFeasibleSet`, `piecewiseAccuracySchedule` | Sec. 3.1, Sec. 3.2.1 |
 | [`PowerCost.lean`](Papers/arxiv_2309_07787/PowerCost.lean) | Power/log family $h_r$ ($r \ge 0$), inverse $h_r^{-1}$, `polyLogOracleCost` & Lambert $W_0$ inverse derivative, work master problem & constant-distortion equivalence | Sec. 3.2.1–3.3.1 & App. A.4 |

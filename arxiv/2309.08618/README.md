@@ -27,7 +27,7 @@ realization without additional mathematical theorem statements.
 
 ## Module Structure & Source Correspondence
 
-All declarations are exported via `Papers/arxiv_2309_08618.lean` on canonical `Cslib.BitString`,
+All modules live under `Papers/arxiv_2309_08618/` on canonical `Cslib.BitString`,
 `Cslib.BooleanFunction`, and `PMF` carriers:
 
 - **`Papers/arxiv_2309_08618/Defs.lean`** — Core definitions and concrete superpositioners:

@@ -12,7 +12,7 @@ Lean 4 formalization of ***The minimal primes of localizations of rings*** by Vo
 - **Source**: https://arxiv.org/abs/2312.17299 (`arXiv:2312.17299v1`, `arXiv:2312.17299v1`, `main.tex`); DOI: https://doi.org/10.1016/j.jpaa.2024.107776; *Journal of Pure and Applied Algebra*
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2312_17299.lean` and `Papers/arxiv_2312_17299/*.lean`) and companion `README.md` file are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2312_17299/` and `Papers/arxiv_2312_17299/*.lean`) and companion `README.md` file are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 

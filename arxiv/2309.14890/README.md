@@ -18,7 +18,7 @@ This development formalizes the mathematical definitions, analytical estimates, 
 - **Reusable `PaperLib` module:**
   - `PaperLib.Analysis.Fourier.Summability.PeriodicDirichletJordan` — Uniform Dirichlet sine-integral and bounded-variation multiplier estimates, one-sided limits, and Dirichlet–Jordan pointwise Fourier convergence on `AddCircle T` and `ℝ`.
 - **Paper modules (`Papers.arxiv_2309_14890`):**
-  - [`Papers/arxiv-2309.14890.lean`](Papers/arxiv_2309_14890/) — Root export module importing all 14 paper modules.
+  - [`Papers/arxiv_2309_14890/`](Papers/arxiv_2309_14890/) — Root export module importing all 14 paper modules.
   - [`Papers/arxiv-2309.14890/Defs.lean`](Papers/arxiv_2309_14890/Defs.lean) — Periodic Fourier coefficients, Dirichlet midpoint averages, symmetric Fourier partial sums, step initial data ($\sigma$, $\tilde{\sigma}$), subinterval indicator functions, integral polynomials, linear beam primitives, iterated antiderivatives, $Q_N$ kernels, and periodic convolutions.
   - [`Papers/arxiv-2309.14890/DirichletBounds.lean`](Papers/arxiv_2309_14890/DirichletBounds.lean) — Uniform Abel/Dirichlet partial-sum bounds on compact subintervals.
   - [`Papers/arxiv-2309.14890/PolynomialRevival.lean`](Papers/arxiv_2309_14890/PolynomialRevival.lean) — Unidirectional fundamental-solution revival at rational times $t^* = \pi p / q$ (Theorem 2.4).

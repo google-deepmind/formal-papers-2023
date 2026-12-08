@@ -6,7 +6,7 @@ Lean 4 formalization of the partial differential equation identities, critical-m
 
 ## Scope
 
-- **Namespace**: Every declaration in `Papers/arxiv-2309.13554/` resides inside `namespace Papers.arxiv_2309_13554` and is exported through `Papers/arxiv-2309.13554.lean`.
+- **Namespace**: Every declaration in `Papers/arxiv-2309.13554/` resides inside `namespace Papers.arxiv_2309_13554` and is exported through `Papers/arxiv_2309_13554/`.
 - **Surveyed External Literature & Numerical Experiments Scope**: External PDE well-posedness and propagation-of-chaos theorems surveyed as background motivation in Sections 1–2 (such as 2D subcritical global smooth existence for $M_0 < 8\pi$, Herrero–Medina–Velázquez / Souplet–Winkler 3D blowup existence, and Mischler–Mouhot / Stevens $P \to \infty$ mean-field convergence, as well as SIPF convergence left to future work in Remark 3.2) are background citations rather than proved existence theorems; instead, the formalization proves the analytical variance evolution, strict subcritical variance growth, explicit supercritical finite-time lifespan obstruction, Type-I blowup bounds, and Lagrangian/Duhamel identities stated in Sections 1–2. Likewise, Sections 4.1–4.5 include empirical GPU timings, convergence tables, and scatter/slice plots (`figures/*`), while every mathematical identity, ODE ground truth, radial PDE reduction, Fourier scaling law (Eqs. (35)–(37)), and geometric configuration (off-grid shifted center and regular-tetrahedron multi-cluster geometry) in Section 4 is formalized and proved.
 
 ## Formalization Notes

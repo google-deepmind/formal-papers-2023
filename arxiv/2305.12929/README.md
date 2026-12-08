@@ -12,7 +12,7 @@ Lean 4 formalization of **Ali Azimi, R. B. Bapat, and Mohammad Farrokhi Derakhsh
 - **Source**: [https://arxiv.org/abs/2305.12929](https://arxiv.org/abs/2305.12929) (formalized version: `arXiv:2305.12929v1`, 22 May 2023)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original paper is provided "as-is" and "as-available" without warranties or representations of any kind, as set forth in Section 5 of the [CC BY 4.0 Legal Code](https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2305_12929.lean` and `Papers/arxiv_2305_12929/*.lean`, together with this `README.md`, are an AI-generated formalization adapted from `arXiv:2305.12929v1` by translating and proving its mathematical definitions, lemmas, propositions, theorems, and corollaries in Lean 4. No endorsement by, or affiliation with, the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2305_12929/` and `Papers/arxiv_2305_12929/*.lean`, together with this `README.md`, are an AI-generated formalization adapted from `arXiv:2305.12929v1` by translating and proving its mathematical definitions, lemmas, propositions, theorems, and corollaries in Lean 4. No endorsement by, or affiliation with, the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 
@@ -48,7 +48,7 @@ None of the four items below affect the main Moore–Penrose inverse formulas in
 
 | Paper section (`main.tex`) | Lean module | Key declarations |
 | :--- | :--- | :--- |
-| Umbrella export | `Papers/arxiv_2305_12929.lean` | Re-exports all 7 paper modules |
+| Umbrella export | `Papers/arxiv_2305_12929/` | Re-exports all 7 paper modules |
 | §2 Set inclusion matrices & Ruiz's identity (lines 84–121) | `Papers/arxiv_2305_12929/SetInclusion.lean` | `Papers.arxiv_2305_12929.sum_neg_one_pow_mul_choose_mul_eval_eq_zero`, `Papers.arxiv_2305_12929.setInclusionMatrix`, `Papers.arxiv_2305_12929.setInclusionCandidate`, `Papers.arxiv_2305_12929.card_slice_superset_inter_eq`, `Papers.arxiv_2305_12929.card_slice_subset_inter_eq` |
 | §2 Set inclusion Moore–Penrose inverse & char-$p$ criterion (lines 94–132) | `Papers/arxiv_2305_12929/SetInclusionMoorePenrose.lean` | `Papers.arxiv_2305_12929.setInclusionMatrix_mul_setInclusionCandidate_eq_one`, `Papers.arxiv_2305_12929.setInclusionCandidate_mul_setInclusionMatrix_eq_one`, `Papers.arxiv_2305_12929.pinv_setInclusionMatrix`, `Papers.arxiv_2305_12929.setInclusionCandidate_moorePenrose_of_charP`, `Papers.arxiv_2305_12929.setInclusionCandidate_moorePenrose_of_max_lt_charP` |
 | §3 Subspace intersection counting (lines 140–159) | `Papers/arxiv_2305_12929/SubspaceCounting.lean` | `Papers.arxiv_2305_12929.card_slice_superset_inf_eq_aux`, `Papers.arxiv_2305_12929.card_slice_superset_inf_eq`, `Papers.arxiv_2305_12929.card_slice_subset_inf_eq`, `Papers.arxiv_2305_12929.counterexample_lemma31_printed_upper_index`, `Papers.arxiv_2305_12929.counterexample_lemma32_printed_superset` |

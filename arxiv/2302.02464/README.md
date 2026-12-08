@@ -21,7 +21,7 @@ paper declarations live strictly inside `namespace Papers.arxiv_2302_02464`.
   https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Pursuant to Section 5 of CC BY 4.0, the source work is provided
   "as-is" and "as-available", without warranties of any kind.
-- **Modifications**: The Lean 4 modules (`Papers/arxiv_2302_02464.lean` and
+- **Modifications**: The Lean 4 modules (`Papers/arxiv_2302_02464/` and
   `Papers/arxiv_2302_02464/*.lean`) and companion documentation (`README.md`) are an
   AI-generated formalization adapted from the source preprint `arXiv:2302.02464v1`.
 - **Non-Endorsement**: No endorsement of this adaptation by the original authors or licensors is
@@ -49,7 +49,7 @@ illustrations rather than analytical theorem statements.
 | Section 3.2 (`\label{subsec:3b}`, lines 274–364) | `Papers/arxiv_2302_02464/ImplicitEulerScheme.lean` | Implicit Euler ($\tau = 0$) discrete HBVP and reduction, transition matrix $\mathbf{B}$, non-symplecticity ($\det \mathbf{B} \neq 1$, with benchmark witness `not_isSymplecticLinear_ieMatrix_benchmark`), `spectrum ℝ` and `spectralRadius ℝ` formulas, forward-marching stability $\rho(\mathbf{B}) \le 1 \iff \gamma \ge 2/\Delta t$, oscillation threshold $\alpha_{th,iE}$, modal coordinate sign-alternation equivalence (`ieModalFirst`, `ieModalSecond`), non-degenerate two-step witness (`exists_isImplicitEulerHBVP_benchmark_two`), and four-step oscillatory benchmark witness (`exists_isImplicitEulerHBVP_benchmark_four_oscillatory`). |
 | Section 4 (`\label{sec:4}`, lines 374–402) | `Papers/arxiv_2302_02464/InvertedPendulum.lean` | Two-mass planar elastic inverted pendulum on $\mathbb{R}^2 \times \mathbb{R}^2$, Euclidean spring length and Hookean potential (`TauCeti.springPotential`), exact four-coordinate gradient (`TauCeti.springForce`), unconstrained and rail-constrained state systems (`\label{e:25}`, with `exists_isPendulumStateSystem_and_isStateIVP_equilibrium`), quadratic objective (`\label{e:26}`, including the $\mathbf{u} = \mathbf{v}$ reduction `pendulumObjective_self_eq_scalar`), continuous and midpoint HBVP specialisations, Hamiltonian conservation, upright equilibrium with exact linearized Jacobians (`coordJacobian_pendulumRailStateDrift_state_upright`), and smoothness at $(0, 0), (0.3, 1)$. |
 | Sections 3.2, 4 & 5 (lines 365–368, 393, 410) | `Papers/arxiv_2302_02464/SchemeComparison.lean` | Threshold ordering $0 < \alpha_{th,MP} < \alpha_{th,iE}$, $(\alpha, \Delta t)$ phase-boundary identity $\Delta t_{MP}(\alpha) = 2 \Delta t_{iE}(\alpha)$, joint instability region, exact benchmark evaluation $\alpha_{th,MP} = 1/399$ and $\alpha_{th,iE} = 1/99$ with multi-step three-regime and intermediate-regime comparison witnesses (`benchmark_three_regimes_witness`, `benchmark_intermediate_regimes_comparison_witness`), linearized upright pendulum Jacobian witness (`pendulum_benchmark_upright_jacobian_witness`), and $\Theta(\Delta t^2)$ conservative stability scaling as $\Delta t \to 0^+$. |
-| Paper Umbrella | `Papers/arxiv_2302_02464.lean` | Top-level export and complete source-to-Lean correspondence index. |
+| Paper Umbrella | `Papers/arxiv_2302_02464/` | Top-level export and complete source-to-Lean correspondence index. |
 
 ## Formalization Notes
 

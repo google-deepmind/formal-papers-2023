@@ -31,7 +31,7 @@ $\mu_3$); every discrepancy is documented with compiling counterexamples and rep
 
 ## Module Map
 
-- [Papers/arxiv_2306_11111.lean](Papers/arxiv_2306_11111/): root export module re-exporting all paper modules.
+- [Papers/arxiv_2306_11111/](Papers/arxiv_2306_11111/): root export module re-exporting all paper modules.
 - **Shared library prerequisites**:
   - `PaperLib.Algebra.NonAssociative.Leibniz.Right` and `PaperLib.Algebra.NonAssociative.Leibniz.Biderivation`: right Leibniz algebras, automorphisms (`RightLeibnizEquiv`), local automorphisms (`IsLocalAutomorphism`, `IsProperLocalAutomorphism`), lower central series, nilpotency, derived series, and solvability.
   - `PaperLib.Algebra.NonAssociative.Leibniz.Filiform`: solvability index (`solvabilityIndex`), associated graded right Leibniz algebras and natural gradings (`AssociatedGraded`, `IsNaturallyGraded`, `isNaturallyGraded_of_internal_grading`), Jordan block sequences (`rightMulJordanSeq`), characteristic sequences (`characteristicSequence`), and $p$-filiformity (`IsPFiliform`, `isPFiliform_of_rightMul_pow_eq_zero`).

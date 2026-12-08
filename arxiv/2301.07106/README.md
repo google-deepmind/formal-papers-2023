@@ -79,4 +79,4 @@ All compiled definitions, lemmas, and corollaries in `main.tex` (`arXiv:2301.071
 | `L2Fourier.lean` | Lemma 0.13, Remark 0.14 | Canonical `L²` Plancherel transform `l2Fourier` and dyadic-rate a.e. subsequence convergence |
 | `GeneralizedDecay.lean` | Lemma 0.15 | `C²` decay and repaired oscillatory-derivative `O(1 / |k|²)` decay |
 | `Improvement.lean` | Lemma 0.16 | Generalized `H¹(ℝ)` everywhere Fourier inversion, `improperFourier` corollaries, and rational witness |
-| `../arxiv_2301_07106.lean` | Full paper | Top-level umbrella export |
+| `Papers/arxiv_2301_07106/` | Full paper | Top-level umbrella export |

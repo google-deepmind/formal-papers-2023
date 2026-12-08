@@ -22,7 +22,7 @@ None.
 
 ## Mathematical Scope and Foundational Assumptions
 
-All declarations in `Papers/arxiv_2305_19646/` live inside `namespace Papers.arxiv_2305_19646`, are exported via `Papers/arxiv_2305_19646.lean`, and are verified under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with zero custom axioms and zero megatheorems.
+All declarations in `Papers/arxiv_2305_19646/` live inside `namespace Papers.arxiv_2305_19646`, live under `Papers/arxiv_2305_19646/`, and are verified under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with zero custom axioms and zero megatheorems.
 
 Because Lean 4's classical foundation includes the Axiom of Choice (under which full Determinacy `AD` for arbitrary subsets of $2^\omega$ is inconsistent), the formalization treats determinacy and uniformization hypotheses explicitly and non-vacuously:
 
@@ -32,7 +32,7 @@ Because Lean 4's classical foundation includes the Axiom of Choice (under which 
 
 ## Module Map
 
-- `Papers/arxiv_2305_19646.lean` — Umbrella module re-exporting all 14 modules below.
+- `Papers/arxiv_2305_19646/` — Umbrella module re-exporting all 14 modules below.
 - `Papers/arxiv_2305_19646/Defs.lean` — Cantor space `ℕ → Bool`, total Turing degrees `TotalTuringDegree`, Turing and arithmetic reducibility, joins, Turing jump, cones, cofinality, Martin order, and classes of Turing-invariant functions (§1.1–1.3, Proposition on measure-preserving functions and the Martin order).
 - `Papers/arxiv_2305_19646/OracleHelpers.lean` — Oracle computability on subsets of $2^\omega$, partial continuity to relative computability, pointed perfect trees (`Descriptive.Tree.IsSacksTree`), and Borel/projective complexity of Turing reducibility and cones.
 - `Papers/arxiv_2305_19646/PointedTrees.lean` — Cone subtrees, Proposition on pointed perfect trees representing cones (§1.4), Lemmas 2.1, 2.2, and 2.7 (Tree Thinning), Martin's Pointed Perfect Tree Theorem (Theorem 2.3), and Martin's Cone Theorem (Theorem 1.1).

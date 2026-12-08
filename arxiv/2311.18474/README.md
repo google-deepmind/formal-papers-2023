@@ -88,7 +88,7 @@ The formalization reuses shared carriers and optimization foundations from `Math
 
 ## Module Map
 
-All declarations live in `namespace Papers.arxiv_2311_18474` and are re-exported by `Papers/arxiv-2311.18474.lean`:
+All declarations live in `namespace Papers.arxiv_2311_18474` under `Papers/arxiv_2311_18474/`:
 
 1. `ContinuousConformal.lean` (Section 2): First fundamental form `ParametricSurface.firstFundForm`, Lagrange determinant identity, `IsRegularParamSurface`, `IsConformalSurfaceMap` ($\tilde{I} = \eta I \iff$ angle preservation), continuous Dirichlet/area/conformal energy `continuousConformalEnergy`, non-negativity, characterization $E_C(f) = 0 \iff f$ conformal, and constant-map degeneration.
 2. `ContinuousBenchmarks.lean` (Section 2): Non-vacuity and sharpness witnesses via `planarDiskChart`, curved `invStereographic`, and non-conformal `anisotropicShear`.

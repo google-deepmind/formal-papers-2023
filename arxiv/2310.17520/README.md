@@ -224,7 +224,7 @@ theorem(s).
 
 ### Layer 4 — Paper Formalization (`Papers/arxiv-2310.17520/`)
 
-- `Papers/arxiv-2310.17520.lean`: top-level umbrella module.
+- `Papers/arxiv_2310_17520/`: top-level umbrella module.
 - `Papers/arxiv-2310.17520/EigenfunctionBounds.lean`: Sections 1–3 — edge-energy identities
   (Lemma 1), mean-zero `ℓ¹` coarea bound (Proposition 1), two-sided Cheeger inequality, product
   eigenfunction `ℓ¹`-energy bound (Lemma 2), eigenfunction modulus projection bounds (Lemmas 3–4),

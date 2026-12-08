@@ -202,7 +202,7 @@ The formalization states its definitions and theorems on shared mathematical car
 ## Section-to-Module Mapping
 
 All paper-specific declarations reside inside `namespace Papers.arxiv_2303_00274` and are
-re-exported by `Papers/arxiv_2303_00274.lean`:
+re-exported by `Papers/arxiv_2303_00274/`:
 
 | Paper section (`arXiv:2303.00274v2`) | Module | Main declarations |
 |:--- |:--- |:--- |

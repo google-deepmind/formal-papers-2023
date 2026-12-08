@@ -22,7 +22,7 @@ Shared canonical carriers and results are imported from `Mathlib` (`IsIntegralCu
 
 ## Module Map
 
-- [`Papers/arxiv_2303_14493.lean`](Papers/arxiv_2303_14493/) — Root export module importing all 14 leaf modules.
+- [`Papers/arxiv_2303_14493/`](Papers/arxiv_2303_14493/) — Root export module importing all 14 leaf modules.
 - [`Defs.lean`](Papers/arxiv_2303_14493/Defs.lean) — Dimer vector fields (Eqs. (1), (2), (13), (15), (16)), Stokes projection Eq. (3), Bloch-sphere vector fields Eqs. (4) and (17), polar coordinate maps, Darboux Hamiltonians Eqs. (8) and (23), and Kerr potential Eqs. (25)–(26).
 - [`NecklacePoisson.lean`](Papers/arxiv_2303_14493/NecklacePoisson.lean) — Weighted diagonal planar Poisson bracket on smooth functions `C^∞⟮𝓘(ℝ, Fin n → ℂ), Fin n → ℂ; ℝ⟯`, complex-valued extension, `U(1)`-invariance cancellation criterion, and Gerdjikov–Ivanov–Kulish (GIK) bracket specialization.
 - [`LinearDimer.lean`](Papers/arxiv_2303_14493/LinearDimer.lean) — Section 2.1, 2.2, and 2.4: linearization at `0`, total power conservation, global existence/uniqueness, Stokes-sphere equivalence, polar reduction, Darboux Hamiltonian equations and Liouville integrability, saturable/linear dimer reduction Eq. (14), Karthiga family Eq. (15), and Manakov gauge reduction Eq. (13) (including Note 4 disproof `manakovDimer_verbatim_gauge_counterexample` and bidirectional repairs).

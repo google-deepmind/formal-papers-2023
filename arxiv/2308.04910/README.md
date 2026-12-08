@@ -20,7 +20,7 @@ Every compiled definition, lemma, proposition, theorem, corollary, counterexampl
 
 ## Module Map
 
-- [../arxiv-2308.04910.lean](Papers/arxiv_2308_04910/): Root export module importing all fourteen submodules.
+- [Papers/arxiv_2308_04910/](Papers/arxiv_2308_04910/): Root export module importing all fourteen submodules.
 - [Algebra.lean](Papers/arxiv_2308_04910/Algebra.lean): Additive, multiplicative, full, and finite/infinitary `n`-idempotence; absorption and lattice semirings; bijection-invariant infinitary operations (`InfinitarySemiring`, `isum`, `iprod`, `InfinitaryHom`, `InfinitaryEquiv`).
 - [Defs.lean](Papers/arxiv_2308_04910/Defs.lean): Relational vocabularies, `InstLiteral`, `Interp`, `Interp.IsModelDefining`, negation-normal-form formulas `NNFFormula`, quantifier rank, finitary and infinitary valuations, Fundamental Property, isomorphism, elementary equivalence, `m`-equivalence, and one-sided preorders.
 - [Semirings.lean](Papers/arxiv_2308_04910/Semirings.lean): Concrete application semirings (`LatticeSemiring`, `MinMaxSemiring`, `BoolSemiring`, `NatTrunc2`, `ℕ∞`, `TropSemiring`, `ViterbiSemiring`, `DoubtSemiring`, `LukasiewiczSemiring`), infinitary instances, isomorphisms `𝕍 ≅ 𝕋` and `𝕃 ≅ 𝔻`, and the bridge to Mathlib's `FirstOrder.Language.Structure`.

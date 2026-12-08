@@ -140,7 +140,7 @@ two theorems in [`EnsembleConcentration.lean`](Papers/arxiv_2306_09425/EnsembleC
 
 ## Module Map
 
-- [`Papers/arxiv_2306_09425.lean`](Papers/arxiv_2306_09425/): Root umbrella importing all modules
+- [`Papers/arxiv_2306_09425/`](Papers/arxiv_2306_09425/): Root umbrella importing all modules
   in the formalization.
 - [`Papers/arxiv_2306_09425/Defs.lean`](Papers/arxiv_2306_09425/Defs.lean): Definitions 1–5, fairness metrics (`OAE`, `SP`,
   `EO`, `Mean EO`), and basic ambiguity and variance bounds.

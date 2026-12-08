@@ -32,7 +32,7 @@ All declarations live strictly in `namespace Papers.arxiv_2312_11630`.
 
 | File | Coverage | Key Declarations |
 | :--- | :--- | :--- |
-| [../arxiv-2312.11630.lean](Papers/arxiv_2312_11630/) | Umbrella export | Publicly re-exports all six modules below |
+| [Papers/arxiv_2312_11630/](Papers/arxiv_2312_11630/) | Umbrella export | Publicly re-exports all six modules below |
 | [Spacetime.lean](Papers/arxiv_2312_11630/Spacetime.lean) | Secs. 2.1–2.2 | `horizonRedshift_eq_factorized`, `SubextremalRNdS`, `hasDerivAt_tortoiseX`, `hasDerivAt_heightH`, `one_sub_metricGamma_sq_eq`, `metricW_pos_on_Icc`, `abs_metricGamma_le_one_on_Icc`, `metricP_no_lam_false` |
 | [Pseudospectrum.lean](Papers/arxiv_2312_11630/Pseudospectrum.lean) | Secs. 2.4–2.5, 3.1.1 | `opPseudospectrum_matrix_eq_exists_add_spectrum`, `condNumber_eq_one_of_isStarNormal`, `pseudospectrum_normal_eq_iUnion_ball`, `deriv_eigenvalue_norm_le_condNumber`, `condNumber_bound_finite_eps_false`, `energyAdjoint`, `isGreatest_spectrum_energyAdjoint_mul_self`, `posSemidef_singular_of_zero_norm` |
 | [KleinGordon.lean](Papers/arxiv_2312_11630/KleinGordon.lean) | Secs. 2.1–2.4 | `rn_params_unique_of_roots`, `sds_params_unique_of_roots`, `conformalRescaling_eq_of_lam_eq_rh`, `conformalRescaling_naive_xi_false`, `sphericalHarmonic_laplacian_eq`, `kleinGordon_separation_sphericalHarmonic`, `wave_eq_hyperboloidal_transform`, `hyperboloidal_ingoing_bc_tendsto_rh`, `hyperboloidal_outgoing_bc_tendsto_rL`, `outgoing_bc_cauchy_horizon_ne_zero` |

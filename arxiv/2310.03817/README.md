@@ -49,7 +49,7 @@ Lean 4 formalization of *Logical Languages Accepted by Transformer Encoders with
 - `Papers/arxiv_2310_03817/AHATCounting.lean` & `Papers/arxiv_2310_03817/AHATExpressivity.lean`: Future-masked uniform averaging, quadratic count recovery and lookup attention, and **Theorem 2** (`ltlcp_ahat_accepted`).
 - `Papers/arxiv_2310_03817/ProperSemilinearLTLCP.lean`: Proper semilinear decomposition + rational basis extension expressing regular permutation closures in `LTL(C, +)`, proving **Corollary 2** (`permClosure_regular_ahat_accepted`, `permClosed_binary_ahat_accepted`) and `majority_ahat_accepted` / `parity_ahat_accepted`.
 - `Papers/arxiv_2310_03817/Witnesses.lean`: Examples 1 & 2, the Parikh-equivalence example, and intended-domain non-vacuity witnesses.
-- `Papers/arxiv_2310_03817.lean`: Root export module.
+- `Papers/arxiv_2310_03817/`: Root export module.
 
 ## Upstream Libraries Used
 

@@ -97,7 +97,7 @@ non-degeneracy guards carried by the Section II–III and Appendix A–B theorem
 | `Papers/arxiv_2308_11697/PointChargeRepulsion.lean` | Section III.A (`subsec:point-charge`) & Appendix B (`app:Scale-Dependence-Fz`): domain-restricted operator $Q$, negative semi-definiteness and null space, point-charge repulsion theorem, rescaled surface family $\Omega(k, R)$ and radial profile $r(\theta)$, derived $R^{-2}$ dilation scale dependence of $F_z$ |
 | `Papers/arxiv_2308_11697/DipoleRepulsion.lean` | Section III.B (`subsec:dipole`): dipole force integral and repulsion theorem, derived $R^{-4}$ Casimir dilation scale dependence, dipole surface family $\Omega_{\mathrm{dipole}}(k, R)$, $\theta_{\mathrm{crit}}$ and $\theta_{\mathrm{max}}(k)$, angle-form cubic root-count trichotomy, and asymptotic limits |
 | `Papers/arxiv_2308_11697/NonVacuity.lean` | Joint intended-domain non-vacuity witnesses on concrete $L^2(\Omega)$, regularized Coulomb kernel, infinite-dimensional non-surjective $\ell^2(\mathbb{N})$, and dilation scaling |
-| `Papers/arxiv_2308_11697.lean` | Top-level umbrella module re-exporting all submodules |
+| `Papers/arxiv_2308_11697/` | Top-level umbrella module re-exporting all submodules |
 
 ## Formalization Notes
 

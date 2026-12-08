@@ -14,7 +14,7 @@
 
 ## Overview & Scope
 
-This directory contains a complete Lean 4 formalization of every compiled definition, lemma, proposition, theorem, displayed identity, and application in Matthew Fox and Chaitanya Karamchedu, *"On a Weighted Series of the Hurwitz Zeta Function"* (`arXiv:2302.01865v1`, `Hurwitz.tex`), placed inside `namespace Papers.arxiv_2302_01865` and exported through [`Papers/arxiv_2302_01865.lean`](Papers/arxiv_2302_01865/).
+This directory contains a complete Lean 4 formalization of every compiled definition, lemma, proposition, theorem, displayed identity, and application in Matthew Fox and Chaitanya Karamchedu, *"On a Weighted Series of the Hurwitz Zeta Function"* (`arXiv:2302.01865v1`, `Hurwitz.tex`), placed inside `namespace Papers.arxiv_2302_01865` and exported through [`Papers/arxiv_2302_01865/`](Papers/arxiv_2302_01865/).
 
 All definitions reuse canonical `Mathlib` and `PaperLib` carriers (`fwdDiff`, `Lagrange.dividedDiff`, `Polynomial ℝ`, `Polynomial.bernoulli`, `bernoulli'`, `Polynomial.euler`, `eulerNumber`, `riemannZeta`, and `lerchZeta`). Every statement is proved unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`s and non-vacuity witnesses for every hypothesis bundle.
 
@@ -44,7 +44,7 @@ All definitions reuse canonical `Mathlib` and `PaperLib` carriers (`fwdDiff`, `L
 
 | File | Role |
 | :--- | :--- |
-| [`Papers/arxiv_2302_01865.lean`](Papers/arxiv_2302_01865/) | Root module exporting all seven submodules |
+| [`Papers/arxiv_2302_01865/`](Papers/arxiv_2302_01865/) | Root module exporting all seven submodules |
 | [`Defs.lean`](Papers/arxiv_2302_01865/Defs.lean) | Forward differences $\Delta^n$ (`fwdDiff`), divided differences (`Lagrange.dividedDiff`), (eventual) $p$-convexity/$p$-concavity, Hurwitz/Lerch zeta (`lerchZeta`), Lemma 1, and $\mathcal{Z}_\pm(s, a, x)$ |
 | [`HigherOrderConvexity.lean`](Papers/arxiv_2302_01865/HigherOrderConvexity.lean) | Low-order divided differences, equivalences for $p \in \{-1, 0, 1\}$, neighborhood characterization, Theorem 1, and Newton interpolation remainder bounds |
 | [`HigherOrderBohrMollerup.lean`](Papers/arxiv_2302_01865/HigherOrderBohrMollerup.lean) | Theorem 2 for all $p \in \mathbb{N}$, all-$p$ witnesses, and Proposition 1 |

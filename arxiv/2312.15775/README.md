@@ -190,7 +190,7 @@ standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 ## Scope
 
 - **Namespace**: All declarations are placed inside `namespace Papers.arxiv_2312_15775` and
-  exported via [`Papers/arxiv-2312.15775.lean`](Papers/arxiv_2312_15775/).
+  exported via [`Papers/arxiv_2312_15775/`](Papers/arxiv_2312_15775/).
 - **Paper Coverage & Amended Statements**: Every compiled definition, lemma, theorem, example,
   remark, statement, and Figure 1 branch-intersection property in Sections 2–6 of
   `paper_DN_en_05.tex` (`arXiv:2312.15775v1`) is formalized on

@@ -18,7 +18,7 @@ All compiled definitions, lemmas, propositions, theorems, and Section 6 non-comp
 
 ## Modules
 
-- `Papers/arxiv_2308_08078.lean`: Top-level re-export umbrella (`Papers.arxiv_2308_08078`).
+- `Papers/arxiv_2308_08078/`: Top-level re-export umbrella (`Papers.arxiv_2308_08078`).
 - `Papers/arxiv_2308_08078/Defs.lean`: Physical-torus symbols $\sigma(\Delta)$, $\sigma(\Delta^2)$, $\sigma(\Delta^2+\Delta)$ on $\prod_{j=1}^n [0, L_j]$, Case A / Case B decomposition $\mathbb{Z}^n_* = \Omega_F \cup \Omega_I$, constants $M_1, M_2, M_3$, mean-zero projection $\mathbb{P}$, zero-mean weighted Wiener Banach spaces $Y^m$, abstract bilinear fixed-point lemma (Lemma 1), and the unified exponential weight structure `KSWeight`.
 - `Papers/arxiv_2308_08078/SpaceTime.lean`: Space-time Banach spaces `SpaceTimeYX` ($\mathcal{Y}^{m_1} \cap \mathcal{X}^{m_2}$) and `SpaceTimePMX` ($\mathcal{PM}^{m_1} \cap \mathcal{X}^{m_2}$).
 - `Papers/arxiv_2308_08078/MildOps.lean`: Mild Kuramoto–Sivashinsky solution predicate `IsMildKSSolution`, zero-mode lifting (`liftZeroMeanTraj`), weighted linear/bilinear Fourier operators, exponential unweighting bridge (`unweight_mild_eq`), and Tonelli/kernel integral bounds.

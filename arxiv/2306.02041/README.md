@@ -87,7 +87,7 @@ This formalization covers all definitions, axiomatic properties, existence/nonex
 
 | Module | Source Sections | Contents |
 |:--- |:--- |:--- |
-| [`Papers/arxiv_2306_02041.lean`](Papers/arxiv_2306_02041/) | All | Top-level module re-exporting all formalization leaves |
+| [`Papers/arxiv_2306_02041/`](Papers/arxiv_2306_02041/) | All | Top-level module re-exporting all formalization leaves |
 | [`Defs.lean`](Papers/arxiv_2306_02041/Defs.lean) | Sec. 2.1, 3.1 | Hyperspace operations, Mazur–Ulam affine isometries, `NontrivialCompacts`, and axiomatic predicates |
 | [`Measures.lean`](Papers/arxiv_2306_02041/Measures.lean) | Sec. 3.4, 4.1 | Definitions, $[0, 1]$ bounds, and convex-set identities for `cihi`, `prob`, `env`, `maxdist`, `ce`, `ci` |
 | [`HausdorffTheory.lean`](Papers/arxiv_2306_02041/HausdorffTheory.lean) | Sec. 2.2, 3.1–3.4 | Hausdorff neighborhoods, finite density, nonexistence on $\mathbf{C}(\mathbb{R}^n)$, `cihi` properties, proximity/remoteness witnesses |

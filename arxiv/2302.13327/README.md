@@ -34,7 +34,7 @@ under standard Lean axioms.
 ## Module Overview
 
 All declarations live in `namespace Papers.arxiv_2302_13327` and are re-exported by
-`Papers/arxiv_2302_13327.lean`.
+`Papers/arxiv_2302_13327/`.
 
 | Module | Contents | Source Correspondence |
 | :--- | :--- | :--- |

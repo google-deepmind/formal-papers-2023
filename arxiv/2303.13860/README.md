@@ -34,7 +34,7 @@ Lean 4 formalization of the mathematical theory, algorithms, dictionary construc
 | Sec IV-A, IV-B: MAD, Thm 1 (ML), Thm 2 | [MadDecoder.lean](Papers/arxiv_2303_13860/MadDecoder.lean) | `madMetric`, `madRun`, `mad_one_eq_ml`, `constelCoherence`, `mad_recovery`, `mad_recovery_bpsk_qpsk`, `mad_recovery_mub` |
 | Sec IV-C, VI: PMAD, spark, offset-QPSK | [PmadDecoder.lean](Papers/arxiv_2303_13860/PmadDecoder.lean) | `injOn_sparse_of_two_mul_lt_sparkNat`, `pmadRun`, `pmad_norm_residual_le_mad`, `pmad_recovery`, `offsetQPSK`, `norm_add_offsetQPSK_mul_lt_two` |
 | Sec V, VI: MAC/BC/IC, `E_s = K`, MUB counterexample | [MultiUserAndErrata.lean](Papers/arxiv_2303_13860/MultiUserAndErrata.lean) | `MultiUserAssignment`, `mac_mad_noiseless_recovery`, `bc_mad_noiseless_recovery`, `ic_mad_noiseless_recovery`, `expected_energy_sseCodeword_of_indep`, `spa_user_bit_bounds`, `mub_threshold_literal_counterexample` |
-| Root re-export | [arxiv-2303.13860.lean](Papers/arxiv_2303_13860/) | Public re-export of all paper modules |
+| Root re-export | [Papers/arxiv_2303_13860/](Papers/arxiv_2303_13860/) | Public re-export of all paper modules |
 
 ### Supporting Library Modules
 

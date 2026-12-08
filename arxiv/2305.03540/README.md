@@ -153,7 +153,7 @@ below are formally proved in Lean 4 under standard Lean axioms.
 
 ## Module Overview
 
-- [`Papers/arxiv_2305_03540.lean`](Papers/arxiv_2305_03540/): Root module re-exporting the entire formalization.
+- [`Papers/arxiv_2305_03540/`](Papers/arxiv_2305_03540/): Root module re-exporting the entire formalization.
 - [`StarCovers.lean`](Papers/arxiv_2305_03540/StarCovers.lean), [`SPerfection.lean`](Papers/arxiv_2305_03540/SPerfection.lean), [`Suns.lean`](Papers/arxiv_2305_03540/Suns.lean), [`Defs.lean`](Papers/arxiv_2305_03540/Defs.lean): Section 1 & Section 2/3 definitions ($\mathbb{S}$-covers, $\theta_S(G) = \gamma(G)$, $\alpha_S(G)$, $S$-perfection, star-perfection, $k$-extended suns, $k$-suns, special paths, $k$-super suns), disjoint-union additivity, hereditary closure, and $K_{1,n}$ non-monotonicity.
 - [`PathsAndCycles.lean`](Papers/arxiv_2305_03540/PathsAndCycles.lean), [`OddSuns.lean`](Papers/arxiv_2305_03540/OddSuns.lean), [`SpecialPaths.lean`](Papers/arxiv_2305_03540/SpecialPaths.lean), [`CyclesAndPaths.lean`](Papers/arxiv_2305_03540/CyclesAndPaths.lean): Lemmas `\ref{path}`, `\ref{lemma2.2}`, `\ref{forbidden}`, `\ref{oddsunlemma}`, `\ref{oddextendedsun}`, and `\ref{specialpath}`.
 - [`BalancedNeighborhood.lean`](Papers/arxiv_2305_03540/BalancedNeighborhood.lean): Closed-neighborhood `{0, 1}` matrix `closedNeighborMatrix`, balanced-matrix implies $S$-perfect (`isSPerfect_of_isBalanced_closedNeighborMatrix`), and forest balancedness.

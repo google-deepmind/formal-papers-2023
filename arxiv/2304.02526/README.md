@@ -26,7 +26,7 @@ Statements are formulated on shared library types:
 
 ## Module Structure
 
-All declarations live strictly inside `namespace Papers.arxiv_2304_02526` and are re-exported by [`../arxiv-2304.02526.lean`](Papers/arxiv_2304_02526/):
+All declarations live strictly inside `namespace Papers.arxiv_2304_02526` under [`Papers/arxiv_2304_02526/`](Papers/arxiv_2304_02526/):
 
 - [`Jacobsthal.lean`](Papers/arxiv_2304_02526/Jacobsthal.lean): Jacobsthal numbers (`jacobsthal`, `jacobsthalZ`), Binet and addition identities (Eqs. (2.1)–(2.4)), Lemma 2.1 (Eqs. (2.5)–(2.7), including the repaired alternating sum `sum_neg_one_pow_mul_jacobsthal`), and the Fibonacci four-neighbor recurrence `fib_four_neighbor_identity`.
 - [`MatrixInverse.lean`](Papers/arxiv_2304_02526/MatrixInverse.lean): directed Cayley graph `cayley12Digraph` and its isomorphism `cayley12DigraphIso` to `Digraph.cayley`, out-Laplacian `cayley12Laplacian`, reduced transpose matrix `HMat`, explicit candidate inverse `SMat`, and proofs of `HMat_mul_SMat`, `SMat_mul_HMat`, and `HMat_inv_eq_SMat` (Theorem 3.1, $H_N^{-1} = S_N$).

@@ -16,7 +16,7 @@ Formalization in Lean 4 of *Some new restricted maximal operators of Fejér mean
 
 ## Scope
 
-All definitions, theorems, propositions, and corollaries formalized in [`Papers/arxiv_2302_12997.lean`](Papers/arxiv_2302_12997/) and its supporting [`PaperLib/Analysis/CantorDyadicGroup/`](https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Analysis/CantorDyadicGroup/FejerKernel.lean) modules are proved under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`s and zero custom axioms or megatheorems:
+All definitions, theorems, propositions, and corollaries formalized in [`Papers/arxiv_2302_12997/`](Papers/arxiv_2302_12997/) and its supporting [`PaperLib/Analysis/CantorDyadicGroup/`](https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Analysis/CantorDyadicGroup/FejerKernel.lean) modules are proved under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`s and zero custom axioms or megatheorems:
 
 - **Auxiliary prerequisites (`PaperLib`)**: Weisz's dyadic atomic decomposition (Lemma 1) and atomic criterion (Lemma 2), Gát's $K_{2^n}$ formula (Lemma 3), and Goginava–Tephnadze's localized $L^1$ bound (Lemma 4).
 - **Compiled paper results (`Papers/arxiv_2302_12997/`)**: Proposition 1, Corollary 5, and Proposition 2 on Walsh–Fejér kernels; Theorem 1(a) and 1(b), establishing $H_{1/2}(G) \to L_{1/2}(G)$ boundedness under $\sup_{s \in \mathbb{N}} |A_s| < \infty$ and sharpness via an explicit counterexample martingale when $\sup_{s \in \mathbb{N}} |A_s| = \infty$; Corollary 2 for $\{2^k\}$, $\{2^k + 1\}$, and $\{2^k + 2^{\lfloor k/2 \rfloor}\}$; Corollary 3 for $\{\alpha_k^s\}$, Corollary 4 for $\{\beta_k^s\}$, and the uniform variation bounds $V(\alpha_k^s) \le 6$ and $V(\beta_k^s) \le 4$ stated in Remarks 2–4.
@@ -43,7 +43,7 @@ All definitions, theorems, propositions, and corollaries formalized in [`Papers/
 
 ## Module Map
 
-- [`Papers/arxiv_2302_12997.lean`](Papers/arxiv_2302_12997/) — Root entry point re-exporting all paper modules.
+- [`Papers/arxiv_2302_12997/`](Papers/arxiv_2302_12997/) — Root entry point re-exporting all paper modules.
 - [`Papers/arxiv_2302_12997/BinaryBlocks.lean`](Papers/arxiv_2302_12997/BinaryBlocks.lean) — Binary digit characters $[n]$, $|n|$, $d(n)$, dyadic variation $V(n)$, shell endpoint sets $A_s$, the bound $|E_s| \le 2^{|A_s|(|A_s|+1)/2} - 1$, characterization of $\sup_{s \in \mathbb{N}} |A_s| < \infty$, and evaluations on `seqTwoPow`, `seqTwoPowAddOne`, `seqTwoPowAddHalf`, `alphaSeq`, and `betaSeq`.
 - [`Papers/arxiv_2302_12997/KernelEstimates.lean`](Papers/arxiv_2302_12997/KernelEstimates.lean) — Canonical basis vectors `basisElem`, shell decomposition of $G \setminus I_M$ (Equation (3)), test sets $E_{l_i}$ and $E_{t_i}$, Tephnadze's kernel lower bound (Lemma 5) with $(0, t_i)$ counterexample for $n = 3$, Proposition 1, Corollary 5, and Proposition 2 with its localized $I_M$-integral estimate (Equation (30)).
 - [`Papers/arxiv_2302_12997/AtomKernels.lean`](Papers/arxiv_2302_12997/AtomKernels.lean) — Restricted maximal operator `restrictedFejerMaximal`, $\sigma$-sublinearity on $H_{1/2}(G)$ atomic series, $L^\infty$ bound on atoms, and off-support $L^{1/2}$ estimates for `atomKernelI` and `atomKernelII`.

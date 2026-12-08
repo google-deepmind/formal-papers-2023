@@ -98,7 +98,7 @@ This formalization covers every definition, proposition, theorem, example, and r
 
 ## Module Map
 
-- `Papers/arxiv-2306.15126.lean`: root entrypoint exporting all ten paper modules.
+- `Papers/arxiv_2306_15126/`: root entrypoint exporting all ten paper modules.
 - `Papers/arxiv-2306.15126/HyperbolicSaddleBridge.lean`: 3D saddle-center system
   `saddleCenterGen3`, first integral `x^2 - y^2`, smooth cutoff blending `smoothBlend`, bridge
   wave `bridgeWave`, cell transitions `cellDrop`, and surface parametrization `bridgeEmbed l`.

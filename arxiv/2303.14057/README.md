@@ -52,7 +52,7 @@ All items below refer to the compiled source `4-arxiv-submission-2.tex` (`arXiv:
 
 ## Overview & Verification Scope
 
-This directory contains a complete, `sorry`-free Lean 4 formalization of Engbers, Galvin, and Smyth, *"Reciprocals of thinned exponential series"* (`arXiv:2303.14057v2`, `4-arxiv-submission-2.tex`), inside `namespace Papers.arxiv_2303_14057` and exported via `Papers/arxiv_2303_14057.lean`.
+This directory contains a complete, `sorry`-free Lean 4 formalization of Engbers, Galvin, and Smyth, *"Reciprocals of thinned exponential series"* (`arXiv:2303.14057v2`, `4-arxiv-submission-2.tex`), inside `namespace Papers.arxiv_2303_14057` and exported via `Papers/arxiv_2303_14057/`.
 
 - **Axioms**: Every theorem and lemma in `Papers.arxiv_2303_14057` and its supporting `PaperLib` modules is proved **under standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero custom axioms.
 - **Open Conjecture 1.7**: Conjecture 1.7 is an open problem in the source paper. It is formalized as the canonical `Prop` definition `Combinatorics.ThinnedExpReciprocalConjecture` in `PaperLib.Combinatorics.Analytic.ThinnedExp` (proved equivalent to the paper's formulation in `conj_sufficient_iff_thinnedExpReciprocalConjecture`), reduced to the extremal initial-gap series $(A_m, B_m)$ (`lem_conjreduce`, `cor_sufficientreduce`), and proved unconditionally under standard Lean axioms for $m = 1$ (`thm_analytic`, `conj_sufficient_m_one`) and $m = 2$ (`thm_analytic2`, `conj_sufficient_m_two`).

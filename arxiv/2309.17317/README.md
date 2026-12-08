@@ -26,7 +26,7 @@ None.
 
 ## Module Map
 
-- [Papers/arxiv_2309_17317.lean](Papers/arxiv_2309_17317/) — top-level umbrella module re-exporting all submodules.
+- [Papers/arxiv_2309_17317/](Papers/arxiv_2309_17317/) — top-level umbrella module re-exporting all submodules.
 - [Basic.lean](Papers/arxiv_2309_17317/Basic.lean) — generators `Gamma4Gen`, relators `Gamma4Rel` / `gamma4RelSet`, group `Gamma4`, support fibers `genSetOf`, Relations 1–4 (`pentagon_rel`, `pentagon_rel_alt`), cyclic pentagon equation `(1)` (`pentagon_cycle`), and generating set cardinality bound $|S| \le 3\binom{n}{4}$ (`finset_genSet_card_le`, `exists_finset_genSet_card_le`).
 - [EquivalenceAndCentral.lean](Papers/arxiv_2309_17317/EquivalenceAndCentral.lean) — relation `conjRel` ($\sim_a$) and equivalence of conditions (1)–(4), Lemma 1 (`conjRel_of_mem_genSetOf_insert`, `conjRel_of_mem_iUnion_genSetOf`), Lemma 2 (`commElem`, `commElem_eq_commutator`, `commElem_mul_self`, `commElem_mem_center`), and central subgroup `centralCommSubgroup` ($H$).
 - [QuotientCommutativity.lean](Papers/arxiv_2309_17317/QuotientCommutativity.lean) — commutator formulas for $[S_P, S_Q]$, Lemma 3 (`commute_quotHom_of_ne`), Lemma 4 (`commute_quotHom_of_mem_genSet`), commutativity of $\Gamma_n^4 / H$, and $(\Gamma_n^4)' = H$ (`commutator_eq_centralCommSubgroup`).

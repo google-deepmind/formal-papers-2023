@@ -26,7 +26,7 @@ Mathlib and `Cslib.Quantum` (`Cslib.Quantum.ValueState`, `Cslib.Quantum.runValue
 ## Main Results & Source Mapping
 
 All declarations live in `namespace Papers.arxiv_2309_13268` and are re-exported from
-`Papers/arxiv_2309_13268.lean`.
+`Papers/arxiv_2309_13268/`.
 
 | Paper item (`main.tex`) | Lean declaration(s) | Module |
 | :--- | :--- | :--- |
@@ -46,7 +46,7 @@ All declarations live in `namespace Papers.arxiv_2309_13268` and are re-exported
 
 ## Module Structure
 
-- `Papers/arxiv_2309_13268.lean`: Top-level re-export module for the package.
+- `Papers/arxiv_2309_13268/`: Top-level re-export module for the package.
 - `Defs.lean`: Graph and XOR value-query oracle definitions (`Cslib.Quantum.runValue`), Definition 1, triangle-finding reduction, and compositional `QProg` API.
 - `QProgCombinators.lean`: Unitary lifting, exact Long boosting (`QProg.eval_longBoost_exact`), phase-to-bit-flip conversion (`QProg.phaseToBitFlip`), and support-based deterministic readout (`measureOut_eq_pure_of_support`).
 - `ExactSearch.lean`: Lemma 2 (Long's exact amplitude amplification) and Lemma 3 (fixed-$\beta$ exact quantum search via $SU(2)$ rotation analysis).

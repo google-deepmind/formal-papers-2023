@@ -64,7 +64,7 @@ All declarations in `Papers.arxiv_2307_09616` and the supporting `PaperLib.Optim
 
 ### Paper Modules (`Papers.arxiv_2307_09616`)
 
-- [`Papers/arxiv_2307_09616.lean`](Papers/arxiv_2307_09616/): Root umbrella importing all six paper modules below.
+- [`Papers/arxiv_2307_09616/`](Papers/arxiv_2307_09616/): Root umbrella importing all six paper modules below.
 - [`Defs.lean`](Papers/arxiv_2307_09616/Defs.lean): Feasible domains (`unitCube`, `reducedBox`, `IsDownClosed`, `IsDownClosedConvexDomain`), linear packing constraints, `gradVec`, `euclidNormSq`, `domainDiamSq`, `IsLSmoothOn`, non-monotone quadratic programming (`nqpObjective`), Section 2 preliminary characterizations and inequalities (Lemmas 3–5, 7–8), Hadamard stationary inequalities, and counterexamples for the edge cases in Lemma 5 (Eq. (9)) and Lemmas 7–8 (Eqs. (11)–(12)).
 - [`NegativeStationary.lean`](Papers/arxiv_2307_09616/NegativeStationary.lean): Section 3.1 regular coverage functions (`regularCoverage`), the `(2k + 1)`-coordinate family (`badExampleSetFn`, `badExampleME`), closed-form multilinear extension and gradient (Eq. (13)), unit-cube stationarity equivalence (`posGradIndicator`), the explicit `1 / k` boundary stationary pair (including the `k = 1, i = 0` partial derivative evaluation), and Claim 1 proving that the infimum stationary approximation ratio is `0`.
 - [`ReducedDomain.lean`](Papers/arxiv_2307_09616/ReducedDomain.lean): Section 3.2 reduced domain `P ∩ [0, m]^n`, projection vector `reducedProjVec`, direct DR-submodular proofs of Lemmas 10–12, Theorem 13 proving the `((√5 - 1) / 4) > 0.309` guarantee on `P ∩ [0, (3 - √5) / 2]^n` (for exact and approximate Frank-Wolfe stationary points), and a joint non-vacuity witness (`exists_reduced_stationary_0309_witness`).

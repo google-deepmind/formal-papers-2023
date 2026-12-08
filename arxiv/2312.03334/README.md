@@ -18,7 +18,7 @@
 
 This directory contains a complete, `sorry`-free Lean 4 formalization of Tobias Hartnick and
 Merlin Incerti-Medici, *Automorphisms of self-similar trees* (`arXiv:2312.03334`, staged
-2023-12-06 LaTeX source), exported via `Papers/arxiv_2312_03334.lean` under
+2023-12-06 LaTeX source), exported via `Papers/arxiv_2312_03334/` under
 `namespace Papers.arxiv_2312_03334`.
 
 - **Axioms**: Every theorem, proposition, lemma, corollary, construction, and worked example is

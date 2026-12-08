@@ -33,7 +33,7 @@ both sharp repairs (see `## Formalization Notes`).
 ## Module Layout
 
 All public declarations live inside `namespace Papers.arxiv_2304_13605` and are re-exported by
-[`Papers/arxiv_2304_13605.lean`](Papers/arxiv_2304_13605/):
+[`Papers/arxiv_2304_13605/`](Papers/arxiv_2304_13605/):
 
 - [`Defs.lean`](Papers/arxiv_2304_13605/Defs.lean): Power-series Wronskians (`psWronskian`, `vandermondeDet`,
   `wronskianOrder`, `maxOrder`), analytic power-series families (`expPoly`, `coshPoly`, `sinhPoly`,

@@ -106,7 +106,7 @@ repairs, and complete proofs of all downstream results under standard Lean axiom
 
 ## Module Structure
 
-- `Papers/arxiv_2301_06603.lean` — Umbrella module re-exporting all four paper modules.
+- `Papers/arxiv_2301_06603/` — Umbrella module re-exporting all four paper modules.
 - `Papers/arxiv_2301_06603/Defs.lean` — Section 1 definitions (reproducing kernel vectors,
   normalized kernels, Berezin symbol/set/number/norm, direct-sum product kernels and block Berezin
   number on `WithLp 2 (H₁ × H₂)` for `ContinuousLinearMap.blockOp`, operator real part, generalized

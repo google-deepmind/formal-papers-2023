@@ -89,7 +89,7 @@ Four sign and formula discrepancies identified during formalization are document
 
 | Module | Paper Section | Key Contents |
 |:--- |:--- |:--- |
-| [`Papers/arxiv_2309_03361.lean`](Papers/arxiv_2309_03361/) | Entry module | Re-exports all paper modules (`arXiv:2309.03361v1`) |
+| [`Papers/arxiv_2309_03361/`](Papers/arxiv_2309_03361/) | Entry module | Re-exports all paper modules (`arXiv:2309.03361v1`) |
 | [`Papers/arxiv_2309_03361/Preliminaries.lean`](Papers/arxiv_2309_03361/Preliminaries.lean) | Introduction, Sec. 1.1–1.2 | LP duality, projections, epigraphs, Theorem 1 |
 | [`Papers/arxiv_2309_03361/ConicalReduction.lean`](Papers/arxiv_2309_03361/ConicalReduction.lean) | Sec. 1.3 | Theorem 2, shifted least-norm, Algorithm 1 |
 | [`Papers/arxiv_2309_03361/InsideOut.lean`](Papers/arxiv_2309_03361/InsideOut.lean) | Sec. 2, Sec. 3 | Polytope hull, saddle duality, test LPs |

@@ -22,7 +22,7 @@ For the four verified discrepancies in the source preprint (each repaired cleanl
 
 ## Module Map
 
-- [`Papers/arxiv-2305.18634.lean`](Papers/arxiv_2305_18634/): umbrella export of all paper modules.
+- [`Papers/arxiv_2305_18634/`](Papers/arxiv_2305_18634/): umbrella export of all paper modules.
 - [`Defs.lean`](Papers/arxiv_2305_18634/Defs.lean): `Vec d`, `unitSphere d`, `infDivDist`, `finVarInfDivDist`, `bdlmMeasure`, `IsBDLM`, `IsFiniteBDLM`, `IsAlphaSelfDecomposable`, `alphaStarLaw`, `IsAlphaStarLaw`, `perpetuityStepMeasure`, `IsGeneralizedDickman`, `IsMultivariateDickman`, `IsMultivariateVervaatPerpetuity`, `discreteSpectralMeasure`, `bivariateAngleMap`, `bivariateDiscretization`, `betaAngularDensity`, `betaSpectralMeasure`, `uniformDiscreteSpectralMeasure`, `momentTotalError`.
 - [`MomentsAndSelfDecomp.lean`](Papers/arxiv_2305_18634/MomentsAndSelfDecomp.lean): Lemma 1 (`lemma: moments`, `bdlmMeasure_eq_lintegral_exp`, `bdlmMeasure_eq_lintegral_scaled_exp`, `bdlmMeasure_univ_eq_top`, `lintegral_rpow_norm_restrict_{le,gt}_one_bdlmMeasure_lt_top_iff`) and Lévy / finite-variation admissibility of $M_\alpha$.
 - [`AlphaStarSelfDecomp.lean`](Papers/arxiv_2305_18634/AlphaStarSelfDecomp.lean), [`AlphaStarCgf.lean`](Papers/arxiv_2305_18634/AlphaStarCgf.lean), [`AlphaStarMoments.lean`](Papers/arxiv_2305_18634/AlphaStarMoments.lean), [`AlphaStarProperties.lean`](Papers/arxiv_2305_18634/AlphaStarProperties.lean): Section 2 structural results (`ID(0, M, b) = ID_0(M, γ)`, `eq: char func L*`, convolution/scaling closure, $L^*_\alpha \subset L_\alpha$, fractional and integer self-decomposability `eq: self dec` / $L_n$, Sato Prop 25.4 moment characterization, and `eq: mean and var L*`).

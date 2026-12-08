@@ -20,7 +20,7 @@ Two minor typographical discrepancies in `arXiv:2302.02971v1` (`main.tex:613` an
 
 | Module | Contents |
 |:--- |:--- |
-| [`Papers/arxiv-2302.02971.lean`](Papers/arxiv_2302_02971/) | Root export umbrella importing all formalization modules |
+| [`Papers/arxiv_2302_02971/`](Papers/arxiv_2302_02971/) | Root export umbrella importing all formalization modules |
 | [`Papers/arxiv-2302.02971/Defs.lean`](Papers/arxiv_2302_02971/Defs.lean) | Clipping operators, U-Clip carry/SGD recursions, unrolling, average bias, regret, and conditional sub-Gaussian predicates |
 | [`Papers/arxiv-2302.02971/Examples.lean`](Papers/arxiv_2302_02971/Examples.lean) | Section 1.1 quadratic stationary-region bias and subgradient aliasing counterexamples |
 | [`Papers/arxiv-2302.02971/GradientTransformation.lean`](Papers/arxiv_2302_02971/GradientTransformation.lean) | Lemma 2.3 (expectation and high-probability regret bounds), post-lemma remarks, and `main.tex:613` counterexample |

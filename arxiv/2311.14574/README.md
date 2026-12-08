@@ -92,7 +92,7 @@ Mathematical notes on statement discrepancies discovered during formalization of
 
 ## Module Map
 
-- `Papers/arxiv_2311_14574.lean`: root umbrella importing all eight modules.
+- `Papers/arxiv_2311_14574/`: root umbrella importing all eight modules.
 - `Papers/arxiv_2311_14574/Defs.lean`: language $\{\cdot, \backslash\}$, congruences, quotients, subalgebras, racks/quandles/latin/Mal'cev/simple left quasigroups, $\mathrm{LMlt}(Q)$, $\mathrm{Dis}_\alpha$, $\mathrm{Dis}^\alpha$, $\mathrm{Dis}(Q)$, $\mathcal{O}_N$, $\mathrm{con}_N$, connectedness, semiregularity, `[LTT, Lem 1.4]`, and quotient maps $\pi_\alpha$.
 - `Papers/arxiv_2311_14574/Admissible.lean`: Proposition 1.1, complete lattice $\mathcal{N}'(Q)$ (`Admissible`), orbit congruences, inclusion chain, Corollary 1.2, and Lemma 1.3.
 - `Papers/arxiv_2311_14574/Cayley.lean`: Cayley kernel, faithfulness, sharpness, Remark 1.4, Lemma 1.5, Corollary 1.6, Lemma 1.7, mapping consequences (`Galois_3.tex:427`), Lemma 1.8, direct proofs of Mal'cev/superconnected/semiregular structural lemmas, `ProjTwo`, and `AffineLQ`.

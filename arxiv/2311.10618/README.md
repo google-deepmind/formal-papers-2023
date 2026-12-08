@@ -25,7 +25,7 @@ Lean 4 formalization of Huajian Jiang and Xiaojun Cui, *Metric viscosity solutio
 
 ## Module Directory
 
-- [`../arxiv_2311_10618.lean`](Papers/arxiv_2311_10618/): Root umbrella importing all seven modules below.
+- [`Papers/arxiv_2311_10618/`](Papers/arxiv_2311_10618/): Root umbrella importing all seven modules below.
 - [`Defs.lean`](Papers/arxiv_2311_10618/Defs.lean): Local and global metric slopes, metric viscosity solutions, `dl_C`- and `dl_G`-functions, rectifiable and regular curves, rays, unit-speed geodesics, `(ε-)`negative gradient curves, strong metric viscosity solutions, the `δ`-slope partial order `⪰_δ`, `(CS)` conditions (both subsequence and relative-compactness readings and closed-set `(CS)`), and co-rays.
 - [`MetricTools.lean`](Papers/arxiv_2311_10618/MetricTools.lean): Ascoli–Arzelà compactness (Theorem 2.9), localized and global sphere-infimum monotonicity (Lemma 3.1, Corollary 3.6), Zorn's Lemma chain construction and `dl_G` equivalence (Lemma 3.4, Lemma 3.5), localized viscosity characterization (Lemma 3.7), full equivalence on complete unbounded length spaces (Theorem 1.5, Corollary 3.8), global `ε`-negative gradient curves (Theorem 1.7), and strong viscosity ray characterizations.
 - [`WassersteinTools.lean`](Papers/arxiv_2311_10618/WassersteinTools.lean): Dirac embedding `diracWasserstein`, Prokhorov tightness characterization (Theorem 2.6), bounded weak precompactness (Lemma 2.7), `W_p`-convergence criteria (Theorem 2.8, Lemma 4.2), Wasserstein geodesics (Lemma 2.5), arbitrary-coupling scaling invariance and `(CS)` invariance in `P_p(X)` (Lemma 4.3), and non-branching transfer between `X` and `P_p(X)` (Villani, *Optimal Transport*, Corollary 7.32).

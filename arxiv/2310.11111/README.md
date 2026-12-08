@@ -26,7 +26,7 @@ Lean 4 formalization of *Nonlocal degenerate Isaacs operators: Hölder regularit
 
 | Module | Mathematical Content |
 | :--- | :--- |
-| [`Papers/arxiv_2310_11111.lean`](Papers/arxiv_2310_11111/) | Umbrella export of all paper modules |
+| [`Papers/arxiv_2310_11111/`](Papers/arxiv_2310_11111/) | Umbrella export of all paper modules |
 | [`Defs.lean`](Papers/arxiv_2310_11111/Defs.lean) | Operators `secondDiff`, `directionalFracOp`, `isaacsOp`, `patchTest`; viscosity & exterior Dirichlet solution definitions; $C^2$ bounds, ellipticity, dilation invariance, classical consistency; $\lim_{s \to 1^-} \mathcal{I}_\xi u(x) = \langle D^2 u(x)\xi, \xi\rangle$ |
 | [`ThresholdIntegral.lean`](Papers/arxiv_2310_11111/ThresholdIntegral.lean) | Threshold function $h_c(s)$, derivative formula, closed forms at $s = 1, \tfrac{1}{2}$, monotonicity of $s h_c(s)$, and unique root `thresholdS0 ∈ (1/2, 1)` |
 | [`InteriorSignIntegral.lean`](Papers/arxiv_2310_11111/InteriorSignIntegral.lean) | Sign function $g_c(\alpha)$, right-hand limit and derivative at $0^+$, exact identity & counterexample at $\alpha = 1$, and exponent `holderExpOf s ∈ (0, s)` |

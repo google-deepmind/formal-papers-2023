@@ -38,7 +38,7 @@ Complete, `sorry`-free Lean 4 (`v4.36.0`, `module` system) formalization of Jaco
 
 | File | Contents |
 | :--- | :--- |
-| [`Papers/arxiv_2302_11459.lean`](Papers/arxiv_2302_11459/) | Umbrella module re-exporting all eight paper modules |
+| [`Papers/arxiv_2302_11459/`](Papers/arxiv_2302_11459/) | Umbrella module re-exporting all eight paper modules |
 | [`Preliminaries.lean`](Papers/arxiv_2302_11459/Preliminaries.lean) | `IsBigOmega` (`=Ω[...]`), canonical distance-spectrum recalls, harmonic vector calculus, Sections 1–3 (`\ref{Reinhart bounds theorem}`, `\ref{sum of squares}`, `\ref{min max}`, `\ref{min problem}`, `\ref{Reinhart complete}`) |
 | [`Optimization.lean`](Papers/arxiv_2302_11459/Optimization.lean) | Section 4.1 sign partitions, geodesic sign partitions, feasible vectors, and compactness attainment for $\mathcal{P}_0$–$\mathcal{P}_3$ and $\mathcal{P}_3^{\mathrm{guarded}}$ |
 | [`OptimizationHierarchy.lean`](Papers/arxiv_2302_11459/OptimizationHierarchy.lean) | Section 4.1 pointwise, `sInf`, and `IsLeast` optimization comparison hierarchy (`\ref{optimization order lemma}`) |

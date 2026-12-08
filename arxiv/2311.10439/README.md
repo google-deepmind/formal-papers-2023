@@ -47,7 +47,7 @@ from `main.tex` are formalized inside namespace
 
 ## Module Structure
 
-- `Papers/arxiv_2311_10439.lean`: Root export module importing all submodules.
+- `Papers/arxiv_2311_10439/`: Root export module importing all submodules.
 - `Papers/arxiv_2311_10439/Syntax.lean`: De Bruijn syntax for contextual LF and Beluga's
   computation layer, renaming algebra, `etaExpand`, `idSubst`, and `idMetaTerm`.
 - `Papers/arxiv_2311_10439/Canonical.lean`: Simple-type canonical η-longness predicates (`Canon*`)

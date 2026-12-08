@@ -4,7 +4,7 @@
 
 - **Author**: Shiquan Ren
 - **e-Print**: `arXiv:2310.13449v2` (`math.AT`, 20 October 2023) — https://arxiv.org/abs/2310.13449
-- **Entry-Point Module**: `Papers/arxiv_2310_13449.lean` (`namespace Papers.arxiv_2310_13449`)
+- **Entry-Point Module**: `Papers/arxiv_2310_13449/` (`namespace Papers.arxiv_2310_13449`)
 - **Verification Scope**: All compiled definitions, lemmas, propositions, theorems, corollaries, and examples of `arXiv:2310.13449v2` (`main.tex`) are formalized in Lean 4 under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s and zero unproved hypotheses. Where a compiled statement in `arXiv:2310.13449v2` requires a strengthened algebraic or combinatorial hypothesis or an updated homology evaluation, both a compiling counterexample to the literal statement and the sharp amended theorem are proved (see `## Formalization Notes`).
 
 ## Formalization Notes

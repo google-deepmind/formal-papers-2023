@@ -39,7 +39,7 @@ All declarations are isolated inside `namespace Papers.arxiv_2309_10721`:
 | Section 3 Sukhatme–Rényi decomposition & Eq. (20) | `Papers/arxiv_2309_10721/SukhatmeRenyi.lean` | `rawExpSpacingsLinearEquiv`, `expOrderSpacings`, `map_expOrderSpacings_pi_expMeasure`, `hasLaw_expOrderSpacings_iid_expMeasure`, `minUniformSpacing`, `maxUniformSpacing`, `map_uniformSpacings_extrema_eq_expExtremaRatio`, `map_uniformSpacings_extrema_eq_expRatio`, `identDistrib_uniformSpacings_extrema_expRatio` |
 | Section 3 Proposition 6 (extrema, spacings, joint convergence) | `Papers/arxiv_2309_10721/CycleFixedPointStats.lean` | `minFixedPointStat`, `maxFixedPointStat`, `minFixedPointSpacing`, `maxFixedPointSpacing`, `fixedPointStatsLimit`, `tendstoInDistribution_fixedPointStats` |
 | Section 3 Proposition 6 (limiting CDFs of $m, M$ and exponential-ratio laws of $\delta, \Delta$) | `Papers/arxiv_2309_10721/CycleFixedPointLaws.lean` | `cdf_minFixedPointLimit_of_mem_Ico`, `cdf_maxFixedPointLimit_of_mem_Ico`, `identDistrib_fixedPointSpacingsLimit_expRatio`, `identDistrib_minFixedPointSpacingLimit_expRatio`, `identDistrib_maxFixedPointSpacingLimit_expRatio`, `exists_fixedPointSpacingsLimit_expRatio_witness` |
-| Umbrella export | `Papers/arxiv_2309_10721.lean` | Re-exports all 12 submodules publicly |
+| Umbrella export | `Papers/arxiv_2309_10721/` | Re-exports all 12 submodules publicly |
 
 ## Verification
 

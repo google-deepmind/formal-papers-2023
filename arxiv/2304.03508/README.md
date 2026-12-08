@@ -23,7 +23,7 @@ Complete Lean 4 formalization of JuAe Song's paper *$\boldsymbol{T}$-algebra hom
 
 | Module | Contents |
 | --- | --- |
-| `Papers/arxiv_2304_03508.lean` | Umbrella re-export of all paper modules |
+| `Papers/arxiv_2304_03508/` | Umbrella re-export of all paper modules |
 | `Papers/arxiv_2304_03508/TropicalCurve.lean` | Tropical semifield $\boldsymbol{T}$, Boolean semifield $\boldsymbol{B}$, Example 3.2 (`ex1`), tropical curves with points at infinity, compact Hausdorff topology, and loopless subdivisions |
 | `Papers/arxiv_2304_03508/RationalFunctions.lean` | Rational function semifield $\mathrm{Rat}(\Gamma)$ as a $\boldsymbol{T}$-algebra, zeros/poles (`IsZeroAt`, `IsPoleAt`), and chip-firing moves $\mathrm{CF}(\{x\}, l)$ and $\mathrm{CF}(\Gamma \setminus (y, x], \infty)$ |
 | `Papers/arxiv_2304_03508/Morphisms.lean` | Subdivision homeomorphisms, Chan's cellular model morphisms (`TropicalCurve.Morphism`), pullback $\varphi^*$, and Proposition 3.1 (`prop`) |

@@ -12,7 +12,7 @@ Lean 4 formalization of Petr Kiyashko, *Bases for counting functions on free mon
 - **Copyright**: Copyright © 2023 Petr Kiyashko (retained by the author under the license)
 - **License**: Creative Commons Attribution 4.0 International (CC BY 4.0) — [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original work and this adaptation are provided as-is and without warranties of any kind (see Section 5 of CC BY 4.0).
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2306_15520.lean`, `Papers/arxiv_2306_15520/*.lean`, and `README.md`) is an AI-generated adaptation derived from `main.tex`.
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2306_15520/`, `Papers/arxiv_2306_15520/*.lean`, and `README.md`) is an AI-generated adaptation derived from `main.tex`.
 - **Non-Endorsement**: No endorsement of this formalization by Petr Kiyashko or the licensor is implied.
 
 ## Scope & Foundational Assumptions

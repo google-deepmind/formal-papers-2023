@@ -10,7 +10,7 @@
 - **Source**: [arXiv:2307.09735v1](https://arxiv.org/abs/2307.09735) (`https://arxiv.org/abs/2307.09735`, `arXiv:2307.09735v1`, cs.CR / cs.IT / math.IT, submitted 2023-07-18).
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), canonical URL `https://creativecommons.org/licenses/by/4.0/`, full legal code `https://creativecommons.org/licenses/by/4.0/legalcode`.
 - **Disclaimer of Warranties**: The source preprint and this adapted work are provided as-is without warranties of any kind, as stated in Section 5 of CC BY 4.0 (`https://creativecommons.org/licenses/by/4.0/legalcode`).
-- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2307_09735/` and [`Papers/arxiv_2307_09735.lean`](Papers/arxiv_2307_09735/), together with this `README.md`, constitute an AI-generated adapted work translating and formalizing the mathematical definitions, constructions, theorems, and proofs of `arXiv:2307.09735v1` into Lean 4. No endorsement by or affiliation with the original author or copyright holder is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2307_09735/` and [`Papers/arxiv_2307_09735/`](Papers/arxiv_2307_09735/), together with this `README.md`, constitute an AI-generated adapted work translating and formalizing the mathematical definitions, constructions, theorems, and proofs of `arXiv:2307.09735v1` into Lean 4. No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ---
 
@@ -34,7 +34,7 @@ This formalization covers all formalizable mathematical definitions, constructio
 | [`EntropyBounds.lean`](Papers/arxiv_2307_09735/EntropyBounds.lean) | Shannon entropy lower bound $h(p) \le L(p, |\phi|)$, trimmed-code overhead bound $L(p, |\phi^{\mathrm{tr}}|) \le L(p, |\phi|) + 1$, optimal (Huffman) prefix-free code existence and $[h(p), h(p)+1)$ / $[h(p), h(p)+2]$ bounds (transported from `InformationTheory.IsOptimalPrefixFreeCode`), and worst-case optimal codeword length $|M| - 1$ (and $|A^n| - 1$) on a full-support dyadic distribution. |
 | [`Cipher.lean`](Papers/arxiv_2307_09735/Cipher.lean) | $C\&R$ encryption `encryptWord`, ciphertext range `range_encryptWord_eq_univ`, secret-key consumption `secretKeyBitsUsed`, XOR stream `xorStream`, sequential prefix-stopping rule `take_xorStream_encryptWord_mem_range_iff`, prefix-only key decryption `decryptWord_encryptWord_of_eq_on_prefix`, and the Section 1 unpadded compression-before-OTP leakage counterexample `unpaddedOTP_not_perfect_secrecy`. |
 | [`PerfectSecrecy.lean`](Papers/arxiv_2307_09735/PerfectSecrecy.lean) | Shannon's perfect-secrecy equivalence `shannon_perfect_secrecy_iff` built on `InformationTheory.DiscreteChannel` / `channelJointPMF` / `channelOutputPMF`, conditional/joint/marginal/posterior distributions `ciphertextCondPMF`, `jointPMF`, `ciphertextPMF`, `posteriorMessagePMF`, coordinatewise Bernoulli product decomposition, Theorem 1 perfect secrecy $P(m \mid e) = P(m)$, exact-length trimmed-code and block-message specializations, and a concrete 3-message benchmark. |
-| [`../arxiv-2307.09735.lean`](Papers/arxiv_2307_09735/) | Top-level paper umbrella re-exporting `TrimmedCode`, `EntropyBounds`, `Cipher`, and `PerfectSecrecy`. |
+| [`Papers/arxiv_2307_09735/`](Papers/arxiv_2307_09735/) | Top-level paper umbrella re-exporting `TrimmedCode`, `EntropyBounds`, `Cipher`, and `PerfectSecrecy`. |
 
 ---
 

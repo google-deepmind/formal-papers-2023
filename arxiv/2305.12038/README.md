@@ -10,7 +10,7 @@
 - **Copyright**: Copyright © 2023 Mahdi Esmaily, Dongjie Jia (retained under CC BY 4.0)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), canonical URL [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/), legal code [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided without warranties of any kind under Section 5 of CC BY 4.0 ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 formalization modules ([`Papers/arxiv_2305_12038.lean`](Papers/arxiv_2305_12038/) and `Papers/arxiv_2305_12038/*.lean`) together with `README.md` (`## Formalization Notes`) are an AI-generated mathematical formalization adapted from the source preprint.
+- **Modifications / Adaptation Notice**: The Lean 4 formalization modules ([`Papers/arxiv_2305_12038/`](Papers/arxiv_2305_12038/) and `Papers/arxiv_2305_12038/*.lean`) together with `README.md` (`## Formalization Notes`) are an AI-generated mathematical formalization adapted from the source preprint.
 - **Non-Endorsement Notice**: No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ---

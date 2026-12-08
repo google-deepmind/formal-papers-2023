@@ -55,7 +55,7 @@ Literature background statements cited in Section 1 (Theorems A–D of Hölder, 
 
 ## Module Map
 
-All declarations live in `namespace Papers.arxiv_2303_02767` and are exported by `Papers/arxiv_2303_02767.lean`:
+All declarations live in `namespace Papers.arxiv_2303_02767` under `Papers/arxiv_2303_02767/`:
 
 | Module | Contents |
 |:--- |:--- |

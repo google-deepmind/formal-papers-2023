@@ -29,7 +29,7 @@ Lean 4 formalization of Albert Chern and Sadashige Ishida, *Area formula for sph
 
 ### Paper Modules (`Papers/arxiv_2303_14555/`)
 
-- [Papers/arxiv_2303_14555.lean](Papers/arxiv_2303_14555/): Root umbrella importing all twelve paper modules.
+- [Papers/arxiv_2303_14555/](Papers/arxiv_2303_14555/): Root umbrella importing all twelve paper modules.
 - [PrequantumBundle.lean](Papers/arxiv_2303_14555/PrequantumBundle.lean): Smooth principal `Circle`-bundles (`IsSmoothPrincipalCircleBundle`), fundamental vertical fields, `Circle`-connection `1`-forms (`IsCircleConnectionOneForm`), horizontal curves (`IsHorizontalCurve`), and prequantum circle bundles (`IsPrequantumBundle`).
 - [LiftedGreen.lean](Papers/arxiv_2303_14555/LiftedGreen.lean): Oriented closed unit disk (`unitDiskOrientation`), lifted Green's theorem (`IsPrequantumBundle.lifted_greens_theorem`), planar prequantum benchmark on `TrivialCircleBundle ℂ`, and planar polygonal shoelace identity + unit-square sign discrepancy (`sum_pathIntegral_complexXDy_unitSquare`).
 - [Dihedral.lean](Papers/arxiv_2303_14555/Dihedral.lean): Quaternionic Hopf map (`hopfMap`), `hopfCircleAction`, `fiberRatio`, minimal-rotation dihedral quaternions (`dihedralSphere`), unique rotation axis (`exp_half_dihedralAxis`, `dihedralAxis_unique`), global piecewise lift (`choiceOfLift`), and exact three-dihedral product identity.

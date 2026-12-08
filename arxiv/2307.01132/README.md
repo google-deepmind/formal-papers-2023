@@ -60,7 +60,7 @@ Moreover, the theorem is sharp: every pair of distributions of this form (with $
 
 ## Module Structure
 
-- `Papers/arxiv_2307_01132.lean` — Top-level export module re-exporting all formalization components.
+- `Papers/arxiv_2307_01132/` — Top-level export module re-exporting all formalization components.
 - `Papers/arxiv_2307_01132/Basic.lean` — Conditional distribution symmetry, Heyde's characteristic-function equation (Lemma 2.2), and the $\alpha = -I$ case (Lemma 2.4).
 - `Papers/arxiv_2307_01132/EntireExtension.lean` — Partial entire extension of characteristic functions along invariant subspaces supporting shifted Gaussians and the polydisc ridge bound (Lemma 2.3).
 - `Papers/arxiv_2307_01132/FiniteDifferences.lean` — Third-order finite-difference elimination on $\operatorname{Range}(I + \widetilde{\alpha})$ for quadratic polynomials.

@@ -107,7 +107,7 @@ megatheorems.
 - **Compiled source coverage**: All formalizable mathematical statements and proofs in the
   compiled LaTeX source (`paper.tex`, lines 1–1460 up to
   `\end{document}`, plus `mh_macros.tex`) are formalized in `namespace Papers.arxiv_2311_11573`
-  and re-exported by [`Papers/arxiv_2311_11573.lean`](Papers/arxiv_2311_11573/). Numerical
+  and re-exported by [`Papers/arxiv_2311_11573/`](Papers/arxiv_2311_11573/). Numerical
   simulation figures (Figures 2–4) illustrate PDE trajectories
   rather than stating mathematical theorems and are not formalized as numerical simulations, while
   the piecewise-affine initial data (Eq. (11)) and all analytical schematics

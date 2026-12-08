@@ -71,7 +71,7 @@ domain schematic whose caption repeats the definitions of `D₁` and `D₂`.
   uniqueness with similarity PDE satisfaction and uniqueness.
 - [`Witness.lean`](Papers/arxiv_2311_03086/Witness.lean): Concrete non-degenerate nonlinear thermal system verifying all
   repaired hypotheses jointly.
-- [`Papers/arxiv_2311_03086.lean`](Papers/arxiv_2311_03086/): Public re-export umbrella.
+- [`Papers/arxiv_2311_03086/`](Papers/arxiv_2311_03086/): Public re-export umbrella.
 
 ## Formalization Notes
 

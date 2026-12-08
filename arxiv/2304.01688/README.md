@@ -168,7 +168,7 @@ The formalization states its definitions and theorems directly on shared canonic
 
 ## Section-to-Module Mapping
 
-All declarations are re-exported by [Papers/arxiv_2304_01688.lean](Papers/arxiv_2304_01688/)
+All modules live under [Papers/arxiv_2304_01688/](Papers/arxiv_2304_01688/)
 and correspond to the compiled section files included by `main_OR.tex`:
 
 1. **Section 2 — Modeling framework & motivating models**:

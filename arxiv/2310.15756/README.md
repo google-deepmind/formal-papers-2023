@@ -103,7 +103,7 @@ All theorems, lemmas, and definitions in the compiled source text (`arXiv:2310.1
 
 | Source Section (`TwoOpticalChannels.tex`, `arXiv:2310.15756v5`) | Formalization Module | Key Declarations |
 |:--- |:--- |:--- |
-| Top-level export | [`Papers/arxiv_2310_15756.lean`](Papers/arxiv_2310_15756/) | Re-exports all seven submodules |
+| Top-level export | [`Papers/arxiv_2310_15756/`](Papers/arxiv_2310_15756/) | Re-exports all seven submodules |
 | Section 2, Lemma 2, eqs. `eq:dpi`–`eq:fi` | [`ChannelModel.lean`](Papers/arxiv_2310_15756/ChannelModel.lean) | `IsAdmissibleInput`, `binaryInputMeasure`, `gaussianOpticalKernel`, `poissonOpticalKernel`, `gaussianChannelCapacity`, `poissonChannelCapacity`, `gaussianPDFReal_sub_le`, `binary_fano_lower_bound` |
 | Section 3.2 Lemma 5, Lemma 1, Appendices B–C, repaired slope/tail bounds | [`PoissonAsymptotics.lean`](Papers/arxiv_2310_15756/PoissonAsymptotics.lean) | `transcendentalLogRoot`, `poissonEtaReal`, `poissonEta`, `poissonLowerEta0`, `poissonMeasure_real_ge_le`, `poissonMeasure_real_le_le`, `poissonPMF_pred_le_linear`, `exp_neg_mul_pow_le_linear`, `one_add_log_mul_exp_neg_mul_pow_le` |
 | Section 3.1.1, eq. `eq:11` | [`GaussianUpper.lean`](Papers/arxiv_2310_15756/GaussianUpper.lean) | `gaussianAuxDensity`, `gaussianAuxMeasure`, `bddAbove_gaussianChannelCapacity`, `gaussianChannelCapacity_le_of_pos`, `limsup_gaussianChannelCapacity_div_le` |

@@ -24,7 +24,7 @@ axioms (`propext`, `Classical.choice`, `Quot.sound`) with no `sorry`s and no add
   forth in Section 5 of the CC BY 4.0 legal code
   ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
 - **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2309_13796/` and
-  `Papers/arxiv_2309_13796.lean`, together with this `README.md`, are an
+  `Papers/arxiv_2309_13796/`, together with this `README.md`, are an
   AI-generated formalization adapted from the source paper, translating its first-order sequent
   models and theorems into Lean 4 and supplying formal proofs and algebraic countermodels. No
   endorsement by or affiliation with the original authors or copyright holders is implied.

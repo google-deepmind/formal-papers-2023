@@ -52,7 +52,7 @@ live inside `namespace Papers.arxiv_2305_04630`.
 
 | Module | Role |
 | :--- | :--- |
-| [`Papers/arxiv_2305_04630.lean`](Papers/arxiv_2305_04630/) | Top-level aggregator re-exporting all submodules |
+| [`Papers/arxiv_2305_04630/`](Papers/arxiv_2305_04630/) | Top-level aggregator re-exporting all submodules |
 | [`Model.lean`](Papers/arxiv_2305_04630/Model.lean) | Cost functions, optimal set, diminishing step size, normalized channels, WMAC non-identifiability, FedCOTA step/iterate, measurability, and stochastic independence |
 | [`Preliminaries.lean`](Papers/arxiv_2305_04630/Preliminaries.lean) | Compactness diameter bound, global $C^1$/strong-convexity/smoothness properties, minimizer uniqueness, descent inequality, $\mu \le L$, and $\mathbb{E}[h_i(k)] = 1/N$ |
 | [`Convergence.lean`](Papers/arxiv_2305_04630/Convergence.lean) | Contraction factors $C_k$, asymptotic product decay, weighted step-size sum decay, one-step and unrolled error bounds, and main convergence theorem |

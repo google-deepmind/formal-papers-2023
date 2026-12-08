@@ -14,7 +14,7 @@ None. See `## Formalization Notes`.
 - **Source**: https://arxiv.org/abs/2310.08615 (`arXiv:2310.08615v1`); arXiv math.PR (2023, submitted 2023-10-12)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2310_08615.lean`, `Papers/arxiv_2310_08615/Basic.lean`, and `Papers/arxiv_2310_08615/Validation.lean`) and companion `README.md` is an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2310_08615/`, `Papers/arxiv_2310_08615/Basic.lean`, and `Papers/arxiv_2310_08615/Validation.lean`) and companion `README.md` is an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope & Foundations
 
@@ -31,7 +31,7 @@ The underlying measure-theoretic foundation constructs the Poisson distribution 
 | Eq. `(3)` (`\label{eq:KM_Thm1}`, lines 183–199) | Kostadinova–Minkova Theorem 1 combinatorial sum (blocks of length $k+1$) proved equal to the Kwon–Philippou PMF | [`Basic.lean`](Papers/arxiv_2310_08615/Basic.lean) |
 | Eq. `(4)` (`\label{eq:KM_pmf_me}`, lines 203–223) | Mane's alternative combinatorial sum (blocks of length $k$, $r = \lfloor (n-1)/k \rfloor$), equivalence with Theorem 1 and the Kwon–Philippou PMF, syntactic absence of powers $\le r$, and empty-range vanishing | [`Basic.lean`](Papers/arxiv_2310_08615/Basic.lean) |
 | Eqs. `(5)`–`(6)` and Validation Cases 1–8 (lines 224–398) | Closed-form $k = 2$ sum formula, explicit polynomials $p_0, \dots, p_8$, step-by-step validation of Cases $n = 1, \dots, 8$, and unit-rate PMF consistency checks | [`Validation.lean`](Papers/arxiv_2310_08615/Validation.lean) |
-| Umbrella module | Public re-export of `Basic` and `Validation` under `namespace Papers.arxiv_2310_08615` | [`Papers/arxiv_2310_08615.lean`](Papers/arxiv_2310_08615/) |
+| Umbrella module | Public re-export of `Basic` and `Validation` under `namespace Papers.arxiv_2310_08615` | [`Papers/arxiv_2310_08615/`](Papers/arxiv_2310_08615/) |
 
 ## Verification
 

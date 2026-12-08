@@ -22,7 +22,7 @@ Where NIST post-quantum standards, hash/MAC primitives, Merkle trees, and Grover
 
 ## Module Structure
 
-- `Papers/arxiv_2312_11080.lean`: top-level re-export module for `Papers.arxiv_2312_11080`.
+- `Papers/arxiv_2312_11080/`: top-level re-export module for `Papers.arxiv_2312_11080`.
 - `Papers/arxiv_2312_11080/Framing.lean`: Galileo I/NAV subframe timing and bit budgets (§2.1, Tables 1–2), parameterized `DsmFraming` model and ceiling-division equivalence, Appendix A Table 6 ICD formulas ($l_{DP}$, $l_{DK}$, $n_t$), exact maximum public-key and signature capacities, and reserved `NPKT`/`KS`/`TS` code-point counts (§2.3, §5, §6).
 - `Papers/arxiv_2312_11080/PqcFeasibility.lean`: upstream-derived Table 4 bit lengths for ML-DSA-44 (Dilithium2), SLH-DSA-128s (SPHINCS+-SHAKE-128s), and Falcon-512; current-OSNMA positive witnesses for ECDSA P-256 and P-521; RQ1 impossibility theorem for all NIST PQC DSA finalists and XMSS/LMS; RQ2 minimum `BID`-width optimality (`b = 7` for Falcon-512 under a fixed 120-bit HKROOT frame); and compiling witnesses for the arithmetic discrepancies noted below.
 - `Papers/arxiv_2312_11080/ProtocolSecurity.lean`: 16-leaf 1024-bit Merkle-tree authentication and collision reduction (§2.2, §4.1, §4.3, §5), TESLA reverse hash-chain verification and collision reduction (§2.2, §4.1, §4.3), four-stage OSNMA verification with concrete SHA-256 / HMAC-SHA256 non-vacuity, public-key compromise forgery (§5, §6), offline post-disclosure forgery (§6.1, §7), truncated-tag uniform brute-force probability (§4.3, §6.1), and Grover/BBBV quantum search upper and lower bounds justifying key-length doubling (§1, §6.1).

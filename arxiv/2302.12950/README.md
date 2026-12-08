@@ -47,7 +47,7 @@ All definitions, algebraic constants, geometric constructions, and theorems from
 
 ## Module Map
 
-- `Papers/arxiv_2302_12950.lean` — root umbrella module exporting all eight submodules.
+- `Papers/arxiv_2302_12950/` — root umbrella module exporting all eight submodules.
 - `Papers/arxiv_2302_12950/Defs.lean` — compound symmetry groups, planar disk generators, multi-disk and two-disk groups, orbits, and single-generator elements.
 - `Papers/arxiv_2302_12950/ComplexModel.lean` — complex-plane model and group isomorphism `twoDiskGroupMulEquivComplex`.
 - `Papers/arxiv_2302_12950/BasicProperties.lean` — disjoint-disk decomposition, piecewise non-isometry of $ab$, critical radius $r_c$, and characteristic fractal invariance.

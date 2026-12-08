@@ -4,7 +4,7 @@
 
 * **Authors**: Zhanhong Ye, Xiang Huang, Hongsheng Liu, Bin Dong
 * **Source**: `arXiv:2302.08263v2` (2023-02-16; *Communications on Applied Mathematics and Computation*, DOI `10.1007/s42967-023-00293-7`)
-* **Umbrella module**: `Papers.arxiv_2302_08263` (`Papers/arxiv_2302_08263.lean`)
+* **Umbrella module**: `Papers.arxiv_2302_08263` (`Papers/arxiv_2302_08263/`)
 
 ## Source & Attribution
 

@@ -27,7 +27,7 @@ All 10 numbered lemmas (Lemmas A, B, C and Lemmas 1–7), the exact piecewise an
 constructions, the large- and small-frequency asymptotic analyses, the Section 4.1–4.4 phase and
 tipping-surface analyses, the Section 5.1–5.3 smoothing and Airy–Bairy SNB comparison, and the
 Appendix A–C calculations and numerical table enclosures are formalized inside
-`namespace Papers.arxiv_2305_09902` and re-exported by `Papers/arxiv_2305_09902.lean`. Purely
+`namespace Papers.arxiv_2305_09902` and re-exported by `Papers/arxiv_2305_09902/`. Purely
 illustrative numerical plots (MATLAB/numerical curves in Figures 1–15) are not formalized as
 plotting code; analytical claims and tabulated values attached to those figures (including Appendix
 C table brackets and Figure 5(b) branch counts) are proved rigorously. Eleven minor, locally

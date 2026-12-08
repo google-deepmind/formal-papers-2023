@@ -20,7 +20,7 @@ Sections 4 and 5 of the preprint discuss asymptotic computational complexity, CP
 
 ## Module Map
 
-- [Papers/arxiv_2311_10156.lean](Papers/arxiv_2311_10156/) — root export module importing all eight submodules.
+- [Papers/arxiv_2311_10156/](Papers/arxiv_2311_10156/) — root export module importing all eight submodules.
 - [Papers/arxiv_2311_10156/SimplicialAlexandrov.lean](Papers/arxiv_2311_10156/SimplicialAlexandrov.lean) — simplicial complexes, flag complexes, stars, and Alexandrov topology.
 - [Papers/arxiv_2311_10156/RelativeHomology.lean](Papers/arxiv_2311_10156/RelativeHomology.lean) — Hodge Laplacians, relative chains, pair long exact sequences, and open excision.
 - [Papers/arxiv_2311_10156/LocalHomologySheaf.lean](Papers/arxiv_2311_10156/LocalHomologySheaf.lean) — absolute/relative Mayer–Vietoris sequences and local homology sheaf gluing.

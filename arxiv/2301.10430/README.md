@@ -36,7 +36,7 @@ witnessed by formal counterexamples, and repaired cleanly in
     `T_{r,d}(a, n)` (`turanWeight`, `IsTuranMultigraph`, `turanMaxEdges`, `turanMaxProd`), and
     `ExtremalMultigraph.DayFalgasRavryTreglownConjecture`.
 - **Paper formalization (`namespace Papers.arxiv_2301_10430`)**:
-  - [`Papers/arxiv_2301_10430.lean`](Papers/arxiv_2301_10430/): root export module.
+  - [`Papers/arxiv_2301_10430/`](Papers/arxiv_2301_10430/): root export module.
   - [`Papers/arxiv_2301_10430/PartitionOpt.lean`](Papers/arxiv_2301_10430/PartitionOpt.lean):
     exact edge sums and products on `T_{2,2}(a, n)`, `Σ_{2,2}(a, 5) = 10a + 4`, analysis of
     `F(a) = ln(1 - 3/(a+1)) / ln(1 - 1/(a+1))`, Lemmas 2 and 3, and exact formulas for

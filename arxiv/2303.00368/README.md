@@ -122,7 +122,7 @@ Three statement discrepancies in the compiled source are documented in
 
 ## Module Map
 
-- [Papers/arxiv-2303.00368.lean](Papers/arxiv_2303_00368/) — Umbrella module re-exporting all 13 submodules.
+- [Papers/arxiv_2303_00368/](Papers/arxiv_2303_00368/) — Umbrella module re-exporting all 13 submodules.
 - [Defs.lean](Papers/arxiv_2303_00368/Defs.lean) — Radical towers (`RadicalTower`), radical parametrizations (`RadicalParam`), image `XP`, Zariski closure `XPBar`, surjectivity `IsSurjective`, branch decomposition (`XP_eq_iUnion_branchImage`), incidence variety `DP`, intermediate closure `AP`, indetermination ideals `indetIdeal`, Closure Theorem, and Geometric Extension Theorem (`exists_mem_zeroLocus_extension`).
 - [Tower.lean](Papers/arxiv_2303_00368/Tower.lean) — Reduced monic Gröbner basis of `E_1, …, E_m` (`isReducedGroebnerBasis_E`), freeness of `ℂ[t, Δ] / ⟨E⟩` over `ℂ[t]` (`splitQuotientBasis`), minimal-prime non-vanishing over `ℂ[t]`, polynomial representation in `ℂ(t)[δ]` (`mem_algebraAdjoin_of_mem_intermediateField`, Remark 2.1), and lifting from `V(I(AP) ∩ ℂ[t, x])` to `AP`.
 - [WeightedDegree.lean](Papers/arxiv_2303_00368/WeightedDegree.lean) — Recursive weighted degree `towerWeight` / `towerDeg` (Definition 2.6), maximal-weight homogeneous component `topComp`, and scaling invariance.

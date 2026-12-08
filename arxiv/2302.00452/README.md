@@ -283,7 +283,7 @@ canonical carriers.
 
 ### Paper Formalization (`Papers/arxiv_2302_00452/`, `namespace Papers.arxiv_2302_00452`)
 
-- `Papers/arxiv_2302_00452.lean`: Root entrypoint module re-exporting all seven paper modules.
+- `Papers/arxiv_2302_00452/`: Root entrypoint module re-exporting all seven paper modules.
 - `Papers/arxiv_2302_00452/DivergenceFamilies.lean`: Section 2 Tables 1 & 2 generators (`tvGen`,
   `klGen`, `revKlGen`, `pearsonChiSqGen`, `neymanChiSqGen`, `hellingerTableGen`, `hellingerHalfGen`,
   `jensenShannonGen`, `alphaDivGen`), exact $[0, \infty)$-restricted Fenchel conjugates across all

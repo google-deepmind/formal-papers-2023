@@ -50,7 +50,7 @@ Source: Naqi Fan, Lijun Zhang, *Realization of the transient dynamics of dimensi
 
 ## Module Map
 
-- `Papers/arxiv_2303_00432.lean` — Top-level umbrella re-exporting all five paper modules.
+- `Papers/arxiv_2303_00432/` — Top-level umbrella re-exporting all five paper modules.
 - `Papers/arxiv_2303_00432/QuotientSpaces.lean` — Section 2.1 (Definitions 1–4): vector equivalence $\vec{\leftrightarrow}$, irreducible representatives, quotient vector space $\Omega$ (via `PaperLib.Analysis.LocallyConvex.CrossDimensionalSpace`), matrix $\mathbf{J}$-equivalence $\sim_{\mathbf{J}}$, and the second semi-tensor matrix product $\hat{A} \vec{\circ} \hat{B}$ (via `PaperLib.LinearAlgebra.SemiTensorProduct.Basic`).
 - `Papers/arxiv_2303_00432/QuotientActions.lean` — Sections 2.1–2.2 (Definitions 5–9): matrix vector-equivalence $\bar{B}$, quotient actions $\hat{A} \vec{\circ} \bar{x}$ and $\hat{A} \vec{\circ} \bar{B}$, projecting linear control systems onto $\Omega$, lifting equivalence of control systems, and transient realizability on $\Omega$.
 - `Papers/arxiv_2303_00432/ControllabilityAndTransform.lean` — Section 3 (Lemma 1, Definition 10, Lemmas 2–3): continuous-time Gramian characterization of controllability on $\bar{\mathcal{C}}$ (via `PaperLib.Optimization.Control.Controllability.ContinuousGramian` and `PaperLib.LinearAlgebra.KalmanObservability.Decomposition`), quotient controllable subspace, pseudo-coordinate transformations $\langle T_\Lambda \rangle$, and trajectory/subspace covariance.

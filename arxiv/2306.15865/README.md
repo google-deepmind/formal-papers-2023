@@ -38,7 +38,7 @@ axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
 ## Module Inventory
 
-- **Umbrella**: `Papers/arxiv_2306_15865.lean` (`Papers.arxiv_2306_15865`) re-exports all eight
+- **Umbrella**: `Papers/arxiv_2306_15865/` (`Papers.arxiv_2306_15865`) re-exports all eight
   paper modules.
 - **Reusable prerequisite library module**:
   - `PaperLib/InformationTheory/DifferentialPrivacy/LaplaceOptimality.lean`: Metric-shift

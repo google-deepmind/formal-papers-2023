@@ -204,7 +204,7 @@ as source discrepancies.
 
 ## Module Map
 
-- `Papers/arxiv_2308_01364.lean`: Umbrella export module.
+- `Papers/arxiv_2308_01364/`: Umbrella export module.
 - `Papers/arxiv_2308_01364/Defs.lean`: Dimensional and dimensionless vector fields, quadrants,
   equilibria, isolation quartic, origin Jacobian/eigenpairs, nullclines, normal-form coordinates,
   equilibrium ellipse, unique coexistence equilibrium $P_3(D)$, and total population $\Omega(D)$.

@@ -40,7 +40,7 @@ The following mathematical discrepancies appear in the compiled LaTeX source `la
 
 ## Module Map
 
-All declarations live inside `namespace Papers.arxiv_2310_00398.OptimalGuidance` and are re-exported by [`Papers/arxiv_2310_00398.lean`](Papers/arxiv_2310_00398/):
+All declarations live inside `namespace Papers.arxiv_2310_00398.OptimalGuidance` under [`Papers/arxiv_2310_00398/`](Papers/arxiv_2310_00398/):
 
 - [`Papers/arxiv_2310_00398/GuidanceProblem.lean`](Papers/arxiv_2310_00398/GuidanceProblem.lean) — Section 2.1 (`\eqref{eq1}`–`\eqref{eq3}`) and operator splittings (`\eqref{eq7a}`–`\eqref{eq7c}`): stacked control spaces and quadratic control energy, planar heading angles, discrete-time engagement kinematics via `Dynamics.stateRollout`, closed-form affine rollout operators (`terminalLinOp`, `terminalVelYLinOp`, `losStackLinOp`), feasibility equivalences, and non-vacuity witnesses.
 - [`Papers/arxiv_2310_00398/AdmmFormulation.lean`](Papers/arxiv_2310_00398/AdmmFormulation.lean) — Section 2.2 (`\eqref{eq4}`–`\eqref{eq17}`, `\eqref{eq30}`) and Section 4.1 (`\eqref{eq29}`): extended-real indicator splitting, convexity/nonconvexity of the split constraint sets, stacked ADMM augmented Lagrangian, positive-definite normal equations and closed-form `u`-, `z₁`-, and `z₂`-subproblem minimizers, primal/dual residual KKT stationarity, classical optimal guidance law (`classicalOGL`) saturation bounds, and joint ADMM non-vacuity.

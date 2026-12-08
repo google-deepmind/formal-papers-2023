@@ -80,7 +80,7 @@ All definitions, propositions, theorems, corollaries, and remarks in `main.tex` 
 
 ## Module Map
 
-- `Papers/arxiv_2308_06297.lean`: Root export module re-exporting all submodules below.
+- `Papers/arxiv_2308_06297/`: Root export module re-exporting all submodules below.
 - `Papers/arxiv_2308_06297/Defs.lean`: Core definitions (`SetCardClass`, `cardClass`, `realFuncSpace`, `contFuncSpace`, `diffFuncSpace`, `continuitySet`, `differentiabilitySet`, `funcBlock`, `ConnectedTo`).
 - `Papers/arxiv_2308_06297/Preliminaries.lean`: Section 2 set-theoretic, Cantor-set, cardinality, and Hamel-dimension theorems.
 - `Papers/arxiv_2308_06297/SpecialFunctions.lean`: The Big Four (`dirichletFun`, `thomaeFun`, `cantorFun`, `weierstrassFun`) and interval kernels (`triangularFun`, `transformedCosFun`, `repairedTransformedCosFun`).

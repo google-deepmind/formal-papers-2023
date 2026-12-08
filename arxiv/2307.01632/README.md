@@ -70,7 +70,7 @@ This formalization covers all definitions, lemmas, theorems, and corollaries of 
 
 | File | Summary |
 |:--- |:--- |
-| `Papers/arxiv_2307_01632.lean` | Root umbrella importing all modules in `Papers.arxiv_2307_01632` |
+| `Papers/arxiv_2307_01632/` | Root umbrella importing all modules in `Papers.arxiv_2307_01632` |
 | `Papers/arxiv_2307_01632/Defs.lean` | Spin values, update rule, trajectories, potential $Z_t$, stabilization time $T$, and canonical product measure |
 | `Papers/arxiv_2307_01632/Dynamics.lean` | Potential drop identity, finite-time stabilization, Borel–Cantelli local stability, and consensus equivalences |
 | `Papers/arxiv_2307_01632/SpecialGraphs.lean` | Complete graphs, bounded-degree $(1, 1, -1, -1)$ invariant, cycle/path theorems, and $t = 0$ counterexamples |

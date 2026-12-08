@@ -174,4 +174,4 @@ counterexamples and amended statements documented in `## Formalization Notes`.
 | Section 5.2 (Part 1) | `kuramotoG6`, `isLaplacianNetwork_kuramotoG6`, `card_autSubgroup_gnNetwork_six`, `kuramotoG6_eq_zero_on_pattern1_iff`, `kuramotoG6_eq_zero_on_pattern3_iff` | [KuramotoG6.lean](Papers/arxiv_2308_09097/KuramotoG6.lean) |
 | Section 5.2 (Part 2) | `kuramotoG6_disconnected_example`, `table1_row2`–`table1_row8`, `table1_all_unstable` | [KuramotoG6Instability.lean](Papers/arxiv_2308_09097/KuramotoG6Instability.lean) |
 | Section 5.3 | `tildeG6Network`, `tildeG6Field`, `not_isExotic_tildeG6Network`, `tildeG6Field_eq_zero_mem_fix_tau1_iff`, `isSetAsympStableOn_tildeG6Cylinder_tildeG6EquilibriumLine`, `not_isSetLyapunovStableOn_univ_tildeG6EquilibriumLine_of_odd` | [TwoCouplingsG6.lean](Papers/arxiv_2308_09097/TwoCouplingsG6.lean) |
-| Umbrella export | Imports all eight modules in `Papers.arxiv_2308_09097` | [../arxiv-2308.09097.lean](Papers/arxiv_2308_09097/) |
+| Umbrella export | Imports all eight modules in `Papers.arxiv_2308_09097` | [Papers/arxiv_2308_09097/](Papers/arxiv_2308_09097/) |

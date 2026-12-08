@@ -35,7 +35,7 @@ Standing and local hypotheses of Section 2 are jointly witnessed in `Papers/arxi
 
 ## Module Inventory
 
-- `Papers/arxiv-2312.09362.lean`: root barrel module exporting all 9 formalization modules.
+- `Papers/arxiv_2312_09362/`: root barrel module exporting all 9 formalization modules.
 - `Papers/arxiv-2312.09362/Defs.lean`: Ostrowski ideals (reusing `PaperLib.NumberTheory.BhargavaFactorial.OstrowskiIdeal`), relative Pólya groups, Ostrowski quotients, places, unramifiedness outside $S$, and canonical $S$-arithmetic carriers (`sIntegers`, `sIntegersAbove`, `sUnits`, `sUnitsAbove`, `sFractionalIdeals`, `sPrincipalIdeals`, `sClassGroup`).
 - `Papers/arxiv-2312.09362/SCarriers.lean`: Galois actions, integrality of $\mathcal{O}_{K,S}/\mathcal{O}_{F,S}$, $S$-capitulation map $\epsilon_{K/F,S}$, $S$-relative Ostrowski ideals, `literalSRelPolyaGroup`, `sRelPolyaGroup`, `sOstrowskiQuotient`, and $S = S_\infty$ archimedean equivalences.
 - `Papers/arxiv-2312.09362/TowerFiltration.lean`: Remark 1.3 ($\mathrm{Po}(K/\mathbb{Q}) = \mathrm{Po}(K)$, $\mathrm{Po}(K/K) = \mathrm{Cl}(K)$, tower filtrations when $K/M$ is Galois including $K_Z \subseteq K_T$), Definition 1.5 specializations, Remark 2.4 antitonicity in $S$, and Definition 2.7 $S = S_\infty$ identification.

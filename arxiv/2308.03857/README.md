@@ -28,7 +28,7 @@ refuted via explicit counterexamples on genuine carriers and proved in sharp rep
 
 ## Module Structure
 
-- [Papers/arxiv_2308_03857.lean](Papers/arxiv_2308_03857/): Top-level export re-exporting all eight
+- [Papers/arxiv_2308_03857/](Papers/arxiv_2308_03857/): Top-level export re-exporting all eight
   paper modules under `Papers.arxiv_2308_03857`.
 - [Defs.lean](Papers/arxiv_2308_03857/Defs.lean): Connected seed multigraph carrier `HookingSeed` (built on `Graph V E`
   supporting self-loops and parallel edges), explicit multigraph fusion `HookingSeed.hookGraph`,

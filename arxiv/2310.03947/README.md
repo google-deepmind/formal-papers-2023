@@ -25,7 +25,7 @@ conditions with an application to heavy ball method"* (`arXiv:2310.03947v2`, com
 ## Module Map
 
 All declarations live inside `namespace Papers.arxiv_2310_03947` and are re-exported by
-[`Papers/arxiv_2310_03947.lean`](Papers/arxiv_2310_03947/):
+[`Papers/arxiv_2310_03947/`](Papers/arxiv_2310_03947/):
 
 - [`DesingularizingKL.lean`](Papers/arxiv_2310_03947/DesingularizingKL.lean) (Sections 1–2a, Eqs. (1.1), (1.2), and (2.2)):
   desingularizing functions $\mathcal{K}(0, \eta)$ (`IsDesingularizingFun`)

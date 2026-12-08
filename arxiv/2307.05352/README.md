@@ -62,7 +62,7 @@ The notes below record the mathematical statement discrepancies identified betwe
 
 | Module | Source correspondence | Key declarations |
 |:--- |:--- |:--- |
-| [`Papers/arxiv_2307_05352.lean`](Papers/arxiv_2307_05352/) | Full compiled paper (`arXiv:2307.05352v3`) | Public umbrella re-exporting all 9 modules |
+| [`Papers/arxiv_2307_05352/`](Papers/arxiv_2307_05352/) | Full compiled paper (`arXiv:2307.05352v3`) | Public umbrella re-exporting all 9 modules |
 | [`Defs.lean`](Papers/arxiv_2307_05352/Defs.lean) | `content/{system,model,practical,app}.tex` | `linearObservation`, `bayesianMse`, `cgDecoderKernel`, `vaeElbo`, `condLmmse`, `mapVaeEstimator`, `spectralCov`, `circulantDftCov`, `blockCirculantDftCov`, `spatialCovMatrix`, `multipathChannelMatrix`, `genieCovEstimator`, `globalCovEstimator`, `lsEstimator` |
 | [`VaePreliminaries.lean`](Papers/arxiv_2307_05352/VaePreliminaries.lean) | Section II (`content/system.tex`), `eq:vae-estimator-mu` | `bayesianMse_eq_cme_add`, `bayesianMse_eq_condExp_iff`, `condExp_signal_ae_eq_bayesPosteriorMean`, `log_cgMarginalDensity_eq_vaeElbo_add_klDiv`, `vaeElbo_le_log_cgMarginalDensity`, `isMaxOn_multivariateGaussianPDFReal_variationalEncoder_iff`, `toReal_klDiv_variationalEncoder_latentPrior` |
 | [`ConditionalGaussian.lean`](Papers/arxiv_2307_05352/ConditionalGaussian.lean) | Section III-A/C (`content/model.tex`), Appendix A (`content/app.tex`) | `condExp_signal_eq_tower`, `condLmmseInfo_eq_condLmmse`, `condExp_signal_given_latent_obs`, `condExp_signal_given_obs_eq_condExp_condLmmse`, `vaeReal_obs_condLaw`, `mcVaeEstimator_one_zero_noise`, `integral_mcVaeEstimator_eq`, `integral_norm_mcVaeEstimator_sub_sq_eq` |

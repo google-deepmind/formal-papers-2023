@@ -31,7 +31,7 @@ Every declaration in `Papers/arxiv_2303_04777/` lives inside `namespace Papers.a
 
 ## Module Map
 
-### Paper Modules (`Papers/arxiv_2303_04777.lean`)
+### Paper Modules (`Papers/arxiv_2303_04777/`)
 
 - `Papers/arxiv_2303_04777/Basic.lean`: Abstract data informativity (`IsInformativeFor`), shifted input-state data matrices and consistent LTI models (`ltiConsistentSystems`), van Waarde–Camlibel matrix Finsler bridge (`lemma_waarde`, Lemma 2.3), quadratic data-consistency equation (`mem_ltiConsistentSystems_iff_quad_eq_zero`), polyhedral state/input constraints (`stateConstraintSet`, `inputConstraintSet`, `coupledConstraintSet`), infinite-horizon quadratic cost (`infiniteHorizonCost`), and ellipsoid-in-polyhedron containment (`lemma_ellipsoid`, Lemma 3.1; `closedLoop_constraints_of_lmi`).
 - `Papers/arxiv_2303_04777/NominalMPC.lean`: Nominal LMI-based data-driven MPC (`IsNominalSdpFeasible`, `theorem1_nominal`, Theorem 3.2), square-root-free block Schur complement equivalences, matrix Finsler characterization (`nominal_finsler_iff`), online recursive state feasibility (`IsNominalSdpFeasible.along_trajectory`), and online data-append monotonicity (`IsNominalSdpFeasible.append_data`).

@@ -39,7 +39,7 @@ All formal definitions, propositions, lemmas, theorems, corollaries, and explici
 
 | Paper Section | Content | Lean Module |
 | --- | --- | --- |
-| Entry point | Re-exports all formalized modules for `arXiv:2308.16378v1` | [Papers/arxiv_2308_16378.lean](Papers/arxiv_2308_16378/) |
+| Entry point | Re-exports all formalized modules for `arXiv:2308.16378v1` | [Papers/arxiv_2308_16378/](Papers/arxiv_2308_16378/) |
 | Section 2 | Generalized average mixing matrices $\widehat{M}_R$, uniform average mixing, Dirac distributions, $[0, T]$ limit to $\widehat{M}$, cosine expansion, doubly stochasticity, and Loewner/eigenvalue/trace bounds | [GeneralDensities.lean](Papers/arxiv_2308_16378/GeneralDensities.lean) |
 | Section 3 | Eigenvalue multiplicity trace inequalities, complete graph dichotomy $K_n$ ($n \ge 5$ vs. $n \le 4$), complete bipartite no-go bound $K_{m,n}$ ($m + n > 7$), and discrete uniform average mixing on $P_3$ | [DiscreteDistributions.lean](Papers/arxiv_2308_16378/DiscreteDistributions.lean) |
 | Section 4 | Characteristic function formulation of $\widehat{M}_R$, repaired affine scaling + Gaussian counterexample, Gaussian family on $P_3$, Gaussian and Bernoulli families on $K_3$, and 4-fold discrete convolution on $P_4$ | [CharacteristicFunctions.lean](Papers/arxiv_2308_16378/CharacteristicFunctions.lean) |

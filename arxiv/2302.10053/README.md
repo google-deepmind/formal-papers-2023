@@ -75,7 +75,7 @@ This formalization covers all sections (Sections 2–4) and mathematical content
 
 | File | Contents |
 | :--- | :--- |
-| `Papers/arxiv-2302.10053.lean` | Root entry point re-exporting all seven submodules |
+| `Papers/arxiv_2302_10053/` | Root entry point re-exporting all seven submodules |
 | `Papers/arxiv-2302.10053/PlanarODE.lean` | Autonomous two-state ODEs, `IsIntegralCurve` bridge, phase-plane ODE, parametric interval integrals |
 | `Papers/arxiv-2302.10053/LieSymmetry.lean` | Time-domain and phase-plane prolongations, linearized symmetry conditions, canonical coordinates, lifting condition |
 | `Papers/arxiv-2302.10053/SeparableSymmetries.lean` | Separable internal energy, Theorem 1 (`thm:separable`), Theorem 2 (`thm:interpretation_separable_symmetries`), $h = 1$ lifting |

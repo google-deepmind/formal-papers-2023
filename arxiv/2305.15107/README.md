@@ -32,7 +32,7 @@ Lean 4 formalization of Sven-Erik Ekström and David Meadon, *On the eigenvalues
 - **`Papers.arxiv_2305_15107.Example3`** (`Papers/arxiv_2305_15107/Example3.lean`): `{r, s} = {2, 4}` Table 1 parameters (`example3_table1_params`), reduced blocks (`example3_reducedBMatrices`), Table 2 characteristic polynomials and factorizations (`example3_reduced_charpolys`, `example3_toeplitzG12_charpolys`, `example3_charpoly_factorizations`), and explicit `12 × 12` / `13 × 13` similarity block-diagonalizations (`example3_T12_cube_block_decomp`, `example3_T13_cube_block_decomp`).
 - **`Papers.arxiv_2305_15107.Example4`** (`Papers/arxiv_2305_15107/Example4.lean`): `{r, s} = {3, 5}` permutation and exponent matrices (`example4_permOrder`, `example4_rawMP_and_matrixMP`), general even-`m ≥ 9` corner formulas (`example4_rawBMatrix_corner_mod6`, `example4_rawBMatrix_corner_mod7`, `example4_cornerPerturbationR_mod6`, `example4_cornerPerturbationR_mod7`), explicit matrices for `n ∈ {86, 87, 38, 39, 46, 47}` (`example4_matrices_86_87`, `example4_matrices_38_39_46_47`), and the large-entry `3 × 3` matrix `B_3^{231,38,39}` (`section35_B_3_231_38_39`).
 - **`Papers.arxiv_2305_15107.Errata`** (`Papers/arxiv_2305_15107/Errata.lean`): Unconditional Conjecture 1 for `1 ≤ r = s` (`conjecture_symmetrically_sparse_tridiagonal`), plus counterexamples and repairs for the two compiled-source discrepancies (`errata_union_lower_index_mismatch`, `errata_87_transpose_inverse_typo`).
-- **`Papers.arxiv_2305_15107`** (`Papers/arxiv_2305_15107.lean`): Root module importing all sub-modules.
+- **`Papers.arxiv_2305_15107`** (`Papers/arxiv_2305_15107/`): Root module importing all sub-modules.
 
 ## Formalization Notes
 

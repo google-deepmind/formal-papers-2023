@@ -78,7 +78,7 @@ Several boundary, sign, indexing, and conditioning discrepancies in `main.tex` w
 
 ### Paper Modules (`Papers/arxiv_2303_04069/`)
 
-* `Papers/arxiv_2303_04069.lean`: root umbrella module exporting all 13 paper modules.
+* `Papers/arxiv_2303_04069/`: root umbrella module exporting all 13 paper modules.
 * `Papers/arxiv_2303_04069/IntegralAsymptotics.lean`: rates `lambda0`, `delta0`, `lambda1`, scaling `gammaSeq`/`timeScale`, tree parameters `divProb`/`leafMarkProb`/`genParam`/`conjDivProb`, Taylor asymptotics, `sfsShapeIntegral`, `sfsPartialIntegral`, `bdTransitionKernel`, and `not_integrableOn_sfsShapeIntegrand_zero`.
 * `Papers/arxiv_2303_04069/LargeFamilyKernels.lean`: large-family kernels `resistantLargeKernel`, `resistantLargeKernelLiteral`, `resistantLargeKernelDeriv`, `sensitiveLargeKernel`, `totalLargeKernel`, `ℝ≥0∞` extensions, integrability, positivity, strict antitone monotonicity, decay at `∞`, and parametric derivatives.
 * `Papers/arxiv_2303_04069/Defs.lean`: Ulam–Harris bi-type rescue space (`SensVertex`, `SensTreeConfig`, `RescueConfig`), canonical product measures (`sensTreeMeasure`, `rescueCellMeasure`, `rescuePopMeasure`), ancestral resistant cells (`ancestralEvent`), and population SFS observables (`popSFS`, `popSFSResistant`, `popSFSSensitive`, `popSFSInterval`).

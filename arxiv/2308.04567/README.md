@@ -5,7 +5,7 @@
 - **Authors:** Kunle Adegoke, Robert Frontczak, Taras Goy
 - **Source:** [`arXiv:2308.04567v1`](https://arxiv.org/abs/2308.04567) (`math.CO`, submitted 2023-08-04)
 - **Lean 4 Namespace:** `Papers.arxiv_2308_04567`
-- **Umbrella Module:** `Papers/arxiv_2308_04567.lean`
+- **Umbrella Module:** `Papers/arxiv_2308_04567/`
 
 This project formalizes all five sections (27 numbered theorems, 7 lemmas, 2 corollaries, 1 remark, 11 examples, and accompanying displayed identities) of Adegoke, Frontczak, and Goy's paper *Binomial Fibonacci sums from Chebyshev polynomials* (`main.tex`, `arXiv:2308.04567v1`) in Lean 4 using canonical carriers from Mathlib (`Polynomial.Chebyshev.T`, `Polynomial.Chebyshev.U`, `Int.fib`, `Real.goldenRatio`, `Real.goldenConj`, `Real.cosh`, `Real.artanh`, `ProbabilityTheory.beta`) and `PaperLib` (`PaperLib.Algebra.GirardWaring.Basic`, `PaperLib.Data.Int.Lucas`).
 

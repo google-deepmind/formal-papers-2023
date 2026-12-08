@@ -53,7 +53,7 @@ Using the auxiliary ratio functions $q(x) = x / \mathrm{arsinh}(x)$ and $p(x) = 
 | [`SelectionFormulas.lean`](Papers/arxiv_2303_08334/SelectionFormulas.lean) | Finite sum $S_{h,M,N} F$, tail estimates, mesh/truncation formulas and constants | Eq. (1.3), Eq. (1.5), Eqs. (2.2)–(2.9), Eqs. (4.4)–(4.5), Lemma 4.2 |
 | [`ErrorBounds.lean`](Papers/arxiv_2303_08334/ErrorBounds.lean) | Uniform boundedness, general truncation bound, main uniform error theorems, $M, N < n$, rate equivalence, and $M, N = \Theta(n \log n)$ | Theorems 2.1–2.3, Lemma 4.2, Theorem 4.6, Corollary 4.7 |
 | [`Applications.lean`](Papers/arxiv_2303_08334/Applications.lean) | Real finite sums, $20001$-point grid, instantiated bounds, asymptotics, and joint non-vacuity witnesses for $f_1$ and $f_2$ | Section 3 (mathematical setup and bounds) |
-| [`../arxiv_2303_08334.lean`](Papers/arxiv_2303_08334/) | Umbrella export module | Full paper export |
+| [`Papers/arxiv_2303_08334/`](Papers/arxiv_2303_08334/) | Umbrella export module | Full paper export |
 
 ## Formalization Notes
 

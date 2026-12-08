@@ -31,7 +31,7 @@ Lean 4 formalization of Michel Waldschmidt's paper *"Lidstone interpolation I. O
 
 ## Section-to-Module Map
 
-All paper declarations reside in `namespace Papers.arxiv_2303_04514.Lidstone` and are re-exported by [`Papers/arxiv_2303_04514.lean`](Papers/arxiv_2303_04514/).
+All paper declarations reside in `namespace Papers.arxiv_2303_04514.Lidstone` under [`Papers/arxiv_2303_04514/`](Papers/arxiv_2303_04514/).
 
 | Paper Section | Lean Module | Key Formalized Results |
 | :--- | :--- | :--- |

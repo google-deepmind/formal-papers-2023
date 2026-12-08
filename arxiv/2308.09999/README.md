@@ -18,7 +18,7 @@ This directory contains a complete Lean 4 formalization of James A. Sellers, *El
 
 The formalization defines POND partitions (`IsPondPartition`, `pond` — partitions of weight `n` in which no odd part appears with multiplicity `1`, OEIS A265256) and PEND partitions (`IsPendPartition`, `pend` — partitions of weight `n` in which no even part appears with multiplicity `1`, OEIS A265254) directly on `Nat.Partition n`, bridges their ordinary generating series (`pondSeries`, `pendSeries`) to infinite $q$-Pochhammer products $f_r = (X^r; X^r)_\infty$ (`fSeries`, `invFSeries`), proves all preliminary $3$-dissections and theta identities over arbitrary commutative rings, and establishes all sporadic, internal, and infinite-family Ramanujan-like congruences for $\mathrm{pond}(n)$ and $\mathrm{pend}(n)$.
 
-All declarations live inside `namespace Papers.arxiv_2308_09999` and are re-exported by [`Papers/arxiv_2308_09999.lean`](Papers/arxiv_2308_09999/).
+All declarations live inside `namespace Papers.arxiv_2308_09999` under [`Papers/arxiv_2308_09999/`](Papers/arxiv_2308_09999/).
 
 ## Module Map
 

@@ -138,7 +138,7 @@ the exact adjusted formulation. All downstream results remain unaffected.
 
 | Module | Contents |
 |---|---|
-| `Papers/arxiv_2305_05547.lean` | Top-level umbrella re-exporting all modules below |
+| `Papers/arxiv_2305_05547/` | Top-level umbrella re-exporting all modules below |
 | `Papers/arxiv_2305_05547/Defs.lean` | Definition 1.1 (`IsF0Matrix`), matrix classes ($N$, $N_0$, inverse $M$/$N_0$/$F_0$), `maxPrincipalPerronRoot`, `borderedMatrix`, `typeDMatrix`, `deleteRowCol`, minor predicates, $3 \times 3$ circulant classes, row-monotonicity, semimonotonicity, left poverse |
 | `Papers/arxiv_2305_05547/SurveyBasic.lean` | Section 2 stochastic $M$-matrices, Theorem 2.1 (Ostrowski), Fan's shift theorem & converse, $N_0$-matrix inverse nonpositivity & irreducibility, bordered determinant formula, Section 5 reverse-Ostrowski example & typo disproof |
 | `Papers/arxiv_2305_05547/SurveyClasses.lean` | Section 2 spectral characterizations of $N$-, $N_0$-, and $F_0$-matrices (Theorem 2.4), Johnson's bordered $N$-matrix construction, Jacobi's complementary minor identity, Theorems 2.5–2.7, bordered $F_0$ representation |

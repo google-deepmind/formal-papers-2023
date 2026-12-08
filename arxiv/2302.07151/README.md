@@ -53,7 +53,7 @@ This formalization covers all definitions, propositions, lemmas, main theorems, 
 
 ## Module Structure
 
-- [`Papers/arxiv_2302_07151.lean`](Papers/arxiv_2302_07151/): Top-level module exporting all components of the formalization.
+- [`Papers/arxiv_2302_07151/`](Papers/arxiv_2302_07151/): Top-level module exporting all components of the formalization.
 - [`Papers/arxiv_2302_07151/Defs.lean`](Papers/arxiv_2302_07151/Defs.lean): Section 2 definitions of stochastic games, strategy classes, perfect-information partitions (Definition 1), discrete trajectory spaces, limiting average payoffs, stationary transition matrices and expected rewards (Definition 2), value vectors and optimal pairs (Definition 3), and single-controller MDPs.
 - [`Papers/arxiv_2302_07151/Preliminaries.lean`](Papers/arxiv_2302_07151/Preliminaries.lean): Section 2 propositions and lemmas, including mutual exclusion of non-stopping and stopping laws, strategy validity preservation, partition characterizations, Kolmogorov trajectory uniqueness, Lemma 1, Proposition 1, multichain modified-bias verification bounds, and MDP–SG payoff equivalences.
 - [`Papers/arxiv_2302_07151/MainResult.lean`](Papers/arxiv_2302_07151/MainResult.lean): Section 3 main theorem (Theorem 2, ) via discounted perfect-information Bellman contractions, vanishing-discount Blackwell limits, and dual modified-bias potentials, together with Section 4's policy-improvement algorithm.

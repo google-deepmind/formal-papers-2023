@@ -5,7 +5,7 @@
 - **Author**: Takahiro Yamada
 - **Paper**: *Wright's Strict Finitistic Logic in the Classical Metatheory: The Propositional Case*, *Journal of Philosophical Logic* (2023), DOI `10.1007/s10992-022-09698-w`
 - **Source**: [`arXiv:2301.12070v1`](https://arxiv.org/abs/2301.12070) (`SF_Prop_26Dec2022.tex`, dated 26 December 2022 / submitted 2023-01-27)
-- **Root umbrella**: `Papers/arxiv_2301_12070.lean` (`Papers.arxiv_2301_12070`)
+- **Package modules**: `Papers/arxiv_2301_12070/` (`Papers.arxiv_2301_12070`)
 
 ## Source & Attribution
 
@@ -37,7 +37,7 @@ This formalization covers all formalizable definitions, propositions, lemmas, an
 | `IntermediateComparison.lean` | Theorem set `sfLogic`, $\mathcal{W}_2$-stability criterion, classical part `SFModel.classicalPart`, $\models_{\mathcal{W}}^A A \iff \vdash_{\mathbf{CPC}} A$, $\mathbf{HT} \subsetneq \mathbf{SF} \subsetneq \mathbf{CPC}$, containment of all proper intermediate logics, and MP failure |
 | `GenerationStructures.lean` | Ambient finite models (`EmbeddedSFModel`), generation structures $\mathcal{G}$ (`GStructure`), generation forcing $\Vvdash_G$, $\mathcal{J}$ (`JModel`), $G \leftrightarrow J$ correspondences, $\mathbf{IPC}$ completeness, and `GStructure.twoGen` / `GStructure.nonSharedRoot` witnesses |
 | `Errata.lean` | Compiling intended-domain counterexamples and repaired theorem invocations for five source discrepancies |
-| `../arxiv_2301_12070.lean` | Umbrella module re-exporting all nine submodules |
+| `Papers/arxiv_2301_12070/` | Umbrella module re-exporting all nine submodules |
 
 ## Source-to-Lean Correspondence
 

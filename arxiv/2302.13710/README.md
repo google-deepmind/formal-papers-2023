@@ -4,7 +4,7 @@
 
 - **Paper**: Li Xia and Shuai Ma, *Global Algorithms for Mean-Variance Optimization in Markov Decision Processes* ([arXiv:2302.13710v1](https://arxiv.org/abs/2302.13710); published in *Mathematics of Operations Research*, DOI: [10.1287/moor.2023.0176](https://doi.org/10.1287/moor.2023.0176))
 - **Source**: `Global_MV_MDP_v12.tex`
-- **Root module**: `Papers/arxiv_2302_13710.lean` (`Papers.arxiv_2302_13710`)
+- **Package modules**: `Papers/arxiv_2302_13710/` (`Papers.arxiv_2302_13710`)
 - **Reusable `PaperLib` Foundations**:
   - `PaperLib.Probability.MarkovChain.{Unichain,FundamentalMatrix}`
   - `PaperLib.Probability.Decision.MarkovDecisionProcess.{UnichainAverageCost,UnichainLP,ParametricLP}`
@@ -56,7 +56,7 @@
 
 | Module | Lines |
 | :--- | ---: |
-| `Papers/arxiv_2302_13710.lean` | 162 |
+| `Papers/arxiv_2302_13710/` | 162 |
 | `Papers/arxiv_2302_13710/MeanVarianceMDP.lean` | 1,483 |
 | `Papers/arxiv_2302_13710/Sensitivity.lean` | 1,346 |
 | `Papers/arxiv_2302_13710/PolicyDominance.lean` | 1,191 |

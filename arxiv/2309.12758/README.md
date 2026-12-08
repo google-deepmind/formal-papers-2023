@@ -57,7 +57,7 @@ This package formalizes all mathematical definitions, assumptions, lemmas, propo
 
 ## Module Map
 
-- `Papers/arxiv-2309.12758.lean`: barrel module re-exporting all 16 submodules below.
+- `Papers/arxiv_2309_12758/`: barrel module re-exporting all 16 submodules below.
 - `Papers/arxiv-2309.12758/Defs.lean`: core state/input/disturbance spaces, causal affine feedback policies, quadratic costs, Gelbrich ambiguity sets, closed-loop trajectories, and standing assumptions (`DynamicsRegularities`, `PosSemidefCost`, `TerminalCostConstraint`, `PosDefStageCost`, `DARETerminalCost`, `IsRPI`).
 - `Papers/arxiv-2309.12758/PolicyExistence.lean`: worst-case quadratic reformulation via Gelbrich-ball supremum, Lemma 2.1 (`lemma_compact`), Lemma A.1 (`isBounded_compatibleAmbiguityParams`), Proposition C.1 & measurable selection (`proposition_exist`, `exists_isDRMPCControlLaw`), and Corollary C.1 (`isConvexPolyhedron_feasibleSet`, `continuousOn_optimalValue_of_polyhedral`).
 - `Papers/arxiv-2309.12758/LongTermStagewise.lean`: shifted candidate policy, Remark 4.1 (`remark_independent_worstCaseCov`), Lemma 4.1 (`feasibleSet_isRPI`, `lemma_costdec`), and Theorem 3.1 (`theorem_performance`).

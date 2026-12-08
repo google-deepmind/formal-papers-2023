@@ -23,7 +23,7 @@ This formalization covers all definitions, claims, lemmas, theorems, and conject
 
 | Module | Paper Section / Result | Key Formalized Declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2302_12106.lean` | Umbrella export | Re-exports all eight modules in `Papers.arxiv_2302_12106` |
+| `Papers/arxiv_2302_12106/` | Umbrella export | Re-exports all eight modules in `Papers.arxiv_2302_12106` |
 | `Papers/arxiv_2302_12106/SubtreeView.lean` | Section 2, Definition 2.1 | `vertexSubtree`, `IsSubtreeDecomposition`, `isTreeDecomposition_iff_isSubtreeDecomposition`, `bagsOfSubtrees` |
 | `Papers/arxiv_2302_12106/MinorSpanning.lean` | Section 1, Question 1 | `dvorakSubgraphQuestion`, `dvorakSubgraphQuestion_iff_univ` |
 | `Papers/arxiv_2302_12106/MinorSpanning.lean` | Section 2, Conjectures 2.2–2.4, Lemma 2.5 | `minorTreeDecompositionConjecture`, `spanningTreeDecompositionConjecture`, `groundedSpanningTreeDecompositionConjecture`, `exists_spanning_tree_isTreeDecompositionOfWidthLe_of_isMinor`, `minorTreeDecompositionConjecture_iff_spanningTreeDecompositionConjecture` |

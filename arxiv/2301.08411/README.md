@@ -55,7 +55,7 @@ Scope notes:
 
 | Module | Coverage |
 |:--- |:--- |
-| [`Papers/arxiv_2301_08411.lean`](Papers/arxiv_2301_08411/) | Root re-export module for all formalized results |
+| [`Papers/arxiv_2301_08411/`](Papers/arxiv_2301_08411/) | Root re-export module for all formalized results |
 | [`GreenFunction.lean`](Papers/arxiv_2301_08411/GreenFunction.lean) | Section 2.1: dyadic Green's matrix (eq. (3)), scalar Green's function (eq. (5)), analyticity, bounds |
 | [`ChannelModel.lean`](Papers/arxiv_2301_08411/ChannelModel.lean) | Sections 2.2–2.4: autocorrelation operator $T_E$, trace formula (eq. (9)), Corollary 1, $n_1, I_1, n_2, I_2$, Lemma 1 |
 | [`DiscreteReceiver.lean`](Papers/arxiv_2301_08411/DiscreteReceiver.lean) | Section 3: Bornemann Nyström series (Lemma 2), $C^2$ Hadamard quadrature bound, Lemma 3, Theorem 1 |

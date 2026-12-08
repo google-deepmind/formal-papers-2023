@@ -59,7 +59,7 @@ context are not proved in the paper and are outside the scope of this formalizat
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2311_01488.lean` | Root umbrella re-exporting all modules for `arXiv:2311.01488`. |
+| `Papers/arxiv_2311_01488/` | Root umbrella re-exporting all modules for `arXiv:2311.01488`. |
 | `Papers/arxiv_2311_01488/Defs.lean` | `IsTreeUniversal`, `IsSpanningTreeUniversal`, `spanningTreeUniversalEdgeMin` ($\mathrm{s}(n)$), `treeUniversalEdgeMin` ($\mathrm{s}^*(n)$), $\mathrm{s}^*(n) \le \mathrm{s}(n)$, universe-polymorphic characterizations, and exact values for $n \le 3$. |
 | `Papers/arxiv_2311_01488/StarForestColoring.lean` | Forest containment (`IsTreeUniversal.isContained_of_isAcyclic`), star-forest embeddings $F_i \sqsubseteq G$, sequential greedy red-edge coloring (`exists_redEdges_of_isTreeUniversal`), and $\sum_{k=1}^{\lfloor n/2 \rfloor} (\lfloor n/k \rfloor - 1) \le \mathrm{s}^*(n)$. |
 | `Papers/arxiv_2311_01488/MainTheorem.lean` | Floor bound, sum-integral comparisons, explicit integral evaluation, and Theorem 1 lower bounds for $\mathrm{s}^*(n)$ and $\mathrm{s}(n)$. |

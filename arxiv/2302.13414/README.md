@@ -119,7 +119,7 @@ Every discrepancy below is witnessed by a compiling theorem in [`ErrataCounterex
 
 | Module | Contents & Main Declarations | Source Reference (`main_part_2.tex`) |
 |:--- |:--- |:--- |
-| [`Papers/arxiv_2302_13414.lean`](Papers/arxiv_2302_13414/) | Public barrel re-exporting all 15 modules | Entire paper |
+| [`Papers/arxiv_2302_13414/`](Papers/arxiv_2302_13414/) | Public barrel re-exporting all 15 modules | Entire paper |
 | [`Defs.lean`](Papers/arxiv_2302_13414/Defs.lean) | Extended-real bounds (`WithBot ℝ`/`WithTop ℝ`), `setCost`, `invWeightSum`, `weightedSpan`, `IsFeasibleDeviation`, `IsOptimalDeviation`, `canonDev`, `IsMinOracle` | Section 1 (`sec:intro`), Section 2 (`sec:specdev`) |
 | [`OptimalDeviation.lean`](Papers/arxiv_2302_13414/OptimalDeviation.lean) | Canonical two-parameter deviation vectors (`lem_inv_min_cost_span_deltas`, `cor_inv_min_cost_span_opt_dev_vector`, single- & multi-cost attainment) | Section 2 (Lemma 1, Corollary 2) |
 | [`Feasibility.lean`](Papers/arxiv_2302_13414/Feasibility.lean) | `(SPEC-LU)` bounds (`SpecLUBounds`, `IsSpecLU`, `IsPaperSpecLU`), `mu`, feasibility characterization (`lem_inv_min_cost_span_ns_cond_for_infeas`), `lemma_inv_min_cost_span_opt_dev_vector_v2` | Sections 3.2–3.3 (Lemma 3), Section 3.4 & Appendix A.6 (Lemma 8) |

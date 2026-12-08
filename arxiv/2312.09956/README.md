@@ -33,7 +33,7 @@ of `main.tex`.
 
 ## Module Structure
 
-- `Papers/arxiv_2312_09956.lean`: top-level umbrella module re-exporting all submodules.
+- `Papers/arxiv_2312_09956/`: top-level umbrella module re-exporting all submodules.
 - `Papers/arxiv_2312_09956/Defs.lean`: Vigenère encryption/decryption (`vigenereEncrypt`,
   `vigenereDecrypt`), Caesar shifts (`caesarShift`), modular coset partitions (`cosetLen`,
   `coset`), letter counts (`letterCount`), and relative frequencies (`relFreq`) over `ZMod 26`,

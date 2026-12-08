@@ -58,7 +58,7 @@ The notes below record four mathematical statement discrepancies in `main.tex` (
 - **Source**: https://arxiv.org/abs/2307.03680 (`arXiv:2307.03680v1`, submitted 2023-07-05; arXiv `math.OC`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2307_03680.lean` and `Papers/arxiv_2307_03680/*.lean`) and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint by translating and formalizing its mathematical definitions, proofs, and applications in Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2307_03680/` and `Papers/arxiv_2307_03680/*.lean`) and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint by translating and formalizing its mathematical definitions, proofs, and applications in Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope & Foundations
 
@@ -89,7 +89,7 @@ This directory formalizes the mathematical content of `arXiv:2307.03680` in Lean
 | Section 2 (Theorems 2.1–2.3, Eqs. (2.1)–(2.4)) | Box Bregman divergence, binary KL bridge, Pinsker lower bound, log-odds upper bound | [`BregmanComparison.lean`](Papers/arxiv_2307_03680/BregmanComparison.lean) |
 | Section 3 (Theorem 3.1, Eqs. (3.1)–(3.10)) | Primal-dual optimality, strong duality, Slater existence/uniqueness, additive-noise extension | [`InverseDuality.lean`](Papers/arxiv_2307_03680/InverseDuality.lean) |
 | Sections 4–6 (Theorem 4.1, Eqs. (4.1)–(4.3), (5.1)–(5.2)) | Sensitivity Jacobian, IFT smooth dependence, Le Chatelier principle, Markov & polyhedral examples | [`SensitivityAndLeChatelier.lean`](Papers/arxiv_2307_03680/SensitivityAndLeChatelier.lean) |
-| Umbrella re-export | Re-exports all four modules under `namespace Papers.arxiv_2307_03680` | [`Papers/arxiv_2307_03680.lean`](Papers/arxiv_2307_03680/) |
+| Umbrella re-export | Re-exports all four modules under `namespace Papers.arxiv_2307_03680` | [`Papers/arxiv_2307_03680/`](Papers/arxiv_2307_03680/) |
 
 ## Verification
 

@@ -38,7 +38,7 @@ Two Section 1 boundary omissions in the preprint statement wording (Proposition 
 
 ## Module Overview
 
-- `Papers.arxiv_2310_06071` ([`Papers/arxiv_2310_06071.lean`](Papers/arxiv_2310_06071/)): Public entry point re-exporting all formalization modules for the paper.
+- `Papers.arxiv_2310_06071` ([`Papers/arxiv_2310_06071/`](Papers/arxiv_2310_06071/)): Public entry point re-exporting all formalization modules for the paper.
 - [`Defs.lean`](Papers/arxiv_2310_06071/Defs.lean):
   - Closer-set complements (`complCloserSet`), strict and non-strict closer-set families and hitting-set invariants (`ltCloserFamily`, `leCloserFamily`, `IsLtHittingSet`, `mhsLt`, `IsLeHittingSet`, `mhsLe`) bridged to `Set.IsHittingSet` (`isLtHittingSet_iff_isHittingSet`, `isLeHittingSet_iff_isHittingSet`), and `mhsLe ≤ mhsLt` on finite graphs.
   - Extremal difference `extDiff` over connected simple graphs on `Fin n` with isomorphism-transport and sharp-bound API lemmas.

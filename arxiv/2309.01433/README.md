@@ -26,7 +26,7 @@ All definitions, lemmas, proof rules, soundness theorems, the Write-to-Read-Caus
 | `Papers/arxiv_2309_01433/WRC.lean` | Figure 1 WRC litmus-test proof outline (`wrcOutline`, `wrcPre`, `wrcPost`, `wrcP11`–`wrcP32`), Section 3.2 axiom-level example (`wrc_axiom_level_step`), all 31 Hoare triples from Tables 1–2, Lemma 5 (`wrc_proofOutline_valid`), and operational corollary (`wrc_terminating_post`). |
 | `Papers/arxiv_2309_01433/SCModel.lean` | Register-independent `MemoryModel` product lifting (`MemoryModel.toWeakMemoryTS`, `MemoryModel.hasLocalSemantics`) and Sequential Consistency (`scSystem`), proving all 15 axioms (`scSystem_all_axioms`) and WRC non-vacuity (`scSystem_wrc_valid_and_inhabited`). |
 | `Papers/arxiv_2309_01433/ViewModel.lean` | Non-SC modification-order view-based weak memory model (`viewSystem`), proving all 15 axioms (`viewSystem_all_axioms`), non-SC multi-value observation and nontrivial `β` (`viewSystem_nontrivial_weak_state`), and WRC non-vacuity (`viewSystem_wrc_valid_and_inhabited`). |
-| `Papers/arxiv_2309_01433.lean` | Root re-export module for `Papers.arxiv_2309_01433`. |
+| `Papers/arxiv_2309_01433/` | Root re-export module for `Papers.arxiv_2309_01433`. |
 
 ## Paper-to-Lean Correspondence
 

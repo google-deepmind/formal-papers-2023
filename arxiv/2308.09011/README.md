@@ -118,7 +118,7 @@ encountered while formalizing Blas Fernández, Marija Maksimović, and Sanja Ruk
 
 ## Module Overview
 
-- `Papers/arxiv_2308_09011.lean`: Public umbrella module exporting all ten submodules.
+- `Papers/arxiv_2308_09011/`: Public umbrella module exporting all ten submodules.
 - `Papers/arxiv_2308_09011/DistanceRegularized.lean`: Distance-regularized, bipartite
   distance-regularized, and distance-semiregular graph predicates, sphere recurrences, and
   partition uniformity.

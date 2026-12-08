@@ -4,7 +4,7 @@
 
 - **Paper**: Ambre Chabert, *Weakly turbulent solution to the Schrödinger equation on the two-dimensional torus with real potential decaying to zero at infinity* ([arXiv:2305.15939v2](https://arxiv.org/abs/2305.15939))
 - **Source**: `main.tex`
-- **Root umbrella**: `Papers/arxiv_2305_15939.lean` (`Papers.arxiv_2305_15939`)
+- **Package modules**: `Papers/arxiv_2305_15939/` (`Papers.arxiv_2305_15939`)
 - **Upstream Infrastructure Reused**:
   - `TauCeti.Analysis.Matrix.Normed`, `TauCeti.Analysis.Normed.Algebra.Basic`, `TauCeti.Analysis.Normed.Lp.Basic`, `TauCeti.Analysis.Normed.Lp.DiscreteConvolution`
   - `PaperLib.Analysis.Calculus.HyperbolicTransition` (`Real.smoothTransition`, `Real.smoothPlateauCutoff`)
@@ -19,7 +19,7 @@
 - **Copyright**: Copyright © 2023–2024 Ambre Chabert (retained by the original author(s) / copyright holder(s) under CC BY 4.0).
 - **Source Paper License**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original preprint is provided under CC BY 4.0 subject to its disclaimer of warranties and limitation of liability (Section 5 of [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2305_15939.lean` and `Papers/arxiv_2305_15939/**/*.lean`) and accompanying `README.md` are a modified, adapted work generated autonomously by AI from the source preprint: informal definitions, lemmas, and theorems were translated into Lean 4 declarations with machine-checked proofs (and any formalization discrepancies recorded in `## Formalization Notes`). Nothing in this formalization implies endorsement by, or affiliation with, the original authors or copyright holders.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2305_15939/` and `Papers/arxiv_2305_15939/**/*.lean`) and accompanying `README.md` are a modified, adapted work generated autonomously by AI from the source preprint: informal definitions, lemmas, and theorems were translated into Lean 4 declarations with machine-checked proofs (and any formalization discrepancies recorded in `## Formalization Notes`). Nothing in this formalization implies endorsement by, or affiliation with, the original authors or copyright holders.
 
 ## Highlights & Architectural Design
 

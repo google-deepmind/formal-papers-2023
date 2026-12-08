@@ -20,7 +20,7 @@ All definitions, lemmas, propositions, theorems, and corollaries in the compiled
 
 ## Module Overview
 
-- [`Papers/arxiv_2305_08871.lean`](Papers/arxiv_2305_08871/): umbrella module exporting the complete formalization.
+- [`Papers/arxiv_2305_08871/`](Papers/arxiv_2305_08871/): umbrella module exporting the complete formalization.
 - [`FreeProbability.lean`](Papers/arxiv_2305_08871/FreeProbability.lean): Section 2 — multivariate moment and free cumulant generating series (`TauCeti.jointMomentSeries`, `TauCeti.jointRSeries`), Speicher's functional equation `M(x) = 1 + K(x M(x))`, uniqueness, and moment-cumulant expansions through order 4.
 - [`PlanarAlgebra.lean`](Papers/arxiv_2305_08871/PlanarAlgebra.lean): Section 3 — planar algebraic calculus on `TauCeti.WordSeries ι K`, shifted composition `•`, left/right products `≺` and `≻`, the noncommutative group `G^•`, single-letter isomorphism `G^1 ≃ G^c`, right `G^1`-module structure on `G^0`, Cauchy product distributivity, and the tangent right pre-Lie algebra (`RightPreLieRing`, `RightPreLieAlgebra`) and associated Lie bracket.
 - [`PlanarCalculus.lean`](Papers/arxiv_2305_08871/PlanarCalculus.lean): Section 4 — left planar partial derivations `∂/∂x_j`, iterated word derivatives, non-commutativity of mixed partials, planar Leibniz and chain rules, integral field `∫ f`, algebraic calculus rules (Lemma 4.1, Equations (11)–(13)), and the moment differential identity (Corollary 4.2).

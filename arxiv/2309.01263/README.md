@@ -12,7 +12,7 @@ Lean 4 formalization of Bartłomiej Polaczyk's paper *"P-log-Sobolev inequalitie
 - **Source**: [https://arxiv.org/abs/2309.01263](https://arxiv.org/abs/2309.01263) (`arXiv:2309.01263v2`), published in *Electronic Journal of Probability* (2025), DOI [https://doi.org/10.1214/25-ejp1307](https://doi.org/10.1214/25-ejp1307)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: Provided without warranties as set forth in Section 5 of CC BY 4.0 ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2309_01263/` and `Papers/arxiv_2309_01263.lean`, together with `README.md`, are an AI-generated Lean 4 formalization adapted from the paper above, translating its mathematical definitions, lemmas, propositions, theorems, and proofs into Lean 4. No endorsement by or affiliation with the original author or copyright holders is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2309_01263/` and `Papers/arxiv_2309_01263/`, together with `README.md`, are an AI-generated Lean 4 formalization adapted from the paper above, translating its mathematical definitions, lemmas, propositions, theorems, and proofs into Lean 4. No endorsement by or affiliation with the original author or copyright holders is implied.
 
 ## Formalization Map
 
@@ -23,7 +23,7 @@ Lean 4 formalization of Bartłomiej Polaczyk's paper *"P-log-Sobolev inequalitie
 | Section 2 & Section 4.2: Diagnostic functional $\hat{C}$, necessary condition, Remark 2.5 | [Necessity.lean](Papers/arxiv_2309_01263/Necessity.lean) | `birthDeathPLogSobolevTerm`, `birthDeathPLogSobolevHatConst`, `birthDeathPLogSobolevNecTerm`, `not_satisfiesBirthDeathPLogSobolev_of_tendsto_necTerm`, `birthDeathPLogSobolevHatConst_eq_top_of_tendsto_necTerm` |
 | Section 2 & Section 4.1: Sufficient condition, main characterization, Remark 2.4 | [Sufficiency.lean](Papers/arxiv_2309_01263/Sufficiency.lean) | `suffRho`, `suffBartheRobertoConst`, `satisfiesBirthDeathPLogSobolev_explicit_of_hatConst_lt_top`, `exists_satisfiesBirthDeathPLogSobolev_of_hatConst_lt_top`, `birthDeathPLogSobolev_sufficiency_and_necessity`, `satisfiesBirthDeathPoincare_of_satisfiesBirthDeathPLogSobolev` |
 | Section 1, Section 2 & Section 5: Conway–Maxwell–Poisson counterexample & Mossel–Oleszkiewicz–Sen problem | [ConwayMaxwellPoisson.lean](Papers/arxiv_2309_01263/ConwayMaxwellPoisson.lean) | `conwayMaxwellPoissonMeasure`, `cmp_tail_ratio_bounds`, `tendsto_log_two_div_cmp_Ici_div_mul_log`, `exists_satisfiesBirthDeathPLogSobolev_conwayMaxwellPoissonMeasure`, `not_satisfiesBirthDeathPLogSobolev_conwayMaxwellPoissonMeasure`, `exists_measure_not_satisfiesBirthDeathPLogSobolev_and_forall_lt`, `MosselOleszkiewiczSenProblem`, `not_mosselOleszkiewiczSenProblem` |
-| Root entrypoint | [../arxiv-2309.01263.lean](Papers/arxiv_2309_01263/) | Re-exports all modules in `Papers.arxiv_2309_01263` |
+| Root entrypoint | [Papers/arxiv_2309_01263/](Papers/arxiv_2309_01263/) | Re-exports all modules in `Papers.arxiv_2309_01263` |
 
 ### Reusable Probability Foundations (`namespace ProbabilityTheory`)
 

@@ -30,7 +30,7 @@ Tacit regularity hypotheses from the problem setup (`globalCouplingCLM A ≠ 0` 
 
 ## Module Map
 
-- [`Papers/arxiv_2309_06330.lean`](Papers/arxiv_2309_06330/) — root export importing all paper modules.
+- [`Papers/arxiv_2309_06330/`](Papers/arxiv_2309_06330/) — root export importing all paper modules.
 - [`Prelims.lean`](Papers/arxiv_2309_06330/Prelims.lean) — stacked Hilbert spaces (`StackedX`, `StackedZ`), operators (`localCLM`, `globalCouplingCLM`, `blockDiagCLM`), singular-value quantities (`sigmaMaxA`, `sigmaMinA`, `sigmaMaxBoldA`), Lemma 1 (`convex_property`), Lemma 2 (`average_vec`/`average_frobenius`/`average_spectral`), Assumption 2 (`IsValidMixingMatrix`), `consensusCoeff`, the spectral-gap equation labeled `sigma` (`consensusCoeff_mem_Ico`, `consensusCoeff_mem_Ioo`, `eq_sigma_open_interval_counterexample`), and Lemma 5 (`consensus`/`consensus_lifted`).
 - [`DualProblem.lean`](Papers/arxiv_2309_06330/DualProblem.lean) — formulation `(P1)-(P3)`, Assumption 1 (`AgentSmoothStrongConvex`), `muMin`, `lMax`, dual objective `dualObj`/`localDualObj`, primal recoveries `primalBlockOpt`/`primalFullOpt`/`primalOptOfLam`, Lemma 3 (`dual_property`), unique column-space dual solution `dualOptCol`, `primalOpt`, and `starProjection_eq_dualOptCol`.
 - [`DualAscent.lean`](Papers/arxiv_2309_06330/DualAscent.lean) — Dual Ascent (`dualAscentStep`, `dualAscentIter`, `dualAscentRate`), Bubeck Lemma 3.11 coercivity identity, Lemma 4 (`contraction_step`, `contraction`), and `contraction_open_interval_counterexample`.

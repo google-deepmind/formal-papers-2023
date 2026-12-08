@@ -49,7 +49,7 @@ All definitions, bijections, theorems, closed-form enumeration formulas, concret
 
 | File | Contents |
 |:--- |:--- |
-| `Papers/arxiv-2310.17236.lean` | Umbrella export module re-exporting all formalization leaves |
+| `Papers/arxiv_2310_17236/` | Umbrella export module re-exporting all formalization leaves |
 | `Papers/arxiv-2310.17236/Statistics.lean` | `ssPerm`, word/permutation statistics bridged to canonical `PaperLib` carriers, greedy `MND`/`MNA` recurrences, `redWord`, `Equidistributed` |
 | `Papers/arxiv-2310.17236/Involution.lean` | Section 3 involution $f$, multi-statistic equidistribution (Theorem 1), and `n = 3` `(lmin, rmin)` counterexamples |
 | `Papers/arxiv-2310.17236/BinaryTrees.lean` | Section 4 bijections $g$, $h$, $h^+$, Theorems 2 and 3, Figure 1 benchmark, and recursion counterexamples |

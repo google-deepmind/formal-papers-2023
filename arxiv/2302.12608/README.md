@@ -49,7 +49,7 @@ Every formalizable mathematical definition, coordinate reduction, symmetry prope
 
 | Source section & equations | Lean module | Main declarations |
 | :--- | :--- | :--- |
-| Root export | `Papers/arxiv_2302_12608.lean` | Re-exports all modules in `Papers.arxiv_2302_12608` |
+| Root export | `Papers/arxiv_2302_12608/` | Re-exports all modules in `Papers.arxiv_2302_12608` |
 | Section 1 | `Papers/arxiv_2302_12608/Operators.lean` | `spatialJet`, `multitimeTransportOp`, `canonicalMultitimeOp` |
 | Section 1 (`\label{1}`–`\label{5}`) | `Papers/arxiv_2302_12608/Predicates.lean` | `IsMultitimeRDSolOn`, `IsCanonicalRDSolOn`, `IsConvectiveRDSolOn`, `IsHomogTransportSolOn`, `IsUnitTransportSolOn`, `IsReductionODESolOn` |
 | Section 1 & Appendix (`\label{A-1}`–`\label{A-5}`) | `Papers/arxiv_2302_12608/TimeReduction.lean` | `isMultitimeRDSolOn_comp_timeMap_iff`, `integralTimeMap`, `isMultitimeRDSolOn_comp_integralTimeMap_iff`, `isMultitimeHomogTransportSolOn_comp_integralTimeMap_iff`, `isMultitimeUnitTransportSolOn_comp_integralTimeMap_iff`, `twoTimeFirstIntegralMap`, `isMultitimeUnitTransportSolOn_of_firstIntegral_antideriv`, `hasDerivAt_comp_characteristicCurve`, `twoTimeFirstIntegralMap_jacobianDet_ne_zero_iff`, `twoTimeFirstIntegralMap_log_witness`, `twoTimeFirstIntegralMap_linDep_nondegenerate_counterexample`, `twoTimeFirstIntegralMap_linIndep_degenerate_counterexample` |

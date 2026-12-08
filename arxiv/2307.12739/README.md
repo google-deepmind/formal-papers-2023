@@ -16,7 +16,7 @@
 
 ## Module Structure & TeX Correspondence
 
-All declarations live inside `namespace Papers.arxiv_2307_12739` and are re-exported by [`Papers/arxiv_2307_12739.lean`](Papers/arxiv_2307_12739/).
+All declarations live inside `namespace Papers.arxiv_2307_12739` under [`Papers/arxiv_2307_12739/`](Papers/arxiv_2307_12739/).
 
 | Module | Paper Section | Key Declarations |
 | --- | --- | --- |

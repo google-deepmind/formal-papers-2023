@@ -24,7 +24,7 @@ This formalization covers all definitions, analytic steps, and main results of `
 
 | Module | Source Coverage | Key Declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2311_05654.lean` | Umbrella export | Re-exports all paper modules under `Papers.arxiv_2311_05654` |
+| `Papers/arxiv_2311_05654/` | Umbrella export | Re-exports all paper modules under `Papers.arxiv_2311_05654` |
 | `FormalPowerSeries.lean` | Section 1, Theorem 1.1 (Eqs. (1)–(2)) & polynomial transfer | `lagrangeGoodJac`, `lagrangeGoodLHS`, `lagrangeGoodSol`, `existsUnique_lagrangeGoodSol`, `lagrangeGood_of_real_poly` |
 | `DiracFourier.lean` | Section 1 Class $\mathcal{C}$; Section 2 (Eqs. (3)–(7)) | `ClassCFun`, `ClassCFun.cutoffOfMvPolynomial`, `delta_zero_apply`, `tendsto_integral_mul_deltaApprox_comp`, `integral_fourier_diffeomorph_eq`, `fourier_inversion_testFunction`, `polyDiffOp_zero_fourier_eq` |
 | `TaylorBridge.lean` | Section 1 & Section 3 Taylor germ bridge | `taylorMvPowerSeries`, `norm_sub_truncTotal_taylorMvPowerSeries_le`, `truncTotal_taylorMvPowerSeries_eq_of_norm_sub_le`, `taylorMvPowerSeries_comp`, `taylorMvPowerSeries_pderiv`, `taylorMvPowerSeries_det`, `taylorMvPowerSeries_div` |

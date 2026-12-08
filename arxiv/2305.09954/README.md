@@ -68,7 +68,7 @@ Passing and Interference Suppression Analysis"* (`arXiv:2305.09954v1`).
 
 | Module | Contents | Source (`WCL.tex`) |
 | :--- | :--- | :--- |
-| `Papers/arxiv_2305_09954.lean` | Umbrella module re-exporting all leaf modules | Full paper |
+| `Papers/arxiv_2305_09954/` | Umbrella module re-exporting all leaf modules | Full paper |
 | `Papers/arxiv_2305_09954/Waveform.lean` | `PulseWaveform`, auto-correlation bounds, `rectWaveform`, MUI suppression | Sec. II-A, III-E, Fig. 2 |
 | `Papers/arxiv_2305_09954/MatchedFilter.lean` | `noiselessSignal`, `matchedFilterSample`, `effPilot`, stacked linear model | Sec. II-A, II-B, III-B, IV-F |
 | `Papers/arxiv_2305_09954/NoiseCorrelation.lean` | `noiseCorrMatrixReal`, `noiseCovMatrix`, Pearson correlation, whitening, non-factorization | Sec. III-B, IV-F |

@@ -64,7 +64,7 @@ counterexamples and repaired theorems in [Formalization Notes](#formalization-no
 ## Module Architecture
 
 All declarations reside inside `namespace Papers.arxiv_2302_02072` and are re-exported by
-[`Papers/arxiv_2302_02072.lean`](Papers/arxiv_2302_02072/):
+[`Papers/arxiv_2302_02072/`](Papers/arxiv_2302_02072/):
 
 | Module | Paper Section(s) | Main Formalized Results |
 | :--- | :--- | :--- |

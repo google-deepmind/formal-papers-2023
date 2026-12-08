@@ -60,7 +60,7 @@ conjecture hypotheses.
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2311_15051.lean` | Top-level umbrella re-exporting all paper modules |
+| `Papers/arxiv_2311_15051/` | Top-level umbrella re-exporting all paper modules |
 | `Papers/arxiv_2311_15051/Defs.lean` | Variable-stepsize PHB, MSS, Hessian sharpness, ReLU scalar network Fréchet gradient & Hessian |
 | `Papers/arxiv_2311_15051/ToyRecurrence.lean` | Rescaled PHB/GD coordinates, stopping times, catapult quantities, and `u_t` monotonicity |
 | `Papers/arxiv_2311_15051/ToyPHBUpperBound.lean` | Crossing-time finiteness, finite-horizon contraction, and PHB upper bound |

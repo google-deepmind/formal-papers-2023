@@ -30,7 +30,7 @@ In `arXiv:2305.19773v2`, the Pareto frontier plot (`\label{fig:pareto}`, for $N 
 
 | Module | Source Coverage (`arXiv:2305.19773v2`) | Key Mathematical Content |
 | :--- | :--- | :--- |
-| [`Papers/arxiv-2305.19773.lean`](Papers/arxiv_2305_19773/) | Full paper umbrella | Re-exports all six formalization modules |
+| [`Papers/arxiv_2305_19773/`](Papers/arxiv_2305_19773/) | Full paper umbrella | Re-exports all six formalization modules |
 | [`SystemModel.lean`](Papers/arxiv_2305_19773/SystemModel.lean) | Section II (Eq. (1)), Section III (Eqs. (2)–(4)), Appendix C | `SupportedOnGraph`, `scatteringMatrix` via `Matrix.cayley`, unitarity & symmetry, `sisoChannel`, `receivedPower`, `maxReceivedPower`, `iSup_receivedPower_eq_maxReceivedPower`, `circuitComplexity` |
 | [`RayleighExpectation.lean`](Papers/arxiv_2305_19773/RayleighExpectation.lean) | Section IV (Eqs. (7)–(8)), Section V (Eqs. (23)–(24)) | `rayleighChannelMeasure`, `blockNorm`, scaled $\chi$ law `map_blockNorm_properComplexGaussianMeasure`, block independence `iIndepFun_blockNorm`, `integral_sum_mul_blockNorm_sq` |
 | [`GammaAsymptotics.lean`](Papers/arxiv_2305_19773/GammaAsymptotics.lean) | Section IV (Eqs. (8)–(19), Prop. 2), Appendix D | `gammaRatioSq`, `gammaRatioLaurentApprox`, `gammaRatioSq_isBigO_laurent`, `relErrorGammaRatio_lt` ($< 0.006$), `surrogateExpectedPower`, `optimalGroupSizes`, `reciprocalSum_eq_optimal_iff_perm`, `exactComponentPower_eq_optimal_iff_perm` |

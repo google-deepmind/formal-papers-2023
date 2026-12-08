@@ -25,7 +25,7 @@ Every formalized theorem, lemma, counterexample, and non-vacuity witness in `Pap
 
 | File | Mathematical scope & principal declarations | Source mapping |
 | :--- | :--- | :--- |
-| [`Papers/arxiv-2302.06265.lean`](Papers/arxiv_2302_06265/) | Public umbrella exporting all 12 formalized modules | Paper entry point |
+| [`Papers/arxiv_2302_06265/`](Papers/arxiv_2302_06265/) | Public umbrella exporting all 12 formalized modules | Paper entry point |
 | [`RotationKinematics.lean`](Papers/arxiv_2302_06265/RotationKinematics.lean) | ZYX Euler DCM `eulerToRotMat` ($\in \mathrm{SO}(3)$), unit quaternions `eulerToQuat`, `quatToRotMat`, kinematics matrices `quatKinMat` ($M(q)$) and `omegaQuatMat` ($\Omega(\omega)$) | Sec. 1.5, Sec. 2 (Eqs. (1)–(4)), Sec. 3.1, App. A.2 |
 | [`RollExtraction.lean`](Papers/arxiv_2302_06265/RollExtraction.lean) | Roll extraction `quatRollExtract`, exact Fréchet gradient norm `quatRollGrad_norm_eulerToQuat` ($2/\cos\theta$), counterexamples `quatRollGrad_appendix_a1_counterexample` / `not_rollError_bound_at_pi`, repaired local Lipschitz bound `abs_quatRollExtract_sub_le` | Sec. 2 (Eq. (9c)), App. A.1(d) |
 | [`CoordinatedManoeuvre.lean`](Papers/arxiv_2302_06265/CoordinatedManoeuvre.lean) | Aerodynamic speed `velFromAero`, `IsCoordinatedManoeuvre`, `phiAv`, `fTheta`, `NonBallisticCond`, `lemma_phiAv`, counterexamples `not_lemma_phiAv_of_zeroSpeed` / `not_lemma_phiAv_of_twoPiRoll`, flat-turn `phiV` / `phiA`, Sec. 4.4 comparison estimators (`phiEstBonioloZ`, `phiEstBonioloY`, `phiEstBonioloYZ`, `IsSchlipsingRollEst`, `phiEstMaceira`) | Sec. 2 (Assumption 2), Sec. 3.1 (Lemma 1, Fig. 2), Sec. 4.4, App. A.2 |

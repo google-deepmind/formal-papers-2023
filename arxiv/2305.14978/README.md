@@ -66,7 +66,7 @@ Key results formalized across the four modules:
 
 ## Module Structure
 
-- [`Papers/arxiv_2305_14978.lean`](Papers/arxiv_2305_14978/): Top-level umbrella re-exporting all
+- [`Papers/arxiv_2305_14978/`](Papers/arxiv_2305_14978/): Top-level umbrella re-exporting all
   submodules.
 - [`Papers/arxiv_2305_14978/GaussMarkovFilter.lean`](Papers/arxiv_2305_14978/GaussMarkovFilter.lean): Selection matrices
   $E_r$, $q$-times integrated Wiener process ($\mathrm{IWP}$) drift/diffusion and exact nilpotent

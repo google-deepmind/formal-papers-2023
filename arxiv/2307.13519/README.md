@@ -29,7 +29,7 @@ constraint `[⊤]` vs. `[n = n]` on the first CPS factorial rule under clause (U
 ## Module Structure
 
 All declarations live inside `namespace Papers.arxiv_2307_13519` and are re-exported by
-`Papers/arxiv_2307_13519.lean`:
+`Papers/arxiv_2307_13519/`:
 
 - **`Papers/arxiv_2307_13519/Syntax.lean`**: Simple types (`Ty`), theory types (`IsTheoryTy`,
   `TheoryTy`), signatures (`Signature`), well-typed applicative terms (`PreTerm`, `Term`),

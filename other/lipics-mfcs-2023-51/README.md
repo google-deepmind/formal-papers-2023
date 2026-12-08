@@ -34,7 +34,7 @@ irredundancy analysis of Remark 9.
 
 ## Module Structure
 
-- `Papers/lipics_mfcs_2023_51.lean`: root re-export module.
+- `Papers/lipics_mfcs_2023_51/`: root re-export module.
 - `Papers/lipics_mfcs_2023_51/Defs.lean`: core definitions (`ipFun`, `IsTwoCNF`, `SmallClause`,
   `CanonTwoCNF`, `sigmaThreeGateSize`, `IsFracCover`, `IsIntCover`, `IsDualDist`, `patternCount`,
   `patternFrac`, `binEntropy2`, `xPatternEntropy2`, `phiColl`, `binomDist`, `cnfProb`,

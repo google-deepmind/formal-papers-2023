@@ -109,7 +109,7 @@ downstream results omitted):
 
 | File | Contents |
 | :--- | :--- |
-| `Papers/arxiv-2304.14584.lean` | Root umbrella re-exporting the formalization modules |
+| `Papers/arxiv_2304_14584/` | Root umbrella re-exporting the formalization modules |
 | `Papers/arxiv-2304.14584/Defs.lean` | Partial derivatives (`dx`, `dy`, `dt`, `vorticity`), Clairaut symmetry, 2D polynomial classification, `idealTopography`, `adomianPoly`, `partialSum`, `IsADMSeq`, `admSeq`, `IsSWESolutionOn`, `IsSWESolution` |
 | `Papers/arxiv-2304.14584/Ansatz.lean` | Section 2 & Appendix A: `admSeq_poly_of_initial`, Lemma 1 (`lemma1_partialDeriv_coeff`, `lemma1_partialDeriv_coeff_all`), Theorem 1 (`thm1_adm_ansatz_connection_on`, `thm1_adm_ansatz_connection`), partial-sum properties (`partialSum_poly_of_initial`, `partialSum_tendsto_of_summable`), non-vacuity checks |
 | `Papers/arxiv-2304.14584/GeostrophicOscillation.lean` | Section 3.1 & Appendices B–C: Conditions I–IV, `geoMatrix`, `geoForcing`, `geoExactMatrixExp`, Lemma 2 (`lemma2_partialDeriv_coeff_sin`), Theorem 2 (`thm2_admSeq_summable`, `thm2_adm_order_n_sin`, `thm2_explicit_solution_sin`, `thm2_condI`–`thm2_condIV`), Corollary 1 (`cor1_linear_growing`, `cor1_growthRate_zero_fBar`, `cor1_condI`–`cor1_condIV`, `cor1_printed_offset_counterexample`), non-vacuity check |

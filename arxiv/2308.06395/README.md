@@ -96,7 +96,7 @@ satisfying all standing hypotheses of the paper and compile in [`Errata.lean`](P
 - **Disclaimer of Warranties**: The original work and this formalization are provided "as is",
   without warranties of any kind (see Section 5 of CC BY 4.0 at
   <https://creativecommons.org/licenses/by/4.0/legalcode>).
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2308_06395.lean`
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2308_06395/`
   and `Papers/arxiv_2308_06395/*.lean`), along with `README.md`, is an
   AI-generated adaptation translating the mathematical definitions, theorems, and proofs of
   `main.tex` into Lean 4 and supplying sharp repaired statements and
@@ -139,4 +139,4 @@ quantales are paired with compiling counterexamples and repaired equivalences in
 | Section 5 | [`Separation.lean`](Papers/arxiv_2308_06395/Separation.lean) | Proposition 5.1, Lemma 5.2, Corollary 5.3, repaired Theorem 5.4 & Theorem 5.5, Corollary 5.6, Theorem 5.7, Lemma 5.8 |
 | Section 6 | [`Connectedness.lean`](Papers/arxiv_2308_06395/Connectedness.lean) | Strong disconnectivity, Proposition 6.1, Theorem 6.2, Corollary 6.3, `ContractionMaps`, `comapSpace`, Proposition 6.4(1) & repaired (2)–(3) |
 | Formalization notes counterexamples | [`Errata.lean`](Papers/arxiv_2308_06395/Errata.lean) | Compiling counterexamples on `FiveDiamondTop`, `ChainThreeNil`, `OfFrame (Fin 3 → Bool)`, `OfFrame (Set ℕ)`, `OfFrame (Fin 4 → Fin 3)` |
-| Umbrella re-export | [`Papers/arxiv_2308_06395.lean`](Papers/arxiv_2308_06395/) | Public re-export of all paper modules |
+| Umbrella re-export | [`Papers/arxiv_2308_06395/`](Papers/arxiv_2308_06395/) | Public re-export of all paper modules |

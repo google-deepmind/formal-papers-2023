@@ -19,7 +19,7 @@ Every theorem, proposition, lemma, claim, corollary, and definition in the compi
 - **Published Reference:** *Combinatorics, Probability and Computing* (2024-12-16), DOI [https://doi.org/10.1017/s0963548324000257](https://doi.org/10.1017/s0963548324000257)
 - **Source Paper License:** Creative Commons Attribution 4.0 International (CC BY 4.0), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) ([Legal Code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties:** The source work and this formalization are provided as-is without warranties of any kind (see Section 5 of CC BY 4.0, [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice:** The Lean 4 modules in `Papers/arxiv_2310_05775.lean`, `Papers/arxiv_2310_05775/*.lean`, and the accompanying `README.md` files are an AI-generated Lean 4 formalization adapted from the source preprint (translating and formalizing the mathematical definitions, statements, and proofs in Lean 4).
+- **Modifications / Adaptation Notice:** The Lean 4 modules in `Papers/arxiv_2310_05775/`, `Papers/arxiv_2310_05775/*.lean`, and the accompanying `README.md` files are an AI-generated Lean 4 formalization adapted from the source preprint (translating and formalizing the mathematical definitions, statements, and proofs in Lean 4).
 - **Non-Endorsement:** No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
@@ -43,7 +43,7 @@ Every theorem, proposition, lemma, claim, corollary, and definition in the compi
 | [MatrixDecomposition.lean](Papers/arxiv_2310_05775/MatrixDecomposition.lean) | Section 3 (`prop:decomposition`), Section 5 (`decompose.tex`) | `SignCube.HasStructuredDecomposition`, `SignCube.exists_structuredDecomposition_of_rowSupport_le`, `SignCube.exists_structuredDecomposition_of_isEssentialCover`, `SignCube.exists_structuredDecomposition_witness` |
 | [UncoveredVertex.lean](Papers/arxiv_2310_05775/UncoveredVertex.lean) | Section 3 (`prop:find-vertex`), Section 4 (`find-vertex.tex`) | `SignCube.K₁_ne_univ_of_isEssentialCover`, `SignCube.exists_sign_avoiding_K₁`, `SignCube.bang_plank_prob_vector`, `SignCube.measureReal_avoid_K₂_le`, `SignCube.measureReal_avoid_K₃_le`, `SignCube.exists_not_covered_of_structuredDecomposition`, `SignCube.exists_uncovered_vertex_of_decomposition` |
 | [MainTheorem.lean](Papers/arxiv_2310_05775/MainTheorem.lean) | Section 1 (`thm:bound`), Section 3 (`outline.tex`) | `SignCube.essentialCover_card_lower_bound`, `SignCube.fintype_card_essentialCover_lower_bound`, `SignCube.essentialCover_card_lower_bound_of_hyperplane_eq`, `SignCube.essentialCover_lower_bound_linialRadhakrishnan_witness` |
-| [arxiv-2310.05775.lean](Papers/arxiv_2310_05775/) | Top-level umbrella | Re-exports all paper modules and supporting `PaperLib` modules |
+| [Papers/arxiv_2310_05775/](Papers/arxiv_2310_05775/) | Top-level umbrella | Re-exports all paper modules and supporting `PaperLib` modules |
 
 ## Building & Auditing
 

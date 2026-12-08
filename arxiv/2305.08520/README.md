@@ -5,7 +5,7 @@
 * **Authors:** Surendra Nepal, Magnus Ögren, Yosief Wondmagegne, and Adrian Muntean
 * **Publication:** *Probabilistic Engineering Mechanics* **74** (2023), 103546 ([DOI: 10.1016/j.probengmech.2023.103546](https://doi.org/10.1016/j.probengmech.2023.103546))
 * **arXiv version:** `arXiv:2305.08520v1`
-* **Umbrella module:** `Papers.arxiv_2305_08520` ([`Papers/arxiv_2305_08520.lean`](Papers/arxiv_2305_08520/))
+* **Umbrella module:** `Papers.arxiv_2305_08520` ([`Papers/arxiv_2305_08520/`](Papers/arxiv_2305_08520/))
 
 ## Source & Attribution
 

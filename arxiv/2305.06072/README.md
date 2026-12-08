@@ -22,7 +22,7 @@ Two superscript sign misprints in negative-order generalized Bernoulli recurrenc
 
 ## Module Structure & Source Correspondence
 
-- [Papers/arxiv_2305_06072.lean](Papers/arxiv_2305_06072/): Root module re-exporting the paper formalization.
+- [Papers/arxiv_2305_06072/](Papers/arxiv_2305_06072/): Root module re-exporting the paper formalization.
 - [PowerSeriesPowers.lean](Papers/arxiv_2305_06072/PowerSeriesPowers.lean) — Section 1 (`main.tex`, lines 163–258):
   - `bracketMap`, `bracketNatMap`, `bracketEval`, `bracketNatEval`, `eval₂_bracketMap`, `eval_bracketNatMap`, `eval_bracketNatMap_X_pow_zero`, `bracketEval_neg_one_eq`: $R$-linear polynomial bracket operators $[\cdot]_k^r$, their evaluations $[\cdot]_k^r(a_0)$, the convention $X^{k-p}\binom{k}{p} = \delta_{k,p}$ at $X = 0$, and the $k = -1$ specialization (lines 163–174, 246–258).
   - `charPolyTH`, `charPolyTH_eq_sum_partitionMultiplicities`, `charPolyTH_eq_sum_factorial`, `coeff_zpow_eq_bracketEval_charPolyTH`, `coeff_pow_eq_bracketNatEval_charPolyTH`, `coeff_zpow_eq_sum_partitionMultiplicities`, `coeff_pow_eq_sum_partitionMultiplicities`, `bracketEval_charPolyTH_eq_sum_factorial`, `coeff_zpow_eq_sum_factorial`: characteristic Toeplitz-Hessenberg polynomial $\mathcal{X}_n(X)$ and closed-form integer and nonnegative power expansions (Theorem `thm1` and Remark 1.2, lines 176–220).

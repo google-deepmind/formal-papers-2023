@@ -52,7 +52,7 @@ Minor hypothesis clarifications (boundedness/velocity bounds for Barbalat conver
 
 ## Module Map
 
-All paper declarations reside in `namespace Papers.arxiv_2303_04569` and are exported by `Papers/arxiv_2303_04569.lean`:
+All paper declarations reside in `namespace Papers.arxiv_2303_04569` under `Papers/arxiv_2303_04569/`:
 
 | Module | Contents & Source Correspondence (`arXiv:2303.04569v1`) |
 |:--- |:--- |

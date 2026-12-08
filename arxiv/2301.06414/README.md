@@ -19,7 +19,7 @@ sphere tangencies in all dimensions* (`arXiv:2301.06414v1`, submitted 2023-01-16
 - **Disclaimer of Warranties**: The original work is provided "as-is" without warranties or
   representations of any kind, as set forth in Section 5 of CC BY 4.0
   (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2301_06414.lean` and
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2301_06414/` and
   `Papers/arxiv_2301_06414/*.lean`) together with `README.md` constitute an AI-generated
   formalization adapted and translated from the source preprint into machine-checked Lean 4
   definitions, theorem statements, and proofs. No endorsement by, or affiliation with, the
@@ -132,7 +132,7 @@ localized algebraic slips or boundary cases in intermediate expressions of `sphe
 | [`Recursion.lean`](Papers/arxiv_2301_06414/Recursion.lean) | Section 3.3 inductive recurrence & critical exponent (`\eqref{eq:recursion_end}`, `\eqref{eq:critical_k}`, lines 252–278) | `iterated_recurrence_sum_bound`, `iterated_recurrence_bound`, `exists_critical_exponent_k`, `asymptotic_bound_of_recurrence`, `exists_even_degree_and_const_of_recurrence`, `zero_le_asymptotic_rhs` |
 | [`RecursionErrata.lean`](Papers/arxiv_2301_06414/RecursionErrata.lean) | Section 3.3 statement counterexamples & repaired bounds (lines 272–277) | `line272_corrected_bound`, `line273_corrected_bound`, `counterexample_line272_neg_pow`, `counterexample_line273_neg_pow`, `counterexample_small_B_term3_diverges`, `exists_small_B_term3_gt` |
 | [`MainTheorem.lean`](Papers/arxiv_2301_06414/MainTheorem.lean) | Section 1 `Theorem 1` (, lines 96–99) & `Remark 1` (lines 104–106); Section 3.3 conclusion | `theta_recurrence_step`, `sphere_tangencies_bound_ge_two`, `main_theorem` (`Theorem 1`), `circle_tangencies_bound` (`Remark 1`), `nonvacuity_main_theorem_three_spheres_fin3`, `nonvacuity_circle_tangencies_fin2` |
-| [`../arxiv-2301.06414.lean`](Papers/arxiv_2301_06414/) | Paper umbrella (`'Papers.arxiv_2301_06414'`) | Re-exports all 11 paper modules |
+| [`Papers/arxiv_2301_06414/`](Papers/arxiv_2301_06414/) | Paper umbrella (`'Papers.arxiv_2301_06414'`) | Re-exports all 11 paper modules |
 
 ## Verification Commands
 

@@ -47,7 +47,7 @@ This file records boundary-case discrepancies in the compiled source `main.tex` 
 
 ## Overview & Verification Scope
 
-This directory contains a complete, `sorry`-free Lean 4 formalization of every compiled definition, lemma, proposition, and theorem in `main.tex` (`arXiv:2305.04554`). All declarations live in `namespace Papers.arxiv_2305_04554`, are exported by `Papers/arxiv_2305_04554.lean`, and depend exclusively on **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with no external axioms or megatheorems.
+This directory contains a complete, `sorry`-free Lean 4 formalization of every compiled definition, lemma, proposition, and theorem in `main.tex` (`arXiv:2305.04554`). All declarations live in `namespace Papers.arxiv_2305_04554`, live under `Papers/arxiv_2305_04554/`, and depend exclusively on **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with no external axioms or megatheorems.
 
 The formalization builds on shared canonical graph-theoretic and convex-analysis carriers: `SimpleGraph`, `SimpleGraph.girth`, `SimpleGraph.IsBridge`, `SimpleGraph.IsTree`, `SimpleGraph.cycleGraph`, `SimpleGraph.maxDegree`, `SimpleGraph.somborIndex`, `SimpleGraph.IsUnicyclic`, `SimpleGraph.IsPendant`, `SimpleGraph.attachPendants`, `SimpleGraph.doubleStar`, and `TauCeti.MajorizedBy`.
 

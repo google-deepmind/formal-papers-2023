@@ -99,20 +99,20 @@ these typographical slips affects the validity of the paper's main theorems `(1.
   "as-is" and "as-available", without representations or warranties of any kind, whether express,
   implied, statutory, or otherwise (see <https://creativecommons.org/licenses/by/4.0/legalcode>).
 - **Adaptation & modification notice (CC BY 4.0 Section 3(a))**: This directory (`Papers/arxiv_2303_07350/`)
-  and root module (`Papers/arxiv_2303_07350.lean`) constitute an AI-generated Lean 4 adaptation in
+  and root module (`Papers/arxiv_2303_07350/`) constitute an AI-generated Lean 4 adaptation in
   which all definitions, lemmas, corollaries, propositions, theorems, remarks, and scaling/specialization
   arguments of the source paper have been translated into machine-checked Lean 4 declarations and
   proofs. Three minor typographical errors in intermediate formulas of the source text are documented
   with machine-checked counterexamples and corrected statements in `## Formalization Notes`.
   Nothing in this adaptation implies endorsement by, or affiliation with, the original authors.
-- **Repository code license**: Lean 4 source files in `Papers/arxiv_2303_07350.lean` and
+- **Repository code license**: Lean 4 source files in `Papers/arxiv_2303_07350/` and
   `Papers/arxiv_2303_07350/*.lean` are Copyright (c) 2026 the Formal Papers contributors, released under the
   Apache 2.0 license (subject to the CC BY 4.0 attribution terms above for the adapted mathematical
   work).
 
 ## Module Architecture
 
-The formalization is organized into the root umbrella `Papers/arxiv_2303_07350.lean` and 18 submodules
+The formalization is organized into the root umbrella `Papers/arxiv_2303_07350/` and 18 submodules
 inside `namespace Papers.arxiv_2303_07350`:
 
 | Module | Description |

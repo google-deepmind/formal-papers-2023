@@ -17,7 +17,7 @@ Jean Christoph Jung, and Carsten Lutz.
 
 ## Overview & Module Structure
 
-Entrypoint module: `Papers/arxiv_2312_03407.lean` (`namespace Papers.arxiv_2312_03407`).
+Entrypoint module: `Papers/arxiv_2312_03407/` (`namespace Papers.arxiv_2312_03407`).
 
 | Module | Contents |
 | :--- | :--- |

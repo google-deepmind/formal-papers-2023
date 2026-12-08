@@ -18,7 +18,7 @@ Problem"* (`arXiv:2307.09350`), proved unconditionally under standard Lean axiom
 ## Modules & Main Results
 
 All declarations live under `namespace Papers.arxiv_2307_09350` and are re-exported by
-`Papers/arxiv_2307_09350.lean`. Upstream `TauCeti` results reused directly include
+`Papers/arxiv_2307_09350/`. Upstream `TauCeti` results reused directly include
 `TauCeti.Analysis.Normed.Module.BanachMazur` (Banach–Mazur distance and John's upper bound
 `d_BM(E, ℓ₂^d) ≤ √d`) and `TauCeti.Analysis.InnerProductSpace.JohnEllipsoid` (existence of the
 maximum-volume ellipsoid and isotropic contact decomposition).

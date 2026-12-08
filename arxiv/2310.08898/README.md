@@ -64,7 +64,7 @@ Every compiled definition, proposition, lemma, remark, and theorem across Sectio
 
 | Source section | Lean module | Main declarations |
 |:--- |:--- |:--- |
-| Umbrella | [`Papers/arxiv_2310_08898.lean`](Papers/arxiv_2310_08898/) | Re-exports all modules below in `namespace Papers.arxiv_2310_08898` |
+| Umbrella | [`Papers/arxiv_2310_08898/`](Papers/arxiv_2310_08898/) | Re-exports all modules below in `namespace Papers.arxiv_2310_08898` |
 | Section 2 (`\label{eq-2-1}`–`\label{rem-2-1}`) | [`Walk.lean`](Papers/arxiv_2310_08898/Walk.lean) | `StateSpace`, `L2Z3`, `ConfigSpace`, `CoinFamily`, `upperPart`, `middlePart`, `lowerPart`, `walkStep`, `evolutionOp`, `evolutionOp_unique`, `homogeneousWalkOp`, `ThreeStateWalk`, `positionDensity`, `positionMeasure`, `StationaryDensities`, `StationaryMeasures`, `eigenvector_mem_stationaryDensities` |
 | Section 2 | [`ReducedMatrix.lean`](Papers/arxiv_2310_08898/ReducedMatrix.lean) | `minorB`, `minorC`, `minorD`, `minorE`, `walkStepKKK`, `eigenvecLem21`, `lemma_2_1`, `lemma_2_1_walkStep`, `eigenvecLem22`, `lemma_2_2`, `lemma_2_2_walkStep` |
 | Section 3 single-site scattering | [`SingleDefect.lean`](Papers/arxiv_2310_08898/SingleDefect.lean) | `phaseMulUnitary`, `pointDefectCoin`, `IsSymmetricCentrosymmetric`, `singleDefectEigenvec`, `single_defect_eigenvector`, `single_defect_stationaryDensity` |

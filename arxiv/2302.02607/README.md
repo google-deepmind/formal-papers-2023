@@ -94,7 +94,7 @@ Standing domain/positivity conventions left implicit in prose (such as `1 ≤ T`
 
 ## Module Map
 
-All declarations live in `namespace Papers.arxiv_2302_02607`, re-exported by [`Papers/arxiv_2302_02607.lean`](Papers/arxiv_2302_02607/):
+All declarations live in `namespace Papers.arxiv_2302_02607`, re-exported by [`Papers/arxiv_2302_02607/`](Papers/arxiv_2302_02607/):
 
 | Module | Contents | Key Compiled Source Labels |
 |:--- |:--- |:--- |

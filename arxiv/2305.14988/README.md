@@ -66,7 +66,7 @@ The notes below record four statement discrepancies encountered in the compiled 
 
 | Module | Contents | Source correspondence (`main.tex`) |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2305_14988.lean` | Top-level import umbrella exporting all ten modules | Full paper |
+| `Papers/arxiv_2305_14988/` | Top-level import umbrella exporting all ten modules | Full paper |
 | `Papers/arxiv_2305_14988/ThetaDefs.lean` | `ramanujanTheta`, `thetaPhi`, `thetaPsi`, `thetaFNeg`, `thetaChi`, Jacobi triple product, `S1Root`–`S3Root`, `S1Real`–`S3Real`, `V1`–`V3` | Section 1, `(1.1)`–`(1.7)`, `(1.10)`–`(1.15)` |
 | `Papers/arxiv_2305_14988/Entry12.lean` | `entry12Den`, `entry12Num`, analytic convergence of Ramanujan's Entry 12 (`entry12_tendsto_cfDen_div_cfNum`, `entry12_tendsto_inv_cfConv`, `entry12_tendsto_inv_cfConv_of_pos`) | Section 1, `(1.9)` (lines 165–169) |
 | `Papers/arxiv_2305_14988/Entry12Terminating.lean` | Terminating case $a = b q^{2m+1}$ of Entry 12 (`entry12_terminating_cfDen_div_cfNum`, `entry12_terminating_cfDen_div_cfNum_int`), counterexample `entry12_prose_typo_counterexample` | Section 1, `(1.9)` (lines 165–169) |

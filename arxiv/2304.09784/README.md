@@ -30,7 +30,7 @@ The empirical Python/NumPy multiplication timing comparisons and physical experi
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2304_09784.lean` | Public package entry point re-exporting all submodules |
+| `Papers/arxiv_2304_09784/` | Public package entry point re-exporting all submodules |
 | `Papers/arxiv_2304_09784/Commitment.lean` | Section 2 relativistic commitment scheme (`relCommit`, hiding, binding, homomorphism) |
 | `Papers/arxiv_2304_09784/CoupledGame.lean` | Section 3 game tools, quantum no-signalling, Proposition 1 (`prop_bound1`), Proposition 2 (`prop_bound`) |
 | `Papers/arxiv_2304_09784/QuantumZK.lean` | Finite-dimensional CPTP quantum instruments, adaptive malicious quantum verifiers, and exact density-matrix zero-knowledge bijection principle |

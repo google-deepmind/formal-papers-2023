@@ -68,7 +68,7 @@ explicitly as `0 < n` on `Papers.arxiv_2303_06267.chromaticNumber_cubeWithDiagon
   https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of
   CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2303_06267.lean`,
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2303_06267/`,
   `Papers/arxiv_2303_06267/*.lean`) and companion `README.md` are an AI-generated
   mathematical formalization adapted from the source preprint. No endorsement by or affiliation with
   the original authors or copyright holders is implied.
@@ -99,7 +99,7 @@ explicitly as `0 < n` on `Papers.arxiv_2303_06267.chromaticNumber_cubeWithDiagon
 | Section 2 (`lines 292–299`) | Sokolová's inductive reduction, Theorem 2.2 ($\chi(Q_n^d) = 4$ for positive even $n$), $n = 0$ & odd-$n$ sharpness, Remark 2.3 counterexample & repaired equivalences | [`SokolovaTheorem.lean`](Papers/arxiv_2303_06267/SokolovaTheorem.lean) |
 | Sections 1–2 (`lines 268–277, 303`) | Power-set symmetric difference group $\mathcal{P}(A) \simeq_+ (\mathbb{Z}/2\mathbb{Z})^n$, `IsCubelike`, Heuberger realization $(w_z^t \mid 2I_z)^{\mathrm{SACG}} \cong Q_{z-1}^d$, $z = 1$ loop obstruction | [`CubelikeGraphs.lean`](Papers/arxiv_2303_06267/CubelikeGraphs.lean) |
 | Section 2 (`lines 270, 276, 284, 301–303`) | Homomorphism $Q_m^d \to X$ ($m > 0$ even) into nonbipartite cubelike graphs, Theorem 2.1 (Payan's theorem), $(\mathbb{Z}/2\mathbb{Z})^4$ and $\mathbb{Z}/5\mathbb{Z}$ witnesses | [`PayanTheorem.lean`](Papers/arxiv_2303_06267/PayanTheorem.lean) |
-| Umbrella | Public re-export of all paper modules | [`../arxiv_2303_06267.lean`](Papers/arxiv_2303_06267/) |
+| Umbrella | Public re-export of all paper modules | [`Papers/arxiv_2303_06267/`](Papers/arxiv_2303_06267/) |
 
 ## Item-by-Item Correspondence Table
 

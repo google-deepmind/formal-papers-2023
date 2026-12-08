@@ -51,7 +51,7 @@ All declarations live in `namespace Papers.arxiv_2309_03998` and are proved unco
 
 | File | Role |
 |:--- |:--- |
-| [`Papers/arxiv-2309.03998.lean`](Papers/arxiv_2309_03998/) | Root module re-exporting all submodules |
+| [`Papers/arxiv_2309_03998/`](Papers/arxiv_2309_03998/) | Root module re-exporting all submodules |
 | [`Papers/arxiv-2309.03998/Defs.lean`](Papers/arxiv_2309_03998/Defs.lean) | Standing KKT and problem setup, Lagrangian, primal–dual gap, Chambolle–Pock iteration, gap sequences `F_k, G_k`, Lyapunov energy `V_k`, and Lemmas 1–2 |
 | [`Papers/arxiv-2309.03998/Lyapunov.lean`](Papers/arxiv_2309_03998/Lyapunov.lean) | Lyapunov coefficient positivity (Lemma 3), Lyapunov energy nonnegativity and three-square descent inequality (Lemma 4), and boundary specialization |
 | [`Papers/arxiv-2309.03998/Convergence.lean`](Papers/arxiv_2309_03998/Convergence.lean) | Residual coefficient nonnegativity (Lemma 5), ergodic $\mathcal{O}(1/K)$ gap bound (Theorem 1), weak sequence convergence (Theorem 2), and non-degenerate instantiation |

@@ -72,7 +72,7 @@ The formalization reuses canonical shared mathematical carriers across `Mathlib`
 
 | Module | Paper Section | Summary |
 | :--- | :--- | :--- |
-| [`Papers/arxiv_2301_05655.lean`](Papers/arxiv_2301_05655/) | All | Root umbrella re-exporting all ten modules |
+| [`Papers/arxiv_2301_05655/`](Papers/arxiv_2301_05655/) | All | Root umbrella re-exporting all ten modules |
 | [`Papers/arxiv_2301_05655/Defs.lean`](Papers/arxiv_2301_05655/Defs.lean) | Sec. 1 & Sec. 4.2.1 (Definition 1, Levi contraction) | Credal envelopes, uniform constriction/dilation, generalized Bayes' envelopes, finite convex hulls, `BeliefBody` |
 | [`Papers/arxiv_2301_05655/BayesConstriction.lean`](Papers/arxiv_2301_05655/BayesConstriction.lean) | Sec. 1 & Sec. 6 (Definition 2, Lemma 3, Propositions 4–5, Examples 6–7) | Discrete Bayes experiments, Propositions 4–5 + counterexample, Example 6 (`(0.4, 0.6)`), Example 7 (coin-flip dilation) |
 | [`Papers/arxiv_2301_05655/DeFinettiExtension.lean`](Papers/arxiv_2301_05655/DeFinettiExtension.lean) | Sec. 2.1 (Theorems 8–9) | De Finetti coherence, Fundamental Theorem of Probability via Hahn–Banach separation, coherent-extension constriction |

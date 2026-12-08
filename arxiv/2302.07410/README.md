@@ -37,7 +37,7 @@ Formalizes all 15 compiled items (1 lemma, 6 theorems, and 8 corollaries) across
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2302_07410.lean` | Top-level module re-exporting all formalization components. |
+| `Papers/arxiv_2302_07410/` | Top-level module re-exporting all formalization components. |
 | `Papers/arxiv_2302_07410/Defs.lean` | Core stochastic queueing primitives (`arrivalTime`, `departureTime`, `pairOverlap`, `batchMin`, `batchMax`, `batchLastOverlap`, `batchFirstOverlap`, `tupleOverlap`, `batchFirstTupleOverlap`, `batchLastTupleOverlap`), queue specifications (`IsGIBInfQueue`, `IsGIInfQueue`, `IsSharedBatchGIInfQueue`), and `ProbabilityTheory.survivalFun` from `PaperLib.Statistics.Survival.Defs`. |
 | `Papers/arxiv_2302_07410/IndividualOverlap.lean` | Convolution-power law of inter-arrival sums, independence disintegration, and steady-state pairwise customer overlap tail distribution (Section 2, Theorem 1). |
 | `Papers/arxiv_2302_07410/BatchOrderStats.lean` | Tail distributions of minimum and maximum order statistics across a random batch of size $B \ge 1$ (Section 3 Lemma) and exponential / Erlang Laplace transforms. |

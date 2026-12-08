@@ -106,7 +106,7 @@ counterexamples and adjusted formulations.
 
 ## Module Map
 
-- `Papers/arxiv_2311_11320.lean`: Public umbrella module re-exporting all seven formalization
+- `Papers/arxiv_2311_11320/`: Public umbrella module re-exporting all seven formalization
   leaves.
 - `Papers/arxiv_2311_11320/Defs.lean`: Graph and digraph matrices (directed in-degree matrix,
   undirected and directed incidence matrices, weighted adjacency matrix, 1-skeleton, diagonal

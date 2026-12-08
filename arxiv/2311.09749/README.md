@@ -12,7 +12,7 @@ Lean 4 formalization of all definitions, lemmas, main theorems, corollaries, and
 - **Copyright / Dedication**: Dedicated to the public domain under CC0 1.0 Universal by the authors.
 - **Source Paper License**: CC0 1.0 Universal (Public Domain Dedication) — [https://creativecommons.org/publicdomain/zero/1.0/](https://creativecommons.org/publicdomain/zero/1.0/) (legal code: [https://creativecommons.org/publicdomain/zero/1.0/legalcode](https://creativecommons.org/publicdomain/zero/1.0/legalcode))
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind, as set forth in Section 4(b) of CC0 1.0 Universal ([https://creativecommons.org/publicdomain/zero/1.0/legalcode](https://creativecommons.org/publicdomain/zero/1.0/legalcode)).
-- **Modifications / Adaptation Notice**: This Lean 4 development (`Papers/arxiv_2311_09749.lean`, `Papers/arxiv_2311_09749/*.lean`, and `Papers/arxiv_2311_09749/README.md`) is an AI-generated formalization adapted from `arXiv:2311.09749`, translating all definitions, statements, proofs, corollaries, and examples into verified Lean 4 code. No endorsement by or affiliation with the original authors is implied.
+- **Modifications / Adaptation Notice**: This Lean 4 development (`Papers/arxiv_2311_09749/`, `Papers/arxiv_2311_09749/*.lean`, and `Papers/arxiv_2311_09749/README.md`) is an AI-generated formalization adapted from `arXiv:2311.09749`, translating all definitions, statements, proofs, corollaries, and examples into verified Lean 4 code. No endorsement by or affiliation with the original authors is implied.
 
 ## Scope
 
@@ -20,7 +20,7 @@ Every theorem, lemma, corollary, and example in `main.tex` is formalized in `nam
 
 ## Module Map
 
-- [`Papers/arxiv_2311_09749.lean`](Papers/arxiv_2311_09749/) — Root re-export umbrella importing all four submodules.
+- [`Papers/arxiv_2311_09749/`](Papers/arxiv_2311_09749/) — Root re-export umbrella importing all four submodules.
 - [`Papers/arxiv_2311_09749/Defs.lean`](Papers/arxiv_2311_09749/Defs.lean) — Standing definitions and algebraic infrastructure:
   - `IsTwoTorsionFree`, `IsNTorsionFree`, and `IsConditionPRing` (Condition (P): $xax = 0 \implies a = 0$);
   - `NonUnitalModule`, `IsLeftFaithfulAction`, `IsRightFaithfulAction`, `IsLeftNonDegenerateAction`, and `IsRightNonDegenerateAction`;

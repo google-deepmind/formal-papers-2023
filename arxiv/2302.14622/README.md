@@ -22,7 +22,7 @@ standard Lean axioms.
 ## Module Structure
 
 All declarations live inside `namespace Papers.arxiv_2302_14622` and are re-exported by
-`Papers/arxiv_2302_14622.lean`.
+`Papers/arxiv_2302_14622/`.
 
 | Module | Contents |
 | :--- | :--- |

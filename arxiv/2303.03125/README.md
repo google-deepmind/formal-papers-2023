@@ -16,7 +16,7 @@ Complete, `sorry`-free Lean 4 (`v4.36.0`) formalization of I-Cheng Liao and Hsue
 
 ## Main Results & 1:1 Correspondence
 
-Every declaration lives in `namespace Papers.arxiv_2303_03125` and is exported by `Papers/arxiv_2303_03125.lean`.
+Every declaration lives in `namespace Papers.arxiv_2303_03125` and is exported by `Papers/arxiv_2303_03125/`.
 
 | Paper item (`main.tex`) | Lean declaration (`Papers.arxiv_2303_03125.*`) | Module |
 | :--- | :--- | :--- |
@@ -38,7 +38,7 @@ Every declaration lives in `namespace Papers.arxiv_2303_03125` and is exported b
 
 ## Module Structure
 
-- `Papers/arxiv_2303_03125.lean` — Top-level entry point re-exporting all 12 submodules.
+- `Papers/arxiv_2303_03125/` — Top-level entry point re-exporting all 12 submodules.
 - `Papers/arxiv_2303_03125/Defs.lean` — Degree classes (`leafSet`, `internalSet`, `isolatedSet`), outside neighbors, `expandSubgraph`, priority sets `W2`/`W1`/`W0`, `TreeAlgoTrace`, vertex ranks, `uniqueRankSet`, `rankForest`, `largeCompCount`, and `parent`.
 - `Papers/arxiv_2303_03125/RankLemmas.lean` — Rank monotonicity, expansion-order characterizations, and Lemmas 1–4.
 - `Papers/arxiv_2303_03125/ForestBounds.lean` — Acyclic edge/component counting, connected-component characterization of `rankForest`, $|L(F)| + 1 = |L(T)| + k$, $|V(F_i)| + 1 \le 2|L(F_i)|$, and $n + 2 \le 2|L(T)| + |U| + k$.

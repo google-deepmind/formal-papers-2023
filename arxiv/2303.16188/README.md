@@ -42,7 +42,7 @@ Papers.arxiv_2303_16188`, contain zero `sorry`s, and are verified under standard
 
 | Module | Contents |
 | --- | --- |
-| `Papers/arxiv_2303_16188.lean` | Top-level umbrella re-exporting all modules below |
+| `Papers/arxiv_2303_16188/` | Top-level umbrella re-exporting all modules below |
 | `Defs.lean` | Hessians, weighted/local norms, Newton decrement, SR-$k$/BFGS measures, greedy coordinates, Assumptions 2.1–2.4, Propositions 2.3 and 2.5 |
 | `Sequences.lean` | Deterministic coupled linear-convergence recurrence (Lemma B.2) and two-stage product helpers |
 | `StochasticSequences.lean` | Stochastic superlinear recurrence (Lemma B.1) and high-probability Markov bound (Lemma D.2) |

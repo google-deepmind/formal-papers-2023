@@ -31,7 +31,7 @@ Formalization notes:
 
 ## Module Structure
 
-- `Papers/arxiv_2304_04028.lean`: root module re-exporting the formalization.
+- `Papers/arxiv_2304_04028/`: root module re-exporting the formalization.
 - `Papers/arxiv_2304_04028/Defs.lean`: open-ball Goldstein `ε`-subdifferential (`goldsteinOpenSubdiff`), compactness, convexity, upper semicontinuity at `ε = 0`, minimum-norm convex-hull selector (`minNormConvHull`), `(δ, G_ε(x))`-stationarity (`IsDeltaGStationary`), Clarke stationarity (`IsClarkeStationary`), and weak upper semismoothness (`IsWeaklyUpperSemismooth`).
 - `Papers/arxiv_2304_04028/LineSearch.lean`: descent direction separation criterion (Lemma 3.1), two-point Mifflin line search (`T-PLS`, Algorithm 1), bracket contraction/convergence and infinitude of upper updates (Lemma 3.2), and finite termination under weak upper semismoothness (Theorem 3.1).
 - `Papers/arxiv_2304_04028/ApproxStationary.lean`: sublevel-set compactness and lower bounds, adaptive reset rule (`appendixAReset`, Remark 4.1 / Appendix A), Algorithm 2 (`DG-SP`), finiteness of active descent steps (Lemma 4.1), and finite termination at a `(δ, G_ε(x))`-stationary point (Theorem 4.2).

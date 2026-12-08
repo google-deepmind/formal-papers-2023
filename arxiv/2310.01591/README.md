@@ -32,7 +32,7 @@ Every compiled mathematical definition, proposition, identity, asymptotic expans
 
 ## Module Map
 
-- [Papers/arxiv_2310_01591.lean](Papers/arxiv_2310_01591/): Top-level module re-exporting all formalization submodules.
+- [Papers/arxiv_2310_01591/](Papers/arxiv_2310_01591/): Top-level module re-exporting all formalization submodules.
 - [Defs.lean](Papers/arxiv_2310_01591/Defs.lean): Definitions of degree, tree-size, size-biased pair, conditional DSPL, cumulative DSPL, moment generating function, moments, and generating function (Eqs. 1–52, A1).
 - [TreeSizeDist.lean](Papers/arxiv_2310_01591/TreeSizeDist.lean): Generating function $H(u)$ via Lambert $W$ (Appendix A, Eqs. A1–A16), moments of $P(S = s)$ (Eqs. 3–5), size-biased distribution $\widehat{P}(S = s)$ (Eqs. 14–17), expected tree counts $N_T(s)$ (Eqs. 33–34), and supercritical–subcritical percolation duality.
 - [InversionDSPL.lean](Papers/arxiv_2310_01591/InversionDSPL.lean): Geometric overall DSPL properties (Eqs. 7–8, 10–12), algebraic power-series inversion via Lambert $W$ and uniqueness of the $c$-independent solution $P(L = \ell \mid S = s)$ (Eqs. 13, 18–24), tail distribution $P(L > \ell \mid S = s)$ (Eq. 32), and mode analysis (Eqs. 25–27).

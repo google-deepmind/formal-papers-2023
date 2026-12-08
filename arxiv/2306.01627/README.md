@@ -10,7 +10,7 @@
 - **arXiv**: [2306.01627v1](https://arxiv.org/abs/2306.01627) (`arXiv:2306.01627v1`)
 - **Read-only source**: `main.tex`,
   `table.tex`
-- **Umbrella target**: `'Papers.arxiv_2306_01627'` ([`Papers/arxiv-2306.01627.lean`](Papers/arxiv_2306_01627/))
+- **Umbrella target**: `'Papers.arxiv_2306_01627'` ([`Papers/arxiv_2306_01627/`](Papers/arxiv_2306_01627/))
 
 ## Source & Attribution
 

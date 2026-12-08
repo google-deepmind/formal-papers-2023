@@ -16,7 +16,7 @@ Lean 4 formalization of Amit Acharya, *A Hidden Convexity in Continuum Mechanics
 
 ## Module Overview
 
-Root umbrella module: `Papers/arxiv_2310_03201.lean` (re-exporting all 16 leaf modules under `namespace Papers.arxiv_2310_03201`).
+Root umbrella module: `Papers/arxiv_2310_03201/` (re-exporting all 16 leaf modules under `namespace Papers.arxiv_2310_03201`).
 
 - `Papers/arxiv_2310_03201/Defs.lean`: Shifted quadratic plus power-law potential calculus (`shiftedPowerPotential`, `shiftedPowerScale`, Euclidean and Frobenius-matrix Fréchet derivatives) and space-time partial derivatives (`spatialPartial`, `timePartial`).
 - `Papers/arxiv_2310_03201/SpaceTimeCalculus.lean`: Temporal and Gauss–Green spatial integration by parts on `MeasureTheory.GaussGreenBundle 3` domains (`integral_neg_mul_timePartial`, `integral_neg_sum_mul_spatialPartial`) and fundamental variational lemmas on $\Omega \times (0, T)$ and $\Omega \times \{0\}$.

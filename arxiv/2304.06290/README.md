@@ -40,7 +40,7 @@ Two statements in the compiled preprint (`Lemma 2.7` and `Lemma 3.3(1)`) contain
 
 ## Module Map
 
-- `Papers/arxiv_2304_06290.lean`: top-level umbrella re-exporting all modules below.
+- `Papers/arxiv_2304_06290/`: top-level umbrella re-exporting all modules below.
 - `Papers/arxiv_2304_06290/Defs.lean`: graph classes $\mathbb{G}_{n,\alpha}$ (`IsInG`), $\mathbb{B}_n$ (`IsInB`), spectral-radius minimizers (`IsMinimizerInG`, `IsMinimizerInB`), ceiling arithmetic (Remark 4.5), and the bicyclic families $P(m,p,q)$ (`thetaBicyclic`), $C(m,q)$ (`coalescedCycles`), and $B(m,p,q)$ (`dumbbellBicyclic`) (Definition 3.1).
 - `Papers/arxiv_2304_06290/Independence.lean`: independence bounds for trees, unicyclic graphs, paths, and cycles, and exact independence numbers of $C(m,q)$, $B(m,p,q)$, and $P(m,p,q)$ (Lemma 4.3).
 - `Papers/arxiv_2304_06290/Preliminaries.lean`: Perron–Frobenius (Lemma 2.1), Cauchy interlacing (Lemma 2.2), edge deletion (Lemma 2.3), join upper bound (Theorem 2.4), edge rotation (Lemma 2.6), repaired vertex splitting at a cut edge (Lemma 2.7), and the counterexample for the literal Lemma 2.7 text (`lem27_without_cut_edge_counterexample`).

@@ -28,7 +28,7 @@ During formalization of `main.tex` (`arXiv:2311.15818v2`), five minor statement 
 
 ## Module Structure
 
-All paper-specific results live in `Papers/arxiv-2311.15818/` and are re-exported by [`Papers/arxiv-2311.15818.lean`](Papers/arxiv_2311_15818/):
+All paper-specific results live in `Papers/arxiv-2311.15818/` under [`Papers/arxiv_2311_15818/`](Papers/arxiv_2311_15818/):
 
 | Module | Contents |
 | :--- | :--- |

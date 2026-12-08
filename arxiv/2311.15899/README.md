@@ -26,7 +26,7 @@ proof formalization, while the mathematical lower bound used there to warm-start
 ## Module Overview
 
 All declarations live in `namespace Papers.arxiv_2311_15899` and are re-exported by
-`Papers/arxiv_2311_15899.lean`. Upstream carriers and lemmas reused directly include
+`Papers/arxiv_2311_15899/`. Upstream carriers and lemmas reused directly include
 `Mathlib.Combinatorics.SimpleGraph.{Acyclic,Clique,CycleGraph,Dart,DegreeSum,Metric,Walk.Chord}`,
 `PaperLib.Combinatorics.SimpleGraph.SmallInducedCycle` (`SimpleGraph.HasInducedCycle`), and
 `CslibFrontier.Foundations.Combinatorics.SimpleGraph.Metric` (`SimpleGraph.Adj.edist_le_edist_add_one`).

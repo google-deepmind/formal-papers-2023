@@ -30,7 +30,7 @@ Lean 4 formalization of *Distributions of points on non-extensible closed curves
 
 ## Module Inventory
 
-All declarations reside in `namespace Papers.arxiv_2306_10488` and are re-exported by [Papers/arxiv-2306.10488.lean](Papers/arxiv_2306_10488/).
+All declarations reside in `namespace Papers.arxiv_2306_10488` under [Papers/arxiv_2306_10488/](Papers/arxiv_2306_10488/).
 
 | Module | Contents & Source Correspondence |
 | :--- | :--- |

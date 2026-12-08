@@ -23,7 +23,7 @@ This directory contains a complete, `sorry`-free Lean 4 formalization of Vitalij
 
 | Module | Contents & Main Results |
 |:--- |:--- |
-| `Papers.arxiv_2309_11990` (`../arxiv-2309.11990.lean`) | Umbrella module exporting the complete formalization |
+| `Papers.arxiv_2309_11990` (`Papers/arxiv_2309_11990/`) | Umbrella module exporting the complete formalization |
 | `Defs.lean` | Kannan–Rajagopalan countability and $G_\delta$ theorems (`countable_of_isScatteredSpace_real`, `isGδ_of_isScatteredSpace_real`); Sorgenfrey compact/$\sigma$-compact/Lindelöf/separable API (`SorgenfreyLine.isSigmaCompact_iff_countable`, `SorgenfreyLine.not_sigmaCompactSpace`); `HattoriSpace A` carrier, neighborhood bases, comparison maps, and separation/Lindelöf/separable instances |
 | `Subspaces.lean` | Extreme cases $H(\emptyset) \simeq_t \mathbb{R}_\ell$ (`homeomorphSorgenfreyLine`, `not_sigmaCompactSpace_empty`) and $H(\mathbb{R}) \simeq_t \mathbb{R}$ (`homeomorphReal`, `instSigmaCompactSpaceUniv`); Lemma 2.1 subspace topologies (`induced_ofReal_eq_of_subset`, `induced_ofSorgenfrey_eq_of_subset_compl`); Remark 2.7 nowhere-dense invariance (`isNowhereDense_ofReal_image_iff`) |
 | `Characterizations.lean` | Section 3 (a) equivalence `IsSigmaCompact ↔ Descriptive.IsBoldfaceSigma0 2` (`isSigmaCompact_of_isBoldfaceSigma0_two`, `isBoldfaceSigma0_two_of_isSigmaCompact`, `HattoriSpace.isSigmaCompact_iff_isBoldfaceSigma0_two`); Proposition 1.1 (`countable_and_isNowhereDense_of_sigmaCompactSpace`); Proposition 2.2 (`sigmaCompactSpace_of_countable_isGδ`, `sigmaCompactSpace_of_countable_isClosed`); Corollary 2.3 (`sigmaCompactSpace_of_countable_isScatteredSpace`); Theorem 2.4 five-way characterization (`tfae_sigmaCompactSpace`) |

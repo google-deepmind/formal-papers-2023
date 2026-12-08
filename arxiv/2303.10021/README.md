@@ -10,7 +10,7 @@ Lean 4 (`v4.36.0`, `module` system) formalization of:
 
 ## Scope
 
-- All declarations reside inside `namespace Papers.arxiv_2303_10021` and are exported through [`Papers/arxiv-2303.10021.lean`](Papers/arxiv_2303_10021/).
+- All declarations reside inside `namespace Papers.arxiv_2303_10021` under [`Papers/arxiv_2303_10021/`](Papers/arxiv_2303_10021/).
 - Every theorem is proved completely with zero `sorry` placeholders under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) and zero custom axioms.
 - Stochastic-geometry models are formalized directly on canonical Poisson point processes (`TauCeti.Probability.PointProcess.Poisson`, `PaperLib.Probability.StochasticGeometry.CampbellMecke`), exponential and gamma distributions (`TauCeti.Probability.Distributions`), and special functions (`PaperLib.Analysis.SpecialFunctions.LambertW`, `PaperLib.Analysis.SpecialFunctions.UpperIncompleteGamma`).
 

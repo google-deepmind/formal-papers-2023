@@ -47,7 +47,7 @@ In `Papers.arxiv_2311_03398.integral_prod_sin_cos_eq` (Theorem 6), the missing f
 
 ## Module Overview
 
-- `Papers/arxiv_2311_03398.lean`: root module re-exporting the formalization.
+- `Papers/arxiv_2311_03398/`: root module re-exporting the formalization.
 - `Papers/arxiv_2311_03398/TargetSum.lean`: definitions of $T(X_n)$ (`targetSum`) and $T_{e,m}(X_n)$ (`evenPosTargetSum`), worked examples, and index-swap invariance (`targetSum_swap_zero`, Theorem 1).
 - `Papers/arxiv_2311_03398/GeneralizedWerner.lean`: trigonometric orthogonality and parity integrals, Lemma 2 (`integral_sum_cos_eq_targetSum_mul_pi`), Lemma 3 (`prod_cos_eq_sum_cos`), and Lemma 4 ("Generalized Werner's formula", `generalized_werner_formula`).
 - `Papers/arxiv_2311_03398/TrigIntegrals.lean`: Theorem 5 (`targetSum_eq_integral_prod_cos`), Theorem 6 (`integral_prod_sin_cos_eq`), concrete evaluations, and the Theorem 6 counterexample (`theorem6_literal_counterexample`).

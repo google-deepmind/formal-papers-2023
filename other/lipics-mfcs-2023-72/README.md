@@ -18,7 +18,7 @@ All declarations are proved unconditionally under standard Lean axioms (`propext
 
 ## Architecture and Module Summary
 
-- `lipics-mfcs-2023-72.lean`: root export module for `Papers.lipics_mfcs_2023_72`.
+- `Papers/lipics_mfcs_2023_72/`: root export module for `Papers.lipics_mfcs_2023_72`.
 - [OBDD.lean](Papers/lipics_mfcs_2023_72/OBDD.lean): ordered binary decision diagrams (`π`-OBDDs) built directly on `Cslib.BranchingPrograms.BranchingProgram`, fooling-set lower bounds (`OBDD.card_le_size_of_fooling`), pullback/renaming, and linear-size OBDD constructions for conjunctions and clauses (Proposition 16).
 - [OBDDProof.lean](Papers/lipics_mfcs_2023_72/OBDDProof.lean): `OBDD(∧, reordering)` and `π-OBDD(∧)` proof systems (Definition 3), size, depth, tree-like predicate, clause tracking (`OBDDRefutation.nodeClauses`), soundness (`OBDDRefutation.not_satisfiable`), variable renaming (`OBDDRefutation.renamePi`), and pullback (`OBDDRefutation.pullback`).
 - [Pebbling.lean](Papers/lipics_mfcs_2023_72/Pebbling.lean): pebbling CNF formulas `Peb(G)` over `Cslib.Logic.PL.CNF` (Definition 4), topological sorting, unsatisfiability (`pebblingCNF_unsat`), caterpillar tree-like `π-OBDD(∧)` refutations of size `≤ 7 * |V|²` and depth `|V|` (Lemma 5), and minimal unsatisfiability for unique-sink DAGs (Lemma 8).

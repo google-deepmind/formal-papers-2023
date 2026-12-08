@@ -28,7 +28,7 @@ FMAS 2023). Every result is proved unconditionally under standard Lean axioms (`
 ## Module Structure
 
 All declarations live inside `namespace Papers.arxiv_2311_09787` and are re-exported by
-[`Papers/arxiv_2311_09787.lean`](Papers/arxiv_2311_09787/):
+[`Papers/arxiv_2311_09787/`](Papers/arxiv_2311_09787/):
 
 - [`LTL.lean`](Papers/arxiv_2311_09787/LTL.lean): Three-valued `TransitionModel` (`def:kripke`), LTL syntax `Formula`
   (`def:LTL`), AST size / operator count / closure (`closure`), `Literal` and consistent literal

@@ -21,7 +21,7 @@ Lean 4 formalization of *Spinor representation in isotropic 3-space via Laguerre
 
 ## Module Map
 
-- [`Papers/arxiv_2303_13677.lean`](Papers/arxiv_2303_13677/): Top-level umbrella importing all 14 modules below.
+- [`Papers/arxiv_2303_13677/`](Papers/arxiv_2303_13677/): Top-level umbrella importing all 14 modules below.
 - [`WirtingerCalculus.lean`](Papers/arxiv_2303_13677/WirtingerCalculus.lean): Complexified Wirtinger calculus (`wDz`, `wDzBar`), complex Minkowski inner product `complexMinkowskiInner`, `ℂ`-valued calculus helpers, and product/conjugation identities.
 - [`EuclideanLaguerre.lean`](Papers/arxiv_2303_13677/EuclideanLaguerre.lean): Section 2.1 — Laguerre geometry of Euclidean 3-space `E³ = ⟨p_E⟩^⊥ ⊂ L⁴`, affine lightcones, oriented spheres and planes, affine null lines `AffineNullLine`, contact elements, unit normals, frontal/front equivalence (Definition 2.2), and origin-fixing isometries in `O(3, 1)`.
 - [`IsotropicLaguerre.lean`](Papers/arxiv_2303_13677/IsotropicLaguerre.lean): Section 2.2 (part 1) — Laguerre geometry of isotropic 3-space `I³ = ⟨p⟩^⊥ ⊂ L⁴`, direct-sum projection `projI`, isotropic spheres and cylinder limit, spacelike and vertical lightlike planes, unit normals (Proposition 2.7), Assumption 2.8 non-degeneracy, lightlike Gauss map orthogonality (Lemma 2.9), and transitivity of origin-fixing isometries on spacelike planes through the origin (Lemma 2.10 in `SO(3, 1)`).

@@ -49,7 +49,7 @@ Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) on canonical `Mathli
 
 ### Paper Modules (`namespace Papers.arxiv_2310_04103`)
 
-- `Papers/arxiv-2310.04103.lean`: Umbrella entry point re-exporting all eight paper modules.
+- `Papers/arxiv_2310_04103/`: Umbrella entry point re-exporting all eight paper modules.
 - `Papers/arxiv-2310.04103/Preliminaries.lean`: Section 2 preliminaries (Definition 2.1, Theorems
   2.2–2.3, Lemmas 2.4–2.5, Remark 2.6, Lemma 2.7, Corollary 2.8, Equations (1)–(2), and Theorems
   2.9 and 2.11).

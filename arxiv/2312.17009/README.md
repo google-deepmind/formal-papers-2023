@@ -151,7 +151,7 @@ Note two documented mathematical caveats relative to the compiled LaTeX source (
 
 | Module | Paper Sections | Contents |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2312_17009.lean` | Umbrella | Re-exports all 11 paper modules |
+| `Papers/arxiv_2312_17009/` | Umbrella | Re-exports all 11 paper modules |
 | `Papers/arxiv_2312_17009/QReal.lean` | §§1.2, 2.1, 2.2 | $[n]_q$, $[x]_q$ formal power series, Farey/continued-fraction recurrence, golden & silver expansions |
 | `Papers/arxiv_2312_17009/ModularInvariance.lean` | §§2.1, 2.2 | $\mathrm{PSL}(2,\mathbb{Z})$ action $(R_q, S_q, T_q)$, Burau/matrix invariants, modular invariance of $[x]_q$ |
 | `Papers/arxiv_2312_17009/GapTheorem.lean` | §2.3 | Gap theorem (`Theorem 2.4`) sharp interval characterization + $\sqrt{2}$ counterexample |

@@ -60,7 +60,7 @@ The notes below record mathematical discrepancies identified in the compiled LaT
 
 ## Overview
 
-This formalization covers all definitions, remarks, lemmas, propositions, theorems, and corollaries of Sections 2–7 of `arXiv:2309.01759v3` inside `namespace Papers.arxiv_2309_01759`, exported through [Papers/arxiv_2309_01759.lean](Papers/arxiv_2309_01759/). All theorems are proved unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
+This formalization covers all definitions, remarks, lemmas, propositions, theorems, and corollaries of Sections 2–7 of `arXiv:2309.01759v3` inside `namespace Papers.arxiv_2309_01759`, exported through [Papers/arxiv_2309_01759/](Papers/arxiv_2309_01759/). All theorems are proved unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
 The paper investigates the quantitative relationship between the power bound
 $$M(A) = \sup_{n \ge 0} \lVert A^n \rVert$$

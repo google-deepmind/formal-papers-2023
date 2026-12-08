@@ -24,7 +24,7 @@ Lean 4 formalization of Duc Hoan Nguyen, Werner Zellinger, and Sergei V. Perever
 
 | Module | Source Section | Contents |
 | :--- | :--- | :--- |
-| [`Papers/arxiv_2308_07887.lean`](Papers/arxiv_2308_07887/) | Umbrella | Re-exports all modules in `Papers.arxiv_2308_07887`. |
+| [`Papers/arxiv_2308_07887/`](Papers/arxiv_2308_07887/) | Umbrella | Re-exports all modules in `Papers.arxiv_2308_07887`. |
 | [`Defs.lean`](Papers/arxiv_2308_07887/Defs.lean) | Sec. 2–4 | `popCovOp`, `empCovOp`, `empRHS`, `lavrentievEstimator`, `genRegEstimator`, `approxBar`, `christoffelFun`, `supChristoffelFun`, `bnAux`, `upsilonAux`, `xiRatioOpNorm`, `IsRegularizationFilter`, `HasQualification`, `CoversIndexFun`, `ClassFIndexFun`, `KernelSourceCondition`. |
 | [`SpectralFilters.lean`](Papers/arxiv_2308_07887/SpectralFilters.lean) | Sec. 2, 3, 5, 6 | Real Hilbert-space Löwner–Heinz (`rpow_le_rpow_real`) and Cordes (`norm_rpow_comp_rpow_le_real`) inequalities, operator monotone/concave properties, `Lemma 3` (`sup_regResidual_mul_le`), `Lemma 5` (`supChristoffelFun_le_of_kernelSourceCondition`), filter resolvent inequalities, and `iteratedLavrentievFilter`. |
 | [`Concentration.lean`](Papers/arxiv_2308_07887/Concentration.lean) | Sec. 2, 4 | Population equation `(2.1)` (`popCovOp_beta_eq_popCovOp_one`), `Lemma 2` (`huang_two_sample_concentration`), repaired `Lemma 1` (`resolvent_empirical_residual_concentration`), empirical covariance concentration `(4.5)`–`(4.6)` for `0 < δ ≤ 1`, and resolvent perturbation bounds `(4.7)`–`(4.8)`. |

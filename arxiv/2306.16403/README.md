@@ -79,7 +79,7 @@ The notes below record five mathematical statement discrepancies identified in t
 
 ## Scope
 
-All declarations reside in `namespace Papers.arxiv_2306_16403` (exported via `Papers/arxiv_2306_16403.lean`) and are proved under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero custom axioms, zero external megatheorems, and zero unproved conjecture or preprint hypotheses.
+All declarations reside in `namespace Papers.arxiv_2306_16403` (exported via `Papers/arxiv_2306_16403/`) and are proved under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero custom axioms, zero external megatheorems, and zero unproved conjecture or preprint hypotheses.
 
 Every compiled mathematical definition, lemma, proposition, theorem, corollary, and proof argument in `rev_bernoulli_dependentspatialsprocesses.tex` is formalized on `Mathlib`, `TauCeti`, and `PaperLib` measure-theoretic and probabilistic carriers (`MeasureTheory.condExp`, `MeasureTheory.lpNorm`, `ProbabilityTheory.HasSubgaussianMGF`, Azuma–Hoeffding, and Rio's Marcinkiewicz–Zygmund martingale inequality):
 
@@ -103,4 +103,4 @@ Every compiled mathematical definition, lemma, proposition, theorem, corollary, 
 | `Papers/arxiv_2306_16403/Discussion.lean` | Exact polynomial-rate tightness (Remark 3), multiparameter martingale hierarchy and `(F4)` (Section 3.1), causal 1D Bernoulli coupling (Section 3.2), and Dedecker projective criterion bounds (Section 3.3). |
 | `Papers/arxiv_2306_16403/StationaryWitness.lean` | Shift-stationary `1`-dependent moving-average random field `movingAvgLatticeField` on $\mathbb{Z}^d$ over `latticeMeasure`, proving positive covariance, positive cube partial-sum norms, and joint instantiation of Theorem 1 and Corollary 2. |
 | `Papers/arxiv_2306_16403/Counterexamples.lean` | Compiling counterexamples on genuine probability spaces for each item recorded in `## Formalization Notes`. |
-| `Papers/arxiv_2306_16403.lean` | Root umbrella re-exporting all modules above. |
+| `Papers/arxiv_2306_16403/` | Root umbrella re-exporting all modules above. |

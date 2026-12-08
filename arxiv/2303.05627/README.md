@@ -35,7 +35,7 @@ All hypotheses of the main theorems are jointly instantiated on non-degenerate o
 
 | Module | Role & Key Declarations |
 | :--- | :--- |
-| [`../arxiv-2303.05627.lean`](Papers/arxiv_2303_05627/) | Umbrella re-exporting all 17 paper modules in `Papers.arxiv_2303_05627`. |
+| [`Papers/arxiv_2303_05627/`](Papers/arxiv_2303_05627/) | Umbrella re-exporting all 17 paper modules in `Papers.arxiv_2303_05627`. |
 | [`Defs.lean`](Papers/arxiv_2303_05627/Defs.lean) | `unitOpenCube`, `unitClosedCube`, `interiorCube`, `phiScaled`, `phiTensorScaled`, `waveletKernelZ`, `waveletKernelFin`, `tensorKernelZ`, `tensorKernelFin`, `kernelSqIntegral`, `kernelFinSqIntegral`. |
 | [`Estimators.lean`](Papers/arxiv_2303_05627/Estimators.lean) | `marginalEmpCdf`, `marginalEmpSumLit`, `hatEstimatorZ`, `tildeEstimatorZ`, `hatEstimatorFin`, `tildeEstimatorFin`, `hatEstimatorLit`, `tildeAlpha`, `hatAlpha`, `estRn`, `estDn`, `estBn`, `hatEstimatorZ_sub_eq`, `rateSeq`. |
 | [`Hypotheses.lean`](Papers/arxiv_2303_05627/Hypotheses.lean) | `WaveletH1`, `WaveletH2`, `WaveletH1.exists_waveletH2`, `WaveletH3`, `WaveletH3Fin`, `kernelSqIntegral_bounds`, `ResolutionH4`, `HasPolyReproduction`, `Condition1N`, `IsCopulaDensity`, `InBesovInfInf`, `copulaSupNorm`. |

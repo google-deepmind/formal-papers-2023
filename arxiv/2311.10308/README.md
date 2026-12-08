@@ -18,7 +18,7 @@ Every compiled result from `main.tex` (`arXiv:2311.10308v3`) is formalized in `n
 
 ## Module Map
 
-- `Papers/arxiv_2311_10308.lean`: umbrella export module.
+- `Papers/arxiv_2311_10308/`: umbrella export module.
 - `Papers/arxiv_2311_10308/Defs.lean`: Section 1–2 definitions, basic rainbow bounds, Theorem 2.1, isolated involutions (on `Group.IsInvolution`), maximal abelian subgroups, and `CG(Γ)` / `CG(Γ, X)`.
 - `Papers/arxiv_2311_10308/Multipartite.lean`: Theorem 2.2 for complete `k`-partite graphs (`k ≥ 3`) and regime witnesses.
 - `Papers/arxiv_2311_10308/AtMostThree.lean`: Theorem 3.1, Theorem 3.2, Theorem 3.6, and Corollary 3.7 (Corollary 2).

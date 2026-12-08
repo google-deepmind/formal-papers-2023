@@ -10,7 +10,7 @@ All definitions, necessary and sufficient thermodynamic positive-definiteness bo
 
 ## Module Map
 
-- [`Papers/arxiv_2309_04512.lean`](Papers/arxiv_2309_04512/) — Top-level entry point re-exporting all submodules under `namespace Papers.arxiv_2309_04512`.
+- [`Papers/arxiv_2309_04512/`](Papers/arxiv_2309_04512/) — Top-level entry point re-exporting all submodules under `namespace Papers.arxiv_2309_04512`.
 - [`Papers/arxiv_2309_04512/KelvinPolarBasics.lean`](Papers/arxiv_2309_04512/KelvinPolarBasics.lean) — Section 1 (Equations (1)–(8): 3D Kelvin representation, isotropic Lamé relations, triclinic necessary bounds, weighted and equal-modulus Lekhnitskii Poisson-ratio sum bounds, and 3D orthotropic bounds) and Section 2a (Equations (9)–(11): 2D Kelvin notation, Frobenius inner-product isometry, polar representation of planar stiffness/compliance tensors, converse polar invariant formulas, and polar material-symmetry predicates).
 - [`Papers/arxiv_2309_04512/PolarBounds.lean`](Papers/arxiv_2309_04512/PolarBounds.lean) — Section 2b (Equations (12)–(18): polar strain energy density, frame-invariant universal positivity equivalence, reduction of the directional trigonometric quadratic form to explicit necessary and sufficient polar-invariant inequalities, and positivity of isotropy invariants).
 - [`Papers/arxiv_2309_04512/TechnicalBounds.lean`](Papers/arxiv_2309_04512/TechnicalBounds.lean) — Section 3 (Equations (19)–(35): polar compliance representation, determinant identity via invariant `c₁`, Cartesian and Sylvester leading-principal-minor bounds, technical-constant compliance matrix `[S]` with mutual-influence reciprocity, invariant/Sylvester/practical laboratory bounds, and counterexamples for Equations (24) and (25)).

@@ -113,7 +113,7 @@ as non-rigorous numerical evidence) is non-formalized numerical speculation.
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2305_15356.lean` | Root export importing all 17 leaf modules |
+| `Papers/arxiv_2305_15356/` | Root export importing all 17 leaf modules |
 | `Papers/arxiv_2305_15356/Defs.lean` | Planar bridges, Kaden & time-zero objects, Biot–Savart, moments, weak steady Euler, slit fluxes |
 | `Papers/arxiv_2305_15356/SlitPolarCoords.lean` | Slit geometry, $\nabla^\perp \chi$ test fields, polar 1-forms, annulus polar change of variables |
 | `Papers/arxiv_2305_15356/SlitGreenTheorem.lean` | Slit annulus divergence theorem (`integral_annulus_pointwiseDiv_eq`) and circular $L^1$/$L^2$ bounds |

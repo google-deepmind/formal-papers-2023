@@ -68,7 +68,7 @@ All items below refer to the source preprint of Wolfdieter Lang, *"Cantor's List
 
 ## Module Map
 
-- [Papers/arxiv_2307_10645.lean](Papers/arxiv_2307_10645/) — root export importing all 12 submodules.
+- [Papers/arxiv_2307_10645/](Papers/arxiv_2307_10645/) — root export importing all 12 submodules.
 - [Height.lean](Papers/arxiv_2307_10645/Height.lean) — Section 1 Eqs. (1)–(3) (`cantorK`, `cantorHeightPoly`, `cantorHeight`, `cantorPolySet`, `cantorRealDegreeSet`, `cantorRealSet`, `phiCount`, `phiTotal`), finiteness, countability (`countable_real_algebraic`), and height-degree bijection (`exists_cantor_height_bijection`).
 - [Descartes.lean](Papers/arxiv_2307_10645/Descartes.lean) — Remark (b) Descartes' rule of signs (`descartes_pos_le`, `descartes_pos_even_sub`, `descartes_neg_le`, `descartes_neg_even_sub`), complex conjugate pairing (`complex_conj_isRoot_iff`, `even_natDegree_sub_roots_card`), Example 2(iii) constant-term sign-flip theorem (`roots_pos_countP_eq_one_of_leading_pos_eval_zero_neg`), and cubic `remarkBPoly` (`remarkBPoly_eq_factor`, `remarkBPoly_ne_printed_factor`).
 - [DegreeQuadratic.lean](Papers/arxiv_2307_10645/DegreeQuadratic.lean) — Remark (c) (`k = 1`, `n = 1` and `n ≥ 2`), Remark (d)(i) (`k = 2`, `a₁ = 0`, squarefree-kernel condition, `q = 2` and `q = 13` examples), and Remark (d)(ii) (Eq. (4) quadratic theory `quadCandPoly`, `quadDiscrim`).

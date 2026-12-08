@@ -139,7 +139,7 @@ The following minor typographical slips in `main.tex` (`arXiv:2302.10562v5`) do 
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2302_10562.lean` | Public re-export umbrella for all 7 modules. |
+| `Papers/arxiv_2302_10562/` | Public re-export umbrella for all 7 modules. |
 | `MarketParams.lean` | 20-field `MarketParams`, `TransmPlan`, `MarketVars`, `MarketDuals` (`AddCommGroup`, `Module ℝ`), policy transformations (`applyVREIncentive`, `applyVREIncentivePct`, `withCarbonTax`, `withBudgets`), `SimpleGraph` line topology (`installedLineGraph`, `expandedLineGraph`), `netOutflow` divergence theorem, demand surplus, welfare objectives (`lowerWelfare`, `centralWelfare`, `upperWelfare`), standing predicates, and `Fin 3` witnesses. |
 | `CentralPlanning.lean` | Section 2.1 centralized constraints and `IsCentralOptimal`, conservation `totalDemand_eq_totalGen_of_isLowerFeasible`, polyhedrality & convexity (`convex_isCentralFeasible`), Frank–Wolfe attainment (`exists_isLowerMax_of_feasible`, `exists_isCentralOptimal`), budget monotonicity, carbon-tax suppression bound, and `Fin 2` expansion-gain witness. |
 | `LowerLevelKKT.lean` | Lower-level optimality `IsLowerOptimal`, amended first-order KKT predicates (`IsDualNonneg`, `IsLowerCompSlack`, `IsLowerStat`, `IsLowerKKT`), ramping telescoping (`sum_ramp_telescoping`), and direct KKT sufficiency (`IsLowerKKT.isLowerOptimal`). |

@@ -96,7 +96,7 @@ General digraph domination and conjecture definitions live in `PaperLib/`, while
   Section 4 cluster reduction and heavy–light arc dichotomy (Lemma 4.2, Conjecture 4.4, Conjecture 4.5, three-way `TFAE`, Section 4 Claim 1, Section 4 Claim 2, Section 4 Claim 3).
 - `Papers/arxiv_2307_04446/ConjectureEquivalence.lean`:
   Section 4 main induction proving `Papers.arxiv_2307_04446.nguyenScottSeymourConjecture_of_elZaharErdosConjecture` and full equivalence `Papers.arxiv_2307_04446.elZaharErdosConjecture_iff_nguyenScottSeymourConjecture`.
-- `Papers/arxiv_2307_04446.lean`:
+- `Papers/arxiv_2307_04446/`:
   umbrella module exporting all paper declarations and documenting complete source correspondence.
 - `## Formalization Notes`:
   documentation of source statement discrepancies with compiling Lean counterexamples and sharp amended bounds.

@@ -28,7 +28,7 @@ The concluding open problem (Question 9.3, `main.tex:2387-2394`, asking for a cl
 
 ### Paper Formalization (`Papers.arxiv_2302_14481`)
 
-* `Papers.arxiv_2302_14481` (`Papers/arxiv_2302_14481.lean`) — root export module.
+* `Papers.arxiv_2302_14481` (`Papers/arxiv_2302_14481/`) — root export module.
 * `Papers.arxiv_2302_14481.Defs` (`Papers/arxiv_2302_14481/Defs.lean`) — digit alphabet `Fin η.maxImageLen`, `digitZero`, `digitOne`, automata `letterAutomaton` ($\mathcal{A}_{\eta,a}$) and `twoSidedAutomaton` ($\mathcal{A}_{\eta,b|a}$), left/two-sided actions (`expandLeft`, `expandTwoSided`), periodic points (`IsRightPeriod`, `IsLeftPeriod`, `IsTwoSidedPeriod`, minimal period `twoSidedPeriod`), `IsGrowingSeed`, and `existsUnique_twoSidedPeriod_of_seed` (Sections 2 & 6).
 * `Papers.arxiv_2302_14481.AutomatonTail` (`Papers/arxiv_2302_14481/AutomatonTail.lean`) — `admissibleDigits`, Lemmas 3.6, 3.8, and 3.9 (`admissibleSeq_eval_take`, `exists_isLetterAdmissibleSeq_of_mem_accepts`, `existsUnique_admissibleSeq_prefix_iterWord`), `\tail` (`tailSeq`, `tail`), and Lemmas 3.11–3.12 (`letterAutomaton_eval_tail`, `tail_eq_iff`, `tail_lex_iff_lt`) (Section 3.1).
 * `Papers.arxiv_2302_14481.PeriodicDT` (`Papers/arxiv_2302_14481/PeriodicDT.lean`) — generalized Dumont–Thomas theorems for right-infinite and left-infinite periodic points (Theorems 4.1–4.2: `existsUnique_dumontThomas_right_period`, `existsUnique_dumontThomas_left_period`).

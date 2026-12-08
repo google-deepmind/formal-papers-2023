@@ -18,7 +18,7 @@ Lean 4 formalization of Stanislav Hronek and Radek Suchánek,
 
 ## Scope & Verification Summary
 
-- **Axioms**: Every theorem in `Papers/arxiv_2305_03579.lean` and its 11 submodules is proved
+- **Axioms**: Every theorem in `Papers/arxiv_2305_03579/` and its 11 submodules is proved
   under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with no additional
   axioms.
 - **Coverage**: All compiled definitions, constructions, lemmas, propositions, corollaries, and
@@ -42,7 +42,7 @@ Lean 4 formalization of Stanislav Hronek and Radek Suchánek,
 ## Module Structure
 
 All declarations live in `namespace Papers.arxiv_2305_03579` and are re-exported by
-[`Papers/arxiv_2305_03579.lean`](Papers/arxiv_2305_03579/):
+[`Papers/arxiv_2305_03579/`](Papers/arxiv_2305_03579/):
 
 | Module | Main Contents & Paper Correspondence |
 | :--- | :--- |

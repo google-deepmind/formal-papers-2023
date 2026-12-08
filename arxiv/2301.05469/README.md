@@ -53,7 +53,7 @@ Specifically, the formalization establishes:
 | `Papers/arxiv_2301_05469/WitComparison.lean` | Section III.D (Eqs. 19–23) | `gammaOptimalAirs`, `gammaMidAirs`, `gammaOptimalAirs_div_gammaMidAirs_eq`, `gammaOptimalAirs_div_gammaMidAirs_ge`, `witMidHighSnrBoundLimit_strictMono_Ct`, `witMidHighSnrBoundLimit_strictAnti_Ca`, `gammaOptimalAirs_div_gammaPassive_eq`, `gammaOptimalAirs_div_gammaPassive_ge`, `witPassiveLowerBound_strictAnti_Np` |
 | `Papers/arxiv_2301_05469/WptOptimization.lean` | Section IV (Prop. 2, Eqs. 26–33) | `powerOpt_eq_effectiveGainF`, `hasDerivAt_powerOptReal`, `powerOpt_deriv_paperEq_counterexample`, `wptOptimalIndex`, `powerOpt_strictMono`, `powerOpt_le_powerOpt_J`, `tendsto_powerOpt_ratio_of_one_lt`, `tendsto_powerOpt_one_ratio`, `powerOpt_asymptotic_one_paperEq_counterexample`, `powerOpt_isBigO`, `powerOptimalAirs_div_powerMidAirs_eq`, `wptMidResidualRho1_paperEq_counterexample`, `powerOptimalAirs_div_powerPassive_eq`, `wptHighSnrOutperformsAllPassive_iff` |
 | `Papers/arxiv_2301_05469/NumericalValidation.lean` | Section V | Section V simulation constants, `sim_case1_holds`, `sim_wit_wpt_optimal_indices_differ_Np100`, `sim_wit_beats_mid_and_allPassive_Np100`, `sim_wpt_beats_mid_and_allPassive_Np100`, `sim_physical_model_witness_Np100` |
-| `Papers/arxiv_2301_05469.lean` | Umbrella | Public root import re-exporting all nine modules |
+| `Papers/arxiv_2301_05469/` | Umbrella | Public root import re-exporting all nine modules |
 
 ## Formalization Notes
 

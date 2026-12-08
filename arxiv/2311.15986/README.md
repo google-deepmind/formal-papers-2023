@@ -207,7 +207,7 @@ and sharp amended theorems.
 
 | Module | Purpose | Lines |
 |:--- |:--- | ---: |
-| `Papers/arxiv_2311_15986.lean` | Root umbrella module | 78 |
+| `Papers/arxiv_2311_15986/` | Root umbrella module | 78 |
 | `Papers/arxiv_2311_15986/DegenerationData.lean` | Cut systems, periodic maps, HJ chains, gluing, `∑ d_x = 20` | 1,462 |
 | `Papers/arxiv_2311_15986/RankOneFactorizations.lean` | Rank-one `SL(2, ℤ)` Kodaira & global SW factorizations | 897 |
 | `Papers/arxiv_2311_15986/GenusTwoMCG.lean` | Birman–Hilden presentation of `M₂` & Hurwitz moves | 1,291 |

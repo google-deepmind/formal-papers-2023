@@ -4,7 +4,7 @@
 
 - **Authors**: Michael Bildhauer, Bernhard Farquhar, and Martin Fuchs
 - **Source**: `arXiv:2303.09380v1` (*Archiv der Mathematik*, 2023, DOI `10.1007/s00013-023-01908-4`), formalized from `SmallRemarkBernstein.tex` (Sections 1–3 including Theorem 1.9).
-- **Umbrella module**: `Papers/arxiv_2303_09380.lean` (`Papers.arxiv_2303_09380`)
+- **Package modules**: `Papers/arxiv_2303_09380/` (`Papers.arxiv_2303_09380`)
 
 ## Formalization Notes
 

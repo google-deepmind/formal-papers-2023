@@ -31,7 +31,7 @@ During formalization of `main.tex`, several minor localized inequalities, index/
 
 ## Module Structure & Paper Mapping
 
-Every compiled definition, lemma, theorem, corollary, remark, and application in `main.tex` is formalized in `namespace Papers.arxiv_2303_07348` and re-exported by `Papers/arxiv_2303_07348.lean`:
+Every compiled definition, lemma, theorem, corollary, remark, and application in `main.tex` is formalized in `namespace Papers.arxiv_2303_07348` and re-exported by `Papers/arxiv_2303_07348/`:
 
 | Source Item (`main.tex`) | Module | Lean Declaration(s) |
 |---|---|---|

@@ -62,7 +62,7 @@ All notes below are read against the sole submitted version `arXiv:2303.09980v1`
 
 ## Module Map
 
-All declarations live in `namespace Papers.arxiv_2303_09980`, exported together by [`../arxiv_2303_09980.lean`](Papers/arxiv_2303_09980/):
+All declarations live in `namespace Papers.arxiv_2303_09980`, exported together by [`Papers/arxiv_2303_09980/`](Papers/arxiv_2303_09980/):
 
 | Module | Source Coverage | Key Declarations |
 |:--- |:--- |:--- |

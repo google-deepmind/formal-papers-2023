@@ -25,7 +25,7 @@ Lean 4 formalization of the mathematical definitions, theorems, algorithms, and 
 
 ### Paper Formalization (`Papers/arxiv_2305_10806/`)
 
-1. [`Papers/arxiv_2305_10806.lean`](Papers/arxiv_2305_10806/) — Root module re-exporting all four paper modules.
+1. [`Papers/arxiv_2305_10806/`](Papers/arxiv_2305_10806/) — Root module re-exporting all four paper modules.
 2. [`StructuredProjection.lean`](Papers/arxiv_2305_10806/StructuredProjection.lean) — Sections 1 & 2.1:
    - Structured transfer functions `structuredTransfer`, frequency-affine decomposition `freqAffineMatrix`, Petrov–Galerkin projected matrices `projectedK`, `projectedB`, `projectedC`, and affine structure preservation (`projectedK_freqAffineMatrix`, `projectedB_freqAffineMatrix`, `projectedC_freqAffineMatrix`).
    - Proposition 1: algebraic right/left resolvent recovery and subspace interpolation (`structuredTransfer_eq_projected_right`, `structuredTransfer_eq_projected_left`), basis-change gauge invariance (`structuredTransfer_projected_basis_invariant`), complex analyticity and Hermite derivative matching (`structuredTransfer_analyticAt`, `hasDerivAt_structuredTransfer`, `structuredTransfer_hermite_interp_of_ranges`), tangential/bitangential variants (`structuredTransfer_mulVec_eq_projected`, `vecMul_structuredTransfer_eq_projected`, `dotProduct_deriv_structuredTransfer_mulVec_eq_projected`), and `Fin 2` positive/negative sharpness witnesses.

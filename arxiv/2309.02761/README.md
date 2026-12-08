@@ -63,7 +63,7 @@ Every compiled definition, lemma, proposition, remark, theorem, and corollary in
 
 ## Module Structure
 
-- `Papers/arxiv_2309_02761.lean`: Public umbrella re-exporting all submodules.
+- `Papers/arxiv_2309_02761/`: Public umbrella re-exporting all submodules.
 - `Papers/arxiv_2309_02761/Trees.lean`: Ranked trees, ground trees, substitutions, tree homomorphisms, homomorphic images, and tetris-freeness.
 - `Papers/arxiv_2309_02761/WTAh.lean`: `Rule`, `WTAh`, `TAHom`, `PreRun`, eq-restriction, semantics, unambiguity, and regularity predicates.
 - `Papers/arxiv_2309_02761/WTGToWTA.lean`: Equivalence of unconstrained `WTG` and classical `WTA`.

@@ -27,7 +27,7 @@ All formalized definitions and proofs compile cleanly with zero `sorry`s under s
 
 ## Module Map
 
-Root export module: [`Papers/arxiv_2303_02324.lean`](Papers/arxiv_2303_02324/).
+Package modules: [`Papers/arxiv_2303_02324/`](Papers/arxiv_2303_02324/).
 
 | Module | Source section(s) | Key declarations |
 |:--- |:--- |:--- |

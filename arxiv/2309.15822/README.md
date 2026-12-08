@@ -27,7 +27,7 @@ Sections 3.5–3.7 report software testing, numerical MCMC outputs on Foster's c
 
 ## Module Map
 
-- [`Papers/arxiv_2309_15822.lean`](Papers/arxiv_2309_15822/): Root module importing and re-exporting all paper modules.
+- [`Papers/arxiv_2309_15822/`](Papers/arxiv_2309_15822/): Root module importing and re-exporting all paper modules.
 - [`Papers/arxiv_2309_15822/Defs.lean`](Papers/arxiv_2309_15822/Defs.lean): Intervals $(0, 1)$ and $(1/2, 1)$, expected score definitions, and Conditions (a) and (b).
 - [`Papers/arxiv_2309_15822/SymmetricScoring.lean`](Papers/arxiv_2309_15822/SymmetricScoring.lean): Foster's linear scoring rule (Section 1), Question 1 impossibility (Section 2.2), and Question 2 classification and examples (Section 2.3).
 - [`Papers/arxiv_2309_15822/AsymmetricScoring.lean`](Papers/arxiv_2309_15822/AsymmetricScoring.lean): Question 3 classification and examples (Section 2.4) and Question 4 properties (Section 2.5).

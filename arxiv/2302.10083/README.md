@@ -27,7 +27,7 @@ The formalization builds directly on canonical `Mathlib`, `Cslib`, and `CslibFro
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2302_10083.lean` | Root umbrella re-exporting all submodules. |
+| `Papers/arxiv_2302_10083/` | Root umbrella re-exporting all submodules. |
 | `Papers/arxiv_2302_10083/Defs.lean` | Ternary alphabet `Symbol`, `Minterm`, `Minterm.toTerm`, `IsImplicant`, `IsPrimeImplicant` (Defs 1–3), Observation 1, Examples 1–2, `mergeOp`/`reduceOp` (Def 4), base-3 equivalence `rho` (Notation 1). |
 | `Papers/arxiv_2302_10083/ClassicQMC.lean` | Classic QMC (Alg 1), grouping `qmcGroup`, Proposition 1 (`Ω(6^n / n^3)` and sharp `Ω(9^n / n^2)`), Wegener neighbor bound, Section 5 2-bit encoding and first-wildcard uniqueness. |
 | `Papers/arxiv_2302_10083/Circuits.lean` | Boolean circuit gate counters, Alg 2 (`qmcBoolCircuit`), Theorem 1 (`theorem1_qmc_boolean_circuit`), Remark 1, Lemma 1 (`lemma1_mergeAll_equiv`, `lemma1_reduceAll_equiv`, and counterexamples). |

@@ -21,7 +21,7 @@ Lean 4 formalization of Denis Zelent, *"Transitivity of implicative aBE algebras
   "as-is" without warranties of any kind, as set forth in Section 5 (Disclaimer of Warranties and
   Limitation of Liability) of https://creativecommons.org/licenses/by/4.0/legalcode .
 - **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2306_12427/` (together
-  with `Papers/arxiv_2306_12427.lean`, and `README.md`) constitute an AI-generated
+  with `Papers/arxiv_2306_12427/`, and `README.md`) constitute an AI-generated
   formalization adapted from `arXiv:2306.12427v1`, translating the paper's definitions, lemmas, and
   theorems into machine-checked Lean 4 code. No endorsement by or affiliation with Denis Zelent or
   the journal publisher is implied.
@@ -68,4 +68,4 @@ unproven hypotheses:
 | Theorem 1 (transitivity of implicative aBE algebras) | `Papers/arxiv_2306_12427/Transitivity.lean` | `ImplicativeABEAlgebra.isImpTransitive`, `ImplicativeABEAlgebra.imp_eq_one_trans`, `ImplicativeABEAlgebra.le_trans`, `ImplicativeABEAlgebra.toPartialOrder` |
 | Abstract & Introduction consequences (Tarski & commutative BCK algebras) | `Papers/arxiv_2306_12427/Transitivity.lean` | `ImplicativeABEAlgebra.isSupComm`, `ImplicativeABEAlgebra.toBCKAlgebra`, `ImplicativeABEAlgebra.toImplicationAlgebra`, `ImplicativeABEAlgebra.equivImplicationAlgebra` |
 | Infinite non-Boolean model & axiom-sharpness counterexamples | `Papers/arxiv_2306_12427/Models.lean` | `CofiniteSet`, `CofiniteSet.not_exists_bot`, `CofiniteSet.cofiniteNat_strict_three_chain_trans`, `NonTransitiveABE`, `NonAntisymmImplicativeBE`, `LukasiewiczThree` |
-| Paper umbrella | `Papers/arxiv_2306_12427.lean` | Re-exports `Defs`, `Transitivity`, and `Models` |
+| Paper umbrella | `Papers/arxiv_2306_12427/` | Re-exports `Defs`, `Transitivity`, and `Models` |

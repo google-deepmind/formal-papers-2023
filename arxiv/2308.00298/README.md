@@ -51,7 +51,7 @@ This formalization covers all analytical results in Sections 2–4 of `arXiv:230
 
 ## Module Structure
 
-- [`Papers/arxiv_2308_00298.lean`](Papers/arxiv_2308_00298/): Root module re-exporting all formalization components.
+- [`Papers/arxiv_2308_00298/`](Papers/arxiv_2308_00298/): Root module re-exporting all formalization components.
 - [`Papers/arxiv_2308_00298/InfiniteModel.lean`](Papers/arxiv_2308_00298/InfiniteModel.lean): Deterministic infinite-population foraging dynamics, steady states for $0 \le \rho < 1$ and $\rho = 1$, $\rho \to 1^-$ limit, optimality of $\rho = 1$, and boundary derivative saturation (Section 2).
 - [`Papers/arxiv_2308_00298/LinearStability.lean`](Papers/arxiv_2308_00298/LinearStability.lean): Jacobian linearization $A - \nu\sigma^T$, diagonal similarity $Q^{-1}(A - \nu\sigma^T)Q = A - \alpha\alpha^T$, spectral radius bound $< 1$, secular determinant, and eigenvalue interlacing (Section 2.1.2).
 - [`Papers/arxiv_2308_00298/FiniteModel.lean`](Papers/arxiv_2308_00298/FiniteModel.lean): Finite-population discrete simplex state space, binomial-multinomial transition kernel, Perron-Frobenius stationary distribution, geometric convergence, and continuity in $\rho$ (Section 3).

@@ -3,7 +3,7 @@
 > This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
 
 - **Paper**: Sho Kubota, Hiroto Sekido, and Kiyoto Yoshino, *Regular graphs to induce even periodic Grover walks*, `arXiv:2307.13227` (`main.tex`).
-- **Umbrella target**: `Papers.arxiv_2307_13227` (`Papers/arxiv_2307_13227.lean`).
+- **Umbrella target**: `Papers.arxiv_2307_13227` (`Papers/arxiv_2307_13227/`).
 - **Axiom status**: **standard Lean axioms** across all `PaperLib` and `Papers.arxiv_2307_13227` modules — every theorem depends exclusively on `[propext, Classical.choice, Quot.sound]`, with **zero** custom axioms and **zero** `sorry`s.
 - **Namespace convention**: All paper-specific Lean declarations in `Papers/arxiv_2307_13227/*.lean` live inside `namespace Papers.arxiv_2307_13227` (omitted as a prefix below for brevity).
 
@@ -115,7 +115,7 @@ General spectral graph theory and cyclotomic Galois-orbit infrastructure in `Pap
 | `Papers/arxiv_2307_13227/MainTheorem.lean` | Section 4 orbit-count, second-moment, and orbit-balance equations (repaired Equations (6), (7)), smallest-prime-factor equivalence (Equations (8) ↔ (9)), main classification theorem (Theorem 1.1 / Theorem 4.10), non-$3$-divisible corollary, Question 4.11 predicate `SimpleGraph.ExistsTwoMulPeriodicCubicGraph` |
 | `Papers/arxiv_2307_13227/Witnesses.lean` | Concrete benchmarks ($C_6$, $C_{10}$, $K_{3,3}$, `minFac` thresholds), Note 3 refutations on $C_6$ (`5 ≠ 6`, `2 ≠ 3`), complete bipartite $4$-periodicity ($K_{1,1}$ vs $|V|+|W| \ge 3$), disjoint-union periodicity (`G ⊕g H`), hypothesis-sharpness counterexamples ($P_4$, $K_2$, $K_3$, $K_{1,2}$, $C_6 \oplusg C_6$, $C_{10} \oplusg C_{10}$) |
 | `Papers/arxiv_2307_13227/KroneckerBlowUp.lean` | Section 5 Kronecker blow-up $G \otimes J_t$ (`G.comap (Prod.fst : V × Fin t → V)`), spectral lifting, $4s$-periodicity preservation (`1 ≤ s`, `1 ≤ t`), $t = 0$ sharpness refutation, $C_{4s} \otimes J_t$ family and $C_8 \otimes J_2$ non-cycle witness |
-| `Papers/arxiv_2307_13227.lean` | Root umbrella re-exporting all six paper modules |
+| `Papers/arxiv_2307_13227/` | Root umbrella re-exporting all six paper modules |
 
 ---
 

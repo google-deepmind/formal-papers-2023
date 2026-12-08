@@ -34,7 +34,7 @@ All definitions, intermediate claims, auxiliary bounds, and main theorems from t
 
 ## Module Map
 
-- `Papers/arxiv_2309_08703.lean`: Root module re-exporting all formalization components.
+- `Papers/arxiv_2309_08703/`: Root module re-exporting all formalization components.
 - `Papers/arxiv_2309_08703/Defs.lean`: Definitions of the Hankel-oriented greater-than matrix $G_n$ (`greaterThanHankel`), Toeplitz-oriented greater-than matrix $G^{\mathrm{toep}}_n$ (`greaterThanToeplitz`), $\ell_\infty$-unit complex vectors (`IsUnitLInf`), matrix discrepancy with respect to a distribution (`matrixDiscrepancyWrt`), unconditional matrix discrepancy (`matrixDiscrepancy`), boolean sign-vector discrepancy comparison (`booleanMatrixDiscrepancy_le_matrixDiscrepancy`), and exact invariance `matrixDiscrepancy_greaterThanToeplitz_eq`.
 - `Papers/arxiv_2309_08703/UpperBound.lean`: Section 1 upper bound via the skew-Hilbert matrix $H_n$ (`skewHilbertMatrix`), entrywise sign alignment with $G_n$, Titchmarsh's $\pi$-bounded bilinear norm (`skewHilbertMatrix_bilinear_le_pi`), the $\ell_1$-norm lower bound $\|H_n\|_1 \geq 2n(\ln n - 3)$ (`skewHilbertMatrix_l1Norm_ge`), and the explicit upper bound $\mathrm{disc}(G_n) \leq \frac{\pi}{2(\ln n - 3)}$ for $n \geq 21$ (`matrixDiscrepancy_greaterThanHankel_le`).
 - `Papers/arxiv_2309_08703/PreviousDistributions.lean`: Section 1.1 analysis of the Braverman–Weinstein hard distribution $\eta_m$ on $\{0, 1\}^m \times \{0, 1\}^m$ (`bvPMF`), proving $\mathrm{disc}_{\eta_m}(G^{\mathrm{toep}}_{2^m}) \geq c / \sqrt{\ln(2^m)}$ for all $m \geq 4$ (`bvPMF_discrepancy_lower_bound`).

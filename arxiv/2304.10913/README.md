@@ -6,7 +6,7 @@ Lean 4 formalization of Elizabeth L. Mansfield, *On discrete analogues of potent
 
 ## Module Map
 
-* [`Papers/arxiv_2304_10913.lean`](Papers/arxiv_2304_10913/): Top-level library export re-exporting all fifteen modules below.
+* [`Papers/arxiv_2304_10913/`](Papers/arxiv_2304_10913/): Top-level library export re-exporting all fifteen modules below.
 * [`Papers/arxiv_2304_10913/VariationalCalculus.lean`](Papers/arxiv_2304_10913/VariationalCalculus.lean): Section 2 — $SE(2) = SO(2) \ltimes \mathbb{R}^2$ action and prolongations on plane curves, infinitesimal generator table and invariance PDEs, and first- and second-order 1D Noether identities and conservation laws (`\label{InfDefsXiPhi}`–`\label{casexyuxx}`).
 * [`Papers/arxiv_2304_10913/FiniteElement1D.lean`](Papers/arxiv_2304_10913/FiniteElement1D.lean): Section 3 (first half) — 1D partitioned interval meshes, facet jumps, first variation and Finite Element Euler–Lagrange equations, off-shell 1D Finite Element Noether identity, spatial translation linear momentum, and a continuous piecewise-linear ($P_1$) witness.
 * [`Papers/arxiv_2304_10913/Noether3D.lean`](Papers/arxiv_2304_10913/Noether3D.lean): Section 2.1 — $(2+1)$-dimensional variational calculus on `(a, b, t)`, $p$-dimensional Stokes conservation remark, infinitesimal criterion with volume-form divergence, $(2+1)$-dimensional Noether identity and conservation law, area-preserving particle relabelling invariance of $\Delta = x_a y_b - x_b y_a$, and particle-relabelling invariant spatial operators `\label{invDiffOps}` with non-commutativity witness.

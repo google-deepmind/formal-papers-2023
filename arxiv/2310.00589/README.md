@@ -105,7 +105,7 @@ formal counterexamples and exact repairs in `## Formalization Notes`.
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2310_00589.lean` | Paper umbrella re-exporting all six formalization modules |
+| `Papers/arxiv_2310_00589/` | Paper umbrella re-exporting all six formalization modules |
 | `Papers/arxiv_2310_00589/PatternSE.lean` | Structured subspaces $\mathcal{B}_\Lambda$, standard basis $\mathcal{BS}_\Lambda$, uniform cost matrix, Kronecker-delta $\mathfrak{se}(n)$ brackets, and derived distributions $\mathcal{D}^{(i)}$ |
 | `Papers/arxiv_2310_00589/PatternGraph.lean` | Solid/broken pattern graphs $\mathcal{G}(\mathcal{B}_\Lambda)$ (Definition 2.3), $l$-th transitive closures $\mathcal{G}^{(l)}$ (Definition 2.4), graph-to-subspace map $\mathcal{B}(\mathcal{G})$, Appendix Lemmas A.1 and A.2, and graph connectivity equivalence |
 | `Papers/arxiv_2310_00589/BilinearSystems.lean` | Continuous piecewise-$C^1$ matrix ODE trajectories and attainable-set equivalence, Theorem 2.1 (LARC), Proposition 2.1 (with $\mathrm{GL}(1, \mathbb{R})$ counterexample), Definitions 2.1–2.2, and $\mathrm{SE}(n)$ LARC bridges |

@@ -66,7 +66,7 @@ General, paper-independent definitions and textbook results on subexponential pr
 
 ## Paper Module Map (`Papers/arxiv_2308_16727/`)
 
-Root import umbrella: [`Papers/arxiv_2308_16727.lean`](Papers/arxiv_2308_16727/) (`namespace Papers.arxiv_2308_16727`).
+Root import umbrella: [`Papers/arxiv_2308_16727/`](Papers/arxiv_2308_16727/) (`namespace Papers.arxiv_2308_16727`).
 
 | Module | Source Coverage (`main.tex`) | Key Declarations |
 |:--- |:--- |:--- |

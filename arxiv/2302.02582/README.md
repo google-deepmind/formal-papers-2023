@@ -131,7 +131,7 @@ All 14 modules depend strictly on **standard Lean axioms** (`propext`, `Classica
 
 | Module | Coverage |
 |:--- |:--- |
-| `Papers/arxiv_2302_02582.lean` | Root module re-exporting all 14 paper modules |
+| `Papers/arxiv_2302_02582/` | Root module re-exporting all 14 paper modules |
 | `Papers/arxiv_2302_02582/Defs.lean` | Dimensional and dimensionless reaction kinetics, nullclines, equilibria, Jacobians, bifurcation thresholds, PDE and steady-state structures, spectral dispersion quantities, 4D traveling-wave field and wedge sets |
 | `Papers/arxiv_2302_02582/TemporalEquilibria.lean` | §1–§2.1 Allee parameterizations, nondimensionalization (`σ = ab²/d`), $\alpha = 0$ and $\beta = 0$ reductions, full equilibrium classification, Jacobian identities, nonlinear stability and saddle/source instability |
 | `Papers/arxiv_2302_02582/TemporalBifurcation.lean` | §2.2.1 Theorem 1 (saddle-node Sotomayor transversality, supercritical unfolding, branch stability) and §2.2.2 Theorem 2 (unconditional Crandall–Rabinowitz along `axialEquilibrium₂`, predator-nullcline coexistence curve, fixed-point counterexample) |

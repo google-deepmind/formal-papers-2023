@@ -26,7 +26,7 @@ Where a theorem in `arXiv:2301.12329v1` requires an omitted structural hypothesi
 
 ## Module Overview
 
-- **[`Papers/arxiv_2301_12329.lean`](Papers/arxiv_2301_12329/)**: Top-level module re-exporting all five formalization components.
+- **[`Papers/arxiv_2301_12329/`](Papers/arxiv_2301_12329/)**: Top-level module re-exporting all five formalization components.
 - **[`Preliminaries.lean`](Papers/arxiv_2301_12329/Preliminaries.lean)** (Section 2):
   - Subset-restricted strict contour sets (`strictUpperContourSetOn`, `strictLowerContourSetOn`).
   - The $m$-finite intersection property (`HasMFIP`, `HasMFIPOn`) and finite intersection property (`HasFIP`, `HasFIPOn`), equivalence with finite intersections of upper contour sets (Remark 2.2), propagation from $2$-FIP and transitivity (Proposition 2.3, Corollary 2.4), and separation examples (Examples 2.5 and 2.6).

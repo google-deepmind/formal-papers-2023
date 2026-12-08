@@ -14,7 +14,7 @@
 
 ## Overview
 
-This directory contains a complete Lean 4 formalization of Mihailo Stojnic, *Generic proving of replica symmetry breaking* (`arXiv:2311.18106v1`), inside `namespace Papers.arxiv_2311_18106` and exported via `Papers/arxiv_2311_18106.lean`. Every definition, observation, theorem, and corollary in `genprovrsb.tex` is proved from first principles under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with no unproved obligations and no external axioms.
+This directory contains a complete Lean 4 formalization of Mihailo Stojnic, *Generic proving of replica symmetry breaking* (`arXiv:2311.18106v1`), inside `namespace Papers.arxiv_2311_18106` and exported via `Papers/arxiv_2311_18106/`. Every definition, observation, theorem, and corollary in `genprovrsb.tex` is proved from first principles under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with no unproved obligations and no external axioms.
 
 The paper connects replica-theoretic full replica symmetry breaking ($r$-RSB) free-energy predictions for random bilinear Hamiltonian models $\mathcal{H}(G) = \mathbf{y}^T G \mathbf{x}$ (`G` i.i.d. $\mathcal{N}(0, 1)$) with the stationarized fully lifted random duality theory (sfl RDT) Gaussian interpolation framework, proving that at $s = 1$ on unit-norm configuration families $(\mathcal{X}, \mathcal{Y})$ the stationarized interpolating functional $\psi_1$ matches the $r$-RSB Parisi ansatz functional $\bar{f}_{\mathrm{sq}}^{(r)}(\beta)$ at $t = 0$ and the quenched bilinear free energy $f_{\mathrm{sq}}(\beta)$ at $t = 1$.
 

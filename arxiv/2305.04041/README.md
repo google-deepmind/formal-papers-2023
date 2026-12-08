@@ -184,7 +184,7 @@ theorem in `Papers.arxiv_2305_04041` under standard Lean axioms only:
 
 ### Paper Modules (`Papers.arxiv_2305_04041`)
 
-- [`Papers/arxiv_2305_04041.lean`](Papers/arxiv_2305_04041/): Root export module re-exporting all
+- [`Papers/arxiv_2305_04041/`](Papers/arxiv_2305_04041/): Root export module re-exporting all
   four paper modules.
 - [`Papers/arxiv_2305_04041/Structure.lean`](Papers/arxiv_2305_04041/Structure.lean): Section 2 (`main.tex:191–457`) —
   Hom-associative dialgebras, subdialgebras, ideals, strict bar-units, Hom-dendriform, Hom-Zinbiel,

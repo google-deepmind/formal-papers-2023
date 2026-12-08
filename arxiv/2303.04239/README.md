@@ -64,7 +64,7 @@ lake exe axioms --module 'Papers.arxiv_2303_04239'
 
 ## Module Map
 
-* `Papers/arxiv-2303.04239.lean`: Root module importing all 11 submodules below.
+* `Papers/arxiv_2303_04239/`: Root module importing all 11 submodules below.
 * `Papers/arxiv-2303.04239/Defs.lean`: Core definitions (`weightedNorm`, `IsWeightedBounded`, `splitV`, `splitAtom`, `splitSmallSet`, `kernelPowFun`, `IsQuantSmallSet`, `IsFosterDrift`, `IsQuantPetite`, `IsAtom`, `tabooMeasure`, `IsIncrementDist`, `incrementMeasure`, `renewalSeq`, `seqConv`, `delayedRenewalSeq`, `stationaryDelay`, `stationaryLimit`, `forwardRecurrenceKernel`, `coupledForwardKernel`, `couplingTime`, `splicedCoord`, `splitMeasure`, `splitKernel`).
 * `Papers/arxiv-2303.04239/DriftTools.lean`: Weighted trajectory sums (`weightedSumUpTo`, `realWeightedReturnSum`), iterated return stopping times (`nthReturn`), and Theorem 2.3 (`cReturnTimes`, `lintegral_weightedReturnSum_le_of_fosterDrift`).
 * `Papers/arxiv-2303.04239/ReturnStopping.lean`: Counterexample to the unguarded global reading of Corollary 2.4 (`mainCor_counterexample`), effective transfer constants (`mainCorRate`, `mainCorSetConst`, `mainCorConst`, `mainCorDriftRate`, `mainCorDriftConst`), and strong Markov stopping-time lemmas (`setLIntegral_nthReturn_mul_le`, `weightedSumUpTo_firstReturnTime_le_tsum_nthReturn`).

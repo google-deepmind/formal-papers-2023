@@ -38,7 +38,7 @@ All declarations in `Papers.arxiv_2310_15650` are proved with zero `sorry`s unde
 
 ## Module Map
 
-- `Papers/arxiv_2310_15650.lean` — Top-level umbrella importing all modules below.
+- `Papers/arxiv_2310_15650/` — Top-level umbrella importing all modules below.
 - `Papers/arxiv_2310_15650/Defs.lean` — Core definitions (`IsFeasibleAt`, `IsHOrientation`, `HasHOrientation`, `IsDense`, `feasibleOutDegrees`, `IsOddSet`, `IsEvenSet`, `HasFixedParity`, `V1Init`, `V2Init`, `ParityTrace`, `akbariConjecture`) and parity handshaking modulo `2`.
 - `Papers/arxiv_2310_15650/WalkFlip.lean` — Undirected edge-flipping outdegree calculus, cycles through two incident edges at a non-cut vertex, and existence of non-cut vertices in finite connected graphs.
 - `Papers/arxiv_2310_15650/ComponentDecomp.lean` — Induced component blocks `compInduced G x C` of `G - x`, orientation restriction/reassembly, and the Minkowski sum identity `\label{family}` (`feasibleOutDegrees_eq_sum_compInduced`).

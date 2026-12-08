@@ -25,7 +25,7 @@ Every numbered proposition, theorem, and corollary in `main.tex` (`arXiv:2307.13
 
 | Module | Contents |
 | :--- | :--- |
-| [`Papers/arxiv-2307.13317.lean`](Papers/arxiv_2307_13317/) | Umbrella module re-exporting all submodules |
+| [`Papers/arxiv_2307_13317/`](Papers/arxiv_2307_13317/) | Umbrella module re-exporting all submodules |
 | [`GraphDefs.lean`](Papers/arxiv_2307_13317/GraphDefs.lean) | Generalized Pell strings `KPellString`, generalized Pell graphs `kPellGraph`, fundamental decomposition (`kPellStringDecompEquiv`, `kPellGraphZeroIsoBot`, `kPellGraphOneIsoPathGraph`, `kPellGraphNonKKIsoBoxProd`, `kPellGraphHeadLetterIso`, `kPellGraphHeadKKIso`, `existsUnique_neighbor_consKK`), and letter/run counts (`countLetter`, `countRuns`) |
 | [`Defs.lean`](Papers/arxiv_2307_13317/Defs.lean) | Specialization of `LinearRecurrence.kFib` (`kFib_two_eq_pell_int`, `kFib_two_eq_pell`), generating function (`kFibGF`, `kFibGF_mul_denom`, `kFibGF_eq`), and order $|V(\Pi_{n,k})| = F_{n+1,k}$ (`card_kPellString_int`, `card_kPellString`) |
 | [`Embedding.lean`](Papers/arxiv_2307_13317/Embedding.lean) | Hypercube embedding `phiPrime`, `kPellGraphEmbeddingHypercube`, constructive geodesics, and exact Hamming isometry (`dist_kPellGraph_eq_hammingDist_phiPrime`) |

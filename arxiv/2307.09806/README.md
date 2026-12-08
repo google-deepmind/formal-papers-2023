@@ -175,5 +175,5 @@ axioms (`[propext, Classical.choice, Quot.sound]`).
    (`Papers.arxiv_2307_09806.exists_closedLoop_tracking_without_pe`), cantilever input-gain
    witness (`Papers.arxiv_2307_09806.cantilever_exists_adaptiveInput`), and persistent
    nonvanishing-mismatch witness (`Papers.arxiv_2307_09806.exists_nonvanishing_mismatch_part2_witness`).
-10. [`../arxiv-2307.09806.lean`](Papers/arxiv_2307_09806/): umbrella module re-exporting all
+10. [`Papers/arxiv_2307_09806/`](Papers/arxiv_2307_09806/): umbrella module re-exporting all
     nine modules above.

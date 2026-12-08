@@ -14,7 +14,7 @@
 
 ## Scope
 
-All formalizations are proved **under standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`s, zero external axiomatized theorems, and all declarations isolated inside `namespace Papers.arxiv_2304_04857` in [Papers/arxiv-2304.04857.lean](Papers/arxiv_2304_04857/).
+All formalizations are proved **under standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`s, zero external axiomatized theorems, and all declarations isolated inside `namespace Papers.arxiv_2304_04857` in [Papers/arxiv_2304_04857/](Papers/arxiv_2304_04857/).
 
 The formalization covers the compiled mathematical content of `main.tex` (`arXiv:2304.04857v2`, Sections 1–4 and Appendices A–E) subject to explicit domain and regularity conditions made precise in Lean:
 - **Universal Poisson gauge model & Section 1 limits**: The power series $\gamma(A) = G(\hat{A}) = \sum_{n=0}^{\infty} \frac{B_n^+}{n!}(\mathrm{i}\hat{A})^n$ and $\rho(A) = \sum_{n=0}^{\infty} \frac{1}{(n+1)!}(\mathrm{i}\hat{A})^n$ converge analytically and satisfy both master equations and Proposition 2.1(i) ($\mathcal{B}_c{}^{ab} = f^{ab}_c$) on the open convergence domain `universalDomain sc` ($\|\mathrm{i}\hat{A}\|_\infty < 2\pi$), with $B_n^+$ (`bernoulli'`) replacing the printed $B_n^-$ sign in Eq. (1.16) (see [Formalization Notes](#formalization-notes)). The commutative limit $\lim_{\Theta \to 0} \delta_f A_a = \partial_a f$ (Eq. (1.9)) and the identity-matrix characterization of the master equations (`firstMasterEquation_one_iff`, `secondMasterEquation_const`, `masterEquations_one_iff`) are proved in [GaugeKinematics.lean](Papers/arxiv_2304_04857/GaugeKinematics.lean).

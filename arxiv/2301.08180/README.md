@@ -31,7 +31,7 @@ This package formalizes the four slotted ALOHA protocols studied in `arXiv:2301.
 
 ## Modules
 
-- `Papers/arxiv_2301_08180.lean` — Top-level umbrella module re-exporting the package.
+- `Papers/arxiv_2301_08180/` — Top-level umbrella module re-exporting the package.
 - `Papers/arxiv_2301_08180/Defs.lean` — Finite-$N$ probability spaces, observables, rate functions, and limiting expectations.
 - `Papers/arxiv_2301_08180/PoissonCoupling.lean` — Total-variation bounds and maximal Poisson couplings for `(L, IB)` and `(L, MC)`.
 - `Papers/arxiv_2301_08180/ExcessAndRemark.lean` — Analysis of the global excess term, attempt-rate functions, and Remark 1.4 curvature comparison.

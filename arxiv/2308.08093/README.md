@@ -40,7 +40,7 @@ convex sublevel separation oracle and finite-intersection identities formalized 
 ## Module Map
 
 All declarations live in `namespace Papers.arxiv_2308_08093` and are re-exported by
-`Papers/arxiv_2308_08093.lean`.
+`Papers/arxiv_2308_08093/`.
 
 | Module | Contents |
 | --- | --- |

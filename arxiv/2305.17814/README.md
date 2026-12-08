@@ -29,7 +29,7 @@ graphs and claw-free $i$-graphs (Theorem 4.2 and Corollary 4.3), the sharp repai
 ## Module Structure
 
 All declarations live in `namespace Papers.arxiv_2305_17814` and are re-exported by
-`Papers/arxiv_2305_17814.lean`.
+`Papers/arxiv_2305_17814/`.
 
 | Module | Paper Section(s) | Key Contents |
 | --- | --- | --- |

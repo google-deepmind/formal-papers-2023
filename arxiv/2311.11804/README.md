@@ -61,4 +61,4 @@ All discrepancies below refer strictly to the compiled preprint `arXiv:2311.1180
 | `Papers.arxiv_2311_11804.RealModuli` | Real fundamental parallelepiped tiling, real-scaled moduli, real range equivalences, real `Algorithm 1`, and `Corollary 3` |
 | `Papers.arxiv_2311_11804.Examples` | Complete numerical verification of `Example 1`, `Example 2`, and the first `Section 6` simulation setup |
 | `Papers.arxiv_2311_11804.MdDftFrequency` | Clean and noisy MD-DFT remainder-peak theorems, exact/robust sub-Nyquist frequency recovery, and `Section 6` sampling experiments |
-| [Papers/arxiv_2311_11804.lean](Papers/arxiv_2311_11804/) | Public module export aggregating all modules above |
+| [Papers/arxiv_2311_11804/](Papers/arxiv_2311_11804/) | Public module export aggregating all modules above |

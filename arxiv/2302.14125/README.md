@@ -34,7 +34,7 @@ The open problem posed in `main.tex` (lines 278–280), asking whether maximizin
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2302_14125.lean` | Top-level umbrella re-exporting all modules for `arXiv:2302.14125v1`. |
+| `Papers/arxiv_2302_14125/` | Top-level umbrella re-exporting all modules for `arXiv:2302.14125v1`. |
 | `Papers/arxiv_2302_14125/KochChain.lean` | Index set `KochIndex s`, recursive points `kochPoint`, initial triangle interior containment, flatness schedules `IsSufficientlyFlat` and `defaultKochSchedule`, and strict $x$-monotonicity. |
 | `Papers/arxiv_2302_14125/KochOrderType.lean` | Orientation determinant scaling, recursive combinatorial order type `kochOrderType`, unique order type `sign_orientationDet_kochPoint`, general position, and open-segment disjointness of consecutive edges. |
 | `Papers/arxiv_2302_14125/KochTriangulation.lean` | Closed upper shadow `upperShadow`, `kochPoint_notMem_upperShadow_cross`, `IsPointSetTriangulation`, `segment_mem_of_isPointSetTriangulation_kochChainFinset`, and `exists_finite_pointSetTriangulation_kochChainFinset`. |

@@ -37,7 +37,7 @@ This formalization covers all definitions, lemmas, theorems, and remarks in `mai
 
 ## Module Map
 
-- `Papers/arxiv_2309_09710.lean`: Root module exporting all paper modules.
+- `Papers/arxiv_2309_09710/`: Root module exporting all paper modules.
 - `Papers/arxiv_2309_09710/Setup.lean`: Spaces $L_2(Q)$, $C(Q)$, Fourier–Legendre coefficients, $\ell_p$ perturbation model, and $L^\mu_{s, 2}(Q)$ norms.
 - `Papers/arxiv_2309_09710/Operators.lean`: Mixed derivative operators, hyperbolic-cross truncations $\mathcal{D}^{(r_1, r_2)}_{n, \gamma}$, algorithm error, and minimal Galerkin radius.
 - `Papers/arxiv_2309_09710/Section2L2Helpers.lean`: Critical exponents $\gamma_{L_2, 1}, \gamma_{L_2, 2}, \gamma_{L_2, 3}, \gamma_{L_2, p}$ and squared-remainder tail and band bounds in $L_2(Q)$.

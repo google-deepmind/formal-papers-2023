@@ -27,7 +27,7 @@ refuted (`Papers.arxiv_2302_14322.thm5_disproof`) rather than proved; see
 ## Module Map
 
 All declarations reside strictly inside `namespace Papers.arxiv_2302_14322` and are re-exported
-from [`Papers/arxiv_2302_14322.lean`](Papers/arxiv_2302_14322/). Note that Lean declaration
+from [`Papers/arxiv_2302_14322/`](Papers/arxiv_2302_14322/). Note that Lean declaration
 identifiers (such as `thm4`, `thm5_disproof`, `thm6_repaired`, `cor1`, `cor2_repaired`,
 `cor3_repaired`) mirror the source file's internal LaTeX label names, whereas the table and notes
 below refer to the compiled section-qualified numbering (Theorems 2.1–2.7, Corollaries 2.1–2.4,

@@ -30,7 +30,7 @@ All function spaces and semigroup characterizations use shared upstream abstract
 
 ## Module Map (`namespace Papers.arxiv_2310_08290`)
 
-- [`Papers/arxiv_2310_08290.lean`](Papers/arxiv_2310_08290/): public export of all 11 modules.
+- [`Papers/arxiv_2310_08290/`](Papers/arxiv_2310_08290/): public export of all 11 modules.
 - [`SobolevInterval.lean`](Papers/arxiv_2310_08290/SobolevInterval.lean): complex 1D `L²`, `H¹`, `H¹_L`, `H¹_R`, `H¹₀`, and `H²` spaces, continuous traces `evalLeftL`/`evalRightL`, integration by parts, Rellich–Kondrachov compactness, Poincaré inequalities (`poincareConstZero`, `poincareConstLeft`), and weak Poisson regularity (`isInH2_of_weak_poisson`).
 - [`Defs.lean`](Papers/arxiv_2310_08290/Defs.lean): `TransmissionCoefficients`, piecewise profiles (`d₁Fun`, `c₁Fun`, `d₂Fun`, `c₂Fun`), `EnergySpace`, norm equivalence, `InOperatorDomain`/`operatorDomain`, `systemOperator`, dissipativity identity `(2.6)` (`re_inner_systemOperator_self`), and non-degenerate fixtures (`exampleCoeffsExp`, `exampleCoeffsPoly`, `exampleDomainState`).
 - [`WellPosedness.lean`](Papers/arxiv_2310_08290/WellPosedness.lean): variational forms (`theta1Form`, `theta2Form`, `lambdaForm`, `rhsFunctional`) for `(2.19)`, Lax–Milgram inversion (`zero_mem_resolventSet_systemOperator`, `isCompactOperator_resolvent_zero_systemOperator`), Proposition 2.1 (`systemSemigroup`), energy dissipation identity `(2.2)`, and Theorem 2.2 (`wellPosedness_classical`, `wellPosedness_mild`).

@@ -87,7 +87,7 @@ This formalization covers all definitions, equations, lemmas, propositions, and 
 | `Papers/arxiv_2307_09479/CascadeRevenue.lean` | Cascade viewing and slot purchase probabilities, probability conservation, Equations (4) and (5) via summation by parts, non-cannibalization, fixed- and random-attention adjacent-swap identities, global **Lemma 1** permutation optimality via inversion-count induction, and **Proposition 1** viewing-probability invariance (`Sections 3.2.1–3.2.3` and `Appendix`). |
 | `Papers/arxiv_2307_09479/CollusiveRanking.lean` | Unified two-stage **Proposition 1** equal-access and **Lemma 1** global optimality theorems, **Proposition 2** and **Proposition 3** (abstract, $m$-slot, and `ProductCatalog` forms), sharpened Proposition 3 necessity counterexample, and own-brand collusive self-preferencing (`Section 3.3` and `Appendix`). |
 | `Papers/arxiv_2307_09479/Benchmark.lean` | Complete arithmetic and algorithmic verification of the 10-product benchmark in Figure 4 and Tables 1–2 (`table1_iterativeStageTwoSelect`, `table1_collusive_proposition3`, and `table1_joint_nonvacuity`, `Section 2`). |
-| `Papers/arxiv_2307_09479.lean` | Top-level umbrella module re-exporting all submodules for `arXiv:2307.09479v1`. |
+| `Papers/arxiv_2307_09479/` | Top-level umbrella module re-exporting all submodules for `arXiv:2307.09479v1`. |
 
 ## Verification
 

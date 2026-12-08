@@ -6,7 +6,7 @@
 - **Title**: *Yang-Baxter Hochschild Cohomology*
 - **Source version**: `arXiv:2305.04173v5` (`YBHoch_arXiv_v4.tex`)
 - **Namespace**: `Papers.arxiv_2305_04173`
-- **Entry point**: `Papers/arxiv_2305_04173.lean`
+- **Entry point**: `Papers/arxiv_2305_04173/`
 
 ## Formalization Notes
 

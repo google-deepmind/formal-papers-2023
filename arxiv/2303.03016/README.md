@@ -18,7 +18,7 @@ Every definition, property, lemma, theorem, corollary, and remark in the compile
 
 ## Module Overview
 
-- **Public umbrella:** [`Papers/arxiv_2303_03016.lean`](Papers/arxiv_2303_03016/)
+- **Public umbrella:** [`Papers/arxiv_2303_03016/`](Papers/arxiv_2303_03016/)
 - **Reusable library extraction:** `PaperLib/Analysis/SpecialFunctions/GammaRotatedIntegral.lean` — Bateman rotated Gamma integrals on open sectors (`-π/2 < β < π/2`, `Re γ > 0`) and critical imaginary rays (`β = ±π/2`, `0 < Re γ < 1`).
 - **Paper modules (`Papers/arxiv_2303_03016/`):**
   - `Defs.lean` — Parameterization C characteristic function (`eq:CF_formC`), identification with `TauCeti.Probability.stableMeasure` (including Cauchy `α = 1` and Gaussian `α = 2, θ = 0` specializations), Fourier-inversion density `stdStableDensity`, contour integrands, and power-series partial sums (`eq:g_NInf`, `eq:R_NInf`).

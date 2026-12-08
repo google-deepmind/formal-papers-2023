@@ -19,7 +19,7 @@ $C^1$ potentials on $\mathbb{R}^d$.
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0;
   see <https://creativecommons.org/licenses/by/4.0/legalcode>).
 - **Modifications / Adaptation Notice**: These Lean 4 modules under `Papers/arxiv_2306_13086/` and
-  `Papers/arxiv_2306_13086.lean`, together with `README.md`, are an AI-generated mathematical
+  `Papers/arxiv_2306_13086/`, together with `README.md`, are an AI-generated mathematical
   formalization adapted from the source preprint (repository code licensed under Apache-2.0). No
   endorsement by or affiliation with the original author or copyright holder is implied.
 

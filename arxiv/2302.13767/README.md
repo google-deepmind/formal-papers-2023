@@ -28,7 +28,7 @@ axioms (`propext`, `Classical.choice`, `Quot.sound`) with no external axiomatize
   `Nat.fib`, Fishburn pattern avoidance (`Equiv.Perm.IsFishburn`), `(231, 321)`-avoiding block
   decompositions (`Equiv.Perm.avoids231And321DecompEquiv`), and Simion–Schmidt enumerations.
 - All paper-specific declarations live inside `namespace Papers.arxiv_2302_13767`, exported by
-  [Papers/arxiv_2302_13767.lean](Papers/arxiv_2302_13767/).
+  [Papers/arxiv_2302_13767/](Papers/arxiv_2302_13767/).
 
 ## Reusable Library Modules (`PaperLib/`)
 

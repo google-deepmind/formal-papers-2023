@@ -14,7 +14,7 @@ This formalization covers all mathematical definitions, assumptions, theorems, r
 
 ## Module Architecture
 
-- [`Papers/arxiv-2311.11372.lean`](Papers/arxiv_2311_11372/): Umbrella module importing and re-exporting all submodules below.
+- [`Papers/arxiv_2311_11372/`](Papers/arxiv_2311_11372/): Umbrella module importing and re-exporting all submodules below.
 - [`Integrators.lean`](Papers/arxiv_2311_11372/Integrators.lean) (Section 2, part 1):
   - Forward Euler (`eulerStep`, `eulerTransition`) and classical 4-stage Runge–Kutta (`rk4Step`, `rk4Transition`) one-step integrators.
   - Non-uniqueness benchmark $\dot{x} = x^{1/3}$ (`Example 1`: `cubeRootField`, `zeroSol`, `nontrivialCubeRootSol`, `not_lipschitzOn_cubeRootField`, `iterate_eulerStep_cubeRootField_zero`, `iterate_rk4Step_cubeRootField_zero`).
@@ -146,5 +146,5 @@ The notes below record four mathematical discrepancies identified while formaliz
 - **Copyright**: Copyright © 2023 Jongrae Kim, retained under the Creative Commons Attribution 4.0 International license.
 - **License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), <https://creativecommons.org/licenses/by/4.0/> (legal code: <https://creativecommons.org/licenses/by/4.0/legalcode>).
 - **Disclaimer of Warranties**: The source work and this adaptation are provided as-is without warranties or representations of any kind, as set forth in Section 5 of the CC BY 4.0 license (<https://creativecommons.org/licenses/by/4.0/legalcode#s5>).
-- **Adaptation Notice**: The Lean 4 modules (`Papers/arxiv-2311.11372.lean` and `Papers/arxiv-2311.11372/*.lean`) and accompanying documentation (`README.md`) are an AI-generated formalization adapted from Jongrae Kim's preprint (`arXiv:2311.11372v1`), translating the definitions, theorems, examples, and proofs into Lean 4 and documenting four mathematical discrepancies with formal counterexamples and repaired statements.
+- **Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2311_11372/` and `Papers/arxiv-2311.11372/*.lean`) and accompanying documentation (`README.md`) are an AI-generated formalization adapted from Jongrae Kim's preprint (`arXiv:2311.11372v1`), translating the definitions, theorems, examples, and proofs into Lean 4 and documenting four mathematical discrepancies with formal counterexamples and repaired statements.
 - **Non-Endorsement**: No endorsement of this formalization or its adaptations by Jongrae Kim or any affiliated institution is implied.

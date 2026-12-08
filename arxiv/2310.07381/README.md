@@ -144,7 +144,7 @@ Information Forensics and Security*, 2024, DOI `10.1109/TIFS.2024.3449556`).
 ## Section-to-Module Mapping
 
 All declarations reside in `namespace Papers.arxiv_2310_07381` and are re-exported by
-`Papers/arxiv_2310_07381.lean`:
+`Papers/arxiv_2310_07381/`:
 
 | Paper Section (`arXiv:2310.07381v3`) | Lean Module | Key Formalized Results |
 |:--- |:--- |:--- |

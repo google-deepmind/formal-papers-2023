@@ -160,7 +160,7 @@ amended statements compile in Lean 4 under standard Lean axioms (`propext`, `Cla
 
 ### Paper Modules (`Papers/arxiv_2312_12020/`)
 
-Root export module: [`Papers/arxiv_2312_12020.lean`](Papers/arxiv_2312_12020/).
+Package modules: [`Papers/arxiv_2312_12020/`](Papers/arxiv_2312_12020/).
 
 | Paper Source | Module | Key Declarations (`Papers.arxiv_2312_12020.*`) |
 |:--- |:--- |:--- |

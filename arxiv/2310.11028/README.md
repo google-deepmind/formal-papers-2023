@@ -24,7 +24,7 @@ Lean 4 formalization of the mathematical definitions, algorithms, lemmas, propos
 
 ## Module Structure & Source Mapping
 
-All paper declarations reside in `namespace Papers.arxiv_2310_11028` and are re-exported by `Papers/arxiv_2310_11028.lean`:
+All paper declarations reside in `namespace Papers.arxiv_2310_11028` under `Papers/arxiv_2310_11028/`:
 
 | Module | Source sections & items (`arXiv:2310.11028v1`) | Principal Lean declarations |
 | :--- | :--- | :--- |

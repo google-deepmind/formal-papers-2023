@@ -18,7 +18,7 @@ verified under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`
 - **Disclaimer of Warranties**: The original paper is provided as-is without representations or
   warranties of any kind, as set forth in Section 5 of the Creative Commons Attribution 4.0
   International Public License (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2304_10424.lean` and
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2304_10424/` and
   `Papers/arxiv_2304_10424/*.lean`) and companion documentation (`Papers/arxiv_2304_10424/README.md`
 ) are an AI-generated Lean 4 formalization adapted from
   the source preprint `arXiv:2304.10424v1`, translating and formalizing the paper's mathematical

@@ -14,7 +14,7 @@
 
 ## Overview
 
-This directory contains a complete, `sorry`-free Lean 4 formalization of the technical content of Stübinger and Hupel (`arXiv:2310.02704`), proved unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`). Every declaration lives in `namespace Papers.arxiv_2310_02704` and is re-exported by [`Papers/arxiv_2310_02704.lean`](Papers/arxiv_2310_02704/).
+This directory contains a complete, `sorry`-free Lean 4 formalization of the technical content of Stübinger and Hupel (`arXiv:2310.02704`), proved unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`). Every declaration lives in `namespace Papers.arxiv_2310_02704` and is re-exported by [`Papers/arxiv_2310_02704/`](Papers/arxiv_2310_02704/).
 
 The formalization models both the source intermediate language **Thingol** (big-step call-by-value evaluation and non-deterministic higher-order rewrite system semantics) and the target **functional fragment of Go** (Appendix A together with the statements, closures, equality checks, conjunction, destructuring, and `panic` used in §§3–4), implements the full translation scheme (§4.1–4.5), proves its structural and semantic soundness theorems, validates the Figure 1 and Appendix B red-black tree examples, and provides compiling counterexamples for the subtle presentation discrepancies noted below.
 
@@ -22,7 +22,7 @@ The formalization models both the source intermediate language **Thingol** (big-
 
 | Module | Summary |
 | :--- | :--- |
-| [`Papers/arxiv_2310_02704.lean`](Papers/arxiv_2310_02704/) | Top-level umbrella re-exporting all eight submodules |
+| [`Papers/arxiv_2310_02704/`](Papers/arxiv_2310_02704/) | Top-level umbrella re-exporting all eight submodules |
 | [`Thingol.lean`](Papers/arxiv_2310_02704/Thingol.lean) | Thingol AST, fresh name generation, pattern matching, substitution, big-step CBV semantics, and structural fuel evaluator |
 | [`ThingolHRS.lean`](Papers/arxiv_2310_02704/ThingolHRS.lean) | Evaluation determinism, fuel soundness, non-deterministic HRS relation via `Cslib.LTS`, congruences, and data normal forms |
 | [`GoSyntax.lean`](Papers/arxiv_2310_02704/GoSyntax.lean) | Functional Go AST, static typing (`GoExprHasType`, `GoMultiCallWellTyped`), big-step semantics, determinism, `AlwaysReturns`, and §3.4 `if`/`else` equivalence |

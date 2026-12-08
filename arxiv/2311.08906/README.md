@@ -47,7 +47,7 @@ All compiled definitions, theorems, corollaries, and mathematical remarks in `ma
 
 | File | Contents |
 |:--- |:--- |
-| `Papers/arxiv-2311.08906.lean` | Public root export importing all nine paper submodules |
+| `Papers/arxiv_2311_08906/` | Public root export importing all nine paper submodules |
 | `Papers/arxiv-2311.08906/Defs.lean` | Non-local operator `L u = a * u + V u`, self-adjointness, `aMin`/`aMax`, `vMin`/`vMax`, `muZero`/`muOne`, annuli `G_R`, `annulusAvg`, `heavyTailChar` |
 | `Papers/arxiv-2311.08906/EssentialSpectrum.lean` | Weyl sequences, relative compactness of `V` on localized profiles, and Theorem 1 (`theorem_T1`) |
 | `Papers/arxiv-2311.08906/DiscreteSpectrumTestFun.lean` | Annular Schwartz bumps (`annulusSchwartz`, sign-unrestricted `shellAvgSchwartz`), rescaled families `scaledTestLp`, radial Fubini identity |

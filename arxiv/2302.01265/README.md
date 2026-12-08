@@ -26,7 +26,7 @@ This formalization builds directly on canonical upstream carriers rather than re
 
 ## Modules & Main Results
 
-All declarations live under `namespace Papers.arxiv_2302_01265` and are re-exported by `Papers/arxiv_2302_01265.lean`.
+All declarations live under `namespace Papers.arxiv_2302_01265` under `Papers/arxiv_2302_01265/`.
 
 | Module | Paper Coverage (`main.tex`) | Key Definitions & Theorems |
 | :--- | :--- | :--- |

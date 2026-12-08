@@ -37,7 +37,7 @@ Anchored to `main.tex` (compiled body lines 62–478; no `arxiv_metadata.json` v
 | ,  (lines 207–312, , , ) | Korenblum domination principle for $1 \le p < \infty$ and arbitrary radial weights $w$ | [`LargeExpDomination.lean`](Papers/arxiv_2307_14699/LargeExpDomination.lean): `Papers.arxiv_2307_14699.elem_rpow_double_ineq`, `Papers.arxiv_2307_14699.korenblum_annulus_integral_ineq`, `Papers.arxiv_2307_14699.exists_radius_integral_le_annulusUnivBound`, `Papers.arxiv_2307_14699.holdsKorenblumPrinciple_of_one_le`, `Papers.arxiv_2307_14699.korenblumRadius_pos_and_lt_one_of_one_le` |
 | ,  (lines 321–395) | Failure of Korenblum's principle for $0 < p < 1$ when $\liminf_{r \to 0^+} w(r) > 0$ | [`SmallExpCounterexample.lean`](Papers/arxiv_2307_14699/SmallExpCounterexample.lean): `Papers.arxiv_2307_14699.not_holdsKorenblumPrinciple_of_lt_one` |
 |  (lines 399–414) | Annular indicator weight $\mathbf{1}_{[R, 1)}(|z|)$ satisfying Korenblum's principle for all $p > 0$ | [`SmallExpCounterexample.lean`](Papers/arxiv_2307_14699/SmallExpCounterexample.lean): `Papers.arxiv_2307_14699.indicatorRadialWeight`, `Papers.arxiv_2307_14699.isRadialWeight_indicatorRadialWeight`, `Papers.arxiv_2307_14699.liminf_indicatorRadialWeight_eq_zero`, `Papers.arxiv_2307_14699.isAdmissibleRadius_indicatorRadialWeight`, `Papers.arxiv_2307_14699.holdsKorenblumPrinciple_indicatorRadialWeight` |
-| Umbrella export | Re-exports all modules of the formalization | [`../arxiv-2307.14699.lean`](Papers/arxiv_2307_14699/) |
+| Umbrella export | Re-exports all modules of the formalization | [`Papers/arxiv_2307_14699/`](Papers/arxiv_2307_14699/) |
 
 ## Concrete Verification Witnesses
 

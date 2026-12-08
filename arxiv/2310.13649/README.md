@@ -29,7 +29,7 @@ Paper: Miklós Bóna, *Long increasing subsequences and non-algebraicity*, `arXi
 
 ## Module Inventory
 
-- [`Papers/arxiv-2310.13649.lean`](Papers/arxiv_2310_13649/): top-level export module importing all six paper modules.
+- [`Papers/arxiv_2310_13649/`](Papers/arxiv_2310_13649/): top-level export module importing all six paper modules.
 - [`Papers/arxiv-2310.13649/Defs.lean`](Papers/arxiv_2310_13649/Defs.lean): pattern-set avoidance (`avoidsSet`), counting sequences (`avCount`), Wilf-equivalence (`IsSetWilfEquivalent`), generating series (`AvClass`, `avSeries`, `ogf_avClass_eq_avSeries`), pattern families (`patternA`, `patternB`, `patternAm`, `pattern213Tail`, `patternRevPrefix`) with explicit finite verifications (`patternA_three_eq`, `patternA_four_eq`, `patternA_five_eq`, `patternB_five_eq`, `patternAm_five_three_eq`), and open-problem predicates (`conjectureAsym`, `conjectureNonAlg`, `ExistsRToLMaxBijection` via `Equiv.Perm.IsRightToLeftMaxAt`).
 - [`Papers/arxiv-2310.13649/FrontTail.lean`](Papers/arxiv_2310_13649/FrontTail.lean): entry rank (`entryRank`) and the front-tail decomposition inequalities (`firstchain_general`, `firstchain`).
 - [`Papers/arxiv-2310.13649/ToolsAndBounds.lean`](Papers/arxiv_2310_13649/ToolsAndBounds.lean): Jungen's theorem (`jungen_theorem`), Regev's asymptotic formula (`regev_theorem`), even-monotone non-algebraicity (`evenMonotone_not_isAlgebraic`), Bostan's criterion (`bostan_lemma`, `bostan_lemma_real`), `conjectureAsym_implies_conjectureNonAlg`, two-sided Regev bounds (`regev_two_sided_bounds`, `defalpha`), and binomial-sum estimates (`first_general`, `first`, `second_general`, `second`).

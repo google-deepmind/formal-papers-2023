@@ -155,7 +155,7 @@ arguments and are normalized quietly in the formalization:
   (legal code: [https://creativecommons.org/publicdomain/zero/1.0/legalcode](https://creativecommons.org/publicdomain/zero/1.0/legalcode));
   provided without warranties (see Section 4(b) of CC0 1.0).
 - **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2307_04581/`,
-  `Papers/arxiv_2307_04581.lean`, `Papers/arxiv_2307_04581/README.md`, and
+  `Papers/arxiv_2307_04581/`, `Papers/arxiv_2307_04581/README.md`, and
   `## Formalization Notes` are an AI-generated formalization adapted from the source
   preprint; no endorsement by or affiliation with the original authors is implied.
 
@@ -195,4 +195,4 @@ arguments and are normalized quietly in the formalization:
 | Section 2 — Semi-discrete ODE system & initial projection (`eq:31.7`, `eq:61.1`, `eq:3.9`, `eq:3.12`–`eq:3.14`, `eq:3.17`–`eq:3.18`) | `Papers/arxiv_2307_04581/SemiDiscreteODE.lean` | Mass/stiffness/nonlinear matrices, load vectors, ODE equivalences, Gray-Scott splitting, affine-splitting characterization & counterexamples, unique initial projection & index-1 counterexample |
 | Section 2 & Conclusion — Backward-difference recurrence, $\alpha$-family, Picard iteration, stability (`eq:31.10`, `eq:3.15`–`eq:3.16`, lines 307, 521, 618) | `Papers/arxiv_2307_04581/TimeDiscretization.lean` | `stepMatOne`/`stepMatTwo`, `alphaStepMatOne`/`alphaStepMatTwo`, block recurrence `IsBackwardDiffStep`, linear energy decay & negative-reaction counterexamples, `picardMap` contraction & unique solvability, Gray-Scott equilibrium |
 | Section 3 — Error norms & Test Problems 1–2 (lines 265–616, `eq:4.1`–`eq:4.3`, `eq:4.5`–`eq:4.7`) | `Papers/arxiv_2307_04581/TestProblems.lean` | Continuous/discrete $L_2$/$L_\infty$ refinement norms, palindromic reflection symmetry, Test Problem 1 swap equivalence & $m=6$ well-posedness, Test Problem 2 Gray-Scott specialization & equilibrium |
-| Umbrella export | `Papers/arxiv_2307_04581.lean` | Public re-export of all paper modules |
+| Umbrella export | `Papers/arxiv_2307_04581/` | Public re-export of all paper modules |

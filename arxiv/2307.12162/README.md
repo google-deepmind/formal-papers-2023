@@ -4,7 +4,7 @@
 
 - **Paper**: Giuseppe Cocco, Albert Guillén i Fàbregas, and Josep Font-Segura, *A Refinement of Expurgation* ([arXiv:2307.12162](https://arxiv.org/abs/2307.12162))
 - **Source**: `TIT_Expu_ArXiv.tex`
-- **Root umbrella**: `Papers/arxiv_2307_12162.lean` (`Papers.arxiv_2307_12162`)
+- **Package modules**: `Papers/arxiv_2307_12162/` (`Papers.arxiv_2307_12162`)
 - **`PaperLib` prerequisites authored/extended**:
   - `PaperLib.InformationTheory.ChannelCoding` (`PaperLib/InformationTheory/ChannelCoding/{Basic,Expurgation}.lean` and `PaperLib/InformationTheory/ChannelCoding`)
 - **Reused foundations**:
@@ -127,6 +127,6 @@ all remaining original hypotheses, and (4) sharp amended theorem(s).
 | `Papers/arxiv-2307.12162/GallagerBounds.lean` | 810 |
 | `Papers/arxiv-2307.12162/ExpurgationRefinement.lean` | 547 |
 | `Papers/arxiv-2307.12162/Witnesses.lean` | 432 |
-| `Papers/arxiv-2307.12162.lean` | 106 |
+| `Papers/arxiv_2307_12162/` | 106 |
 | **Total (`Papers/arxiv-2307.12162*`)** | **2,799** |
 | **Total including new Layer 3 `PaperLib` modules** | **5,243** |

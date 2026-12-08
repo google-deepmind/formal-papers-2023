@@ -12,7 +12,7 @@ Lean 4 formalization of Zexian Liu and Qiao Li, *On the properties of the linear
 - **Copyright**: Copyright © 2023 Zexian Liu and Qiao Li (retained by the authors under the license)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) — [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (full legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original work and this adaptation are provided as-is and without warranties of any kind (see Section 5 of CC BY 4.0).
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv-2308.00598.lean`, `Papers/arxiv-2308.00598/*.lean`, and `README.md`) is an AI-generated adaptation translated and formalized from `NewCGQM.tex`.
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2308_00598/`, `Papers/arxiv-2308.00598/*.lean`, and `README.md`) is an AI-generated adaptation translated and formalized from `NewCGQM.tex`.
 - **Non-Endorsement Notice**: No endorsement of this formalization by Zexian Liu, Qiao Li, Guizhou University, or the licensor is implied.
 
 ## Scope & Foundational Assumptions
@@ -26,7 +26,7 @@ Lean 4 formalization of Zexian Liu and Qiao Li, *On the properties of the linear
 
 | Source Section (`NewCGQM.tex`) | Labels | Lean Module | Key Declarations |
 |:--- |:--- |:--- |:--- |
-| Umbrella export | Entire manuscript | [`../arxiv-2308.00598.lean`](Papers/arxiv_2308_00598/) | Re-exports `Defs`, `ClassicalCG`, `GradientConjugacy`, `OrthogonalCG` |
+| Umbrella export | Entire manuscript | [`Papers/arxiv_2308_00598/`](Papers/arxiv_2308_00598/) | Re-exports `Defs`, `ClassicalCG`, `GradientConjugacy`, `OrthogonalCG` |
 | Section 1: Problem setup, exact line search, conjugate parameters, and CG recurrence | Eq. (1.1), Eq. (1.2), Eq. (1.3), Eq. (1.4), Eq. (1.5), Eq. (1.6) | [`Defs.lean`](Papers/arxiv_2308_00598/Defs.lean) | `quadObj`, `quadGrad`, `hasGradientAt_quadObj`, `isMinOn_quadObj_iff_quadGrad_eq_zero`, `exactStep`, `isExactLineSearchStep_quadObj_iff`, `isPositiveExactLineSearchStep_quadObj_iff`, `betaConj`, `betaFR`, `betaHS`, `betaPRP`, `betaDY`, `CGState`, `cgIter`, `cgX`, `cgG`, `cgD`, `cgAlpha`, `cgBeta`, `matrixQuadObj`, `matrixQuadGrad` |
 | Section 1: Parameter equivalence and classical CG properties | FR/HS/PRP/DY formulas, Theorem 1.1 | [`ClassicalCG.lean`](Papers/arxiv_2308_00598/ClassicalCG.lean) | `cgIter_inner_g_d_self`, `cgIter_inner_d_A_d_eq_zero`, `cgIter_inner_g_d_eq_zero`, `cgIter_inner_g_g_eq_zero`, `cgIter_alpha_isPositiveExactLineSearchStep`, `cgBeta_formulas_eq`, `cgIter_g_finrank_eq_zero`, `cgIter_x_finrank_isMinOn`, `cgIter_x_finrank_eq_sol`, `cgIter_matrix_terminates` |
 | Section 2: Conjugacy of the gradients & 3D witness | Abstract, Theorem 2.1, Eq. (2.1), Eq. (2.2) | [`GradientConjugacy.lean`](Papers/arxiv_2308_00598/GradientConjugacy.lean) | `cgIter_inner_g_succ_A_g`, `cgIter_alpha_mul_inner_g_succ_A_g`, `cgIter_inner_g_succ_A_g_eq_zero`, `cgIter_inner_g_A_g_eq_zero_of_add_one_lt`, `cgIter_gradient_conjugacy`, `cgIter_matrix_gradient_conjugacy`, `exists_cgIter_gradient_conjugacy_fin_three` |

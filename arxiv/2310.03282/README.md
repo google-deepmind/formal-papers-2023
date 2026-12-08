@@ -30,7 +30,7 @@ This formalization proves under standard Lean axioms (`propext`, `Classical.choi
 
 | Paper Section / Result | Lean Module | Key Declarations |
 |:--- |:--- |:--- |
-| Umbrella export | `Papers/arxiv_2310_03282.lean` | Re-exports all four paper modules |
+| Umbrella export | `Papers/arxiv_2310_03282/` | Re-exports all four paper modules |
 | Section 2, Definition 2.3 ($\mathcal{W}$) & Section 3 grading | `Papers/arxiv_2310_03282/Algebra.lean` | `PlanarGalileanConformal`, `basis`, `genL`, `genH`, `genI`, `genJ`, `instLieRing`, `instLieAlgebra`, `gradeSubmodule`, `instGradedLieAlgebra`, `lieSpan_generatorFinset_eq_top` |
 | Section 3, Lemmas 3.1–3.6 & difference equations (3.1)–(3.20) | `Papers/arxiv_2310_03282/Recurrence.lean` | `eq_zero_eval_of_add_mul_sub_eq`, `eq_const_of_shift_eq`, `eq_zero_of_weight_zero_eq`, `eq_zero_of_odd_weight_zero_eq`, `eq_zero_of_right_shift_eq`, `eq_zero_of_neg_shift_eq`, `eq_zero_of_heisenberg_weight_eq`, `eq_zero_of_coupled_shift_eq`, `eq_zero_of_neg_coupled_shift_eq`, `eq_zero_of_virasoro_to_heisenberg_eq` |
 | Section 3, Subsections 3.1–3.4 ($\frac{1}{2}$-derivations of $\mathcal{W}$) | `Papers/arxiv_2310_03282/HalfDerivations.lean` | `homogeneousDeltaDerivation_zero_zero`, `homogeneousDeltaDerivation_zero_one_eq_zero`, `homogeneousDeltaDerivation_one_zero_eq_zero`, `homogeneousDeltaDerivation_one_one_eq_zero`, `exists_eq_smul_id_of_isDeltaDerivation_inv_two`, `isDeltaDerivation_inv_two_iff`, `deltaDerivationSubmodule_inv_two_eq_span_id` |

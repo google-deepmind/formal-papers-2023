@@ -12,7 +12,7 @@ Lean 4 formalization of **Decoupling Maximal Inequalities** by Aryeh Kontorovich
 - **Source**: https://arxiv.org/abs/2302.14150 (`arXiv:2302.14150v3`, staged `main.tex` revision including Section 0 *Prolegomenon*, Sections 1–4, and Propositions 1–5)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — canonical deed: https://creativecommons.org/licenses/by/4.0/ ; legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 - **Disclaimer of Warranties**: The original paper is licensed without warranties of any kind, as set forth in Section 5 (*Disclaimer of Warranties and Limitation of Liability*) of the `CC BY 4.0` legal code (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv-2302.14150.lean` and `Papers/arxiv-2302.14150/*.lean`) and companion documentation (`README.md`) are an AI-generated formalization adapted from the source preprint, translating its definitions, propositions, proofs, and sharpness constructions into machine-checked Lean 4. No endorsement by, or affiliation with, the original author or copyright holder is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2302_14150/` and `Papers/arxiv-2302.14150/*.lean`) and companion documentation (`README.md`) are an AI-generated formalization adapted from the source preprint, translating its definitions, propositions, proofs, and sharpness constructions into machine-checked Lean 4. No endorsement by, or affiliation with, the original author or copyright holder is implied.
 
 ## Mathematical Scope
 

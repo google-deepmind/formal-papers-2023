@@ -104,7 +104,7 @@ This formalization covers all mathematical definitions, lemmas, theorems, and fo
 
 | Module | Contents |
 |:--- |:--- |
-| [`Papers/arxiv_2304_00307.lean`](Papers/arxiv_2304_00307/) | Pure re-export umbrella for all eight section modules. |
+| [`Papers/arxiv_2304_00307/`](Papers/arxiv_2304_00307/) | Pure re-export umbrella for all eight section modules. |
 | [`WassersteinGaussian.lean`](Papers/arxiv_2304_00307/WassersteinGaussian.lean) | Section 2.1: $P_2(\mathbb{R}^d)$, variational $W_2^2$ (Eq. (1)), multivariate Bures–Wasserstein (Eq. (2)), 1D Gaussian $W_2^2$ (Eq. (3)), convolution contraction, and affine Gaussian Markov-kernel disintegration bounds. |
 | [`MatrixExpTwo.lean`](Papers/arxiv_2304_00307/MatrixExpTwo.lean) | Section 2.3: $2 \times 2$ real matrix constructor, amended Lemma 2.2 (Eq. (7)) for $(a-d)^2 + 4bc > 0$ via Sylvester–Lagrange interpolation, full real $2 \times 2$ exponential trichotomy, and zero/negative-discriminant counterexamples. |
 | [`LinearFokkerPlanck.lean`](Papers/arxiv_2304_00307/LinearFokkerPlanck.lean) | Section 2.2: Lemma 2.1 explicit Gaussian mean/covariance trajectories (Eqs. (5)–(6)), Kalman controllability, and positive definiteness. |

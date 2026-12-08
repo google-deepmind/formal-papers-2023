@@ -83,7 +83,7 @@ See `## Formalization Notes` for detailed statements, mathematical repairs, and 
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2303_17483.lean` | Top-level umbrella exporting all submodules in `Papers.arxiv_2303_17483`. |
+| `Papers/arxiv_2303_17483/` | Top-level umbrella exporting all submodules in `Papers.arxiv_2303_17483`. |
 | `Papers/arxiv_2303_17483/Defs.lean` | First quadrant `Q`, closure `Q̄`, quadrant partial derivatives, `BoundaryOp`, `IsClassicalMixedSol`, `Condition1`, `potentialPrimitive`, and `telegraphEnergy`. |
 | `Papers/arxiv_2303_17483/QuadrantCalculus.lean` | Interior Fréchet derivative identifications, Schwarz–Clairaut symmetry on `Q`, and moving-endpoint interval integral differentiation. |
 | `Papers/arxiv_2303_17483/MatchingConditions.lean` | Section 3 corner matching conditions and nonexistence results (`firstMixed_matching_conditions_of_sol`, `assertion1_repaired`, `assertion1_counterexample`, `assertion2`). |

@@ -27,7 +27,7 @@ First-order signatures, terms, algebras, substitutions, and term evaluation reus
 - `Papers/arxiv_2307_13973/WPO.lean`: Simulation of WPOs by SPOs/MSPOs — stability and well-foundedness of `(⊐∼, ⊐)` (`wpoOrderPair_isStable_and_wf`), reduction-triple soundness (`wpo_isReductionTriple`), coincidence `>_{wpo} = >_{spo} = >_{mspo}` on simple algebras (`wpo_eq_spo_eq_mspo`), WPO soundness (`wpo_isReductionOrder`), and the simplification-order property (`wpo_isSimplificationOrder`).
 - `Papers/arxiv_2307_13973/GWPO.lean`: Generalized weighted path orders via marked signatures — reduction-triple soundness (`gwpo_isReductionTriple`), reduction-order soundness (`gwpo_isReductionOrder`), coincidence with `WPO` when `A` is simple and `f_A = f♯_A` (`gwpo_eq_wpo`), and linear / max-plus interpretation classes over `ℕ` (including `linearWPO_not_orient_duplicating`).
 - `Papers/arxiv_2307_13973/Examples.lean`: All five worked examples (`ex:wpo`, Example 10, `ex:spo`, `ex:div`, `ex:bits`), direct non-simple-termination proofs for `ex:div` and `ex:bits`, and Footnote 1 (`exInt_gwpo_not_terminating`).
-- `Papers/arxiv_2307_13973.lean`: Root re-export module.
+- `Papers/arxiv_2307_13973/`: Root re-export module.
 
 ## Paper-to-Lean Correspondence
 

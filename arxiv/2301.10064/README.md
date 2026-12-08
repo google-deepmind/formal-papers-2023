@@ -35,7 +35,7 @@ All formalized definitions and theorems are proved under standard Lean axioms (`
 
 ## Module Map
 
-- `Papers/arxiv_2301_10064.lean` — Top-level umbrella re-exporting all submodules.
+- `Papers/arxiv_2301_10064/` — Top-level umbrella re-exporting all submodules.
 - `Papers/arxiv_2301_10064/CausalMediation.lean` — Causal DAG (`mediationDigraph`), acyclicity and path-count theorems (Figure 2), `TE`/`NIE`/`NDE`/`CDE` and `NIE = NIE₁ + NIE₂` decompositions (Section 3.1), linear-interaction outcome predictor (eq. (5)), and sequential ignorability equivalence under $1_{(M > 0)}$ (Section 3.8).
 - `Papers/arxiv_2301_10064/ZeroInflatedDistributions.lean` — General two-part atom mixture `twoPartMeasure` (eq. (6)), logistic odds link `logisticProb`, `ZILoN` density and moments (Section 3.3), `ZINB` and `ZIP` two-part equivalences and moments (Sections 3.4–3.5), and false-zero detection probability `falseZeroProb` (Section 3.6).
 - `Papers/arxiv_2301_10064/MediationEffects.lean` — General linear-interaction expectation formulas, closed-form `NIE₁`, `NIE₂`, `NIE`, `NDE`, and `CDE` theorems for `ZILoN`, `ZINB`, and `ZIP` mediators, non-zero-inflated specialization (`NIE₂ = 0`), and a joint non-vacuity witness (Section 3.7).

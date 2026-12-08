@@ -52,7 +52,7 @@ The notes below record two mathematical statement discrepancies identified while
 - **Source**: https://arxiv.org/abs/2311.03109 (`arXiv:2311.03109v1`, submitted 2023-11-06; compiled TeX file `Tsvds-Einstein_V4.tex`)
 - **Source Paper License**: CC0 1.0 Universal (CC0 1.0) Public Domain Dedication — https://creativecommons.org/publicdomain/zero/1.0/ (legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode)
 - **Disclaimer of Warranties**: The source work is provided "as-is", without warranties of any kind, as set forth in Section 4(b) of the CC0 1.0 legal code (https://creativecommons.org/publicdomain/zero/1.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2311_03109/` (exported by `Papers/arxiv_2311_03109.lean`), together with this `README.md`, constitute an AI-generated formalization adapted from the preprint `arXiv:2311.03109v1`, translating its mathematical definitions, algorithms, propositions, and theorems into machine-checked Lean 4 code. No endorsement by or affiliation with the original authors is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2311_03109/` (exported by `Papers/arxiv_2311_03109/`), together with this `README.md`, constitute an AI-generated formalization adapted from the preprint `arXiv:2311.03109v1`, translating its mathematical definitions, algorithms, propositions, and theorems into machine-checked Lean 4 code. No endorsement by or affiliation with the original authors is implied.
 
 ## Scope
 

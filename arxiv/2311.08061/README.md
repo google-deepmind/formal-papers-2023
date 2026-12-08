@@ -15,7 +15,7 @@ All mathematical definitions, closed-form evaluations, transformation laws, sect
 
 | Module | Contents |
 | :--- | :--- |
-| [Papers/arxiv-2311.08061.lean](Papers/arxiv_2311_08061/) | Umbrella module exporting all formalization leaves |
+| [Papers/arxiv_2311_08061/](Papers/arxiv_2311_08061/) | Umbrella module exporting all formalization leaves |
 | [Defs.lean](Papers/arxiv_2311_08061/Defs.lean) | Copula density, copula extropy (`CEx`), copula entropy, and continuous-density integral representations |
 | [ExtropyDefs.lean](Papers/arxiv_2311_08061/ExtropyDefs.lean) | Cumulative copula extropy (`CCEx`), survival copula extropy (`SCEx`), section extropies, dual/co-copula extropies, linear moments, weighted `CCEx`, and empirical resubstitution estimators |
 | [Families.lean](Papers/arxiv_2311_08061/Families.lean) | Smooth parametric copula families (iterated FGM, Nelsen polynomial, extended FGM) and parameter-domain boundary counterexamples |

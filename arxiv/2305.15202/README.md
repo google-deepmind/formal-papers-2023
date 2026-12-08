@@ -19,7 +19,7 @@ This directory formalizes the mathematical definitions, algorithms, lemmas, prop
 ## Module Map
 
 - **`PaperLib/LinearAlgebra/Matrix/PairMinpolyHankel.lean`**: Reusable matrix-pair minimal polynomial `Matrix.pairMinpoly`, reduced polynomial `Matrix.pairReducedPoly`, final-value telescoping identity, Hankel nullspace uniqueness, and generic full-rank Hankel recovery on almost every initial orbit.
-- **`Papers/arxiv_2305_15202.lean`**: Root umbrella module re-exporting all six paper modules.
+- **`Papers/arxiv_2305_15202/`**: Root umbrella module re-exporting all six paper modules.
 - **`Papers/arxiv_2305_15202/Defs.lean`**: Core definitions for conventional Push-Sum (`Section II.B`), PrFTPS state decomposition, block transition matrix `P̂`, minimal/reduced polynomials, Hankel matrices, and max-consensus termination (`Section III.A`, `Algorithm 1`), PrFTPS-GD dynamics (`Section III.B`, `Algorithm 2`), and adversary observation/uncertainty sets (`Section II.C`, `Section III.D`).
 - **`Papers/arxiv_2305_15202/PushSum.lean`**: Matrix properties (nonnegativity, column-stochasticity, irreducibility, primitivity), mass conservation, strict denominator positivity, and asymptotic average consensus of conventional Push-Sum (`Section II.B`, `Proposition 1`).
 - **`Papers/arxiv_2305_15202/PrFTPS.lean`**: Step-`0` mass conservation, block matrix primitivity, exact reduced-polynomial average identity, existence and step bounds of distributed max-consensus stopping (`exists_stallCounter_eq_stopThreshold`, `stallCounter_eq_stopThreshold_bounds`), Lebesgue-null singular Hankel locus, and finite-time exact average consensus of `Algorithm 1` (`Section III.A`, `Appendix A`, `Theorem 1(1)`).

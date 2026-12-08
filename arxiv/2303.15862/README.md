@@ -12,7 +12,7 @@ Lean 4 (`v4.36.0`, `module` system) formalization of Jiuzhao Hua, *Canonical for
 - **Source**: https://arxiv.org/abs/2303.15862 — formalized version: `arXiv:2303.15862v1` (`main.tex`, dated 2023-03-28)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), https://creativecommons.org/licenses/by/4.0/ (full legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Pursuant to Section 5 of CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode), the original work is provided "as-is" and "as-available", without representations or warranties of any kind.
-- **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2303_15862/` (and `Papers/arxiv_2303_15862.lean`) together with `README.md` constitute an AI-generated formal mathematical adaptation and translation of the preprint into Lean 4. No endorsement by, or affiliation with, the original author is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2303_15862/` (and `Papers/arxiv_2303_15862/`) together with `README.md` constitute an AI-generated formal mathematical adaptation and translation of the preprint into Lean 4. No endorsement by, or affiliation with, the original author is implied.
 
 ## Scope & Carriers
 
@@ -22,7 +22,7 @@ Lean 4 (`v4.36.0`, `module` system) formalization of Jiuzhao Hua, *Canonical for
 
 ## Section-to-Module Mapping
 
-- **Root umbrella**: [`Papers/arxiv_2303_15862.lean`](Papers/arxiv_2303_15862/)
+- **Package modules**: [`Papers/arxiv_2303_15862/`](Papers/arxiv_2303_15862/)
 - [`Defs.lean`](Papers/arxiv_2303_15862/Defs.lean) — **Section 1 definitions & orbit reduction** (`main.tex` lines 33–76):
   - Simultaneous similarity `Papers.arxiv_2303_15862.IsSimSimilarPair` and setoid `Papers.arxiv_2303_15862.simSimilarPairSetoid`.
   - Block-diagonal decomposability `Papers.arxiv_2303_15862.IsDecomposablePair` and indecomposability `Papers.arxiv_2303_15862.IsIndecomposablePair`.

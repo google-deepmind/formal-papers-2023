@@ -29,7 +29,7 @@ in [Formalization Notes](#formalization-notes).
 
 ### Paper Formalization (`Papers/arxiv_2304_11464/`)
 
-- [`Papers/arxiv_2304_11464.lean`](Papers/arxiv_2304_11464/): Root entry point importing all twelve
+- [`Papers/arxiv_2304_11464/`](Papers/arxiv_2304_11464/): Root entry point importing all twelve
   paper modules.
 - [`Defs.lean`](Papers/arxiv_2304_11464/Defs.lean): Two-stage stochastic problem `(2SP)` / `(SSP)` / `(FSP)`, Wirtinger
   cogradient `wirtingerCograd`, compositional gradient `compWirtingerGrad`, central Gaussian

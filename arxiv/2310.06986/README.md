@@ -149,7 +149,7 @@ The notes below record mathematical discrepancies identified in the compiled LaT
 
 | Module | Source Section | Content |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2310_06986.lean` | All | Public umbrella re-exporting all 10 leaf modules |
+| `Papers/arxiv_2310_06986/` | All | Public umbrella re-exporting all 10 leaf modules |
 | `OrthogonalPoly.lean` | Section 2 (`sec:Prem`) | Rodrigues formula, integrated Legendre/Jacobi polynomials, Gamma/$\beta \in \{0, 1\}$ weighted orthogonality, 1D Duffy integrals, `def:IntJac`/`dual:IntLeg` counterexamples |
 | `PetrovGalerkin.lean` | Sections 4–5 | Unweighted Legendre–Jacobi pairing (`lemma:IntJacLeg`), cancellation integrals, block-diagonal matrix biorthogonalization (`modBi`), abstract Petrov–Galerkin projection `biorthogonalProj` |
 | `EuclideanL2.lean` | Sections 3–5 | `Vec2`/`Vec3`, componentwise inner products, `l2InnerScalar`/`l2InnerVec`, bundled continuous function space `contOnSubmodule`, `l2BilinScalar`/`l2BilinVec` |

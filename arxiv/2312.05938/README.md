@@ -69,7 +69,7 @@ This section records statement and display discrepancies encountered while forma
 
 ## Module Architecture
 
-- [Papers/arxiv_2312_05938.lean](Papers/arxiv_2312_05938/): Root umbrella module exporting the entire formalization.
+- [Papers/arxiv_2312_05938/](Papers/arxiv_2312_05938/): Root umbrella module exporting the entire formalization.
 - [Defs.lean](Papers/arxiv_2312_05938/Defs.lean): Core/star decomposition (`core`, `starPart`), divisor weights (`xiIndicator`, `divIndicator`, `xiPow`), double absolute summability and $CR$/$CR'$ expansion predicates (`HasDoubleProductSummable`, `HasDoubleAbsConv`, `HasCRSeries`, `HasCRPrimeSeriesLiteral`, `HasCRPrimeSeries`), and Hardy–Wright infinite Möbius inversion (`hardy_wright_inversion_forward`, `hardy_wright_inversion_backward`).
 - [Reciprocity.lean](Papers/arxiv_2312_05938/Reciprocity.lean): Multiplicativity of $\mu(k) c_k^{(s)}(n)$ in $n$ for squarefree $k$, generalized-GCD divisor sum identity, vanishing off multiples of $(k^*)^s$, core reduction, squarefree symmetry, and the full Cohen–Ramanujan reciprocity theorem.
 - [DirectExpansions.lean](Papers/arxiv_2312_05938/DirectExpansions.lean): Existence and uniqueness of recursive coefficients `crDualCoeff`, the direct $CR$-to-$CR'$ sufficient condition with sharp $k^s$ norm bound (plus disproof of the literal factor-$k$ inequality), and the repaired converse theorem under `HasDoubleAbsConv`.

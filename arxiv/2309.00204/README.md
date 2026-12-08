@@ -156,7 +156,7 @@ remarks in `ShockFrontedSolutions_R1.tex` (`arXiv:2309.00204v2`):
 
 | Module | Contents | Source Sections |
 |:--- |:--- |:--- |
-| [`Papers/arxiv_2309_00204.lean`](Papers/arxiv_2309_00204/) | Top-level export module | All |
+| [`Papers/arxiv_2309_00204/`](Papers/arxiv_2309_00204/) | Top-level export module | All |
 | [`Basic.lean`](Papers/arxiv_2309_00204/Basic.lean) | Kirchhoff potential, symmetry PDE, quadratic diffusivity, shock insertion, branch inverses | Secs. 1, 2, 2.1 |
 | [`TimeDependent.lean`](Papers/arxiv_2309_00204/TimeDependent.lean) | Receding and colliding time-dependent solutions, Stefan condition, Figure 5 flux/speed limits | Secs. 2.2, 2.3 |
 | [`TravellingWave.lean`](Papers/arxiv_2309_00204/TravellingWave.lean) | Travelling wave profile `ū`, ODE/PDE, far-field asymptotics, Li et al. integral, phase plane | Sec. 2.3 |

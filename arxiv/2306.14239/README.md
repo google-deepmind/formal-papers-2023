@@ -6,7 +6,7 @@
 approximation with Gaussian kernels* (`arXiv:2306.14239v1`,
 `main.tex`).
 
-**Root Umbrella**: `Papers/arxiv-2306.14239.lean` (`Papers.arxiv_2306_14239`).
+**Root Umbrella**: `Papers/arxiv_2306_14239/` (`Papers.arxiv_2306_14239`).
 
 **Namespace**: `Papers.arxiv_2306_14239`.
 

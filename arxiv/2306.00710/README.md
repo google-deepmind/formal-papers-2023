@@ -276,7 +276,7 @@ the paper's standing assumptions ($d < n$, $\dim \ker \begin{bmatrix} V \\ \math
 - **Disclaimer of Warranties**: The original paper is provided without warranties of any kind, as
   set forth in Section 5 of the Creative Commons Attribution 4.0 International Public License
   (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 files (`Papers/arxiv_2306_00710.lean` and
+- **Modifications / Adaptation Notice**: The Lean 4 files (`Papers/arxiv_2306_00710/` and
   `Papers/arxiv_2306_00710/*.lean`), together with `Papers/arxiv_2306_00710/README.md` and
   `## Formalization Notes`, are an AI-generated Lean 4 formalization adapted from
   `arXiv:2306.00710v2` that translates and formalizes the paper's definitions, theorems, worked
@@ -310,7 +310,7 @@ the paper's standing assumptions ($d < n$, $\dim \ker \begin{bmatrix} V \\ \math
 
 | Paper section (`arXiv:2306.00710v2`) | Lean module | Main mathematical content |
 |:--- |:--- |:--- |
-| Umbrella export | `Papers/arxiv_2306_00710.lean` | Re-exports all five modules for `arXiv:2306.00710v2`. |
+| Umbrella export | `Papers/arxiv_2306_00710/` | Re-exports all five modules for `arXiv:2306.00710v2`. |
 | Section 2 (`Setting`, lines 122–171) | `Papers/arxiv_2306_00710/Setting.lean` | Stacked system $\begin{bmatrix} V \\ \mathbf{1}^\top \end{bmatrix} w = \begin{bmatrix} p \\ 1 \end{bmatrix}$, vertex polytope $P := \mathrm{conv}\,V$, full-rank equivalences ($\mathrm{aff}\,V = \mathbb{R}^d$, $\mathrm{int}(P) \ne \emptyset$), nullspace matrix $N$, feasible coordinate sets $\Lambda(p) \subseteq [0, 1]^n$ (`Papers.arxiv_2306_00710.gbcSet`) and $\Gamma(p) \subseteq \mathbb{R}^{n - d - 1}$ (`Papers.arxiv_2306_00710.reducedGbcSet`), $\tau$-invariance of $\Lambda(p)$, homeomorphism $\Gamma(p) \simeq_t \Lambda(p)$, exact shift law $\Gamma_{\tau'}(p) = c' + \Gamma_\tau(p)$, and unit-square benchmark. |
 | Section 3 (`Geometric structure of Λ(p) and Γ(p)`, lines 172–253) | `Papers/arxiv_2306_00710/PolytopeStructure.lean` | Polytopality and affine dimension bounds $\le n - d - 1$ for $\Lambda(p)$ and $\Gamma(p)$ (Proposition 3.1, Corollary 3.3), $(n - d)$-vertex Carathéodory representations, facet-reducing property (`Papers.arxiv_2306_00710.facet_reducing_of_supporting_functional`) and boundary zero-dimension theorems vs. 3D pyramid counterexample (Remark 3.2), stacked simplicial systems and four-way invertibility equivalence, extreme-point characterization of $\Lambda(p)$, general-position pentagon disproof (`Papers.arxiv_2306_00710.disproof_thm_LambdaConvVertices`), and repaired simplicial convex-hull theorems (Theorem 3.4). |
 | Section 3 (Examples 3.5–3.6 & lines 254–295, 310–311) | `Papers/arxiv_2306_00710/PlanarExamples.lean` | Affinity, $C^\infty$ smoothness, and shared-face agreement of simplicial coordinates; codimension-one interval formula $\Gamma_\tau(p) = [a, b]$ with $a = 0 \vee b = 0$ at simplicial $\tau$; planar quadrilaterals (Example 3.5); planar pentagon triangular blending (Example 3.6). |

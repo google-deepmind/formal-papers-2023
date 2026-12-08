@@ -47,4 +47,4 @@ This formalization covers all compiled definitions, lemmas, remarks, and theorem
 | Section 1 (Introduction & Main Results) | Markov & Bernstein sets, Theorem 1, Remark 1, Theorem 2 | `MarkovBernstein.lean`, `MarkovProductBound.lean`, `TransfiniteDiameter.lean`, `ProductEstimate.lean`, `DiskOptimality.lean` |
 | Section 2 (Preliminaries) | Graded-lexicographic index $\alpha$, $h_d$, $l_d$, Vandermonde $\V$, $\delta_d(K)$, $\delta(K)$, Leja sequences, $\partial_i$, Lemma 2.1 | `MultiIndexOrder.lean`, `PolynomialCalculus.lean`, `TransfiniteDiameter.lean` |
 | Section 3 (Proofs of Theorems 1 & 2) | Class $\mathcal{P}^i$, Lemma 3.1, Lemma 3.2, Remarks 2–3, proofs of Theorem 1 and Theorem 2 | `PolynomialCalculus.lean`, `MarkovBernstein.lean`, `MarkovProductBound.lean`, `TransfiniteDiameter.lean`, `ProductEstimate.lean` |
-| Paper Umbrella | Re-exports all modules of `Papers.arxiv_2306_00216` | `Papers/arxiv_2306_00216.lean` |
+| Paper Umbrella | Re-exports all modules of `Papers.arxiv_2306_00216` | `Papers/arxiv_2306_00216/` |

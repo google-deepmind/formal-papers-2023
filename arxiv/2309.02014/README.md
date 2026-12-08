@@ -13,7 +13,7 @@
 - **Modifications / Adaptation Notice**: These Lean 4 modules and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 - **Namespace:** `Papers.arxiv_2309_02014`
-- **Entrypoint:** [`Papers/arxiv_2309_02014.lean`](Papers/arxiv_2309_02014/)
+- **Entrypoint:** [`Papers/arxiv_2309_02014/`](Papers/arxiv_2309_02014/)
 
 ## Scope
 

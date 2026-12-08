@@ -38,7 +38,7 @@ statement proved in Lean.
   warranties of any kind (see Section 5 of the
   [CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode)).
 - **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv-2305.09851/`,
-  `Papers/arxiv-2305.09851.lean`, `Papers/arxiv-2305.09851/README.md`, and
+  `Papers/arxiv_2305_09851/`, `Papers/arxiv-2305.09851/README.md`, and
   `## Formalization Notes` are an AI-generated formalization adapted from the source
   preprint, translating its mathematical definitions, theorem statements, and proofs into Lean 4
   (with statement repairs documented in `## Formalization Notes`). No endorsement by or affiliation
@@ -158,7 +158,7 @@ statement discrepancies in the source are documented in `## Formalization Notes`
 | `Papers/arxiv-2305.09851/FourierFamiliesC.lean` | Trigonometric Families 4 and 5 (Theorems 6–7 & non-vacuity witnesses) |
 | `Papers/arxiv-2305.09851/FourierFamiliesD.lean` | Trigonometric Family 6 (Theorem 8, amended signs/intervals & two counterexamples) |
 | `Papers/arxiv-2305.09851/LaurentConvergence.lean` | Unbounded-domain Laurent-kernel family (Theorem 9 & Final Remark boundary analysis) |
-| `Papers/arxiv-2305.09851.lean` | Root re-export umbrella importing all 12 submodules |
+| `Papers/arxiv_2305_09851/` | Root re-export umbrella importing all 12 submodules |
 
 ## 1. Section 3, Proposition 1 (lines 646–659): pairing domains `Q_{G_A}` and `Q_{G_B}` vs. `Q_G`
 

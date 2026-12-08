@@ -48,7 +48,7 @@ The literal statement of Theorem 1 in `matching-pursuit.tex` (lines 264–269) o
 ## Module Map
 
 - **`PaperLib.Analysis.InnerProductSpace.HilbertDictionary`** (`PaperLib/Analysis/InnerProductSpace/HilbertDictionary.lean`): General theory of symmetric unit-vector dictionaries (`IsSymmetricUnitDictionary`), variation balls and norms (`variationBall`, `MemVariationSpace`, `variationNorm`), greedy maximization/minimization and matching pursuit realizations (`IsGreedyMaxAtom`, `IsGreedyMinAtom`, `IsPureGreedyShrinkageRealization`, `IsPureGreedyRealization`, `IsResidualPureGreedyRealization`), isometric invariance, strict-gap uniqueness, finite-dimensional exponential decay obstruction, infinite-dimensional `ℓ²(ℕ)` embeddings, and benchmark witnesses on `EuclideanSpace ℝ (Fin 2)`.
-- **`Papers/arxiv-2307.07679.lean`**: Root umbrella exporting all 14 paper modules below.
+- **`Papers/arxiv_2307_07679/`**: Root umbrella exporting all 14 paper modules below.
 - **`Papers.arxiv_2307_07679.Equations`** (`Papers/arxiv-2307.07679/Equations.lean`): Sil'nichenko nonlinear equations (`silnichenkoShrinkageEq`, `silnichenkoEq`), coordinate maps, strict convexity and uniqueness of `β*` and `γ*`, and parameter inequalities near `τ*(β)`.
 - **`Papers.arxiv_2307_07679.ParamAsymptotics`** (`Papers/arxiv-2307.07679/ParamAsymptotics.lean`): Step-parameter asymptotics for `q_n`, `γ_n`, consecutive quotients, inductive factors, and refutation of the duplicated-factor typo in Equation (31).
 - **`Papers.arxiv_2307_07679.Construction`** (`Papers/arxiv-2307.07679/Construction.lean`): Inductive `ℓ²(ℕ)` dictionary construction (`worstCaseDict`, `rSeq`, `dSeq`, `dTilde`, `stepConditions`), inner-product recurrences, coordinate formulas, and `large-K` existence (`exists_large_K`).

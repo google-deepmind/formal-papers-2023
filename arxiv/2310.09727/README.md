@@ -4,7 +4,7 @@
 
 - **Authors**: Youbang Sun, Tao Liu, Ruida Zhou, P. R. Kumar, Shahin Shahrampour
 - **Preprint**: [arXiv:2310.09727v2](https://arxiv.org/abs/2310.09727) (`cs.LG`, `math.OC`, 2023)
-- **Root Module**: `Papers.arxiv_2310_09727` (`Papers/arxiv_2310_09727.lean`)
+- **Root Module**: `Papers.arxiv_2310_09727` (`Papers/arxiv_2310_09727/`)
 
 ## Source & Attribution
 
@@ -28,7 +28,7 @@ In addition to all main theoretical results—the $\mathcal{O}(1/K)$ ergodic Nas
 
 | Module | Description |
 | :--- | :--- |
-| `Papers/arxiv_2310_09727.lean` | Top-level umbrella re-exporting all submodules below. |
+| `Papers/arxiv_2310_09727/` | Top-level umbrella re-exporting all submodules below. |
 | `Papers/arxiv_2310_09727/Defs.lean` | Stochastic games, decentralized product policies, softmax parameterization, value / action-value / advantage and marginalized functions, state visitation distributions, infinite-horizon trajectory series, performance difference lemmas, Markov potential games (`IsMarkovPotentialGame`, `IsGeneralMarkovPotentialGame`), Nash and $\varepsilon$-Nash policies, NE-gap upper bounds, and distribution mismatch bounds. |
 | `Papers/arxiv_2310_09727/RatioBounds.lean` | Two-level exponential-tilt ratio lower bound (`weightedExpRatio_ge_two_level`, `weightedExpRatio_ge_two_level_of_antitone`, Appendix D), `argmaxActions`, suboptimality gap `actionSuboptGap`, exponential-tilt updates (`expTiltPMF`), symmetrized KL identity for multiplicative weights, Pinsker and product-PMF KL tensorization, and single-agent exponential-tilt improvement and $\alpha \to \infty$ limit. |
 | `Papers/arxiv_2310_09727/PotentialGames.lean` | Section 3.1 & Appendix A: marginalized reward total-variation Lipschitz bound (`bound_TV`), potential ascent under independent NPG (`phi_diff`), gap-dependent lower bound (`lem:upper`), $\mathcal{O}(1/K)$ ergodic NE-gap convergence (`pg_thm`), affine coset and `finrank` characterization of the potential-game reward class (`lem:potential-func`), and the Appendix E $2 \times 2$ parameterized matrix game. |

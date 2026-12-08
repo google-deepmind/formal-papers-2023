@@ -68,7 +68,7 @@ The notes below record two mathematical discrepancies identified in the compiled
 
 | Module | Source Section | Main Declarations |
 |:--- |:--- |:--- |
-| [Papers/arxiv_2304_00094.lean](Papers/arxiv_2304_00094/) | Root umbrella | Re-exports all five formalization modules |
+| [Papers/arxiv_2304_00094/](Papers/arxiv_2304_00094/) | Root umbrella | Re-exports all five formalization modules |
 | [TrigPoly.lean](Papers/arxiv_2304_00094/TrigPoly.lean) | Section 2 | `multiIndexBox`, `fourierExp`, `trigPoly`, `trigPolyCont`, `nfftMatrix`, `IsDoubleExactWeights`, `IsDiffExactWeights`, `exact_trig_poly`, `exact_trig_poly_mulVec`, `isDoubleExactWeights_of_secondKindNormal`, `norm_sq_le_of_secondKindNormal`, `firstKindNormal_iff_isLeastSquaresSol`, `wcfSystemMatrix`, `isMin_frobenius_iff_wcfSystem` |
 | [FourierKernel.lean](Papers/arxiv_2304_00094/FourierKernel.lean) | Preliminaries | `halfOpenFreqCube`, `openFreqCube`, `dSinc`, `equispacedGrid`, `fourierIntegral_prod_euclidean`, `fourierInv_indicator_halfOpenFreqCube`, `triangularPulse1D`, `fourierInv_triangularPulse1D`, `fourier_sinc_sq` |
 | [Bandlimited.lean](Papers/arxiv_2304_00094/Bandlimited.lean) | Section 3.1, Remark 3.1 | `deLaValleePoussinKernel`, `eq_convolution_deLaValleePoussin`, `summable_comp_zLatticeVec_of_bandlimited`, `periodizeBandlimited`, `mFourierCoeff_periodizeBandlimited`, `periodizeBandlimited_eq_trigPoly`, `reconstr_exact_bandlimited`, `rectSymmPartialSum`, `remark31BoundaryVal`, `tendsto_rectSymmPartialSum_exp_Ico`, `tendsto_rectSymmPartialSum_CF_eq_nfftMatrix` |

@@ -16,7 +16,7 @@ of the source preprint is proved under standard Lean axioms inside
 - **Copyright**: Copyright © 2023 Mosarof Sarkar and Shubh N. Singh, retained under the Creative Commons Attribution 4.0 International license.
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — canonical summary [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) and full legal code [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode).
 - **Disclaimer of Warranties**: The original paper is provided "as-is" without warranties of any kind, as set forth in Section 5 of `CC BY 4.0` ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2303_03861.lean` and `Papers/arxiv_2303_03861/*.lean`, together with this `README.md`, are an AI-generated formalization adapted from the source preprint by translating its mathematical definitions, theorem statements, and proofs into Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2303_03861/` and `Papers/arxiv_2303_03861/*.lean`, together with this `README.md`, are an AI-generated formalization adapted from the source preprint by translating its mathematical definitions, theorem statements, and proofs into Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope & Representation
 
@@ -45,7 +45,7 @@ unit-regular linear endomorphisms.
 
 All declarations in `Papers/arxiv_2303_03861/` reside in `namespace Papers.arxiv_2303_03861`:
 
-- [`Papers/arxiv_2303_03861.lean`](Papers/arxiv_2303_03861/): top-level umbrella module re-exporting all seven paper modules.
+- [`Papers/arxiv_2303_03861/`](Papers/arxiv_2303_03861/): top-level umbrella module re-exporting all seven paper modules.
 - [`Papers/arxiv_2303_03861/TransformationRegularity.lean`](Papers/arxiv_2303_03861/TransformationRegularity.lean) — **Section 1 (transformation overview) & Section 3, Part 1 ($T_{\mathbb{S}(Y)}(X)$ regularity and inverse semigroups, lines 206–417)**:
   - `restrictEndOp`, `restrictTransSubsemigroup`, `restrictTransHom`, `surjective_restrictTransHom`, `restrictTransSubsemigroup_empty`, `restrictTransUnivMulEquiv`, and `isVonNeumannRegularElem_restrictTransSubsemigroup_iff` (Konieczny's Proposition 2.1 and Theorem 2.2(1)).
   - **Proposition 3.1**: `isRegular_restrictTransSubsemigroup_of_isPermSubgroup`.

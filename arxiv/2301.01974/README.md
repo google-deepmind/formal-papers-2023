@@ -4,7 +4,7 @@
 
 This directory contains a Lean 4 formalization of every compiled definition, lemma, theorem, corollary, remark, implication diagram, and separating Banach-space counterexample in Pradipta Bandyopadhyay and Deepak Gothwal, *"The generalised (uniform) Mazur Intersection Property"* (`arXiv:2301.01974v1`).
 
-All declarations in `Papers/arxiv_2301_01974.lean` and `Papers/arxiv_2301_01974/*.lean` live inside `namespace Papers.arxiv_2301_01974` and are verified purely under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero external megatheorems and zero unproved conjecture or preprint hypotheses.
+All declarations in `Papers/arxiv_2301_01974/` and `Papers/arxiv_2301_01974/*.lean` live inside `namespace Papers.arxiv_2301_01974` and are verified purely under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero external megatheorems and zero unproved conjecture or preprint hypotheses.
 
 ## Formalization Notes
 
@@ -126,4 +126,4 @@ All downstream results in the paper hold without any extra hypotheses: in Theore
 | `Papers/arxiv_2301_01974/SummaryDiagrams.lean` | Classical bridges (Giles–Gregory–Sims via Baire category on $S(X^*)$, Chen–Lin, Sersouri, Whitfield–Zizler, bornological Gâteaux/Fréchet smoothness, and Mazur's smoothness theorem), Definition 2.3(d) comparison and counterexample, all 16 arrows in the Section 5 MIP and UMIP diagrams, and infinite-dimensional Hilbert / $\ell^2(\mathbb{N})$ witnesses (`lp_two_nat_joint_mazur_properties`). |
 | `Papers/arxiv_2301_01974/SmoothLpOne.lean` | Clarkson's Gâteaux-smooth (hence $\mathcal{W}$-smooth) equivalent renorming `SmoothLpOne` of $\ell^1(\mathbb{N})$, non-MIP-renormability of $\ell^1(\mathbb{N})$ via Asplund spaces, and the separation $\text{strong }\mathcal{W}\text{-MIP} \not\Rightarrow \text{MIP}$ (`exists_banach_hasStrongCMIP_weakCompact_and_not_hasCMIP_bounded`). |
 | `Papers/arxiv_2301_01974/VanderwerffSpace.lean` | Vanderwerff's equivalent renorming `VanderwerffSpace` of $\ell^1(\mathbb{N})$, establishing $\mathcal{W}\text{-MIP} \not\Rightarrow \text{strong }\mathcal{K}\text{-MIP}$, $\mathcal{K}\text{-MIP} \not\Rightarrow \text{strong }\mathcal{K}\text{-MIP}$, and $\mathcal{W}\text{-MIP} \not\Rightarrow \text{MIP}$ (`exists_banach_hasCMIP_weakCompact_and_not_hasStrongCMIP_compact`). |
-| `Papers/arxiv_2301_01974.lean` | Top-level umbrella re-exporting all nine modules above. |
+| `Papers/arxiv_2301_01974/` | Top-level umbrella re-exporting all nine modules above. |

@@ -88,7 +88,7 @@ Two additional notational/side-condition clarifications are handled quietly in t
 
 ## Module Map
 
-- `Papers/arxiv_2312_10268.lean`: Top-level root module importing all 21 concrete modules.
+- `Papers/arxiv_2312_10268/`: Top-level root module importing all 21 concrete modules.
 - `Papers/arxiv_2312_10268/HilbertTransform.lean`: Principal-value Hilbert transform, Hardy projection, and Cauchy half-plane PV formulas.
 - `Papers/arxiv_2312_10268/HirotaBridge.lean`: Benjamin–Ono PDE, Hirota ansatz, bilinear identity, and analytic bridge theorem.
 - `Papers/arxiv_2312_10268/PeriodicAndSolitary.lean`: Traveling periodic wave, rational solitary wave, and solitary degeneration limit.

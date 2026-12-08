@@ -7,7 +7,7 @@ Formalization of Lucas Aragão, Maurício Collares, Gabriel Dahia, and João Ped
 anchored to `main.tex`.
 
 Public declarations live in namespace `Papers.arxiv_2306_01728` across seven modules
-re-exported by `Papers/arxiv_2306_01728.lean`, building on `Mathlib`, `TauCeti`
+re-exported by `Papers/arxiv_2306_01728/`, building on `Mathlib`, `TauCeti`
 (`TauCeti.Probability.Distributions.Hypergeometric.Sampling`,
 `TauCeti.Probability.Distributions.Uniform.Permutation`), and `PaperLib`
 (`PaperLib.Combinatorics.SimpleGraph.HammingGraph`,
@@ -78,7 +78,7 @@ re-exported by `Papers/arxiv_2306_01728.lean`, building on `Mathlib`, `TauCeti`
 - **Copyright**: Copyright © 2023–2024 Lucas Aragão, Maurício Collares, Gabriel Dahia, João Pedro Marciano (retained by the original author(s) / copyright holder(s) under CC BY 4.0).
 - **Source Paper License**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original preprint is provided under CC BY 4.0 subject to its disclaimer of warranties and limitation of liability (Section 5 of [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2306_01728.lean` and `Papers/arxiv_2306_01728/**/*.lean`) and companion `README.md` (`## Formalization Notes`) are a modified, adapted work generated autonomously by AI from the source preprint: informal definitions, lemmas, and theorems were translated into Lean 4 declarations with machine-checked proofs. Nothing in this formalization implies endorsement by or affiliation with the original authors or copyright holders.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2306_01728/` and `Papers/arxiv_2306_01728/**/*.lean`) and companion `README.md` (`## Formalization Notes`) are a modified, adapted work generated autonomously by AI from the source preprint: informal definitions, lemmas, and theorems were translated into Lean 4 declarations with machine-checked proofs. Nothing in this formalization implies endorsement by or affiliation with the original authors or copyright holders.
 
 ## Source correspondence
 

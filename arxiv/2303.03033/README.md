@@ -16,7 +16,7 @@ Lean 4 formalization of Alessia Ferraro, Vito Antonio Nardi, and Valerio Scordam
 
 ## Module Map
 
-- `Papers/arxiv_2303_03033.lean`: Root module exporting all declarations in `namespace Papers.arxiv_2303_03033`.
+- `Papers/arxiv_2303_03033/`: Root module exporting all declarations in `namespace Papers.arxiv_2303_03033`.
 - `Papers/arxiv_2303_03033/Kinematics.lean`: Section 1 (, equations –, Figure ) — planar tracked robot kinematics, track-to-body allocation matrix $J$ and its inverse $J^{-1}$, track-ground slip matrix $H(\mu_r, \mu_l)$, inertial-to-trajectory frame roto-translation $R_E^L(\theta_0)$, desired straight-line trajectory $q_L^D(t)$, and exact nonlinear trajectory tracking error dynamics $\dot{e}(t)$.
 - `Papers/arxiv_2303_03033/Linearization.lean`: Section 1 — vanishing of the nonlinear tracking error vector field along the nominal trajectory $\Sigma(t) = (q_L^D(t), u^D, \mathbf{1})$, exact partial and joint Fréchet derivatives $(A, B, B_D)$, nilpotency $A^2 = 0$, and closed-form matrix exponential $\exp(s A) = I_3 + s A$.
 - `Papers/arxiv_2303_03033/NetworkedControl.lean`: Subsection 1.1 (, equations –, Figure ) — total loop delay $\tau = \tau^{SC} + \tau^{CA} + \tau^C$, variation-of-constants discretization over $[t_k, t^1]$ and $[t^1, t_{k+1}]$, recombined discrete-time tracking error dynamics, augmented lifted state-space representation $\tilde{\xi}_k = [e_k^T, \delta u_{k-1}^T]^T$, and exact norm-bounded Linear Fractional Transformation (LFT) uncertainty embedding with $\|\Delta_k\|_2 < 1$ in the induced Euclidean $L^2$ operator norm.

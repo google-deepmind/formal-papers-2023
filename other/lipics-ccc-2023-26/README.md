@@ -16,7 +16,7 @@ Lean 4 formalization of Emanuele Viola's CCC 2023 paper *New Sampling Lower Boun
 
 ## Modules
 
-All declarations live in `namespace Papers.lipics_ccc_2023_26` across the following modules (re-exported by [Papers/lipics-ccc-2023-26.lean](Papers/lipics_ccc_2023_26/)):
+All declarations live in `namespace Papers.lipics_ccc_2023_26` across the following modules (re-exported by [Papers/lipics_ccc_2023_26/](Papers/lipics_ccc_2023_26/)):
 
 - [Defs.lean](Papers/lipics_ccc_2023_26/Defs.lean) — Depth-`q` decision-tree forests, `Rank`, `Pred`, `CMPred` (`CMIn`, `CMOut`, `PiBlockChoice`, `piMatrixOfChoice`, `cmPredPMF`), `IsEpsIndep`, `IsComet`, `DataStructure`, and `SamplerProtocol` (Definitions 1, 2, 5, 6, 11, 13, 20; Examples 3, 7).
 - [EntropyAndComets.lean](Papers/lipics_ccc_2023_26/EntropyAndComets.lean) — Sub-distribution conditioning, comet-finding, entropy chain-rule extraction, and sub-distribution splitting (Lemmas 15, 21, 22, 24).

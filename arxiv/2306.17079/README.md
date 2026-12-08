@@ -25,7 +25,7 @@ All definitions, intermediate lemmas, propositions, main theorems, corollaries, 
 
 ## Module Map
 
-Root import module: `Papers.arxiv_2306_17079` (`Papers/arxiv_2306_17079.lean`).
+Root import module: `Papers.arxiv_2306_17079` (`Papers/arxiv_2306_17079/`).
 
 | Module | Contents |
 | :--- | :--- |

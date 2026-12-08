@@ -54,4 +54,4 @@ All declarations in `Papers.arxiv_2303_08015` are proved completely under standa
 | Section IV & Appendix C (Lemma 1) | `Papers/arxiv_2303_08015/ActivationProbability.lean` | `effectiveDensity`, `poissonTail`, `hasLaw_poissonMeasure_prob_ge`, `aggMeanObs`, `aggObsLaplace_eq_expectation`, `lem_prob_expectedActivationProb` |
 | Section IV & Appendix D (Measurability) | `Papers/arxiv_2303_08015/ActivationMeasurability.lean` | `measurable_expectedActivationProb` |
 | Section IV, Appendix D & Section V Table I (Theorem 4) | `Papers/arxiv_2303_08015/AggregateAbsorption.lean` | `sphericalTumorDist`, `aggAbsorptionSphericalFactor`, `expectedAggAbsorptionRate`, `the_AggDrug_expectedAggAbsorptionRate`, `expectedAggAbsorptionRate_eq_timeIntegral_shotNoise`, `table1_biophysical_parameters_joint_satisfiability` |
-| Root Export | `Papers/arxiv_2303_08015.lean` | Re-exports all five modules above |
+| Root Export | `Papers/arxiv_2303_08015/` | Re-exports all five modules above |

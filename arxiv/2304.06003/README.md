@@ -22,7 +22,7 @@ None.
 
 ## Module Structure
 
-- [`Papers/arxiv_2304_06003.lean`](Papers/arxiv_2304_06003/) — Root entry point re-exporting all paper modules.
+- [`Papers/arxiv_2304_06003/`](Papers/arxiv_2304_06003/) — Root entry point re-exporting all paper modules.
 - [`Papers/arxiv_2304_06003/Defs.lean`](Papers/arxiv_2304_06003/Defs.lean) — Complex Walsh–Fourier coefficients, partial sums $S_n(f)$, Walsh polynomials $\mathcal{P}_n$, unified $L_p(G)$ ($1 \le p < \infty$) and $L_\infty(G) = C(G)$ norms, modulus of continuity $\omega_p(f, \delta)$, Lipschitz classes $\mathrm{Lip}(\alpha, p, G)$, matrix transform de la Vallée Poussin means $\sigma_{m,n}^T(f)$, kernels $K_{m,n}^T$, row differences $\Delta t_{k,n}$, and Haar convolution identities (Section 2).
 - [`Papers/arxiv_2304_06003/Auxiliary.lean`](Papers/arxiv_2304_06003/Auxiliary.lean) — Minkowski's integral inequality on `CantorDyadicGroup`, 1-to-1 recalls of Lemmas 1–4, the Móricz–Siddiqi modulus-of-continuity estimate (Lemma 5), and the three-term dyadic-block kernel decomposition (Lemma 6) (Section 4).
 - [`Papers/arxiv_2304_06003/MainResults.lean`](Papers/arxiv_2304_06003/MainResults.lean) — Piece-by-piece $L_p(G)$ estimates, Theorem 1 (cases (a) and (b)), Remark 2 (explicit constant `47 / 30`), Corollary 1 ($O(2^{-n\alpha})$ rate on $\mathrm{Lip}(\alpha, p, G)$), and public non-degenerate joint-hypothesis witness theorems (Section 5).

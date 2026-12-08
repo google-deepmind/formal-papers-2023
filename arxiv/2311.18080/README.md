@@ -47,7 +47,7 @@ axioms:
 
 | Module | Contents |
 | --- | --- |
-| `Papers/arxiv_2311_18080.lean` | Umbrella module importing and re-exporting all submodules |
+| `Papers/arxiv_2311_18080/` | Umbrella module importing and re-exporting all submodules |
 | `Papers/arxiv_2311_18080/Basic.lean` | Section 1.3 preliminaries (`Theorem 1.7`, `Theorem 1.8`, `Lemma 1.9`), `embedPerm`, `mCycleSubgroup`, introductory examples |
 | `Papers/arxiv_2311_18080/KeelerTranspositions.lean` | Eq. (1.1) and Section 2 (`Theorem 2.1`, `Definition 1`, `Theorem 2.21`, non-vacuity witness) |
 | `Papers/arxiv_2311_18080/LargerMachinesOdd.lean` | Section 3.1 odd-$m$ machines (`Lemma 3.2`, `Lemma 3.3`, `Lemma 3.4`, `Theorem 3.5`) |

@@ -229,7 +229,7 @@ Lüroth digits"*, together with their compiling Lean 4 counterexamples and amend
 ## Scope
 
 - **Namespace & entrypoint**: All declarations live strictly inside `namespace Papers.arxiv_2306_06886`
-  and are exported by [`Papers/arxiv_2306_06886.lean`](Papers/arxiv_2306_06886/).
+  under [`Papers/arxiv_2306_06886/`](Papers/arxiv_2306_06886/).
 - **Axioms**: Every theorem, lemma, proposition, and counterexample in this formalization is proved
   **under standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero axiomatized
   external theorems and zero `sorry`s.

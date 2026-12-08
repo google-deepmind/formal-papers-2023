@@ -12,7 +12,7 @@ Manifolds for Anticipating Tipping Points and Higher-order Critical Transitions*
   axioms (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s and zero external
   `megatheorem` axioms.
 - **Namespace**: All declarations live in `namespace Papers.arxiv_2307_06537` and are exported
-  via `Papers/arxiv_2307_06537.lean`.
+  via `Papers/arxiv_2307_06537/`.
 - **Mathematical coverage**: Every compiled mathematical definition, lemma, theorem, remark,
   explicit closed-form derivation, and dynamical-system reduction in Sections 2–5 and Appendices
   A, B, and D of `OPM_transitions_arXiv_v2.tex` is formalized faithfully on canonical `Mathlib`
@@ -32,7 +32,7 @@ Manifolds for Anticipating Tipping Points and Higher-order Critical Transitions*
 
 | Module | Source correspondence | Key declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2307_06537.lean` | Public umbrella | Re-exports all 11 submodules |
+| `Papers/arxiv_2307_06537/` | Public umbrella | Re-exports all 11 submodules |
 | `Papers/arxiv_2307_06537/Defs.lean` | Sections 2–3, Appendices B & D | `homologicalOp`, `opExp`, `bfBackwardSol`, `bfForwardSol`, `lyapunovPerronIntegral`, `paramDefect`, `normalizedParamDefect`, `paramCorrelation`, `opmCoeffD`, `opmCoeffU`, `opmCoeffV`, `opmQuadParam`, `opmTimeDepParam`, `imQuadParam`, `fmtQuadParam`, `IsBiorthogonalEigenbasis`, `SatisfiesNonResonance`, `SatisfiesSubsetNonResonance`, `SatisfiesFullNonResonance` |
 | `Papers/arxiv_2307_06537/BackwardForward.lean` | Section 2, Section 3.1, Appendix A | `existsUnique_bfForward_ode`, `lemma_foundation_bf_sol`, `lemma_foundation_homological_pde`, `hasDerivAt_exogenousMemoryIntegral`, `timeMean_sq_dist_graph_le_sum_paramDefect`, `abs_paramCorrelation_le_one`, `homological_periodic_mode_eigenvalue` |
 | `Papers/arxiv_2307_06537/SpectralSplitting.lean` | Section 2, Section 3.1 | `coarseLinearOp`, `smallLinearOp`, `smallPolyMap`, `IsBiorthogonalEigenbasis.adjoint_eigen`, `eq_h1_tau`, `opmMultiTauParam`, `opmMultiTauParam_eq_sum_mode_integral`, `lemma_foundation_homological_pde_tendsto` |

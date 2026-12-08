@@ -44,7 +44,7 @@ non-convertibility results of `arXiv:2306.00617` requires two complementary comp
 ## Module Structure & Paper Correspondence
 
 All declarations live inside `namespace Papers.arxiv_2306_00617` and are exported via
-`Papers/arxiv_2306_00617.lean`.
+`Papers/arxiv_2306_00617/`.
 
 | Paper section / figure | Module | Key declarations |
 | :--- | :--- | :--- |

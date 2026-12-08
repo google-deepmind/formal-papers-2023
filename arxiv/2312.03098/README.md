@@ -43,7 +43,7 @@ In Subsection 2.5, three intermediate statements omit a local non-degeneracy hyp
 
 ## Scope
 
-Every definition, example, algorithm, lemma, proposition, theorem, and corollary in Sections 2 and 3 of `arXiv:2312.03098v1` is formalized under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with no external axiom extensions or unproved hypotheses. All paper-specific declarations reside in `namespace Papers.arxiv_2312_03098` and are exported via `Papers/arxiv_2312_03098.lean`.
+Every definition, example, algorithm, lemma, proposition, theorem, and corollary in Sections 2 and 3 of `arXiv:2312.03098v1` is formalized under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with no external axiom extensions or unproved hypotheses. All paper-specific declarations reside in `namespace Papers.arxiv_2312_03098` under `Papers/arxiv_2312_03098/`.
 
 ## Section-to-Module Mapping
 

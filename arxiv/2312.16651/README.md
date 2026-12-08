@@ -188,7 +188,7 @@ unconditional split-root cycle/theta Corollary (`main.tex:1395–1397`), and Fig
 
 ## Module Map
 
-Root umbrella module: `Papers/arxiv_2312_16651.lean` (`Papers.arxiv_2312_16651`).
+Root umbrella module: `Papers/arxiv_2312_16651/` (`Papers.arxiv_2312_16651`).
 
 | Module | Scope (`main.tex`) | Key Highlights |
 | :--- | :--- | :--- |

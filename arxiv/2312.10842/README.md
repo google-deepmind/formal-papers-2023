@@ -29,7 +29,7 @@ Every mathematical definition, equation, theorem, algorithm correctness/non-term
 
 | Module | Contents |
 | :--- | :--- |
-| [Papers/arxiv_2312_10842.lean](Papers/arxiv_2312_10842/) | Public root umbrella importing all four modules |
+| [Papers/arxiv_2312_10842/](Papers/arxiv_2312_10842/) | Public root umbrella importing all four modules |
 | [Defs.lean](Papers/arxiv_2312_10842/Defs.lean) | `STS`, `FeedForwardNN`, `relu`, `NNCS`, compositional and falsification predicates |
 | [Compositional.lean](Papers/arxiv_2312_10842/Compositional.lean) | Theorems 1–4, clause-wise decomposition, deadlock sharpness, failed-bridge remark |
 | [Algorithm.lean](Papers/arxiv_2312_10842/Algorithm.lean) | Algorithm 1 small-step semantics, loop invariant, soundness, infinite-state non-termination |

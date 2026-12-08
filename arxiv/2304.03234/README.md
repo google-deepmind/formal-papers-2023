@@ -92,7 +92,7 @@ During formalization, four minor statement discrepancies in small-parameter edge
 
 ## File Structure
 
-- `Papers/arxiv_2304_03234.lean` — Top-level umbrella module exporting all paper modules.
+- `Papers/arxiv_2304_03234/` — Top-level umbrella module exporting all paper modules.
 - `Papers/arxiv_2304_03234/Defs.lean` — Intersective sets, uniform subset probabilities, critical sizes, normalized progression counts, and binomial shift estimates.
 - `Papers/arxiv_2304_03234/Reduction.lean` — Varnavides-type Szemerédi lower bound, outlaw discrepancy estimates, Rademacher symmetrization, multilinearity reduction to `{-1, 1}^G`, and the Cauchy–Schwarz trick.
 - `Papers/arxiv_2304_03234/MainEven.lean` — Even progression length ($k = 2r$, $r \ge 2$) matrix construction, hypergraph pruning, and Khintchine bound.

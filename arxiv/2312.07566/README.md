@@ -71,7 +71,7 @@ establishes the exact mathematical behavior of the paper's symbolic-arithmetic d
 
 ## Module Overview
 
-- `Papers/arxiv_2312_07566.lean`: top-level re-export module.
+- `Papers/arxiv_2312_07566/`: top-level re-export module.
 - `Papers/arxiv_2312_07566/Defs.lean`: `Color`, `RBTree`, Section 2.1 invariants (a)–(g)
   (`IsRedBlackTree`), and intermediate `ValidDBState`.
 - `Papers/arxiv_2312_07566/ColorAlgebra.lean`: Section 3.1 Eq. (1)–(6), weight conservation on

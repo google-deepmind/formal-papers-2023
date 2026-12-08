@@ -190,7 +190,7 @@ amended statements alongside formal counterexamples to the literal unguarded for
 
 ### Paper Modules (`Papers/arxiv_2308_16402/`)
 
-- [`Papers/arxiv_2308_16402.lean`](Papers/arxiv_2308_16402/): top-level umbrella module exporting
+- [`Papers/arxiv_2308_16402/`](Papers/arxiv_2308_16402/): top-level umbrella module exporting
   `Papers.arxiv_2308_16402`.
 - [`Basic.lean`](Papers/arxiv_2308_16402/Basic.lean) (Sections 1–3):
   combinatorial and matrix definitions of SBBDs and GDD-type SBBDs (`IsCombinatorialSBBD`,

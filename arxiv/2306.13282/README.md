@@ -25,7 +25,7 @@ Reusable tree-decomposition and diameter-width infrastructure in `PaperLib/Combi
 
 ## Paper Modules & Architecture (`Papers/arxiv_2306_13282/`)
 
-Umbrella module: [`Papers/arxiv_2306_13282.lean`](Papers/arxiv_2306_13282/).
+Package modules: [`Papers/arxiv_2306_13282/`](Papers/arxiv_2306_13282/).
 
 1. [`Basic.lean`](Papers/arxiv_2306_13282/Basic.lean) — Cycle vertex sets `cycleVerts`, arcs `IsCycleArc`, two-arc decomposition, cycle distance `cycleDist`, geodesic cycles `IsGeodesicCycle`, loaded cycles `IsLoadedCycle`, `loadedCycleDist`, `IsGeodesicLoadedCycle`, and `glc` in `ℕ∞`.
 2. [`Metric.lean`](Papers/arxiv_2306_13282/Metric.lean) — Additive distortion `ad`, graph quasi-isometries `IsGraphQuasiIsometry`, bottleneck constant `bottleneckConstant`, McCarty-width `mcw`, and spanning-tree cycle-distortion `cycleDistortion`.
@@ -103,7 +103,7 @@ Three minor source-statement divergences in `main.tex` (`arXiv:2306.13282v3`) ar
 | :--- | :---: | :--- |
 | [`PaperLib/Combinatorics/StructuralDecomposition/TreeMedian.lean`](https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Combinatorics/StructuralDecomposition/TreeMedian.lean) | 427 | `Small` reindexing, nonempty bags, `IsTree.median` |
 | [`PaperLib/Combinatorics/StructuralDecomposition/TreeLength.lean`](https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Combinatorics/StructuralDecomposition/TreeLength.lean) | 1283 | `odw`, `idw`, component/sum laws, chordal graphs, `C₄`/`C₆` witnesses |
-| [`Papers/arxiv_2306_13282.lean`](Papers/arxiv_2306_13282/) | 164 | Top-level paper umbrella |
+| [`Papers/arxiv_2306_13282/`](Papers/arxiv_2306_13282/) | 164 | Top-level paper umbrella |
 | [`Basic.lean`](Papers/arxiv_2306_13282/Basic.lean) | 1059 | Cycle arcs, geodesic cycles, loaded cycles, `glc` |
 | [`Metric.lean`](Papers/arxiv_2306_13282/Metric.lean) | 1095 | `ad`, `IsGraphQuasiIsometry`, `bottleneckConstant`, `mcw`, `cycleDistortion` |
 | [`BFSTreeDecomposition.lean`](Papers/arxiv_2306_13282/BFSTreeDecomposition.lean) | 515 | `BFSLayerComponent`, `bfsTree`, refined `bfsBag` |

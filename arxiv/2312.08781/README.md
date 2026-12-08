@@ -126,7 +126,7 @@ Paper-independent carriers and background results used by this formalization liv
 ## Module Map & Source Correspondence
 
 All paper-specific declarations reside in `namespace Papers.arxiv_2312_08781` and are re-exported
-by `Papers/arxiv_2312_08781.lean`:
+by `Papers/arxiv_2312_08781/`:
 
 | Paper item (`arXiv:2312.08781v1`) | Module | Lean declaration(s) |
 |:--- |:--- |:--- |

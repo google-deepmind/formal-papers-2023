@@ -69,7 +69,7 @@ theorems in [Formalization Notes](#formalization-notes).
 | Section 6 | [`OrbitSplitting.lean`](Papers/arxiv_2301_10152/OrbitSplitting.lean) | `anOrbit_eq_snOrbit_of_card_parts_le`, `snOrbit_eq_union_anOrbit`, `AnBasisIndex`, `anHomDimension`, `card_anBasisIndex` |
 | Section 6.1 | [`JellyfishBasis.lean`](Papers/arxiv_2301_10152/JellyfishBasis.lean) | `tensorDetMap`, `not_tensorDetMap_snEquivariant`, `jellyfishLiftMap`, `jellyfishFunctional`, `anOrbitPlus_eq_anOrbit`, `anOrbitMinus_eq_anOddCosetOrbit`, `anIntertwiningBasis`, `finrank_anIntertwiningMap` |
 | Sections 7, 9, App. A | [`ExtensionsAndExamples.lean`](Papers/arxiv_2301_10152/ExtensionsAndExamples.lean) | `anFeatureIntertwiningBasis`, `anBiasEquivHomZero`, `externalTensorIntertwiningEquiv`, `finrank_an_2_2_1`, `finrank_an_3_2_1`, `finrank_an_4_2_1`, `finrank_sn_an_ge_five_2_1`, `anIntertwining_isSnEquivariant_ge_five_2_1` |
-| Umbrella | [`Papers/arxiv_2301_10152.lean`](Papers/arxiv_2301_10152/) | Public re-export of all five modules |
+| Umbrella | [`Papers/arxiv_2301_10152/`](Papers/arxiv_2301_10152/) | Public re-export of all five modules |
 
 ## Formalization Notes
 

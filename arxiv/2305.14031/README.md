@@ -54,7 +54,7 @@ The discrepancies below refer to the compiled source `main.tex` of Zhonghua Li a
 
 ## Scope & Formalization Summary
 
-All definitions, lemmas, theorems, remarks, and corollaries of the paper (`main.tex`, Sections 1–4) are formalized inside `namespace Papers.arxiv_2305_14031` and re-exported by `Papers/arxiv_2305_14031.lean`.
+All definitions, lemmas, theorems, remarks, and corollaries of the paper (`main.tex`, Sections 1–4) are formalized inside `namespace Papers.arxiv_2305_14031` and re-exported by `Papers/arxiv_2305_14031/`.
 
 For the $d = 0$ boundary cases where the unamended statements in `main.tex` fail to decay, diverge, or have mismatched endpoints, the formalization proves the sharp amended hypotheses ($d \ge 1 \lor 2a < N$ in Lemma 3.3; $d \ge 1 \lor a < N$ in Theorem 3.4; $d \ge 1 \lor b_0 \ge 1 \lor a < N$ in Theorem 3.5, Theorem 4.2, and Corollary 4.8; $b \ge 1 \lor a < N$ in Corollary 4.4; and $d \ge 1$ in Corollary 4.7) alongside compiling counterexamples in `Papers/arxiv_2305_14031/Errata.lean`. See `## Formalization Notes` for details.
 
@@ -70,7 +70,7 @@ For the $d = 0$ boundary cases where the unamended statements in `main.tex` fail
 | `Papers/arxiv_2305_14031/InterpolatedValues.lean` | Section 4 | `signedAdd`, `interpMerge`, `altTVal`, `interpAltTVal`, `altHoffmanT`, `interpAltHoffmanT`, `interpAltZeta` (Remark 4.1), `thm42Index`, `sum_tildeDCoef_eq_two_pow_mul_interpAltTValFinite`, `tendsto_interpAltTValFinite_thm42Index`, `interpAltHoffmanT_thm42Index` |
 | `Papers/arxiv_2305_14031/Evaluations.lean` | Section 4 | `theorem_4_2`, `corollary_4_3`, `corollary_4_4`, `corollary_4_5`, `corollary_4_6`, `corollary_4_7`, `corollary_4_8`, `corollary_4_9` |
 | `Papers/arxiv_2305_14031/Errata.lean` | Section 3–4 formalization notes | `tildeD_one_one_d_zero`, `tildeDCoef_one_one_d_zero`, `counterexample_lemma_3_3`, `counterexample_theorem_3_4`, `counterexample_theorem_3_5`, `counterexample_corollary_4_7` |
-| `Papers/arxiv_2305_14031.lean` | Entry point | Public re-export of all modules above |
+| `Papers/arxiv_2305_14031/` | Entry point | Public re-export of all modules above |
 
 ## Building
 

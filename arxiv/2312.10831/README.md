@@ -139,7 +139,7 @@ amended statement used to prove all downstream results and Theorem 1.1.
 
 | Module | Contents |
 | --- | --- |
-| `Papers/arxiv_2312_10831.lean` | Public umbrella exporting all submodules |
+| `Papers/arxiv_2312_10831/` | Public umbrella exporting all submodules |
 | `Defs.lean` | Multi-index partial derivatives (eq. (1.4)), scaled lattice $\delta\mathbb{Z}^d$, forward differences $\Delta^{\bm{a}}$ |
 | `SimplexDefs.lean` | Simplices $\nabla^K$, $\bar{\nabla}^K$, trimmed domains $\nabla^K_N$, $\bar{\nabla}^K_N$ (eq. (2.7)), seminorms $B_i$ (eq. (2.1)), test classes $\mathcal{M}_j$ (eq. (1.5)), $\mathcal{M}_{\mathrm{disc},j}(c)$, $\mathcal{D}^d$ (eq. (A.7)), metrics `smoothDist`/`smoothMetric` |
 | `MultinomialMoments.lean` | Multinomial moments up to 4th order (Lemma B.4) and Note 1 witness |

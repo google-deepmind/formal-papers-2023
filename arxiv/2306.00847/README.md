@@ -26,7 +26,7 @@ Two intermediate proof-step assertions in `main.tex` require care as stated; the
 
 ## Module Architecture
 
-- `Papers/arxiv_2306_00847.lean`: Umbrella entrypoint re-exporting all 13 submodules.
+- `Papers/arxiv_2306_00847/`: Umbrella entrypoint re-exporting all 13 submodules.
 - `Papers/arxiv_2306_00847/Basic.lean`: Torus projection `torusProj`, integer distance `distIntVec`, normalized Haar measure `torusMeasure` and small-ball volumes, `ψ`-approximable sets `psiApproximableSet` / `torusPsiApproximableSet`, cube–torus Hausdorff measure comparison, matrix Diophantine classes (`IsBadlyApproximableMatrix`, `IsSingularMatrix`, `IsNonSingularMatrix`), `ε`-return sets/sequences (`returnSet`, `returnSeq`, Remark 1.2(1)), and inhomogeneous badly approximable target sets (`badApproxSetDelta`, `badApproxSet`).
 - `Papers/arxiv_2306_00847/HausdorffCantelli.lean`: Hausdorff–Cantelli lemma (`hausdorffMeasure_limsup_eq_zero_of_summable_diam`, Lemma 2.1) and the convergent Hausdorff measure bound (`hausdorffMeasure_torusPsiApproximableSet_eq_zero`, `hausdorffMeasure_psiApproximableSet_eq_zero`, Section 2).
 - `Papers/arxiv_2306_00847/TransferenceAndWeyl.lean`: Maximal transpose rank (`HasMaximalTransposeRank`) for non-singular matrices and Weyl-type uniform distribution on `(ℝ ⧸ ℤ)ᵐ` (`weyl_exp_sum_tendsto_zero`, `weyl_uniform_distribution_ball`, `weyl_uniform_distribution_ball'`, Proposition 3.5).

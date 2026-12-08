@@ -78,4 +78,4 @@ Specifically, the formalization covers:
 | Sec. III.B, Sec. III.C, Sec. IV (–) | `Papers/arxiv_2302_04029/ExactSolutionsN0N1.lean` | Propagator minimization and Gaussian marginal, $n = 0$ and $n = 1$ exact paths, uniqueness, global optimality, $\alpha_0 = 3/4$, $\alpha_1 = 108/625$, `[minmax]` for $n = 1$, nonzero $v_0$ extensions |
 | Sec. III.D, Footnote `[minmax]` | `Papers/arxiv_2302_04029/ExactSolutionN2.lean` | Repaired $n = 2$ exact optimal path, uniqueness, exact integrals, $\alpha_2 = \frac{27}{256}\tanh^4(\pi/2)$, dimensional form, `[minmax]` for $n = 2$ |
 | Discrepancies in `arXiv:2302.04029v3` | `Papers/arxiv_2302_04029/ErrataCounterexamples.lean` | Compiling counterexamples for the four discrepancies documented in `## Formalization Notes` |
-| Umbrella export | `Papers/arxiv_2302_04029.lean` | Re-exports all modules in `namespace Papers.arxiv_2302_04029` |
+| Umbrella export | `Papers/arxiv_2302_04029/` | Re-exports all modules in `namespace Papers.arxiv_2302_04029` |

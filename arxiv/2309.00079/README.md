@@ -107,7 +107,7 @@ This directory contains a Lean 4 formalization of the mathematical definitions, 
 
 | File | Role |
 |:--- |:--- |
-| `Papers/arxiv-2309-00079.lean` | Umbrella module re-exporting all submodules. |
+| `Papers/arxiv_2309_00079/` | Umbrella module re-exporting all submodules. |
 | `Papers/arxiv-2309-00079/Defs.lean` | `ParamSpace p`, `partial1`–`partial4`, chain rules, Taylor remainder bounds (`taylor2_right_bound`, `taylor2_left_bound`, `taylor3_right_bound`), `HasBoundedFourDerivatives`, `HasUniformSmoothnessBound`, `oneNorm`, `perturbedOneNorm`, and `remark_inv_sqrt_deriv_bound` (Remark 1.2). |
 | `Papers/arxiv-2309-00079/ExpAvg.lean` | `rawExpAvg`, `expAvg`, geometric moment bounds (orders 0–4), lag bounds, and exponential growth bounds. |
 | `Papers/arxiv-2309-00079/Algorithms.lean` | Discrete iterations, auxiliary functions ($R, M, L, \bar{L}, P, \bar{P}$), modified ODE vector fields, piecewise ODE predicates (`Is*ODESolution`, `Is*OutsideODESolutionOn`), and bridge `adamOutsideState_eq_adamRollout`. |

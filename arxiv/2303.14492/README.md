@@ -46,7 +46,7 @@ The notes below record two mathematical statement discrepancies encountered when
 
 ## Module Map
 
-All modules are re-exported by [Papers/arxiv_2303_14492.lean](Papers/arxiv_2303_14492/).
+All modules live under [Papers/arxiv_2303_14492/](Papers/arxiv_2303_14492/).
 
 | Module | Source Coverage | Key Declarations (`Papers.arxiv_2303_14492`) |
 |:--- |:--- |:--- |

@@ -29,7 +29,7 @@ This formalization covers all definitions, claims, lemmas, theorems, corollaries
 
 ## Modules and Main Declarations
 
-All declarations live in `namespace Papers.arxiv_2309_08723` and are re-exported by `Papers/arxiv_2309_08723.lean`.
+All declarations live in `namespace Papers.arxiv_2309_08723` under `Papers/arxiv_2309_08723/`.
 
 | Module | Source reference (`main.tex`) | Key Lean declarations |
 | :--- | :--- | :--- |

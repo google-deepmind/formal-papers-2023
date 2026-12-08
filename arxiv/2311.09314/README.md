@@ -124,7 +124,7 @@ Sections 1–6 are proved under **standard Lean axioms** (`propext`, `Classical.
 ## Paper Module Map (`Papers/arxiv_2311_09314/`)
 
 All declarations in `Papers/arxiv_2311_09314/` reside in `namespace Papers.arxiv_2311_09314` and
-are re-exported by `Papers/arxiv_2311_09314.lean`:
+live under `Papers/arxiv_2311_09314/`:
 
 | Module | Sections & Key Results |
 |:--- |:--- |

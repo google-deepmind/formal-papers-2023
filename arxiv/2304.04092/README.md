@@ -79,7 +79,7 @@ This directory formalizes the mathematical definitions, Krylov subspace algorith
 
 | Paper Section | Content Covered | Lean Module |
 |:--- |:--- |:--- |
-| Root umbrella | Re-exports all formalized modules | [`Papers/arxiv_2304_04092.lean`](Papers/arxiv_2304_04092/) |
+| Root umbrella | Re-exports all formalized modules | [`Papers/arxiv_2304_04092/`](Papers/arxiv_2304_04092/) |
 | Section 1, Section 2 (Faber–Manteuffel remark) | Skew-symmetric (`Sᵀ = -S`) and shifted skew-symmetric (`A = α I + S`) matrices, Hermitian splitting, normality, invertibility for `α ≠ 0`, CFD small-/large-Reynolds preconditionings, LP diagonal scaling, complex normal-family embedding | [`SSS.lean`](Papers/arxiv_2304_04092/SSS.lean) |
 | Section 2.2 | Full GCR, Truncated GCR / `Orthomin(1)`, biorthogonality, step-2 breakdown on skew-symmetric systems (`α = 0`), `Orthomin(1) = Full GCR = GMRES` for `α ≠ 0` | [`GCR.lean`](Papers/arxiv_2304_04092/GCR.lean) |
 | Sections 2.3–2.4 | Generalized Conjugate Gradient (`0 < ω_j ≤ 1`), CGW two-term method, sign-flip reduction `-A x = -b` for `α < 0`, `H⁻¹`-biorthogonality, SSS Galerkin orthogonality | [`CGW.lean`](Papers/arxiv_2304_04092/CGW.lean) |

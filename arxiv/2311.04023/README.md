@@ -18,7 +18,7 @@ All mathematical definitions, lemmas, and theorems in `Existence_of_subcritical_
 - **Source**: https://arxiv.org/abs/2311.04023 (`arXiv:2311.04023v3`, `Existence_of_subcritical_phase_dichotomy_arxiv_V2.tex`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/ (legalcode: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The original work and this adapted formalization are provided without warranties of any kind, as set forth in Section 5 of CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2311_04023/` and `Papers/arxiv_2311_04023.lean`, together with `Papers/arxiv_2311_04023/README.md`, constitute an AI-generated formalization adapted from `arXiv:2311.04023v3` with mathematical statements and proofs translated into Lean 4. No endorsement by or affiliation with the original author or copyright holder is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2311_04023/` and `Papers/arxiv_2311_04023/`, together with `Papers/arxiv_2311_04023/README.md`, constitute an AI-generated formalization adapted from `arXiv:2311.04023v3` with mathematical statements and proofs translated into Lean 4. No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Overview & Mathematical Scope
 
@@ -41,7 +41,7 @@ All formalizable definitions, lemmas, and theorems in `arXiv:2311.04023v3` are f
 
 All formal declarations live inside `namespace Papers.arxiv_2311_04023`:
 
-- [`Papers/arxiv_2311_04023.lean`](Papers/arxiv_2311_04023/): root export module.
+- [`Papers/arxiv_2311_04023/`](Papers/arxiv_2311_04023/): root export module.
 - [`Papers/arxiv_2311_04023/Model.lean`](Papers/arxiv_2311_04023/Model.lean): marked Poisson point process and i.i.d. edge-uniform sample space on $\mathbb{R}^d \times (0, 1)$, shell-rank Borel enumeration, connection graph, `GeneralizedWDRCM`, `IsMonotone`, and `ClassicalWDRCM`.
 - [`Papers/arxiv_2311_04023/Events.lean`](Papers/arxiv_2311_04023/Events.lean): Borel measurability and real-valued probabilities of $C(r)$, $G(r, x)$, $G(r)$, $L(r, c)$, and $F(r)$, together with $H(\lambda, c)$, $H(\lambda)$, `IsMixing`, and $\widehat{\lambda}_c$.
 - [`Papers/arxiv_2311_04023/Symmetry.lean`](Papers/arxiv_2311_04023/Symmetry.lean): spatial translation invariance of the marked Poisson law, translation invariance of `wdrcmMeasure` on graph-covariant events, covariance translation identity, and the void-ball crossing bound $\mathbb{P}_\lambda(C(r)) \le 1 - \exp(-\lambda \mathrm{vol}(B(0, r)))$.

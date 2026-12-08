@@ -22,7 +22,7 @@ This directory contains a complete, `sorry`-free Lean 4 formalization under **st
 
 ## Module Map
 
-All declarations live in `namespace Papers.arxiv_2306_14235` and are exported by `Papers/arxiv_2306_14235.lean`:
+All declarations live in `namespace Papers.arxiv_2306_14235` under `Papers/arxiv_2306_14235/`:
 
 - `SpacesAndSimplices.lean`: Lower-level (`LowerSpace`, `BlockSpace`), upper-level (`UpperSpace`), and joint (`JointSpace`) Euclidean spaces; simplex product `simplexProd`, interior simplex `interiorSimplexProd` with uniform bound `nuMin = exp(-2Ω_g/η) / d_ℓ^{max}`, Shannon negative entropy `prodNegEntropy`, KL divergence `klDivProd`, global KL bound `klMaxBound`, and partial gradients/Hessians (`gradH`, `gradY`, `hessianH`, `crossHessianYH`).
 - `ProblemSetup.lean`: Complete `ProblemData` bundle (`(U1)–(U2)`, `(L1)–(L6)`, `C¹`/`C²` regularity, lower-level convexity), regularized lower objective `gEta`, equilibrium map `hStar`, bilevel objective `FObj`, matrices `BBlock`, `BMat`, `diagInv`, `MMat`, `UMat`, Algorithm 1 steps (`pmdStep`, `jacStep`, `hyperGrad`, `algoY`, `algoH`, `algoR`, `algoGradHat`), step-size thresholds (`ProblemData.tildeAlpha`, `ProblemData.barAlpha`), `ProblemData.C0Const`, and errors (`errH`, `errR`).

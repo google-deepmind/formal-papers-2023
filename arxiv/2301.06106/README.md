@@ -31,7 +31,7 @@ unproved conjectures noted in the source prose and carry no proof claim.
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2301_06106.lean` | Top-level export of all modules |
+| `Papers/arxiv_2301_06106/` | Top-level export of all modules |
 | `Papers/arxiv_2301_06106/Defs.lean` | `IsTorsionNilpotentDecomp`, 1-based matrix units `eOne`, elementary matrices, `singleJordanAndZeros`, and Definition 3.3 (`matN`, `matN'`, `matT`, `matT'`) |
 | `Papers/arxiv_2301_06106/InvertibleNilpotent.lean` | Theorem 2.1: invertible + index-`k` nilpotent characterization by `n ≤ k * A.rank` |
 | `Papers/arxiv_2301_06106/Section2Trace.lean` | Remark 2.2, Proposition 2.3, Corollary 2.4, and Remarks 2.5 and 2.6 |

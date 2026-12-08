@@ -65,7 +65,7 @@ The formalization covers all mathematical definitions, stability and invariance 
 
 ### Paper Formalization (`Papers/arxiv_2311_15641/`)
 
-- `Papers/arxiv_2311_15641.lean`: Entry-point module re-exporting all seven paper modules.
+- `Papers/arxiv_2311_15641/`: Entry-point module re-exporting all seven paper modules.
 - `Papers/arxiv_2311_15641/Defs.lean`: Autonomous ODE and discrete-time carriers on `EuclideanSpace ℝ (Fin n)`, Conditions `(C1)` and `(C2)` (`SatisfiesConditionC1`, `SatisfiesConditionC2`, `SatisfiesConditionC2On`), Jacobian matrices (`jacobianMatrix`), eigenvalue sets (`eigenvalueSet`), indirect Lyapunov and orthant-invariance theorems, and conservation laws (`SatisfiesDCL`, `SatisfiesGCL`, `SatisfiesSCL`).
 - `Papers/arxiv_2311_15641/Positivity.lean`: Denominator functions (`IsPositiveDenominator`, `IsAsymptoticDenominator`, `expDenominator`), implicit/explicit generalized NSFD step (`IsNSFDStep`, `nsfdStep`), denominator renormalization (`renormDenominator`), first-order consistency (`nsfdStep_consistent_first_order`), global first-order finite-horizon convergence (`nsfdStep_convergent_order_one`, `nonstandardEulerStep_convergent_order_one`), positivity threshold `m_P`, and nonstandard Euler positivity threshold `φ_P`.
 - `Papers/arxiv_2311_15641/Stability.lean`: Equilibrium preservation (`discreteEquilibriumSet_nsfdStep`), linearized spectral correspondence (`mem_eigenvalueSet_nsfd_iff`), local asymptotic stability preservation (`PreservesLASOn`, `PreservesLAS`, thresholds `m_S(Ω)` and `m_S`), and nonstandard Euler LAS threshold `φ_S`.

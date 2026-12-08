@@ -16,7 +16,7 @@ Lean 4 formalization of all mathematical definitions, lemmas, theorems, and coro
 
 ## Formalized Results & Module Map
 
-- [`Papers/arxiv_2310_13251.lean`](Papers/arxiv_2310_13251/): umbrella module re-exporting all 13 formalization modules.
+- [`Papers/arxiv_2310_13251/`](Papers/arxiv_2310_13251/): umbrella module re-exporting all 13 formalization modules.
 - [`Papers/arxiv_2310_13251/Defs.lean`](Papers/arxiv_2310_13251/Defs.lean):
   - `HasAvgSmoothGrad` (Assumption 1, eq. (2.6)), `hasAvgSmoothGrad_of_individual`, `hasAvgSmoothGrad_of_uniform`
   - `sarahGradUpdate` (Algorithm 1 & Algorithm 2 mini-batch SARAH recursive gradient update)

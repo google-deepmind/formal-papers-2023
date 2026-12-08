@@ -109,7 +109,7 @@ space `Topology.PsiSpace Papers.arxiv_2301_11534.coveringMadFamily`
 - **Disclaimer of Warranties**: The source work is provided under CC BY 4.0 without warranties of
   any kind; see Section 5 (Disclaimer of Warranties and Limitation of Liability) of the CC BY 4.0
   legal code at https://creativecommons.org/licenses/by/4.0/legalcode.
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2301_11534.lean`,
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2301_11534/`,
   `Papers/arxiv_2301_11534/*.lean`, and `README.md`) is an AI-generated adaptation
   translating and formalizing the mathematical definitions, statements, and proofs of the source
   preprint into Lean 4. No endorsement by or affiliation with the original author or copyright

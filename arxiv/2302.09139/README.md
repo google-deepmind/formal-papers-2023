@@ -46,7 +46,7 @@ All mathematical definitions, lemmas, propositions, claims, theorems, and algori
 
 ### Paper Formalization (`Papers.arxiv_2302_09139`)
 
-- `Papers.arxiv_2302_09139` (`Papers/arxiv_2302_09139.lean`): root module exporting all thirteen paper modules below.
+- `Papers.arxiv_2302_09139` (`Papers/arxiv_2302_09139/`): root module exporting all thirteen paper modules below.
 - `Papers.arxiv_2302_09139.EscapeGeometry` (`Papers/arxiv_2302_09139/EscapeGeometry.lean`): polyhedral faces, nearest points, affine-hull projections, escape directions, $p$-visibility, and visible-path distance monotonicity.
 - `Papers.arxiv_2302_09139.NearestPointOptimality` (`Papers/arxiv_2302_09139/NearestPointOptimality.lean`): implicit-equality affine-isometry reductions, nearest-point optimality, and codimension-$1$ superface escape reduction.
 - `Papers.arxiv_2302_09139.EscapeProcedure` (`Papers/arxiv_2302_09139/EscapeProcedure.lean`): active-row face representations (Claim at line 274), C1E schemes (`\label{de:qm1p11}`, including `properSimpleEnumerator` and `efficientC1EScheme`), and procedure `ESC`.

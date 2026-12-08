@@ -76,7 +76,7 @@ Two repairable source discrepancies were identified during formalization. Each i
 
 ## Module Architecture
 
-The formalization is organized into the umbrella file `Papers/arxiv_2302_13330.lean` and 28 submodules in `Papers/arxiv_2302_13330/`:
+The formalization is organized into the umbrella file `Papers/arxiv_2302_13330/` and 28 submodules in `Papers/arxiv_2302_13330/`:
 
 | Module | Lines | Role |
 | :--- | ---: | :--- |

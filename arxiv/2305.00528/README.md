@@ -126,4 +126,4 @@ hypotheses:
 | `Papers/arxiv_2305_00528/WidthBounds.lean` | Closed-form expansion of $U(i, \delta)$, Lemma 5, Hoeffding corollary, and Lambert $W_{-1}$ threshold inversion |
 | `Papers/arxiv_2305_00528/Complexity.lean` | Per-arm elimination accounting and explicit + asymptotic (`=O`) complexity bounds for `SE` (Theorem 1) and `ICQ-SE` (Theorem 6) |
 | `Papers/arxiv_2305_00528/Examples.lean` | Concrete $3$-arm Bernoulli + $\mathrm{Uniform}([0, 1])$ product-measure bandit instantiating all main results, plus counterexamples for `## Formalization Notes` |
-| `Papers/arxiv_2305_00528.lean` | Top-level umbrella re-exporting all modules above |
+| `Papers/arxiv_2305_00528/` | Top-level umbrella re-exporting all modules above |

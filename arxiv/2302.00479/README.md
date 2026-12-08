@@ -69,7 +69,7 @@ This formalization covers all definitions, lemmas, propositions, theorems, corol
 
 | Module | Contents |
 |:--- |:--- |
-| [`Papers/arxiv_2302_00479.lean`](Papers/arxiv_2302_00479/) | Public umbrella module re-exporting all five paper modules |
+| [`Papers/arxiv_2302_00479/`](Papers/arxiv_2302_00479/) | Public umbrella module re-exporting all five paper modules |
 | [`Papers/arxiv_2302_00479/Basic.lean`](Papers/arxiv_2302_00479/Basic.lean) | Base-$B$ block concatenation (`concatBlocks`), properties $P_{\ell;k}$ (`HasPropP`) and $P^*_{\ell;k}$ (`HasPropPStar`), solution finset `solutionsPStar`, middle-digit extension (`extendNumber`, `extendNumberIter`), divisibility, and triviality lemmas |
 | [`Papers/arxiv_2302_00479/UnevenBlocks.lean`](Papers/arxiv_2302_00479/UnevenBlocks.lean) | Trailing-zero reduction, block-size bound $\ell \le k$, non-vanishing last digit, ratio lower bound $bc/a \ge B$, and leading-digit bound $2a_1 < B$ |
 | [`Papers/arxiv_2302_00479/Structure.lean`](Papers/arxiv_2302_00479/Structure.lean) | Trailing-block structure $c = [b \dots b\, c_k]$, closed-form formulas for $a$ and $c$, $\gcd$ constraints, the structure theorem, even-base maximal solution, prime-vs-composite criterion, and divisor lower bound |

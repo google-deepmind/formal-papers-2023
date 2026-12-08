@@ -23,7 +23,7 @@ All declarations live in `namespace Papers.arxiv_2301_04150` and build directly 
 
 ### Module Structure
 
-- `Papers/arxiv_2301_04150.lean` — Top-level export module.
+- `Papers/arxiv_2301_04150/` — Top-level export module.
 - `Papers/arxiv_2301_04150/Notation.lean` — Single-qubit Pauli operators, `SU(2)` rotations `R_n(θ)` and `R_z(θ)`, Pauli twirl, variational operator norm, matrix Hölder inequality, and three-factor trace-norm inequality (Section 3).
 - `Papers/arxiv_2301_04150/RotationError.lean` — Factorization of `U(2)` unitaries as `e^{iα} R_n(φ)`, singular-value characterization of `‖I - e^{iα} R_n(φ)‖ ≤ ε`, and sharp error-angle box analysis (Section 4).
 - `Papers/arxiv_2301_04150/ErrorAveraging.lean` — Surface-measure `S²` integrals, 2D Haar integrals over the angle region, exact reduction to the depolarizing channel `depolarizingChannel`, and `O(δ⁴)` / `O(ε²)` asymptotics (Section 4).

@@ -19,7 +19,7 @@ None. All compiled mathematical definitions, assumptions, lemmas, theorems, rema
 
 ## Scope & Module Overview
 
-All paper-specific definitions and proofs live inside `namespace Papers.arxiv_2312_00904`, re-exported via [`Papers/arxiv_2312_00904.lean`](Papers/arxiv_2312_00904/). A reusable prerequisite on uniform weak convergence over equicontinuous families (Rao 1962, Theorem 3.2; paper Appendix `lemma:rao_theorem`) is formalized in [`PaperLib/Probability/WeakConvergence/RaoEquicontinuous.lean`](https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Probability/WeakConvergence/RaoEquicontinuous.lean).
+All paper-specific definitions and proofs live inside `namespace Papers.arxiv_2312_00904`, re-exported via [`Papers/arxiv_2312_00904/`](Papers/arxiv_2312_00904/). A reusable prerequisite on uniform weak convergence over equicontinuous families (Rao 1962, Theorem 3.2; paper Appendix `lemma:rao_theorem`) is formalized in [`PaperLib/Probability/WeakConvergence/RaoEquicontinuous.lean`](https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Probability/WeakConvergence/RaoEquicontinuous.lean).
 
 ### Paper Modules (`Papers/arxiv_2312_00904/`)
 

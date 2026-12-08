@@ -4,7 +4,7 @@
 
 - **Authors**: Joshua Pilipovsky, Panagiotis Tsiotras
 - **Source**: `arXiv:2312.05833v2` (2023) — https://arxiv.org/abs/2312.05833
-- **Root Module**: [`Papers/arxiv_2312_05833.lean`](Papers/arxiv_2312_05833/)
+- **Root Module**: [`Papers/arxiv_2312_05833/`](Papers/arxiv_2312_05833/)
 - **Namespace**: `Papers.arxiv_2312_05833`
 
 ## Overview and Mathematical Scope
@@ -204,7 +204,7 @@ To make all implicit regularity conventions explicit in Lean 4, the formalizatio
   "as-is" without warranties or representations of any kind, as set forth in Section 5 of the
   CC BY 4.0 legal code (https://creativecommons.org/licenses/by/4.0/legalcode).
 - **Adaptation / Modification Notice**: The Lean 4 modules in `Papers/arxiv_2312_05833/` and
-  `Papers/arxiv_2312_05833.lean`, together with this `README.md`, are
+  `Papers/arxiv_2312_05833/`, together with this `README.md`, are
   an AI-generated formalization adapted from the source preprint `arXiv:2312.05833v2` by
   translating and formalizing its mathematical definitions, theorem statements, and proofs in
   Lean 4.

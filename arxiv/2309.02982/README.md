@@ -60,7 +60,7 @@ formulas and matrix (5.A).
 
 ## Module Map
 
-- [Papers/arxiv-2309.02982.lean](Papers/arxiv_2309_02982/): Umbrella module re-exporting all 11 modules below.
+- [Papers/arxiv_2309_02982/](Papers/arxiv_2309_02982/): Umbrella module re-exporting all 11 modules below.
 - [JacobianLemmas.lean](Papers/arxiv_2309_02982/JacobianLemmas.lean): Euler-type Jacobian identity, chart non-triviality, and general 1-relator / 2-relator Jacobian smoothness and Krull dimension 2 criteria.
 - [QuiverAlgebras.lean](Papers/arxiv_2309_02982/QuiverAlgebras.lean): Star-shaped quiver $Q'$, doubled quiver $Q$, canonical and reconstruction algebras, deformed reconstruction algebras $\Lambda_{\boldsymbol{\gamma}}$, deformation subspace $\Delta$, representation coordinate rings, and vertex torus action.
 - [InvariantRing.lean](Papers/arxiv_2309_02982/InvariantRing.lean): Torus character grading, invariant ring generation by cycles and $\mathscr{S}_1, \mathscr{S}_2, \mathscr{S}_3$, deformation base comorphism $\pi^*$, and weight-piece fiber base change.

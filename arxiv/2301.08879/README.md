@@ -56,7 +56,7 @@ Two source statement discrepancies in `arXiv:2301.08879v1` (`Ramanujan_Theta.tex
 
 | Source Section / Item | Lean Module | Key Declarations |
 |:--- |:--- |:--- |
-| Root export | [`Papers/arxiv_2301_08879.lean`](Papers/arxiv_2301_08879/) | Re-exports all modules in `Papers.arxiv_2301_08879` |
+| Root export | [`Papers/arxiv_2301_08879/`](Papers/arxiv_2301_08879/) | Re-exports all modules in `Papers.arxiv_2301_08879` |
 | Section 1, Theorem `M1` | [`DFT.lean`](Papers/arxiv_2301_08879/DFT.lean) | `dftMatrix`, `dftMatrix_mul_conjTranspose`, `dftMatrix_sq_apply`, `dftMatrix_pow_four`, `matveevVec`, `matveev_dft_eigenvector` |
 | Section 2 (`Def. 1`, `Eq. j1`, `Eq. 2`) & Section 3 (`Thm. RT1`) | [`RamanujanTheta.lean`](Papers/arxiv_2301_08879/RamanujanTheta.lean) | `ramanujanTheta`, `ramanujanTheta_comm`, `ramanujanTheta_one_left`, `ramanujanTheta_neg_one_left`, `ramanujanTheta_shift`, `ramanujanTheta_eq_qPochhammerInf`, `ramanujanThetaChar`, `rtGenSeq`, `ramanujanThetaVec`, `dft_eigenvector_ramanujanThetaChar` |
 | Section 4 (`Lemma T1`, `Cor. r4`, `Eq. R2:5`) | [`FunctionalIdentities.lean`](Papers/arxiv_2301_08879/FunctionalIdentities.lean) | `lemma_T1_one`, `lemma_T1_two`, `corollary_r4_one`, `corollary_r4_two`, `corollary_r4_three`, `dftMatrix_three_eigenvector_relations`, `eq_R2_5` |

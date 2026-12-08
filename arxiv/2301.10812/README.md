@@ -23,7 +23,7 @@ The paper resolves the existence of a Beck distributive law $\otimes^M : M D \to
 
 ## Module Structure
 
-- [Papers/arxiv_2301_10812.lean](Papers/arxiv_2301_10812/) — root export module importing all five submodules.
+- [Papers/arxiv_2301_10812/](Papers/arxiv_2301_10812/) — root export module importing all five submodules.
 - [Monads.lean](Papers/arxiv_2301_10812/Monads.lean) — Beck distributive laws (`DistributiveLaw`), the free $R$-semimodule monad `finsuppMonad R`, the nonnegative finitely supported functions monad $F$ (`nnrealFinsuppMonad`), the finite multiset monad $M$ (`multisetMonad`), the finite probability distribution submonad $D$ (`finDistMonad`), the list monad $L$ (`listMonad`), submonad morphisms, and the Appendix A.2 lemma that endofunctors on `Type u` preserve epimorphisms.
 - [ListDistLaw.lean](Papers/arxiv_2301_10812/ListDistLaw.lean) — the list-over-$F$ distributive law $\otimes^L : L F \to F L$ (`listDistributiveLaw`) and its restriction to finite distributions $L D \to D L$ (`listDistDistributiveLaw`).
 - [Parikh.lean](Papers/arxiv_2301_10812/Parikh.lean) — the Parikh map $\# : L \to M$ (`parikhNatTrans`), its monad-homomorphism properties (`parikh_flatten`, `parikh_mu`, `parikh_eta`, `parikhMonadHom`), the permutation bijection on Parikh fibers (`permuteParikhFiber_bijective`), and the unique well-defined natural transformation $\otimes^M : M F \to F M$ (`existsUnique_multisetTensorNatTrans`).

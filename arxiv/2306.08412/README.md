@@ -27,7 +27,7 @@ Complete, `0`-`sorry` Lean 4 (`v4.36.0`, `module` system) formalization under st
 
 | Module | Scope |
 | :--- | :--- |
-| `Papers/arxiv_2306_08412.lean` | Umbrella module re-exporting `Papers.arxiv_2306_08412.PartitionLemma` and `Papers.arxiv_2306_08412.Main`. |
+| `Papers/arxiv_2306_08412/` | Umbrella module re-exporting `Papers.arxiv_2306_08412.PartitionLemma` and `Papers.arxiv_2306_08412.Main`. |
 | `Papers/arxiv_2306_08412/PartitionLemma.lean` | Finite-sequence two-or-three-part combining lemmas (`\label{lem:2part}` and sharp line 138 refinement), three-part capacity splitting, and the matching-extraction bound $f_k(u)$ (`fuBound`) with monotonicity, sub-shift superadditivity, and case-split inequalities. |
 | `Papers/arxiv_2306_08412/Main.lean` | Matching-extraction bridge, connected-component decomposition and case analysis for Theorem `\label{main}` ($R_2(c(n K_4)) = 13n - 3$ for $n \ge 3$, and $R_2(c(2 K_4)) = 23$ assuming $R_2(2 K_4) \le 23$), and a concrete `[Nontrivial]` separation witness at $n = 3$ ($N = 36$). |
 

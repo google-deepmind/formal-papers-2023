@@ -16,7 +16,7 @@ Lean 4 formalization of `lipics-itcs-2023-14` (*On Disperser／Lifting Propertie
 
 ## Overview & Module Structure
 
-All declarations live in `namespace Papers.lipics_itcs_2023_14` and are re-exported by `Papers/lipics_itcs_2023_14.lean`:
+All declarations live in `namespace Papers.lipics_itcs_2023_14` under `Papers/lipics_itcs_2023_14/`:
 
 | Module | Contents |
 | :--- | :--- |

@@ -26,7 +26,7 @@ Where standard upstream structures exist, statements use Mathlib and TauCeti car
 
 | Module | Paper Section | Core Declarations & Formalized Results |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2305_01854.lean` | Root export | Public umbrella importing all nine modules of the formalization |
+| `Papers/arxiv_2305_01854/` | Root export | Public umbrella importing all nine modules of the formalization |
 | `Preliminaries.lean` | §1 (Notation 1.1, Defs. 1.2–1.3, 1.7–1.9, 1.12–1.13; Exs. 1.4–1.6, 1.11; Rem. 1.10 prose) | `Tuple`, `BiindexedSet`, `Preoperad` (with `Category` and `MonoidalCategory` instances on `Preoperad.Obj`), `map0`, `map0Op`, `end0`, `PreoperadHom` (with `Functor.Monoidal`), `seMap`, `heMap`, `Preoperad.tensorPow`, `EggertOperad`, `end0Operad`, `EggertOperadHom`, `OperadAlgebra` |
 | `Words.lean` | §2.1 (Defs. 2.1, 2.3–2.4; Rem. 2.2; Lemmas 2.5–2.6) | `Word`, `WordHom`, `WordsObj` (`Category`), `Word.stdPrefix` & uniqueness of standard decompositions, arity shifts `Word.shiftLeft`/`shiftRight`/`shiftBoth`, `Word.tensorPow`, elementary equivalences `elemRel`/`WordSim`, `WordApprox` (`N_{0, X}`), shift stability, `word_interchange_approx` |
 | `FactorOperad.lean` | §3 (Defs. 3.1–3.3; Lemma 3.4) | `IsPreoperadCongruence`, `IsMultiplicativeCongruence`, `toHomRel` (`CategoryTheory.Congruence`, `HomRel.IsMonoidal`), `factorPreoperad`, `factorObjQuotientEquivalence`, `hatSet`, `equivGenSet`, `factorOperad`, `factorOperadBy`, `liftFactorOperadBy`, `existsUnique_factorOperadBy_lift`, `factorOperadByHomEquiv` |

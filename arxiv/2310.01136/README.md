@@ -83,7 +83,7 @@ countably infinite degree (and may include self-loops and parallel edges). Every
 
 ## Module Structure
 
-- `Papers/arxiv_2310_01136.lean`: Root module re-exporting all submodules.
+- `Papers/arxiv_2310_01136/`: Root module re-exporting all submodules.
 - `Papers/arxiv_2310_01136/Defs.lean`: `PortGraph`, paths/reverses, `pathType`, `pairVal`,
   `character`, `weight`, `symWeight`, `TreasureHuntAlg`, and `RendezvousAlg`.
 - `Papers/arxiv_2310_01136/PathOrder.lean`: `pathsOfType`, `uthPath`, `uthIndex`, 3-clause UTH

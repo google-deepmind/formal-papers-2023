@@ -39,7 +39,7 @@ All formal statements in Sections 1, 2, 3, and 4—including Theorem 1.1, Theore
 ## File Inventory
 
 - `PaperLib/Dynamics/Complex/LemniscateComponents.lean`: paper-independent Fatou–Radó factorization, Walsh–Blaschke critical-point count, and Walsh–Titchmarsh component formula for polynomial lemniscates (`Polynomial.lemniscate`, `Polynomial.natCard_connectedComponents_lemniscate_eq`).
-- `Papers/arxiv_2306_10795.lean`: root module exporting the full formalization.
+- `Papers/arxiv_2306_10795/`: root module exporting the full formalization.
 - `Papers/arxiv_2306_10795/Potentials.lean`: uniform circle measure (`uniformCircleMeasure`), logarithmic potentials (Section 1.3, Eq. (3)), Cauchy/Herglotz–Riesz identities, and small-ball probability bounds.
 - `Papers/arxiv_2306_10795/Moments.lean`: layer-cake logarithmic and inverse-distance moment estimates (Lemmas 2.3–2.4) and variance lower bounds.
 - `Papers/arxiv_2306_10795/Concentration.lean`: Berry–Esseen theorem (Theorem 2.1), uncentered Bennett inequality (Theorem 2.2), and root separation (Lemma 2.5).

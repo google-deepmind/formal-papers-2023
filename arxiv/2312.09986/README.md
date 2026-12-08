@@ -61,7 +61,7 @@ The Lean 4 formalization covers every definition, lemma, proposition, theorem, a
 
 ## File Inventory
 
-* [`Papers/arxiv_2312_09986.lean`](Papers/arxiv_2312_09986/) — root umbrella module re-exporting the package.
+* [`Papers/arxiv_2312_09986/`](Papers/arxiv_2312_09986/) — root umbrella module re-exporting the package.
 * [`Defs.lean`](Papers/arxiv_2312_09986/Defs.lean) — `qKostantPartition`, `weylAlternationSet`, `qWeightMultiplicity`, and `rootConeHeight`.
 * [`Nonconsecutive.lean`](Papers/arxiv_2312_09986/Nonconsecutive.lean) — nonconsecutive subset combinatorics and binomial/Fibonacci counts.
 * [`TypeARoots.lean`](Papers/arxiv_2312_09986/TypeARoots.lean) — Type $A_r$ root system, standard basis weights, Weyl group permutation action, and dot-action expansion.

@@ -110,7 +110,7 @@ proved in full. See [Formalization Notes](#formalization-notes) for details.
 ## Module Structure
 
 All paper-specific declarations live inside `namespace Papers.arxiv_2301_08462` and are exported
-from `Papers/arxiv_2301_08462.lean`:
+from `Papers/arxiv_2301_08462/`:
 
 | Module | Paper Section | Summary |
 | --- | --- | --- |

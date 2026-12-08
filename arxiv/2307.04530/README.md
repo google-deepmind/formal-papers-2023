@@ -43,7 +43,7 @@ All theorems, lemmas, definitions, and constructions in the paper are formalized
 
 ## Module Structure
 
-- [`Papers/arxiv_2307_04530.lean`](Papers/arxiv_2307_04530/): Umbrella re-exporting all paper modules.
+- [`Papers/arxiv_2307_04530/`](Papers/arxiv_2307_04530/): Umbrella re-exporting all paper modules.
 - [`Papers/arxiv_2307_04530/Objects.lean`](Papers/arxiv_2307_04530/Objects.lean): Canonical binary-string pairing `encodeObj`, decoders, primitive-recursive list combinators, and the 10 algorithmic-information objects.
 - [`Papers/arxiv_2307_04530/ObjectReductions.lean`](Papers/arxiv_2307_04530/ObjectReductions.lean): Figure 1 reductions, bounded-step approximations, Theorem 1, and positive Q1/Q2 complexity bounds.
 - [`Papers/arxiv_2307_04530/StaircaseGameEngine.lean`](Papers/arxiv_2307_04530/StaircaseGameEngine.lean): Parameterized board geometry, staircase red-cell counting, budget rounding inequalities, and primitive-recursive avoidance strategy.

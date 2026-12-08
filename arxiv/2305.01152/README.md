@@ -53,7 +53,7 @@ All theorems in this formalization are proved **under standard Lean axioms** (`p
 
 | Source Section / Artifact | Lean / Documentation File | Formalized Content |
 | :--- | :--- | :--- |
-| Umbrella Export | [`Papers/arxiv-2305.01152.lean`](Papers/arxiv_2305_01152/) | Root umbrella re-exporting all modules of the `arXiv:2305.01152v1` formalization. |
+| Umbrella Export | [`Papers/arxiv_2305_01152/`](Papers/arxiv_2305_01152/) | Root umbrella re-exporting all modules of the `arXiv:2305.01152v1` formalization. |
 | Shared Definitions | [`Papers/arxiv-2305.01152/Defs.lean`](Papers/arxiv_2305_01152/Defs.lean) | Shared CI path loss, Gaussian shadow-fading, OLS regression, and link-budget definitions recalled from `PaperLib.InformationTheory.RadioPropagation.CloseInLoss` and `PaperLib.Statistics.LinearModel.FixedInterceptOLS`. |
 | Section II | [`Papers/arxiv-2305.01152/PathLossModel.lean`](Papers/arxiv_2305_01152/PathLossModel.lean) | `RadioPropagation` recalls for reference-distance and free-space reductions, `1` m GHz decompositions, `1` GHz/`1` m FSPL bounds (`32.44`–`32.45` dB), cross-frequency invariance beyond $1\text{ m}$, strict monotonicity, and Gaussian shadow-fading laws. |
 | Section III & Appendix A | [`Papers/arxiv-2305.01152/LeastSquaresRegression.lean`](Papers/arxiv_2305_01152/LeastSquaresRegression.lean) | `FixedInterceptOLS` recalls for `ciSSE`/`ciMSE` partial derivatives, $2 \times 2$ normal equations, matrix-inverse and Cramer's rule estimators, global optimality, Pythagorean decomposition, strict zero-diffraction error reduction, residual STD vs. RMSE bounds, PLE shift identities, exact recovery, physical `ciDesignDist` specializations, `Fin N` specializations, and `Fin 3` witness. |

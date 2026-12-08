@@ -4,7 +4,7 @@
 
 - **Authors**: Clément Dallard, Vadim Lozin, Martin Milanič, Kenny Štorgel, and Viktor Zamaraev
 - **Source**: `arXiv:2301.09493v2` (*Functionality of box intersection graphs*, published in *Results in Mathematics* 79 (2024), DOI `10.1007/s00025-023-02075-2`)
-- **Umbrella module**: `Papers.arxiv_2301_09493` (`Papers/arxiv_2301_09493.lean`)
+- **Umbrella module**: `Papers.arxiv_2301_09493` (`Papers/arxiv_2301_09493/`)
 
 ## Formalization Notes
 

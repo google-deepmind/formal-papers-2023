@@ -49,7 +49,7 @@ building on Boolean function analysis and Razborov polynomial approximations fro
 
 ## Module Structure
 
-- `Papers/arxiv_2311_09370.lean`: top-level umbrella module exporting the formalization.
+- `Papers/arxiv_2311_09370/`: top-level umbrella module exporting the formalization.
 - `Papers/arxiv_2311_09370/Defs.lean`: core definitions (`BoolPoly`, `modExp`, `modCorr`, `bmodFunc`,
   `bmodCorr`, `esymmPoly`, `vPhi`, `polyDeriv`, `contrib`), Conjectures 2 & 8, Claim 19, Example 4,
   and angle symmetries (§§1, 3).

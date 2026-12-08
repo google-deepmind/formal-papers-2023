@@ -29,7 +29,7 @@ The paper studies the predicate-detection problem over finite distributive latti
 
 ## Modules
 
-All public declarations live in `namespace Papers.arxiv_2311_06206` and are re-exported by [`Papers/arxiv_2311_06206.lean`](Papers/arxiv_2311_06206/):
+All public declarations live in `namespace Papers.arxiv_2311_06206` under [`Papers/arxiv_2311_06206/`](Papers/arxiv_2311_06206/):
 
 | Module | Paper Section(s) | Summary |
 |---|---|---|

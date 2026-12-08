@@ -16,7 +16,7 @@ Lean 4 (`v4.36.0`, `module` system) formalization of:
 - **Copyright**: Copyright © 2023 Antonio Orvieto (retained under CC BY 4.0)
 - **Source License**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The source work and this adaptation are provided as-is without warranties of any kind (see Section 5 of CC BY 4.0 at [`https://creativecommons.org/licenses/by/4.0/legalcode`](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Adaptation / Modification Notice**: This Lean 4 formalization (including `Papers/arxiv_2301_05799.lean`, all submodules under `Papers/arxiv_2301_05799/`, and `README.md`) is an AI-generated adaptation translating and formalizing the mathematical statements and proofs of the source preprint into Lean 4 (formalization code licensed under Apache-2.0).
+- **Adaptation / Modification Notice**: This Lean 4 formalization (including `Papers/arxiv_2301_05799/`, all submodules under `Papers/arxiv_2301_05799/`, and `README.md`) is an AI-generated adaptation translating and formalizing the mathematical statements and proofs of the source preprint into Lean 4 (formalization code licensed under Apache-2.0).
 - **Non-Endorsement**: No endorsement by the original author (Antonio Orvieto) of this adaptation or its implementation is implied.
 
 ## Scope
@@ -27,7 +27,7 @@ Formalizes all sound mathematical definitions, lemmata, Theorem 1 (Section 3.1, 
 
 | Module | Lines | Scope (`main.tex`) |
 | :--- | ---: | :--- |
-| [`Papers/arxiv_2301_05799.lean`](Papers/arxiv_2301_05799/) | 149 | Standalone umbrella module re-exporting all six formalization modules. |
+| [`Papers/arxiv_2301_05799/`](Papers/arxiv_2301_05799/) | 149 | Standalone umbrella module re-exporting all six formalization modules. |
 | [`QuadraticsAndAlgorithms.lean`](Papers/arxiv_2301_05799/QuadraticsAndAlgorithms.lean) | 791 | Sections 1–3 preliminaries: largest eigenvalue (`Matrix.IsHermitian.maxEigenvalue`), quadratic matrix polynomials & Schur complements ($\tilde{P}$, $\tilde{B}(c)$), convex quadratics (`quadObj`, convexity, $L$-smoothness), and `AGD`, `HB`, `HB2`, `HBr`, `AGDr` trajectories and iterate sequences. |
 | [`ContinuousTimeLyapunov.lean`](Papers/arxiv_2301_05799/ContinuousTimeLyapunov.lean) | 715 | Section 2.1 foundations: linearized pendulum matrix/energy (`pendulumMatrix`, `pendulumEnergy`), `IsHarmonicOscillatorSolOn`, continuous-time Lyapunov equations (Section 2.1 disproofs, positive-definite sufficiency, & Hurwitz equivalence), and Su–Boyd–Candès Lyapunov functional (`suBoydLyapunov`). |
 | [`ContinuousTimeInvariants.lean`](Papers/arxiv_2301_05799/ContinuousTimeInvariants.lean) | 765 | Sections 1 & 2.1: `GD-ODE` ($O(1/t)$) & `AGD-ODE` ($O(1/t^2)$) global forward existence on `Set.Ici` and rates, `AGD-ODE2` $\leftrightarrow$ harmonic oscillator reduction (`u(t) = t(q(t) - q*)`), and non-degenerate `Fin 2` witnesses. |

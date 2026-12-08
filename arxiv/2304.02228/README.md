@@ -38,7 +38,7 @@ Formalization notes for Mickaël D. Chekroun and Honghu Liu, *Galerkin-Koornwind
 - **Source**: https://arxiv.org/abs/2304.02228 (`arXiv:2304.02228v2`, staged compiled TeX `GK_Tutorial_v2.tex`, initial arXiv publication date `2023-04-05`, updated `2023-04-19`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), https://creativecommons.org/licenses/by/4.0/ (full legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The original work is provided without warranties of any kind pursuant to Section 5 of the CC BY 4.0 license (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2304_02228.lean` and `Papers/arxiv_2304_02228/*.lean`) and companion documentation (`README.md`) constitute an AI-generated Lean 4 mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2304_02228/` and `Papers/arxiv_2304_02228/*.lean`) and companion documentation (`README.md`) constitute an AI-generated Lean 4 mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 

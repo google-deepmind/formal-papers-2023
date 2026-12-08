@@ -32,7 +32,7 @@ structural mathematical properties used in Section 4 to explain the observed two
 ## Modules and Source Correspondence
 
 All declarations live in `namespace Papers.arxiv_2312_11645`, exported through
-`Papers/arxiv_2312_11645.lean`, reusing `Cslib.Logic.PL.CNF` (`CslibFrontier.Logics.Propositional.CNF`),
+`Papers/arxiv_2312_11645/`, reusing `Cslib.Logic.PL.CNF` (`CslibFrontier.Logics.Propositional.CNF`),
 `Cslib.Quantum.pauliZ` (`CslibFrontier.Foundations.Quantum.Pauli`), `Matrix.kronecker`
 (`Mathlib.LinearAlgebra.Matrix.Kronecker`), and `hammingDist` (`Mathlib.InformationTheory.Hamming`).
 

@@ -16,7 +16,7 @@ Lean 4 formalization of Sayak Datta, *Horizon fluxes of binary black holes in ec
 
 ## Overview & Module Organization
 
-Every definition, identity, asymptotic expansion, orbital average, ODE perturbation result, and qualitative monotonicity/ordering property from Sections 2–6 and Figure 1 (`ScaleFactor.pdf`) of `arXiv:2305.03771v2` is formalized inside `namespace Papers.arxiv_2305_03771` and re-exported by `Papers/arxiv_2305_03771.lean`.
+Every definition, identity, asymptotic expansion, orbital average, ODE perturbation result, and qualitative monotonicity/ordering property from Sections 2–6 and Figure 1 (`ScaleFactor.pdf`) of `arXiv:2305.03771v2` is formalized inside `namespace Papers.arxiv_2305_03771` and re-exported by `Papers/arxiv_2305_03771/`.
 
 General textbook Kepler orbital time-averaging and closed-form inverse-power cosine integrals
 $$I_k(e) = \frac{1}{2\pi}\int_0^{2\pi} (1 - e \cos u)^{-k}\,\mathrm{d}u \qquad (k = 1, \dots, 9)$$

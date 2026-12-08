@@ -21,7 +21,7 @@ Lean 4 formalization of S. R. Mane, *Moments of the Poisson distribution of orde
 
 ## Module Map
 
-- `Papers/arxiv_2312_00704.lean` — root umbrella exporting the formalization (`Papers.arxiv_2312_00704`).
+- `Papers/arxiv_2312_00704/` — root umbrella exporting the formalization (`Papers.arxiv_2312_00704`).
 - `Papers/arxiv_2312_00704/Defs.lean` — auxiliary polynomials $F_j(k, z)$, exponential power sums $S_j(k, t)$, evaluation constants $\mathcal{F}_j(k)$ and $\mathcal{S}_j(k)$, Stirling/binomial identities, derivative ladders, PGF/MGF forms, exponential integrability, low-order derivatives, and standard Poisson ($k = 1$) moments.
 - `Papers/arxiv_2312_00704/Moments.lean` — raw and factorial moment identities, orders $1$ to $4$, general binomial recurrences, cumulants $\kappa_n = r \mathcal{S}_n(k)$, complete Bell polynomial formulas, combinatorial partition sums (including the repaired upper limit $n$ for raw moments), and $k = 1$ specializations.
 - `Papers/arxiv_2312_00704/CentralMoments.lean` — mean and variance, centered MGF and cumulants, central-moment recurrence, Bell polynomial representation, repaired central partition sum, explicit $\tilde{M}_2 \dots \tilde{M}_7$, polynomial degree $\lfloor n / 2 \rfloor$ and coefficient positivity in $r$, and $k = 1$ central moments $\mu_2 \dots \mu_7$.

@@ -47,7 +47,7 @@ inactive-constraint dropping, and period-3 cycling) is imported from
 `PaperLib.Optimization.SemiInfinite` (`Basic.lean` and `LocalReduction.lean`) and
 `PaperLib.Optimization.Control.StateRollout`. All paper-specific declarations live inside
 `namespace Papers.arxiv_2303_08540` and are re-exported by
-[`Papers/arxiv_2303_08540.lean`](Papers/arxiv_2303_08540/):
+[`Papers/arxiv_2303_08540/`](Papers/arxiv_2303_08540/):
 
 | Paper section | Source results / equations | Lean module | Key declarations |
 | :--- | :--- | :--- | :--- |

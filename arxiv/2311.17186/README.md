@@ -132,7 +132,7 @@ Formalization in Lean 4 (`v4.36.0`) of Sören von der Gracht, Eddie Nijholt, and
 
 ## Module Map & Result Coverage
 
-Umbrella module: [`Papers/arxiv_2311_17186.lean`](Papers/arxiv_2311_17186/). All declarations lie in
+Package modules: [`Papers/arxiv_2311_17186/`](Papers/arxiv_2311_17186/). All declarations lie in
 `namespace Papers.arxiv_2311_17186` (`Hypernetwork` and `ODE` sub-namespaces).
 
 | Module | Paper Section / References | Key Declarations |

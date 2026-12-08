@@ -35,7 +35,7 @@ This formalization covers 100% of the mathematical definitions, equations, theor
 | `Papers/arxiv_2306_14555/AntennaOptimization.lean` | Section 3 (`Remark3`, `Corollary [Unique Identification]`) | Termwise high-frequency decay, antipodal odd-harmonic cancellation, uniform circular array orthogonality, $N \to \infty$ continuum limit, $|J_0(x)| < 1$, small-ball/large-$N$ uniqueness, and global $\mathbb{R}^2$ uniqueness for $8$-gon arrays |
 | `Papers/arxiv_2306_14555/Examples.lean` | Sections 4–5 (`\label{ex1}`–`\label{ex6}`) | Synthetic and ETRI setups, $16$-antenna ring configurations, joint intended-domain non-vacuity witness, Jaccard index, multi-anomaly rank bound, contrast monotonicity, and $M = 1$ projector collapse |
 | `Papers/arxiv_2306_14555/Errata.lean` | Sections 2–3 | Compiling counterexamples on genuine carriers for four compiled-TeX discrepancies |
-| `Papers/arxiv_2306_14555.lean` | Sections 1–6 | Umbrella re-export module |
+| `Papers/arxiv_2306_14555/` | Sections 1–6 | Umbrella re-export module |
 
 ## Formalization Notes
 

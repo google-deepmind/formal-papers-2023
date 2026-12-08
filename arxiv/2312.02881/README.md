@@ -227,7 +227,7 @@ Lean 4 under standard Lean axioms inside `namespace Papers.arxiv_2312_02881`.
 ## Scope
 
 - **Namespace**: All definitions, structures, lemmas, and theorems reside inside
-  `namespace Papers.arxiv_2312_02881`, exported via `Papers/arxiv-2312.02881.lean`.
+  `namespace Papers.arxiv_2312_02881`, exported via `Papers/arxiv_2312_02881/`.
 - **Formalized mathematical content vs. empirical plots**: Every continuous PDE identity, Godunov–Powell
   modification, characteristic polynomial and 5-wave ordering, flux-globalization factorization,
   generalized minmod / fifth-order WENO-Z / divergence-free $\sigma_{j,k}$-scaled reconstruction,

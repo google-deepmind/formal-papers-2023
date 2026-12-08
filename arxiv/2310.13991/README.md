@@ -93,7 +93,7 @@ All declarations live inside `namespace Papers.arxiv_2310_13991` and are proved 
    - Strict decrease of worst-case lower- and upper-limit Gaussian boundary tail errors across threshold indices $\tau_0, \ldots, \tau_{M-2}$ for all $k \ge 0$ (`strictAnti_boundaryLowerTailError_index`, `strictAnti_boundaryUpperTailError_index`).
    - Long-symbol-period ($t_{\mathrm{sym}} \to \infty$) steady-state convergence for release concentrations, limits spacings, ISI-free common thresholds, symbol error probabilities, and total error probability (`tendsto_scaledReleaseConc_tSym_atTop`, `tendsto_isiFree_limitsSpacing_tSym_atTop`, `tendsto_isiFree_cskctThreshold_tSym_atTop`, `tendsto_isiFree_symbolErrorProb_tSym_atTop`, `tendsto_isiFree_totalErrorProb_tSym_atTop`).
 
-10. **`Papers/arxiv_2310_13991.lean`**:
+10. **`Papers/arxiv_2310_13991/`**:
     - Root umbrella module importing and re-exporting all nine formalization modules above.
 
 ### Scope Notes

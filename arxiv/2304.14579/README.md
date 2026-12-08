@@ -101,4 +101,4 @@ All compiled theorems, lemmas, and corollaries in `main.tex`
 | Section 4 (Lemma 4.1, Theorem 1.3) | `Papers/arxiv_2304_14579/Necessity.lean` | `colorDegree_perm_of_exists_eq_card_sub_one`, `exists_ne_colorDegree_eq_card_sub_one`, `tail_sum_inv_two_pow_ge_one`, `tail_sum_inv_two_pow_nat_ge_one` |
 | Section 5 (Lemma 5.1) | `Papers/arxiv_2304_14579/Constructor.lean` | `duplicateSeq`, `isValidColorDegreeSeq_duplicate_same`, `isValidColorDegreeSeq_duplicate_succ`, `isValidColorDegreeSeq_const_one`, `erratum_constructor_fin1_counterexample` |
 | Section 5 (Theorem 1.4, characterization) | `Papers/arxiv_2304_14579/Sufficiency.lean` | `isValidColorDegreeSeq_of_tail_sum_ge_one`, `isValidColorDegreeSeq_iff_tail_sum`, `erratum_mainB_even_m_t1_counterexample`, `nonvacuity_fin_four_three_colors` |
-| Umbrella export | `Papers/arxiv_2304_14579.lean` | Re-exports all five paper modules |
+| Umbrella export | `Papers/arxiv_2304_14579/` | Re-exports all five paper modules |

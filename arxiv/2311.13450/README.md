@@ -38,7 +38,7 @@ In Section 2.1, Proposition 2.6 (`d_pFinal_v4.tex`, Section 2.1) asserts that fo
 ## Module Structure
 
 ### `Papers/arxiv_2311_13450/`
-- [Papers/arxiv_2311_13450.lean](Papers/arxiv_2311_13450/) — root umbrella re-exporting all modules.
+- [Papers/arxiv_2311_13450/](Papers/arxiv_2311_13450/) — root umbrella re-exporting all modules.
 - [Defs.lean](Papers/arxiv_2311_13450/Defs.lean) — core definitions, scaling, $C^1$ density, Morrey threshold coincidence, `ManifoldClass` (Definition 1.2), and Section 2.2 algebraic/analytic estimates (Definition 2.8, Lemmas 2.9–2.10, Proposition 2.11).
 - [Properties.lean](Papers/arxiv_2311_13450/Properties.lean) — Section 2.1 distance properties (Lemmas 2.1–2.2, Corollary 2.3, Lemmas 2.4–2.5), repaired Proposition 2.6, and Proposition 2.7.
 - [Counterexample.lean](Papers/arxiv_2311_13450/Counterexample.lean) — counterexample and literal refutation of Proposition 2.6 (`d_pFinal_v4.tex`, Section 2.1) at small $D > 0$ on `UnitAddTorus (Fin 3)`.

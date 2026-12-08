@@ -74,7 +74,7 @@ proofs.
 ## Module Structure
 
 All declarations live inside `namespace Papers.arxiv_2303_10233` and are exported through
-`Papers/arxiv_2303_10233.lean`:
+`Papers/arxiv_2303_10233/`:
 
 - `Papers/arxiv_2303_10233/PressureMassMatrix.lean`: Enriched two-level pressure frame, $M_Q$
   block decomposition, Proposition 1 (`ker_pressureMassMatrix_eq_span_pressureNullVec`), Remark 2

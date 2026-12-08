@@ -40,7 +40,7 @@ Every numbered theorem, lemma, and corollary in Sections 1–6 holds as stated a
 
 ## Module Map
 
-- [Papers/arxiv_2308_00644.lean](Papers/arxiv_2308_00644/): Umbrella export module for `Papers.arxiv_2308_00644`.
+- [Papers/arxiv_2308_00644/](Papers/arxiv_2308_00644/): Umbrella export module for `Papers.arxiv_2308_00644`.
 - [Papers/arxiv_2308_00644/SyracuseDefs.lean](Papers/arxiv_2308_00644/SyracuseDefs.lean): Odd integer domain `omegaSet`, geometric sequence `rSeq`, exceptional preimage set `r0Set`, modular step evaluations, preimage characterization of $1$, nonexistence of nontrivial odd 1-, 2-, and 3-cycles, Collatz equivalences (`collatzConjecture_iff_syracuse_odd`, `collatzConjecture_iff_classic_odd`, `collatzConjecture_iff_step_odd`), increasing-decreasing patterns `HasIncDecPattern` / `IsWildlyIncDec` (with concrete witness `hasIncDecPattern_collatzSyracuseStep_seven`), and `droppingTime` (`droppingTime_eq_coe_iff`, `droppingTime_eq_top_iff`).
 - [Papers/arxiv_2308_00644/PatternDefs.lean](Papers/arxiv_2308_00644/PatternDefs.lean): Unique sorting permutation (`existsUnique_perm_sorting`), length-4 permutation constants, Syracuse orbit tuples `syracuseTuple`, `HasSyracusePattern`, `syracusePatternSet`, disjointness, and pattern-extension heredity (`hasSyracusePattern_of_appendTop`, `not_exists_hasSyracusePattern_appendTop`).
 - [Papers/arxiv_2308_00644/DensityDefs.lean](Papers/arxiv_2308_00644/DensityDefs.lean): Counting functions (`countingFn`, `gamma`, `droppingCount`), `HasRelativeDensity`, `HasPermDensity`, equivalence with `ProbabilityTheory.HasAsymptoticDensity`, residue-class relative densities, finite-modification invariance, and density zero of `r0Set` (`hasRelativeDensity_r0Set_zero`).

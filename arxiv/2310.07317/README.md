@@ -131,7 +131,7 @@ Four minor statement and proof discrepancies in the source preprint are document
 
 ## Module Map
 
-- `Papers/arxiv_2310_07317.lean` — Top-level umbrella module exporting all paper modules.
+- `Papers/arxiv_2310_07317/` — Top-level umbrella module exporting all paper modules.
 - `Papers/arxiv_2310_07317/Triangle.lean` — Definition of `fussCatalanTriangle` $T^p(n, k)$
   via (`E0`) and (`E2`) (plus `p = 1` counterexample `fussCatalanTriangle_one_choose_ne`),
   finite-difference identity (`E4`) (`binom_finite_diff_eq`, plus `binom_finite_diff_zero_ne` at

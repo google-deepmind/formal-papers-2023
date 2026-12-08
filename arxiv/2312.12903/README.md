@@ -22,7 +22,7 @@
 
 | Module | Contents |
 | :--- | :--- |
-| [`Papers/arxiv_2312_12903.lean`](Papers/arxiv_2312_12903/) | Top-level umbrella re-exporting all 12 formalization modules |
+| [`Papers/arxiv_2312_12903/`](Papers/arxiv_2312_12903/) | Top-level umbrella re-exporting all 12 formalization modules |
 | [`Defs.lean`](Papers/arxiv_2312_12903/Defs.lean) | UAP (`HasCUAP`, `HasLpUAP`), `composition_approximation`, `flowMap`, `DiffZero`, `ControlFamily`, `flowHypothesisSpace`, nonlinearity classes, leaky-ReLU, and $\mathcal{F}_0, \mathcal{F}_1, \mathcal{F}_2$ |
 | [`CandidateFlows.lean`](Papers/arxiv_2312_12903/CandidateFlows.lean) | Table 1 flow formulas, Eqs. (13)–(14), Remark 1, Lemma 1 (`mem_flowHypothesisSpace_linear_iff`), Lemma 2 (`vecLeakyRelu_approx_reluControlFamily`), Lemma 3 (repaired `twoPiecewiseLinear_approx_reluControlFamily` and `not_twoPiecewiseLinear_approx_with_last_index`) |
 | [`OdeSplitting.lean`](Papers/arxiv_2312_12903/OdeSplitting.lean) | Lemma 4 (`ode_error_estimation`), Lemma 5 (`splitting_method_convergence`), and Lemma 6 (`flow_sum_approx`) |

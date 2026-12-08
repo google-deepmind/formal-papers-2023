@@ -26,7 +26,7 @@ All declarations in `Papers/arxiv_2306_08180/` live in `namespace Papers.arxiv_2
 
 ### Paper Modules (`Papers.arxiv_2306_08180`)
 
-- `Papers/arxiv_2306_08180.lean`: Root export module importing all 17 paper leaf modules.
+- `Papers/arxiv_2306_08180/`: Root export module importing all 17 paper leaf modules.
 - `Papers/arxiv_2306_08180/CalculusPrelim.lean`: Higher-order differentiability (`IsTimesDifferentiable`, `IsTimesDifferentiableOn`), general Leibniz rule (`iteratedDeriv_mul_of_isTimesDifferentiable`, `iteratedDerivWithin_mul_of_isTimesDifferentiableOn`), and Faà di Bruno formula over finite partitions (`iteratedDeriv_comp_eq_sum_finpartition`, `iteratedDerivWithin_comp_eq_sum_finpartition`).
 - `Papers/arxiv_2306_08180/EvenCosine.lean`: Smooth power-series lift `evenCos` (`evenCos (u^2) = \cos u`), `Real.sinc` smoothness (`contDiff_sinc`), and parametric cosine-weighted integral smoothness.
 - `Papers/arxiv_2306_08180/VolterraDomain.lean`: Volterra slices `volterraSlice` ($B_j(p)$), triangles `volterraTriangle` ($T_j$), off-diagonal loci `volterraOffDiag` ($T_{j,-}$), compact/convex/unique-diff geometry, and Theorem 2.1 (`tricomi_existsUnique_volterra_second_kind`, `tricomi_existsUnique_volterra_second_kind_ae`, `tricomi_volterra_second_kind_iff_eq_tsum`).

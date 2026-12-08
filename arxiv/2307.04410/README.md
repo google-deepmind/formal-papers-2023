@@ -31,7 +31,7 @@ None.
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2307_04410.lean` | Umbrella module re-exporting all formalization modules |
+| `Papers/arxiv_2307_04410/` | Umbrella module re-exporting all formalization modules |
 | `Papers/arxiv_2307_04410/Defs.lean` | $\mathbb{T}^3$ measure, divergence/gradient IBP, $H$, $W^{1,q}$, $B^\beta_{q,\infty}$, weak Euler & Leray–Hopf NSE defs, `shearVec3`, `shearFlowDecay` |
 | `Papers/arxiv_2307_04410/Mollifier.lean` | Radial mollifiers, periodized kernels, $C^\infty$ smoothing, divergence-free preservation, weak-gradient commutation |
 | `Papers/arxiv_2307_04410/MollifierLp.lean` | Kernel $L^s$ bounds, Young's inequality (`eq:conv7`), $L^q$-convergence, self-adjointness, weak-gradient uniqueness |

@@ -88,7 +88,7 @@ $$\mathbf{L} = \begin{pmatrix} -1 & 1 \\ 0 & -1 \end{pmatrix}, \qquad
 ## Module Map
 
 All declarations live in `namespace Papers.arxiv_2310_19758` and are exported via
-`Papers/arxiv-2310.19758.lean`:
+`Papers/arxiv_2310_19758/`:
 
 - **`Papers/arxiv-2310.19758/Hypocoercivity.lean`** — Section 1 definitions (the linear ODE
   system, Definition 1, and the Lyapunov inequality and monotonicity estimate):

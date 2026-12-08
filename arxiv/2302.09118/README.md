@@ -21,7 +21,7 @@ megatheorem axioms.
 ## Module Structure
 
 All declarations live under `namespace Papers.arxiv_2302_09118` and are re-exported by
-[`Papers/arxiv_2302_09118.lean`](Papers/arxiv_2302_09118/).
+[`Papers/arxiv_2302_09118/`](Papers/arxiv_2302_09118/).
 
 | Module | Contents |
 | :--- | :--- |

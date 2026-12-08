@@ -149,7 +149,7 @@ Dirac delta superpositions (`VectorMeasure.dirac`).
 ## Module Map
 
 ### Entry Point
-- `Papers/arxiv_2312_13540.lean`: re-exports all nine modules below.
+- `Papers/arxiv_2312_13540/`: re-exports all nine modules below.
 
 ### Paper Modules (`namespace Papers.arxiv_2312_13540`)
 - `Papers/arxiv_2312_13540/Basic.lean`: Sections I–II — spacetime coordinate lifts

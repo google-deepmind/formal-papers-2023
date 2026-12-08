@@ -42,7 +42,7 @@ optimality properties are formalized mathematically in `SplittingAndExperiments.
 
 | Module | Mathematical scope |
 | :--- | :--- |
-| [../arxiv_2304_12162.lean](Papers/arxiv_2304_12162/) | Root export importing all nine paper modules |
+| [Papers/arxiv_2304_12162/](Papers/arxiv_2304_12162/) | Root export importing all nine paper modules |
 | [Defs.lean](Papers/arxiv_2304_12162/Defs.lean) | Matrix cones, `cond2`, `weightedNormSq`, scaled/unscaled preconditioners, splitting/block-Jacobi definitions, range-finder/Nyström/single-pass approximants, algebraic preconditioners, 4D-VAR blocks |
 | [Spectral.lean](Papers/arxiv_2304_12162/Spectral.lean) | Cone interior (Def. 1), condition number formulas (Def. 2), Lemma 1, Section 2 `6 × 6` diagonal example & erratum, Corollary 1 & unitary tie-breaking erratum, Woodbury identity |
 | [BregmanOptimality.lean](Papers/arxiv_2304_12162/BregmanOptimality.lean) | Bregman properties, Corollary 2 + complex/real counterexamples, Proposition 1, Theorem 1 (`thm:whSS_minimiser`), Proposition 2, Remark 1, Corollary 3 |

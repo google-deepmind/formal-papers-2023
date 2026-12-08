@@ -27,7 +27,7 @@ Lean 4 formalization of the P / coNP-complete complexity dichotomy for consisten
 
 ## Main Results (1:1 Source Mapping)
 
-All declarations live under `namespace Papers.arxiv_2309_12059` and are re-exported by `Papers/arxiv_2309_12059.lean`.
+All declarations live under `namespace Papers.arxiv_2309_12059` under `Papers/arxiv_2309_12059/`.
 
 | Paper Result (`main.tex`) | Lean Declaration (`Papers.arxiv_2309_12059.*`) | Module | Summary |
 | :--- | :--- | :--- | :--- |

@@ -29,7 +29,7 @@ Lean 4 formalization of *"An Implementation of the Optimal Scheme for Energy Eff
 
 ## Module Map
 
-- `Papers/arxiv_2303_06409.lean` — Root module re-exporting all sections under `Papers.arxiv_2303_06409`.
+- `Papers/arxiv_2303_06409/` — Root module re-exporting all sections under `Papers.arxiv_2303_06409`.
 - `Papers/arxiv_2303_06409/Defs.lean` — Section II (Sections II.A–II.B, Fig. 1): invertible differential bus encoders, average Hamming distance (`D_unc`, `D_opt`, `d_max`), universal optimality lower bound, equality characterization, redundancy monotonicity, $2 d_{\max}(k, b) \le k + b$ for $b > 0$, and binary-to-integer equivalence.
 - `Papers/arxiv_2303_06409/ExtremalSchemes.lean` — Sections III.A–III.B: Data Bus Inversion (DBI) for $b = 1$ (invertibility, $\lceil k/2 \rceil$ transition bound, optimality) and $\mathrm{PPM}_0$ for $b = 2^k - 1 - k$ (`D_min(k) = 1 - 2^{-k}`, global minimality across all redundancies, and $(15, 11)$ ratio $15/32$).
 - `Papers/arxiv_2303_06409/SyndromeCoding.lean` — Section III.C (Fig. 2): syndrome/coset-leader bus encoders, `IsPerfectCode` optimality refinement, and `[8, 3, 3]` non-perfect counterexample.

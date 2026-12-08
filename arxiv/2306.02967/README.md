@@ -24,7 +24,7 @@ The formalization builds directly on canonical upstream libraries without duplic
 
 ### Modules
 
-- `Papers/arxiv_2306_02967.lean`: Top-level export umbrella.
+- `Papers/arxiv_2306_02967/`: Top-level export umbrella.
 - `Papers/arxiv_2306_02967/PropLogic.lean`: Boolean satisfaction, finite conjunction/disjunction (`bigAnd`, `bigOr`), syntactic variable renaming (`renameVars`), exact assignment formulas (`exactFormula`), and equivalence-class formulas (`eqClassFormula`).
 - `Papers/arxiv_2306_02967/LTS.lean`: LTS infinite trace language `traceLanguage`, completions `IsCompletion`, state permutations `IsPermOn` and `defaultPermutableStates`, LTS isomorphisms `IsomorphicUpTo`/`Isomorphic`, equivalence-relation and trace-preservation lemmas, propositional transition encoding `TransVar` and `completionFormula`, assignment isomorphisms `AsgnIso`, and Problems 1–5.
 - `Papers/arxiv_2306_02967/GCG.lean`: Proper generalizers `IsProper`, GCG execution state `GCGState`, small-step operational semantics `GCGStep`/`GCGPartialRun`/`GCGCompleteRun` of Algorithm 1, termination (step bound, non-existence of infinite runs, well-founded accessibility), soundness and completeness, and terminating oracle-driven execution `execGCG`.

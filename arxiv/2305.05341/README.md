@@ -12,7 +12,7 @@ Lean 4 formalization of Bharat Kumar, Deepmala, and A. K. Das, *More on Projecte
 - **Source**: [https://arxiv.org/abs/2305.05341](https://arxiv.org/abs/2305.05341) (`arXiv:2305.05341v1`, 2023-05-09, `math.OC`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`, [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/); full legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The source work is provided as-is without warranties (see Section 5 of CC BY 4.0 at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2305_05341.lean`, `Papers/arxiv_2305_05341/*.lean`) and companion documentation (`README.md`) are an AI-generated formalization adapted from the source preprint `arXiv:2305.05341v1`. Mathematical statements, definitions, and proofs have been translated into Lean 4, with source discrepancies documented and repaired under [Formalization Notes](#formalization-notes) and [Errata.lean](Papers/arxiv_2305_05341/Errata.lean). No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2305_05341/`, `Papers/arxiv_2305_05341/*.lean`) and companion documentation (`README.md`) are an AI-generated formalization adapted from the source preprint `arXiv:2305.05341v1`. Mathematical statements, definitions, and proofs have been translated into Lean 4, with source discrepancies documented and repaired under [Formalization Notes](#formalization-notes) and [Errata.lean](Papers/arxiv_2305_05341/Errata.lean). No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 
@@ -59,4 +59,4 @@ All citations below refer to the compiled LaTeX source `main.tex` of `arXiv:2305
 | Section 5 (Examples 5.1–5.2) | Planted test vectors, universal NPGS H-compatibility, 5-point `M`/`H₊`/`P` proofs, unique LCP & step invertibility | [Examples.lean](Papers/arxiv_2305_05341/Examples.lean) |
 | Statement discrepancies | Compiling counterexamples on genuine carriers and sharp repairs | [Errata.lean](Papers/arxiv_2305_05341/Errata.lean) |
 | Section 6 | Concluding remarks | Prose conclusion |
-| Umbrella export | Public re-export of all submodules | [../arxiv_2305_05341.lean](Papers/arxiv_2305_05341/) |
+| Umbrella export | Public re-export of all submodules | [Papers/arxiv_2305_05341/](Papers/arxiv_2305_05341/) |

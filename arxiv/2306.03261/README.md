@@ -273,7 +273,7 @@ compiling counterexamples and adjusted formulations.
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2306_03261.lean` | Root umbrella module re-exporting all formalization modules |
+| `Papers/arxiv_2306_03261/` | Root umbrella module re-exporting all formalization modules |
 | `Papers/arxiv_2306_03261/Defs.lean` | Core optimality, cone, multiplier, quotient, Robinson, and ALM definitions |
 | `Papers/arxiv_2306_03261/StrongConvexity.lean` | Quadratic lower bounds, variational optimality, and unique Hilbert-space attainment |
 | `Papers/arxiv_2306_03261/SurrogateCones.lean` | Section 2.1–2.2 tangent/linearizing cone coincidences (`lem:TL_L`) and first-order conditions |

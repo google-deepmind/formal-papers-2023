@@ -45,7 +45,7 @@ None.
 
 ## Module Map
 
-- `Papers/arxiv_2306_02784.lean` — Top-level umbrella re-exporting all modules of the paper.
+- `Papers/arxiv_2306_02784/` — Top-level umbrella re-exporting all modules of the paper.
 - `Papers/arxiv_2306_02784/Defs.lean` — Network and dispatch carriers (`DirectionalCap`,
   `PowerGrid`, `PowerGrid.toDirectedMultigraph`, `SwitchingDispatch` with Euclidean product
   topology, `TighteningVariant`), DC-OTS MINLP and MILP feasible regions (`minlpFeasibleSet`,

@@ -89,6 +89,6 @@ Downstream results not formalized (depend on refuted Section VI-C frequency-peri
 | `Papers/arxiv-2301.06721/GeneralDDOP.lean` | Section V segment decomposition, Lemma 2 (`cyclicDdop` periodicity and cross-ambiguity evaluation), local biorthogonality, `D = 0` cases, overcritical coexistence theorem, delay-periodicity, and `D = 2` witness. |
 | `Papers/arxiv-2301.06721/AmbiguityPeriodicity.lean` | Section VI-C frequency-periodicity analysis: mod-$N$ zero persistence, universal strict `< 1` peak decay at $k/T$, and `twoBurstSrnPulse` counterexample & non-vacuity witness. |
 | `Papers/arxiv-2301.06721/FrequencyRepresentation.lean` | Section III-A channel model; Section VI-A `diracComb` and Poisson summation in `𝓢'(ℝ, ℂ)`, windowed Dirac comb, closed-form $U(f)$, repaired sinc-series convergence, and counterexamples. |
-| `Papers/arxiv-2301.06721.lean` | Top-level umbrella exporting all modules of the formalization. |
+| `Papers/arxiv_2301_06721/` | Top-level umbrella exporting all modules of the formalization. |
 
 See `## Formalization Notes` for formalization notes and statement discrepancies recorded for `arXiv:2301.06721v1`.

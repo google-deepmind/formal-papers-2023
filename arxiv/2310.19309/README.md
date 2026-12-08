@@ -27,7 +27,7 @@ outside formal proof scope.
 ## Module Structure
 
 All declarations live in `namespace Papers.arxiv_2310_19309` and are re-exported by
-[`Papers/arxiv_2310_19309.lean`](Papers/arxiv_2310_19309/):
+[`Papers/arxiv_2310_19309/`](Papers/arxiv_2310_19309/):
 
 - [`Gates.lean`](Papers/arxiv_2310_19309/Gates.lean): MSB-first binary indexing (`bitsToNat`, `natToBits`, `bitsEquivFin`),
   Hamming weight (`hammingWeight`), standard single-qubit gates (`gateRy`, `gateRz`, `gatePhase`,

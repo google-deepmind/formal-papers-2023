@@ -74,7 +74,7 @@ Every theorem, proposition, lemma, and corollary in `GMT-2026-revision.tex` (`ar
 
 | Module | Paper Section(s) | Main Formalized Results |
 |:--- |:--- |:--- |
-| [`Papers/arxiv_2306_13403.lean`](Papers/arxiv_2306_13403/) | Entry point | Public re-export of all paper modules |
+| [`Papers/arxiv_2306_13403/`](Papers/arxiv_2306_13403/) | Entry point | Public re-export of all paper modules |
 | [`RandomVariablesToSets.lean`](Papers/arxiv_2306_13403/RandomVariablesToSets.lean) | Sec. 1.1, 2, 3, 4 | Lemma 1.1, Lemma 3.1, Proposition 1.2 (including cases (i)–(ii)), Proposition 1.4 |
 | [`NearUniformCoupling.lean`](Papers/arxiv_2306_13403/NearUniformCoupling.lean) | Sec. 5 | Freiman `< 3/2` subgroup lemma, Lemma 5.1, Lemma 5.3 |
 | [`SmallEntropicDoubling.lean`](Papers/arxiv_2306_13403/SmallEntropicDoubling.lean) | Sec. 1.1, 5 | Lemma 5.2, Proposition 1.3 |

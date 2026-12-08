@@ -16,7 +16,7 @@ Lean 4 (`v4.36.0`) formalization of *Weighted Automata over Vector Spaces* by Na
 
 ## Overview and Upstream Reuse
 
-All declarations live in `namespace Papers.arxiv_2309_02751` and are exported via `Papers/arxiv_2309_02751.lean`. The formalization directly reuses upstream carriers and machinery:
+All declarations live in `namespace Papers.arxiv_2309_02751` under `Papers/arxiv_2309_02751/`. The formalization directly reuses upstream carriers and machinery:
 
 - `Cslib.Automata.Weighted.Series` and `Cslib.Automata.Weighted.Rep` (`CslibFrontier.Computability.Automata.Weighted.Rep`) for word functions and weighted finite automata.
 - `TauCeti.DFAO` and `TauCeti.DFAO.reindex` (`TauCeti.Computability.DFAO`) for crisp-deterministic weighted automata and the state-set transfer of Theorem 4.1.

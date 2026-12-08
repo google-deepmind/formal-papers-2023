@@ -32,7 +32,7 @@ $\mathrm{adj}(A) = 1$ for $1 \times 1$ matrices) are handled directly in the for
 - **Disclaimer of Warranties**: The source work and this adaptation are provided without warranties
   (see Section 5 of CC BY 4.0).
 - **Modifications & Non-Endorsement**: The Lean 4 modules under `Papers/arxiv-2307.11822/`,
-  `Papers/arxiv-2307.11822.lean`, and `README.md` are an AI-generated Lean 4
+  `Papers/arxiv_2307_11822/`, and `README.md` are an AI-generated Lean 4
   formalization adapted from the source preprint; no endorsement by the original authors is implied.
 
 ## Mathematical Scope

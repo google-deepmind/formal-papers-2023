@@ -26,7 +26,7 @@ This directory contains a Lean 4 formalization of Oleksandr Dykhovychnyi and Ale
 
 ## Module Architecture
 
-Root umbrella module: `Papers/arxiv_2311_05181.lean` (`Papers.arxiv_2311_05181`).
+Root umbrella module: `Papers/arxiv_2311_05181/` (`Papers.arxiv_2311_05181`).
 
 | Module | Contents |
 | :--- | :--- |

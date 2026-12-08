@@ -35,7 +35,7 @@ All definitions, lemmas, propositions, and main theorems are proved under standa
 
 ## Main Results
 
-All declarations live in `namespace Papers.arxiv_2305_05045`, exported by [Papers/arxiv_2305_05045.lean](Papers/arxiv_2305_05045/).
+All declarations live in `namespace Papers.arxiv_2305_05045`, exported by [Papers/arxiv_2305_05045/](Papers/arxiv_2305_05045/).
 
 - **Main transversal bound (Theorem `Main`)**:
   - `main`: if `M` is connected with finitely many edges, `maxSubdivisionSet M G` is pairwise intersecting on a finite graph `G`, and `|E(M)|^3 < |V|`, then
@@ -63,4 +63,4 @@ All declarations live in `namespace Papers.arxiv_2305_05045`, exported by [Paper
 | Section 2 (Claim 3 `nottr`) | [Claim3.lean](Papers/arxiv_2305_05045/Claim3.lean) | `claim_nottr_one`, `claim_nottr_two`, `claim_nottr` |
 | Section 3 (`prop:I`) | [PairwiseIntersecting.lean](Papers/arxiv_2305_05045/PairwiseIntersecting.lean) | `proposition_pairwiseIntersecting`, `proposition_pairwiseIntersecting_counterexample_edgeless` |
 | Section 1 & Section 2 assembly | [MainTheorem.lean](Papers/arxiv_2305_05045/MainTheorem.lean) | `main`, `main_of_card_ge_pow_six`, `gallaiNumber_le_five_mul_rpow`, connectivity corollaries, non-vacuity examples |
-| Umbrella re-export | [arxiv-2305.05045.lean](Papers/arxiv_2305_05045/) | Public re-export of all modules |
+| Umbrella re-export | [Papers/arxiv_2305_05045/](Papers/arxiv_2305_05045/) | Public re-export of all modules |

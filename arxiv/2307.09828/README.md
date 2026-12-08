@@ -116,7 +116,7 @@ theorems proved in `Papers/arxiv_2307_09828/`.
 ## Mathematical Scope
 
 All declarations live in `namespace Papers.arxiv_2307_09828` and are exported by
-`Papers/arxiv_2307_09828.lean`, covering Sections 1–5 and Appendices A–B of `arXiv:2307.09828v2`:
+`Papers/arxiv_2307_09828/`, covering Sections 1–5 and Appendices A–B of `arXiv:2307.09828v2`:
 
 - **`YangPoissonAlgebra.lean` (Section 1)**: `n`-dimensional Minkowski metric `diag(-1, 1, ..., 1)`,
   the `IsYangPoissonRealization` Poisson-bracket specification, the `(n + 1)(n + 2) / 2`-dimensional

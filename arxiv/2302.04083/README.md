@@ -68,7 +68,7 @@ This section records places where literal printed statements in `main.tex` (`arX
 
 | Module | Summary |
 | :--- | :--- |
-| [Papers/arxiv_2302_04083.lean](Papers/arxiv_2302_04083/) | Public module index exporting all formalization modules |
+| [Papers/arxiv_2302_04083/](Papers/arxiv_2302_04083/) | Public module index exporting all formalization modules |
 | [Defs.lean](Papers/arxiv_2302_04083/Defs.lean) | Problem (1) finite-sum objective (`avgFun`, `localObj`, `globalObj`, `IsLowerBoundedBy`, `isLowerBoundedBy_of_isMinOn`), SAM loss and perturbation (`samLocalObj`, `samPerturbation`), inner local updates (`localSAMIter`), single/multiple gossip trajectories (`dfedSAMTraj`, `dfedSAMMGSTraj`, `dfedSAMMGSRun`), and consensus initialization |
 | [Assumptions.lean](Papers/arxiv_2302_04083/Assumptions.lean) | Gossip matrix `IsGossipMatrix`, spectral gap `spectralGap`, gradient homogeneity `homogeneityParam`, smoothness (`IsLipschitzSmooth`, `IsSampleLipschitzSmooth`), single-point and literal two-point variance predicates (`HasBoundedVariance`, `HasPrintedTwoPointVariance`, `globalVarianceParam`), IID sampling `IsIIDSampleSchedule`, and topology factor `phiMetric` |
 | [GossipMixing.lean](Papers/arxiv_2302_04083/GossipMixing.lean) | Eigenvalue ordering and `1 - λ ∈ (0, 1]`, Lemma D.1 (`‖W^t - P‖ ≤ λ^t`), client-average preservation, linear consensus recurrences, and repaired Lemmas D.2 and D.3 |

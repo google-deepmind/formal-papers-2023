@@ -112,7 +112,7 @@ This formalization covers all definitions, theorems, lemmas, corollaries, remark
 
 | Module | Mathematical Contents |
 |:--- |:--- |
-| [`Papers/arxiv_2312_05002.lean`](Papers/arxiv_2312_05002/) | Umbrella re-exporting all submodules |
+| [`Papers/arxiv_2312_05002/`](Papers/arxiv_2312_05002/) | Umbrella re-exporting all submodules |
 | [`GDrazinBasics.lean`](Papers/arxiv_2312_05002/GDrazinBasics.lean) | Koliha g-Drazin inverse, uniqueness, Drazin bridges, Peirce $2 \times 2$ matrix blocks |
 | [`WeaklyCommutative.lean`](Papers/arxiv_2312_05002/WeaklyCommutative.lean) | Weak commutativity (`a`-wc, `b`-wc, `{a,b}`-wc), $M_2(\mathbb{C})$/$\mathcal{B}(\mathbb{C}^2)$ witnesses, Cline's formula, nilpotency/unit lemmas, block-triangular Drazin theorems |
 | [`OperatorSplitting.lean`](Papers/arxiv_2312_05002/OperatorSplitting.lean) | Idempotent commutation, ring Peirce diagonal splitting, topological core–nilpotent splitting $X = \mathcal{R}(AA^D) \oplus \mathcal{N}(AA^D)$ |

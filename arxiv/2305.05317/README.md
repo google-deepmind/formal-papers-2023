@@ -5,7 +5,7 @@
 - **Authors**: X. Wu, W. Lu, X. P. Qin, and X. W. Cao (*Xia Wu, Wei Lu, Xupu Qin, and Xiwang Cao*)
 - **Preprint**: `arXiv:2305.05317v1` ([https://arxiv.org/abs/2305.05317](https://arxiv.org/abs/2305.05317), submitted 2023-05-09)
 - **Source file**: `main.tex`
-- **Lean umbrella**: [`Papers/arxiv_2305_05317.lean`](Papers/arxiv_2305_05317/) (`namespace Papers.arxiv_2305_05317`)
+- **Lean umbrella**: [`Papers/arxiv_2305_05317/`](Papers/arxiv_2305_05317/) (`namespace Papers.arxiv_2305_05317`)
 
 ## Scope
 
@@ -20,7 +20,7 @@ Two minor statement discrepancies in `arXiv:2305.05317v1` are recorded in `## Fo
 
 | Lean Module | Source Section / Labels (`main.tex`) | Key Definitions & Theorems |
 |:--- |:--- |:--- |
-| [`Papers/arxiv_2305_05317.lean`](Papers/arxiv_2305_05317/) | Umbrella export | Re-exports all seven submodules inside `Papers.arxiv_2305_05317` |
+| [`Papers/arxiv_2305_05317/`](Papers/arxiv_2305_05317/) | Umbrella export | Re-exports all seven submodules inside `Papers.arxiv_2305_05317` |
 | [`Defs.lean`](Papers/arxiv_2305_05317/Defs.lean) | Sections 2.1–2.2, Section 3 ((1)–(3)) | `IsOrderIdeal`, `OrderIdeal`, `AreComparable`, `orderIdealClosure`, `subIdeals`, `familySubIdeals`, `supportEquiv`, `finSplitEquiv`, `HierPoset`, `HierPoset.lowerLevel`, `HierPoset.upperLevel`, `hierVecEquiv`, `splitEquiv`, `upperIdeal`, `lowerSubIdealVecs`, `orderSubIdealVecs`, `definingSetD0`, `definingSetD1`, `definingSetD`, `complOrderIdealSet` |
 | [`PosetIdeals.lean`](Papers/arxiv_2305_05317/PosetIdeals.lean) | Sections 2.1–2.2 (`\label{hmn}`, sub-ideal union, `D = D_0 ∪ D_1`) | `orderIdeal_hierPoset_cases`, `isOrderIdeal_union_of_cases`, `isOrderIdeal_union_iff`, `orderIdeal_hierPoset_vec_cases`, `lowerSubIdealVecs_eq`, `orderSubIdealVecs_eq`, `zero_not_mem_orderSubIdealVecs`, `complLowerIdealSet_eq`, `complOrderIdealSet_eq` |
 | [`MinimalCodes.lean`](Papers/arxiv_2305_05317/MinimalCodes.lean) | Sections 1, 2.3, 3 | `Covers`, `IsMinimalCodeword`, `IsMinimalLinearCode`, `isMinimalLinearCode_iff_tauCeti`, `definingCode`, `setDefiningCode`, `multisetDefiningCode`, `orthHyperplane`, `orthSection`, `orthSectionSpan`, `codeword_covers_iff`, `tfae_isMinimalCodeword_of_rank_eq`, `exists_rank_deficient_minimal_code_not_hyperplane`, `isMinimalLinearCode_mono_of_rank_eq`, `isMinimalLinearCode_multiset_mono_of_rank_eq`, `isMinimalLinearCode_insert_zero_iff` |
@@ -137,5 +137,5 @@ Under the identification $\mathbf{v} \mapsto \mathrm{Suppt}(\mathbf{v})$ between
 - **License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/)
 - **Legal Code**: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The source work and this formalization are provided "as is", without warranties of any kind, express or implied (see Section 5 of the CC BY 4.0 Legal Code at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Adaptation & Modification Notice**: The Lean 4 formalization in [`Papers/arxiv_2305_05317.lean`](Papers/arxiv_2305_05317/) and [`Papers/arxiv_2305_05317/`](.) together with this documentation are an AI-generated adaptation that translates the mathematical definitions, statements, and proofs of the source preprint into Lean 4.
+- **Adaptation & Modification Notice**: The Lean 4 formalization in [`Papers/arxiv_2305_05317/`](Papers/arxiv_2305_05317/) and [`Papers/arxiv_2305_05317/`](.) together with this documentation are an AI-generated adaptation that translates the mathematical definitions, statements, and proofs of the source preprint into Lean 4.
 - **Non-Endorsement Notice**: No endorsement of this formalization or adaptation by the original authors or copyright holders is implied.

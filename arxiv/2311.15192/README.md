@@ -61,7 +61,7 @@ and sharp amended statements on the canonical space carriers.
   without warranties of any kind (see Section 5 of CC BY 4.0,
   <https://creativecommons.org/licenses/by/4.0/legalcode>).
 - **Modifications / Adaptation Notice**: This folder (`Papers/arxiv_2311_15192/`) and
-  `Papers/arxiv_2311_15192.lean` are an AI-generated Lean 4 formalization adapted from the source
+  `Papers/arxiv_2311_15192/` are an AI-generated Lean 4 formalization adapted from the source
   preprint, translating and proving the paper's mathematical definitions, propositions, theorems, and
   examples in Lean 4, together with formal counterexamples and sharp repairs for four statement
   discrepancies documented in `## Formalization Notes`. No endorsement by or affiliation with the

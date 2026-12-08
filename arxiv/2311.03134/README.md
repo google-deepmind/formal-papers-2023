@@ -54,7 +54,7 @@ All definitions, intermediate constructions, counterexamples, and main theorems 
 
 ## Module Map
 
-- `Papers/arxiv_2311_03134.lean`: Root export module importing all formalization leaves.
+- `Papers/arxiv_2311_03134/`: Root export module importing all formalization leaves.
 - `Papers/arxiv_2311_03134/FunctionSpace.lean`: Distribution-invariant Banach spaces $\mathcal{L}$ closed under conditional expectation (`DistInvariantSpace`), canonical $L^p(\mu)$ instantiations ($1 \le p < \infty$), two-sided filtrations $\mathcal{F}_\infty$ / $\mathcal{F}_{-\infty}$, martingale difference sequences (`IsMartingaleDiffSeq`), projection operators $P_i$, and forward/backward $L^1$ and $L^p$ conditional-expectation convergence.
 - `Papers/arxiv_2311_03134/MartingaleCoboundary.lean`: **Theorem 1** (`theorem_1_equiv`, `theorem_1_unique`, `theorem_1_martingaleDiff_series`) characterizing non-stationary martingale-coboundary decompositions $X_i = Y_i + U_i - U_{i+1}$ in $\mathcal{L}$ via $L^1$-convergence of $V_k$ and $W_k$, together with uniqueness $U_k = V_k - W_k$ and series expansion $Y_k = \sum_{i \in \mathbb{Z}} P_k X_{k+i}$.
 - `Papers/arxiv_2311_03134/StationaryCoboundary.lean`: **Corollary 2 (general $\mathcal{L}$)** (`stationaryFiltration`, `corollary_2_equiv`) specializing Theorem 1 to strictly stationary sequences $(f \circ T^i)$ with $T$-invariant sub-$\sigma$-algebra $\mathcal{M} \subseteq T^{-1}\mathcal{M}$.

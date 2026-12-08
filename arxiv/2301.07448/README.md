@@ -83,11 +83,11 @@ All compiled results of `main.tex` (`arXiv:2301.07448v1`) through `\end{document
 
 ### Paper Modules (`Papers/arxiv-2301.07448/`)
 
-All declarations reside strictly inside `namespace Papers.arxiv_2301_07448` and are re-exported by `Papers/arxiv_2301_07448.lean`.
+All declarations reside strictly inside `namespace Papers.arxiv_2301_07448` under `Papers/arxiv_2301_07448/`.
 
 | Module | Paper Coverage (`main.tex`) | Key Declarations |
 |---|---|---|
-| `Papers/arxiv_2301_07448.lean` | Umbrella entry | Re-exports all 12 paper modules |
+| `Papers/arxiv_2301_07448/` | Umbrella entry | Re-exports all 12 paper modules |
 | `Defs.lean` | §1–§2 (`MIOpDefn`, `Parsevaldeter`, `ED`, `framedefn`, `cont.canonical`, `MG-dual`, `ft`, `Pointwise-Inf`) | `IsMultiplicationInvariant`, `IsParsevalDetermining`, `parsevalFourier`, `mgSystem`, `mgSpace`, `rangeFunction`, `mgSupport`, `IsContinuousBessel`, `IsContinuousFrame`, `IsAlternateMGDual`, `IsObliqueMGDual`, `IsMGDualFrame`, `gramOp`, `mixedGramOp`, `rangeProjLp`, `infCosineAngle_mgSpace_eq_essInf` |
 | `CounterexampleModels.lean` | Concrete harmonic-analysis models | `isParsevalDetermining_dualEvalLp`, `separableSpace_lp_haarProb`, `separableSpace_HCoset`, `XDual`, `μDual`, `HCoset`, `dFun`, `A_e₀`, `B_rot`, `not_exists_local_reproducing_dFun`, `not_exists_local_biorthogonal_dFun`, `exists_local_frames_reproducing_sqrt_dFun` |
 | `ObliqueDuals.lean` | Prop 2.1–2.4 (`BesselCharrecterisation`, `AlternateDual`, `Oblique-Dual`, `ObliqueDecomp`) | `matrix_pinv_eq_hermitianPseudoInverse_mul`, `measurable_matrix_pinv`, `prop_2_3_inner_synthesisCLM_analysisCLM`, `prop_2_4_isAlternateMGDual_tfae`, `prop_2_5_isObliqueMGDual`, `prop_2_6_obliqueDecomp_tfae` |

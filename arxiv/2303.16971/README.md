@@ -156,7 +156,7 @@ amended statement proved in this formalization.
 
 ## Module Map
 
-- [`../arxiv_2303_16971.lean`](Papers/arxiv_2303_16971/) — Umbrella export for
+- [`Papers/arxiv_2303_16971/`](Papers/arxiv_2303_16971/) — Umbrella export for
   `Papers.arxiv_2303_16971`.
 - [`Defs.lean`](Papers/arxiv_2303_16971/Defs.lean) — Label `σ`-algebra `labelSigma`, measurable-set characterizations
   (Eqs. (3.1a), (3.1b)), `IsClassificationSetting` (Assumption 3.1),

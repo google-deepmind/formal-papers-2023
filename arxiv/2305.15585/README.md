@@ -85,7 +85,7 @@ compiling Lean witnesses and sharp completions.
   [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: Provided without warranties of any kind as set forth in Section 5
   (Disclaimer of Warranties and Limitation of Liability) of `CC BY 4.0`
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2305_15585.lean` and
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2305_15585/` and
   `Papers/arxiv_2305_15585/*.lean`) and accompanying `README.md` files are an
   AI-generated formalization adapted from the `arXiv:2305.15585v2` preprint
 - **Non-Endorsement**: Nothing in this adaptation constitutes or implies endorsement by the
@@ -114,7 +114,7 @@ Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
 
 | Paper section (`arXiv20231204.tex`) | Module | Key declarations |
 |:--- |:--- |:--- |
-| Umbrella re-export | `Papers/arxiv_2305_15585.lean` | Re-exports all four paper modules |
+| Umbrella re-export | `Papers/arxiv_2305_15585/` | Re-exports all four paper modules |
 | Sections 1 & 2: Scott–Seymour conjecture, optimality bounds, Definition 7 (Kneser/Schrijver graphs), paradoxical set-system lemma, Schrijver gap construction & main theorem, two-tournament corollary, bipartite tournament corollary | `Papers/arxiv_2305_15585/Counterexample.lean` | `Papers.arxiv_2305_15585.ScottSeymourConjecture`, `Papers.arxiv_2305_15585.not_scottSeymourConjecture`, `Papers.arxiv_2305_15585.scottSeymourConjectureAt_one`, `Papers.arxiv_2305_15585.scottSeymourConjectureAt_two`, `Papers.arxiv_2305_15585.exists_dominating_and_subset_lt_chromaticNumber_induce_outImage`, `Papers.arxiv_2305_15585.chromaticNumber_schrijverGraph_eq_kneserGraph`, `Papers.arxiv_2305_15585.exists_powersetCard_disjoint_cross_and_nonempty_inter`, `Papers.arxiv_2305_15585.cyclicGap`, `Papers.arxiv_2305_15585.exists_triangleFree_chromaticNumber_eq_and_outImage_le_two`, `Papers.arxiv_2305_15585.exists_chromaticNumber_eq_and_outImage_le_two`, `Papers.arxiv_2305_15585.exists_tournaments_chromaticNumber_eq_and_outImage_le_two`, `Papers.arxiv_2305_15585.exists_tournament_disjoint_parts_chromaticNumber_ge_and_outImage_le_two` |
 | Section 3: hypercube closed-neighborhood forest tournament and two-vertex high-degeneracy out-neighborhood theorem | `Papers/arxiv_2305_15585/Degeneracy.lean` | `Papers.arxiv_2305_15585.hypercubeForestTournament`, `Papers.arxiv_2305_15585.isAcyclic_induce_closedNeighborhood_hypercubeForestTournament`, `Papers.arxiv_2305_15585.exists_regular_and_tournament_forall_outNeighborSet_isAcyclic`, `Papers.arxiv_2305_15585.exists_pair_degeneracy_induce_outImage_ge` |
 | Section 4: probabilistic characterization of $\chi_f$ and Scott–Seymour fractional tournament-locality theorem | `Papers/arxiv_2305_15585/FractionalChromatic.lean` | `Papers.arxiv_2305_15585.fractionalChromaticNumber_le_iff_exists_indepSet_prob`, `Papers.arxiv_2305_15585.fractionalChromaticNumber_le_two_mul_add_one_of_outNeighborSet` |

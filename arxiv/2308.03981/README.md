@@ -58,7 +58,7 @@ Compiled source: `main.tex`.
 
 - Every compiled definition, lemma, proposition, theorem, corollary, example, and key remark in
   `main.tex` is formalized in Lean 4 inside
-  `namespace Papers.arxiv_2308_03981` and exported via `Papers/arxiv_2308_03981.lean`.
+  `namespace Papers.arxiv_2308_03981` and exported via `Papers/arxiv_2308_03981/`.
 - Every theorem is proved under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`)
   with zero `sorry`s and zero external axiomatized theorems.
 - Two minor formalization notes (the `d = 2` boundary case in Lemma 4.1(2) and the swapped
@@ -71,7 +71,7 @@ Compiled source: `main.tex`.
 
 | Module | Contents |
 | --- | --- |
-| `Papers/arxiv_2308_03981.lean` | Public umbrella exporting all paper modules |
+| `Papers/arxiv_2308_03981/` | Public umbrella exporting all paper modules |
 | `Papers/arxiv_2308_03981/Defs.lean` | Core definitions (`deg`, weights, `h^w`, `h_γ`, `h_2`, `h_op`, `h_s`, `ConjMat`, `ProjMat`, `ℚ^tr`) and Section 2 Weil-height preliminaries |
 | `Papers/arxiv_2308_03981/Weights.lean` | Section 3 weight boundary proposition (Proposition 3.1), existence theorem (Theorem 3.4), and infinite-extension corollary (Corollary 3.5) |
 | `Papers/arxiv_2308_03981/GroupAndField.lean` | Sections 4.1–4.2 affine group subgroup structure (Lemma 4.1, with `d = 2` counterexample and odd-prime repair), `Gal(M̃/K) ≃ G`, and radical field-theory results (Proposition 4.2, Lemma 4.3, Lemma 4.4) |

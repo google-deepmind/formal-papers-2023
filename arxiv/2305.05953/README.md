@@ -23,7 +23,7 @@ This formalization covers all mathematical definitions, propositions, proofs, ci
 - **`Papers/arxiv_2305_05953/MatrixTranspose.lean`** (§5.1–§5.3): proves a general existence theorem for transpose-compatible matrix encodings of any involution on `N²` states with `N` fixed points; builds the `m`-CNOT circuit `cnotTransposeCircuit m` (§5.1), the adjacent-pair SWAP circuit `swapTransposeCircuit m`, the unitary `U₃(θ, φ, λ)` gate with `U₃(0, 0, 0) = I` and `U₃(π, 0, π) = X`, and the controlled-SWAP (Fredkin) switch circuit `cswapTransposeCircuit m` (§5.2); and formalizes minimal power-of-two zero-padding for general `r × c` rectangular matrices (§5.3).
 - **`Papers/arxiv_2305_05953/TwoDimFFT.lean`** (§5.4): proves the 2-D DFT and quantum 2-D IQFT transpose decompositions (`T ∘ F₁ ∘ T ∘ F₁`), gives a `2 × 2` counterexample showing why a flattened `N²`-point 1-D DFT differs from `dft2D`, and completely resolves the consecutive-row encoding question raised in §5.4 (impossibility for adjacent-pair 4-qubit CNOT/SWAP and for arbitrary CNOT wirings at all `m ≥ 1`, versus exact standard row-major transposition via half-register SWAP for all `m`, including `n = 4`).
 - **`Papers/arxiv_2305_05953/Examples.lean`** (§4.2–§4.5, §5.1–§5.3, Appendix): verifies the concrete 4-qubit boxcar signal and all four symmetric filter masks, the 3-gate 7-state and 2-gate 2048-state cluster filters, the paper's explicit `4 × 4` basis matrices `B` and `D` on `X = [[0..3],…,[12..15]]`, and the `2 × 3` rectangular padding example.
-- **`Papers/arxiv_2305_05953.lean`**: root module re-exporting all submodules.
+- **`Papers/arxiv_2305_05953/`**: root module re-exporting all submodules.
 
 ## Upstream Declarations Reused
 

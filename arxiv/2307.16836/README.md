@@ -36,7 +36,7 @@ This formalization covers all compiled mathematical definitions, examples, figur
 
 ## Module Structure
 
-- `Papers/arxiv_2307_16836.lean`: top-level umbrella module re-exporting all formalization modules for `arXiv:2307.16836`.
+- `Papers/arxiv_2307_16836/`: top-level umbrella module re-exporting all formalization modules for `arXiv:2307.16836`.
 - `Papers/arxiv_2307_16836/Defs.lean`: Section 1, 2, and 4 definitions, examples, figures (`K_{3,3}` magic labeling, Example 2.2, Figure 7 zero-sum antimagic tree `fig7_isZeroSumLabeling_and_isAntimagicLabeling`), background theorems (`lemma_zerosum`, `corollary_part`, `proposition_even_tree_zeroSum_antimagic`, `tree_isAntimagic_of_ncard_degree_two_le_one`, `theorem_oneSubdivision_tree_antimagic`), and `SubdivisionForestQuestion`.
 - `Papers/arxiv_2307_16836/CaseAnalysis.lean`: Section 3 component-tree helpers, root-identification pullback lemmas, and complete proofs of Sub-cases 1.1, 1.2, 2.1, 2.2.1, and 2.2.2 (`subcase_1_1_odd_no_deg2`, `subcase_1_2_odd_one_deg2`, `subcase_2_1_even_no_deg2`, `subcase_2_2_1_even_deg2_two_comp`, `subcase_2_2_2_even_deg2_three_plus_comp`).
 - `Papers/arxiv_2307_16836/MainTheorem.lean`: Theorem 1.3 (`forest_isAntimagic_of_no_isolated_no_k2` and `theorem_newresult`), two-isolated-vertex non-antimagicness (`not_isAntimagic_of_two_isolated`), and concrete forest witnesses from Figures 8 and 10 (`fig8Forest_isAntimagic`, `fig10Forest_isAntimagic`).

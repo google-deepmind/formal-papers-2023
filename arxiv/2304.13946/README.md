@@ -29,7 +29,7 @@
 | Sec. 3.3 | `Papers/arxiv_2304_13946/LinearCoupling.lean` | `affineLinearCoupling`, `affineLinearRiemannSolver`, `affineLinearRiemannSolver_unique_iff`, `blockSchurInv`, `invertibleFromBlocksOfSchur`, `remark2_printed_formula_counterexample`, `affineLinearCoupling_consistent_with_projected`, `kirchhoffCoupling`, `kirchhoffRiemannSolver`, `kirchhoff_not_consistent_with_flux_only`, `kirchhoff_consistent_with_augmented` |
 | Sec. 4 | `Papers/arxiv_2304_13946/CentralScheme.lean` | `relaxationSchemeUpdateU_eq_unsplit`, `isImplicitRelaxationStepV_iff_unsplit`, `implicit_relaxation_eq_flux_of_tendsto`, `implicitRelaxationStepV_expansion_isBigO`, `vexpansion_printed_formula_counterexample`, `centralSchemeUpdate`, `relaxationSchemeUpdateU_sub_centralSchemeUpdate_isBigO`, `limitRS_of_global_implicit`, `kirchhoffCentralScheme_conservative`, `centralScheme_nonvacuity_witness` |
 | Sec. 5 (5.1–5.3) | `Papers/arxiv_2304_13946/PSystemCaseStudy.lean` | `pSystemPressure`, `hasDerivAt_pSystemPressure`, `pSystemFlux`, `pSystemOriginalCoupling_eq_zero_iff`, `fluxJacobianMatrix_pSystemFlux`, `pSystem_characteristic_speed_bound`, `pSystem_isSubcharacteristic_at_rest`, `pSystem_approaches123_inconsistent_on_pos_density`, `pSystemNonlinearCoupling`, `pSystem_approach4_consistent_on_pos_density`, `pSystemLinearRiemannSolver_isHalfRiemannSolution`, `pSystemNonlinearRiemannSolver_isHalfRiemannSolution`, `pSystemNonlinearRiemannSolver_unique`, `pSystemNonlinearRiemannSolver_isBigO`, `turbineMomentumOuttake_values`, `pSystem_nonvacuity_witness` |
-| Root aggregator | `Papers/arxiv_2304_13946.lean` | Re-exports all modules above |
+| Root aggregator | `Papers/arxiv_2304_13946/` | Re-exports all modules above |
 
 ## Formalization Notes
 

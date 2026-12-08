@@ -7,7 +7,7 @@
 - **Publication**: *Advances in Applied Mathematics*, February 2024 (DOI: `10.1016/j.aam.2023.102609`)
 - **Identifier**: `arXiv:2307.05866`
 - **Informal source**: `main.tex`
-- **Root module**: [`Papers/arxiv_2307_05866.lean`](Papers/arxiv_2307_05866/) (`Papers.arxiv_2307_05866`)
+- **Package modules**: [`Papers/arxiv_2307_05866/`](Papers/arxiv_2307_05866/) (`Papers.arxiv_2307_05866`)
 
 ## Formalization Notes
 

@@ -155,7 +155,7 @@ under standard Lean axioms:
 
 | Module | Contents |
 |:--- |:--- |
-| [`Papers/arxiv_2303_16607.lean`](Papers/arxiv_2303_16607/) | Umbrella import exporting all nine modules |
+| [`Papers/arxiv_2303_16607/`](Papers/arxiv_2303_16607/) | Umbrella import exporting all nine modules |
 | [`Defs.lean`](Papers/arxiv_2303_16607/Defs.lean) | Support graph `supportGraph`, configuration space `Xi`, `rwGen`, `sipGen`, `sipMeasure` |
 | [`ReversibleGap.lean`](Papers/arxiv_2303_16607/ReversibleGap.lean) | Reversible jump spectral gap, Rayleigh quotient, Courant--Fischer comparison |
 | [`ReversibleMixing.lean`](Papers/arxiv_2303_16607/ReversibleMixing.lean) | Continuous-time $L^2$ contraction and two-sided total-variation mixing bounds |

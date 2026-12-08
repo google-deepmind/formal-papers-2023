@@ -6,7 +6,7 @@ This directory contains a complete Lean 4 formalization of the mathematical defi
 algorithms, lemmas, propositions, theorems, and corollaries of *"Geometry of Sensitivity: Twice
 Sampling and Hybrid Clipping in Differential Privacy with Optimal Gaussian Noise and Application
 to Deep Learning"* (`arXiv:2309.02672v2`, ACM CCS 2023), verified under **standard Lean axioms**
-(`propext`, `Classical.choice`, `Quot.sound`) via [`Papers/arxiv_2309_02672.lean`](Papers/arxiv_2309_02672/).
+(`propext`, `Classical.choice`, `Quot.sound`) via [`Papers/arxiv_2309_02672/`](Papers/arxiv_2309_02672/).
 
 ## Source & Attribution
 

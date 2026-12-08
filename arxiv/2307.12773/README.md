@@ -40,7 +40,7 @@ Every theorem is proved under **standard Lean axioms** (`propext`, `Classical.ch
 | Sec. 2 (Proposition 2.2, L361–389): open-chain FOEL | `Papers/arxiv_2307_12773/OpenChainFOEL.lean` | `openChainGraph`, `openChain_ferromagnetic_ordering_half`, `openChain_ferromagnetic_ordering`, `openChainGraph_satisfiesFOEL` |
 | Sec. 2 & 4 (Corollary 2.4, Corollary 2.5, L511–555, L712–791, L1279): SMA | `Papers/arxiv_2307_12773/SingleModeApprox.lean` | `singlet_perturbation_doubleCommutator`, `smaStructureFactor`, `smaTrialEnergy`, `sma_numerator_formula`, `sma_trial_energy_formula`, `sma_trial_energy_pos`, `widehatSpinPlus_singlet_mem_spinSector_one`, `ringMinEnergy_one_sub_zero_le_smaTrialEnergy`, `sma_six_one_witness` |
 | Sec. 2–4: exact $L = 2, 4$ spectra & formalization notes counterexamples | `Papers/arxiv_2307_12773/Counterexamples.lean` | `openChainMinEnergy_two_zero`, `ringMinEnergy_four_zero`, `ringMinEnergy_four_one`, `erratum_nssfoel_direction_counterexample`, `erratum_sma_denominator_zero_counterexample`, `erratum_rf_conj_counterexample`, `erratum_fourier_double_commutator_counterexample`, `blochWallState_four_not_mem_spinSector`, `erratum_bloch_wall_peak_counterexample`, `blochWallState_structureFactor` |
-| Umbrella entrypoint | `Papers/arxiv_2307_12773.lean` | Re-exports all 11 modules above |
+| Umbrella entrypoint | `Papers/arxiv_2307_12773/` | Re-exports all 11 modules above |
 
 ## Formalization Notes
 

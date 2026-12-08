@@ -54,7 +54,7 @@ The formalization builds directly on canonical graph, Turán, and extremal combi
 
 ## Module Map
 
-Root export module: [`Papers/arxiv_2305_12772.lean`](Papers/arxiv_2305_12772/)
+Package modules: [`Papers/arxiv_2305_12772/`](Papers/arxiv_2305_12772/)
 
 | Module | Contents |
 |:--- |:--- |

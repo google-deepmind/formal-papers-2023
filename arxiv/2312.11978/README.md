@@ -7,7 +7,7 @@
 - **Source**: [arXiv:2312.11978v1](https://arxiv.org/abs/2312.11978) (`main.tex`)
 - **Publication**: *Applied and Computational Harmonic Analysis* (2024), DOI: [10.1016/j.acha.2024.101659](https://doi.org/10.1016/j.acha.2024.101659)
 - **License**: CC0 1.0 Universal (`CC0-1.0`)
-- **Lean Namespace**: `Papers.arxiv_2312_11978` (root umbrella: [`Papers/arxiv_2312_11978.lean`](Papers/arxiv_2312_11978/))
+- **Lean Namespace**: `Papers.arxiv_2312_11978` (root umbrella: [`Papers/arxiv_2312_11978/`](Papers/arxiv_2312_11978/))
 
 ## Overview
 

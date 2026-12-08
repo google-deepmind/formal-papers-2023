@@ -5,7 +5,7 @@
 **Title**: *Restricted slowly growing digits for infinite iterated function systems*
 **Authors**: Gerardo González Robert, Mumtaz Hussain, Nikita Shulga, Hiroki Takahasi
 **Source**: `arXiv:2312.17388v1` (*J. Math. Anal. Appl.* 542 (2025))
-**Umbrella module**: `Papers.arxiv_2312_17388` (`Papers/arxiv_2312_17388.lean`)
+**Umbrella module**: `Papers.arxiv_2312_17388` (`Papers/arxiv_2312_17388/`)
 
 ## Formalization Notes
 

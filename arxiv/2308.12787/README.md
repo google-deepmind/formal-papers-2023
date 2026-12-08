@@ -20,7 +20,7 @@ lower bound comparing optimal lending-and-borrowing strategies against the borro
 * **Disclaimer of Warranties**: The source preprint and adapted material are provided "as-is"
   without warranties of any kind, as set forth in Section 5 of `CC BY 4.0`
   ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-* **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2308_12787.lean`,
+* **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2308_12787/`,
   `Papers/arxiv_2308_12787/*.lean`, `README.md`, and the accompanying chip-firing
   library modules) are an AI-generated formalization adapted from the source preprint, translating
   its definitions, theorems, proofs, and examples into Lean 4. No endorsement by or affiliation with

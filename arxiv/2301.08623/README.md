@@ -43,7 +43,7 @@ Three minor boundary or domain-scope discrepancies in `arXiv:2301.08623v1` (`erg
 
 | File | Contents |
 | :--- | :--- |
-| [`Papers/arxiv-2301.08623.lean`](Papers/arxiv_2301_08623/) | Root export (`public import` of `MainResults` and `DensityJumps`) |
+| [`Papers/arxiv_2301_08623/`](Papers/arxiv_2301_08623/) | Root export (`public import` of `MainResults` and `DensityJumps`) |
 | [`Defs.lean`](Papers/arxiv_2301_08623/Defs.lean) | Golden mean `β`, partition `J_{-1}, J_0, J_1`, maps `T_α, S_α, B`, digit expansions, matching predicates & indices `m(α), ℓ_α` |
 | [`WordDefs.lean`](Papers/arxiv_2301_08623/WordDefs.lean) | Symbolic words, lexicographical orders `≺, ⪯`, admissible blocks `ℬ`, companion map `φ`, Property `M` (`ℳ, ℳ_U`), valuations, intervals `I_d`, `ψ, Ξ, 𝔫, K_d`, Examples 2.10–2.11 |
 | [`MatchingAE.lean`](Papers/arxiv_2301_08623/MatchingAE.lean) | Section 2.1: cases (i)–(vi), Prop 2.1–2.2, Lemma 2.3, Cor 2.4 (`S_alpha_matching_hole` + `α = β` disproof), Lemma 2.5, Cor 2.6, ergodicity of `B`, Prop 2.7 (`matching_ae`), Lemma 2.8, Prop 2.9 |

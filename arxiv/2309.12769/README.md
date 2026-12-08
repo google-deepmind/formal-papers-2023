@@ -104,7 +104,7 @@ proved amended formulations under standard Lean axioms (`propext`, `Classical.ch
 
 | Module | Main Contents & Source Correspondence |
 |:--- |:--- |
-| `Papers/arxiv_2309_12769.lean` | Public umbrella exporting all 13 modules |
+| `Papers/arxiv_2309_12769/` | Public umbrella exporting all 13 modules |
 | [`Defs.lean`](Papers/arxiv_2309_12769/Defs.lean) | Core definitions (`nthMaxOrderComplexity`, `maxOrderComplexity`, `nthLinearComplexity`, `linearComplexity`, `prefixDyadicSum`, `minimalPeriodOf`, `connectionInt`, `connectionNum`, `nthTwoAdicComplexity`, `twoAdicComplexity`, `nthCorrelationMeasure`, `periodRev`, `orbitResidues`, `IsBinaryLSequence`, `fcsrSeq`, `genSeries`, `nthExpansionComplexity`, `expansionComplexity`) and foundational APIs (`M(S, N) ≤ L(S, N)`, `Φ₂(S, N)` monotonicity) |
 | [`AperiodicBound.lean`](Papers/arxiv_2309_12769/AperiodicBound.lean) | Section 2 Theorem 1 (`M(S, N) ≤ ⌈Φ₂(S, N)⌉ + 1`), strict `-2` bound, ceiling sharpness, pattern sequences `P_k` (Thue-Morse, Rudin-Shapiro), square subsequences `T'`, `P'_k`, and Zeckendorf linear lower bound |
 | [`PeriodicBound.lean`](Papers/arxiv_2309_12769/PeriodicBound.lean) | Section 3 Lemma 1 (`Φ₂(S) = Φ₂(S, N)` for `N > 2T` + `T = 5` sharpness at `N = 2T`), Theorem 2 (`M(S) ≤ ⌈Φ₂(S)⌉`), symmetric bound via `periodRev`, Section 4.1 Theorem 3 (`M(S)` characterization via `D_A`), and `ℚ_[2]` series identity |

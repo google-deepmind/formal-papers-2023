@@ -18,7 +18,7 @@ verified unconditionally under standard Lean axioms (`propext`, `Classical.choic
 
 ## Module Overview
 
-- `Papers/arxiv_2309_08718.lean`: umbrella module re-exporting all submodules.
+- `Papers/arxiv_2309_08718/`: umbrella module re-exporting all submodules.
 - `Papers/arxiv_2309_08718/Defs.lean`: `WeightedSeries` (ring operations, `listing`, `kstar`),
   `CFGParseTree`/`CFGParseForest`, parse-tree ambiguity degrees, and `SignedGrammar` /
   `SignedParseTree` / `SignedGrammar.Generates` / `SignedGrammar.IsSignedGrammarLanguage`.

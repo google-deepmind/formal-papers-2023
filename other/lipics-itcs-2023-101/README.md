@@ -16,7 +16,7 @@ Lean 4 (`v4.36.0`) formalization of Emre Yolcu and Marijn J. H. Heule, *Exponent
 
 ## Module Structure
 
-All declarations live in `namespace Papers.lipics_itcs_2023_101` and are re-exported by `Papers/lipics_itcs_2023_101.lean`:
+All declarations live in `namespace Papers.lipics_itcs_2023_101` under `Papers/lipics_itcs_2023_101/`:
 
 | Module | Contents |
 | :--- | :--- |

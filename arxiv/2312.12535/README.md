@@ -72,7 +72,7 @@ Three minor statement-level hypotheses omitted in the source preprint (extended-
 
 ### Paper Modules (`Papers.arxiv_2312_12535`)
 
-- `Papers/arxiv-2312.12535.lean`: root export module importing all paper modules.
+- `Papers/arxiv_2312_12535/`: root export module importing all paper modules.
 - `Papers.arxiv_2312_12535.RobinProblem`: Robin parameter `robinConst`, Green's kernel `greenRobin`, strong solution predicate `IsRobinSolution`, integral representation `robinSolution`, uniqueness, concavity/positivity/extremal properties, and `2×2` reflection identities (Propositions 2.1, 2.2, 2.3; Lemma 5.2).
 - `Papers.arxiv_2312_12535.Karamata`: Karamata's majorization inequality on `(a, b)` with strict-convexity equality characterization and two-point corollaries (Lemma 5.1).
 - `Papers.arxiv_2312_12535.Rearrangement`: decreasing rearrangement `decrRearrOn`, symmetric decreasing rearrangement `symmRearrOn`, equidistribution `IsRearrangementOn`, and `robinSDR` on `[-π, π]` (Definition 2.4, Proposition 2.5).

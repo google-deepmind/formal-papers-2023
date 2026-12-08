@@ -20,7 +20,7 @@ All declarations reside in `namespace Papers.arxiv_2307_03633` on shared canonic
 
 ## Module Map
 
-- `Papers/arxiv_2307_03633.lean`: Root export importing all eight paper submodules.
+- `Papers/arxiv_2307_03633/`: Root export importing all eight paper submodules.
 - `Papers/arxiv_2307_03633/Background.lean`: Section 2 foundations — Taylor complex/resolution (`taylorComplex_cellLcm_universal`, `taylorResolution_basis_card`, `taylorResolution_diff_basisGen`), discrete Morse theory (`thm:morseres`, gradient-path minimality criterion), Lyubeznik matching/resolution (`def:Lyuusingmatchings`, order conventions), Algorithm 2.6 arbitrary-maximal-cardinality trace `BMPhase12Trace`, pick-order uniqueness (`bmPhase12Trace_unique`), Chau–Kara Theorem 2.11 (`barileMacchiaMatching_isHomogeneousAcyclic`), and Chau–Kara Theorem 2.29 (`chau_kara_isMinimal_of_isBridgeFriendlyOrder`).
 - `Papers/arxiv_2307_03633/PackageFunctions.lean`: Sections 3 and 4.2 Macaulay2 package functions (`linearOrderOfList`, `bMMatching`, `possibleEdges`, `possibleEdgesWithPositions`, `isBridgeFriendlyOrderList`, `bridgeFriendlyList`, `criticalBMCells`, `bMRanks`, `lyubeznikMatchingList`, `criticalLyubeznikCells`, `lyubeznikRanks`, `trimmedMatching`, `criticalTrimmedCells`, `trimmedRanks`) and exact equivalences with the canonical `PaperLib` constructions.
 - `Papers/arxiv_2307_03633/CycleBridgeDefs.lean`: Cycle-graph minimal monomial generators (`cycleEdgeExp`, `cycleGenEquiv`), vertex-set cover (`cycleCover`), combinatorial bridges (`cycleBridges`, `cycleSmallestBridge`), and ring-independent reduction `isBridgeFriendly_cycleGraph_iff`.

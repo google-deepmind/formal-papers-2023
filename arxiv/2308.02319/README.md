@@ -57,7 +57,7 @@ All paper-local declarations live in `namespace Papers.arxiv_2308_02319`. Reusab
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2308_02319.lean` | Public re-export umbrella for all 6 leaf modules. |
+| `Papers/arxiv_2308_02319/` | Public re-export umbrella for all 6 leaf modules. |
 | `Sl3Weights.lean` | Root system, simple coroots, positive base `slThreePositiveBase`, dominant integral weights, Weyl dimension formula `finrank_irreducibleQuotient_slThree`, and highest-weight classification `existsUnique_equiv_irreducibleQuotient_slThree` for `SpecialLinear.sl (Fin 3) K`. |
 | `Representations.lean` | Skew-Hermitian traceless Lie algebra `su3LieAlgebra`, complexification equivalence `su3ComplexificationEquiv`, representation correspondence `su3ComplexRepEquiv`, irreducible representations `su3IrredRep j k` ($W_{j,k}$), Hall Theorem 6.27 (`existsUnique_equiv_su3IrredRep`), `card_su3IrredRep_classes_eq_varrho`, zero-dimension index witness `not_exists_zero_dim_irreducible_rep`, and direct-sum multiplicity bijection `nonempty_quotient_su3RepSetoid_equiv` for `r(n)`. |
 | `GeneratingFunctions.lean` | Finite-dimensional representation transport `exists_equiv_su3ComplexRep_of_finrank`, infinite-product generating functions for `r(n)` and integer partitions `p(n)`, and absolute convergence and Dirichlet series identity for the Witten zeta series `wittenZetaSu3` on $\mathrm{Re}(s) > 2/3$. |

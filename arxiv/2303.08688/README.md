@@ -12,7 +12,7 @@ Lean 4 formalization of Ali Abkar, *Polyanalytic Besov spaces and approximation 
 
 ## Module Map
 
-- `Papers/arxiv-2303.08688.lean`: umbrella export module.
+- `Papers/arxiv_2303_08688/`: umbrella export module.
 - `Papers/arxiv-2303.08688/Defs.lean`: domains `unitDisk` ($\mathbb{D}$) and `upperHalfPlane` ($\mathbb{C}^+$), polar angle `angle2Pi`, Wirtinger operators `delZ` and `delBar` (via `TauCeti.Analysis.Complex.Wirtinger.Basic`), $q$-analyticity `IsPolyanalyticOn`, $q$-analytic polynomials `IsPolyanalyticPoly`, radial dilatations `dilatation`, weight conditions (`SatisfiesDiskWeightCond`, `SatisfiesUHPWeightCond`, `SatisfiesRadialDiskCond`, `SatisfiesRadialUHPCond`), weighted polyanalytic Bergman, Dirichlet, and Besov spaces/norms on $\mathbb{D}$ and $\mathbb{C}^+$, and the $0 < p < \infty$ quasi-triangle inequality `norm_sub_rpow_le`.
 - `Papers/arxiv-2303.08688/Polyanalytic.lean`: Wirtinger calculus, scaling laws `delZ_dilatation` and `delBar_dilatation`, characterization of $1$-analytic functions `isPolyanalyticOn_one_iff`, Balk's polyanalytic representation theorem `isPolyanalyticOn_iff_exists_holomorphic_sum` (eq. (1)), and uniform polynomial approximation `exists_polyanalyticPoly_uniform_approx_dilatation` of dilatations $f_r$ and their Wirtinger derivatives on $\mathbb{D}$.
 - `Papers/arxiv-2303.08688/UnitDisk.lean`: Section 2 — `tendsto_integral_dilatation_disk_general`, `tendsto_polyDirichletDiskNorm_dilatation`, `theorem_2_1_polyanalytic_poly_dense_dirichletDisk` (Theorem 2.1), `tendsto_polyBesovDiskNorm_dilatation`, and `theorem_2_2_polyanalytic_poly_dense_besovDisk` (Theorem 2.2).

@@ -103,7 +103,7 @@ their exact formal behavior under the paper's standing physical and control assu
 - **Disclaimer of Warranties**: The source work is provided without warranties under Section 5
   (Disclaimer of Warranties and Limitation of Liability) of the CC BY 4.0 license; see the legal
   code link above.
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2307_09398.lean`,
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2307_09398/`,
   `Papers/arxiv_2307_09398/*.lean`) and companion documentation (`README.md`) are an
   AI-generated formalization adapted from the source preprint, translating and formalizing its
   mathematical definitions, identities, and stability proofs in Lean 4 (including the statement
@@ -133,4 +133,4 @@ All formalized definitions and theorems are proved under standard Lean axioms (`
 | Sections 3.1–3.2 | `Papers/arxiv_2307_09398/ClosedLoopEquilibria.lean` | `GridConnectedConverter`, `GridConnectedConverter.withFeedforwardMod`, `mkState`, `closedLoopField`, `contDiff_closedLoopField`, `locallyLipschitz_closedLoopField`, `closedLoopField_eq_zero_iff_steadyState`, `GridConnectedConverter.steadyStateId`, `GridConnectedConverter.steadyStateIq`, `GridConnectedConverter.steadyStateZeta`, `GridConnectedConverter.desiredEquilibrium`, `closedLoopField_eq_zero_iff`, `closedLoopField_desiredEquilibrium`, `erratum_equilibria3_discrepancy`, `erratum_equilibria3_sign_counterexample` |
 | Section 3.3 | `Papers/arxiv_2307_09398/LyapunovStability.lean` | `energyFunGeneral`, `energyFun`, `localRegion`, `sublevelBasin`, `GridConnectedConverter.rhoCritical`, `rhoCritical_strictAnti_kP`, `energyFDeriv`, `hasFDerivAt_energyFun`, `energyOrbitalDeriv`, `energyOrbitalDeriv_eq_sum_of_squares`, `dissipationFun`, `energyOrbitalDeriv_le_neg_dissipationFun`, `energyOrbitalDeriv_zeta_axis_eq_zero`, `erratum_strict_dissipation_counterexample`, `existsUnique_globalForwardODESol_of_sublevelBasin`, `lyapunov_stable_desiredEquilibrium`, `tendsto_desiredEquilibrium_of_sublevelBasin`, `closedLoop_locally_asymptotically_stable`, `intendedDomain_stability_witness` |
 | Sections 4.1–4.2 & 4.4 | `Papers/arxiv_2307_09398/WeakGridAndVariants.lean` | `GridConnectedConverter.mergeGridImpedance`, `weakGrid_series_impedance_merge`, `weakGrid_closedLoop_dq_merge`, `powerAngleGain`, `inductiveActivePower`, `sin_eq_powerAngleGain_mul_power`, `approxHacAcGain`, `approxHacFrequency`, `approxHacFrequency_tradeoff`, `smallSignal_hac_approx_equiv`, `approxHacFrequency_error_le`, `multivariableField`, `stateSplitEquiv`, `closedLoopField_eq_multivariableField`, `arctanAngleHacFrequency`, `arctanPowerHacFrequency`, `arctanPowerHacFrequency_bounded_ac_term`, `arctanPowerHacFrequency_strictAnti_power`, `energyLikeHacFrequency`, `dcPotentialEnergy_sub_eq` |
-| Umbrella | `Papers/arxiv_2307_09398.lean` | Re-exports all four modules above |
+| Umbrella | `Papers/arxiv_2307_09398/` | Re-exports all four modules above |

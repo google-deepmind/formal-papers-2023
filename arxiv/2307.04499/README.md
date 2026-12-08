@@ -20,7 +20,7 @@ axioms, with zero `sorry`s and zero external theorem axioms.
 ## Overview & Module Map
 
 All declarations live in `namespace Papers.arxiv_2307_04499` and are exported via
-`Papers/arxiv_2307_04499.lean`.
+`Papers/arxiv_2307_04499/`.
 
 | Module | Contents |
 | :--- | :--- |

@@ -103,7 +103,7 @@ All references below are to the compiled LaTeX source `main.tex` of Jesse Stern,
 
 ## Module Structure & Section Mapping
 
-All paper declarations live in `namespace Papers.arxiv_2303_06717` and are re-exported by `Papers/arxiv_2303_06717.lean`.
+All paper declarations live in `namespace Papers.arxiv_2303_06717` under `Papers/arxiv_2303_06717/`.
 
 | Paper Section & Item (`main.tex`) | Module | Lean Declaration(s) | Notes |
 |:--- |:--- |:--- |:--- |

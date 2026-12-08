@@ -72,7 +72,7 @@ where `cycIcc n v w` wraps Mathlib's `Fin.cycleIcc` to represent the cycle `(v �
 `v ↦ v + 1 ↦ ⋯ ↦ w ↦ v`.
 
 All declarations live inside `namespace Papers.arxiv_2309_05340` and are re-exported by
-`Papers/arxiv_2309_05340.lean`.
+`Papers/arxiv_2309_05340/`.
 
 ## Scope
 
@@ -96,7 +96,7 @@ All declarations live inside `namespace Papers.arxiv_2309_05340` and are re-expo
 | `Papers/arxiv_2309_05340/LiftedBounds.lean` | Section 8.4 | `counterexample_four`, `counterexample_six`, `lie_somewhereToBelow_ne_zero_four`, `lie_somewhereToBelow_ne_zero_six`, `lie_sub_one_mul_lie_sub_one` (`cor.titn-1`), `lie_sub_two_mul_lie_simpleTransposition` / `lie_sub_two_mul_lie_sub_one_sub_two` / `lie_sub_two_triple_eq_zero` (`prop.tn-2-three`) |
 | `Papers/arxiv_2309_05340/LeftBound.lean` | Section 9 | `muElem` (`def.muij`, `def.muij2`), `lie_eq_muElem_mul` (`lem.com-mu`), `commute_lie_of_commute` (`lem.abc=cab`), `lie_mul_muElem` (`lem.move-mu`), `lie_mul_muElem_eq_zero_or_mem` (`lem.increase-mu`), `lie_mul_muElem_mem_ext` (`lem.increase-mu2`), `list_rev_prod_lie_mul_muElem_mem` (`lem.left-bound-1`), `left_bound` (`thm.left-bound`), `lie_pow_sub_add_one_eq_zero` (`cor.left-bound`) |
 | `Papers/arxiv_2309_05340/FurtherIdentities.lean` | Section 10 | `somewhereToBelow_eq_sum_prod_add_prod_mul`, `lie_somewhereToBelow_eq_lie_prod_simple_mul_succ_mul`, `bPoly`, `bPoly_eq_somewhereToBelow_mul` (Section 10.1 Propositions), `lie_pow_min_eq_zero`, `optimalNilpotencyConjecture` (Section 10.2), `oneSidedCycleShuffle`, `lie_oneSidedCycleShuffle_update_last` (Section 10.4) |
-| `Papers/arxiv_2309_05340.lean` | Umbrella | Re-exports all six modules above |
+| `Papers/arxiv_2309_05340/` | Umbrella | Re-exports all six modules above |
 
 ## Building
 

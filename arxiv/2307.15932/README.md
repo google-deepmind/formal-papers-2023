@@ -12,7 +12,7 @@ Formalization in Lean 4 of **Andrey R. Chekhlov and Peter V. Danchev**, *Solutio
 - **Source**: https://arxiv.org/abs/2307.15932 (`arXiv:2307.15932v3`, submitted 2023-07-29; DOI: https://doi.org/10.48550/arXiv.2307.15932); arXiv math.RA (2023)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The original work is provided "as-is" and "as-available", without warranties or representations of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2307_15932.lean` and `Papers/arxiv_2307_15932/*.lean`) and companion markdown files (`README.md`) are an AI-generated mathematical formalization adapted from the source preprint `arXiv:2307.15932v3`, translating its definitions, lemmas, propositions, main theorem, and remarks into machine-checked proofs. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2307_15932/` and `Papers/arxiv_2307_15932/*.lean`) and companion markdown files (`README.md`) are an AI-generated mathematical formalization adapted from the source preprint `arXiv:2307.15932v3`, translating its definitions, lemmas, propositions, main theorem, and remarks into machine-checked proofs. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 

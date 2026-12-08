@@ -163,7 +163,7 @@ standard Lean axioms), and the repaired formalization.
 - **Source**: [https://arxiv.org/abs/2302.02505](https://arxiv.org/abs/2302.02505) (`arXiv:2302.02505v2`, dated `2023-02-05`; source TeX at `main.tex`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) ([legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: Pursuant to Section 5 of CC BY 4.0 ([legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)), the original source material and this adapted formalization are provided "as-is" without warranties or representations of any kind.
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2302_02505.lean`, `Papers/arxiv_2302_02505/*.lean`), and `README.md` constitute an AI-generated adapted work derived from Seth Ireland's preprint (`arXiv:2302.02505v2`), translating and formalizing its mathematical definitions, examples, theorems, and proofs in Lean 4 (with minor repairs documented in `## Formalization Notes`). No endorsement by or affiliation with the original author or copyright holder is implied.
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2302_02505/`, `Papers/arxiv_2302_02505/*.lean`), and `README.md` constitute an AI-generated adapted work derived from Seth Ireland's preprint (`arXiv:2302.02505v2`), translating and formalizing its mathematical definitions, examples, theorems, and proofs in Lean 4 (with minor repairs documented in `## Formalization Notes`). No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Scope Notes
 
@@ -178,6 +178,6 @@ Informal literature remarks: Section 1 provides background motivation, and Secti
 | Section 4 (lines 360–434) | Complement bijection $\varphi : \mathcal{A}_d(n) \simeq \mathcal{P}_d(n)$, Propositions 4.1–4.6, Examples 4.3–4.4 | `IdealsAndPartitions.lean`, `Examples.lean` |
 | Section 5 (lines 441–637) | Monotone generator antichains $\mathcal{F}_d(n)$, prefix sum $\psi$, Propositions 5.1–5.6, bijections $\Lambda$ and $\Omega$, Theorem 1, Remark 5.8, Examples 5.7, 5.9 | `Defs.lean`, `IdealBijection.lean`, `Bijection.lean`, `Examples.lean` |
 | Section 6 (lines 641–685) | Counts $B_d(n)$ and $T_d(n)$, $B_d(n) = T_d(n)$, Hawkes' duality, $d = 1, 2$ formulas, Stembridge $d = 3$ formulas, $q$-TSPP and cell-counting $q$-SSPP generating functions | `Defs.lean`, `Enumerations.lean` |
-| Umbrella export | Public re-export of all paper modules | `Papers/arxiv_2302_02505.lean` |
+| Umbrella export | Public re-export of all paper modules | `Papers/arxiv_2302_02505/` |
 
 Supporting foundational infrastructure is imported from `PaperLib.Combinatorics.BoxPartition.Basic`, `PaperLib.Combinatorics.BoxPartition.SymmetricPlanePartition`, `PaperLib.Combinatorics.Young.DoubledPartition`, `PaperLib.RingTheory.BorelIdeal.Basic`, `PaperLib.RingTheory.BorelIdeal.PrefixSum`, and `PaperLib.RingTheory.Groebner.InitialIdealDim`.

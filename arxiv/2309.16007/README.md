@@ -47,12 +47,12 @@ Both main theorems of the preprint (Theorem 1.1 and Theorem 1.2), together with 
 - **Source**: <https://arxiv.org/abs/2309.16007v1> (`arXiv:2309.16007v1`, submitted 2023-09-27); published in *The PUMP Journal of Undergraduate Research* (2024), Volume 7, 29–50
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), <https://creativecommons.org/licenses/by/4.0/> (legal code: <https://creativecommons.org/licenses/by/4.0/legalcode>)
 - **Disclaimer of Warranties**: The source work and this adapted formalization are provided without warranties as set forth in Section 5 of CC BY 4.0 (<https://creativecommons.org/licenses/by/4.0/legalcode>).
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2309_16007.lean`, `Papers/arxiv_2309_16007/*.lean`, and `README.md`) is an AI-generated formalization adapted from the source preprint, translating and formalizing its mathematical definitions, cited prerequisites, statements, and proofs into Lean 4.
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2309_16007/`, `Papers/arxiv_2309_16007/*.lean`, and `README.md`) is an AI-generated formalization adapted from the source preprint, translating and formalizing its mathematical definitions, cited prerequisites, statements, and proofs into Lean 4.
 - **Non-Endorsement Notice**: No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Formalization Scope and Module Structure
 
-- **Umbrella module**: [`Papers/arxiv_2309_16007.lean`](Papers/arxiv_2309_16007/) (`Papers.arxiv_2309_16007`, declarations in `namespace Papers.arxiv_2309_16007`).
+- **Package modules**: [`Papers/arxiv_2309_16007/`](Papers/arxiv_2309_16007/) (`Papers.arxiv_2309_16007`, declarations in `namespace Papers.arxiv_2309_16007`).
 - **Scope**:
   - Formalized unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s, zero external axioms, and zero open-conjecture assumptions:
     - All core arithmetic-progression definitions (`π(x; m, n)`, `π_k(x; m, n)`, `π_k(x)`, `Error(x, k; m, n)`).

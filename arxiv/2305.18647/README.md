@@ -40,7 +40,7 @@ Paper-independent weighted graph spanner definitions, lightness, weighted girth,
 
 ## Module Map (`Papers.arxiv_2305_18647`)
 
-All paper-specific declarations are scoped inside `namespace Papers.arxiv_2305_18647` and exported by [`Papers/arxiv_2305_18647.lean`](Papers/arxiv_2305_18647/):
+All paper-specific declarations are scoped inside `namespace Papers.arxiv_2305_18647` and exported by [`Papers/arxiv_2305_18647/`](Papers/arxiv_2305_18647/):
 
 - [`BernoulliPowerset.lean`](Papers/arxiv_2305_18647/BernoulliPowerset.lean): Finite independent Bernoulli powerset expectation identities (`bernoulliProb`, `sum_bernoulliProb_powerset_filter_subset`, `sum_bernoulliProb_mul_sum_filter_subset`, `sum_bernoulliProb_mul_sum_mem`) for the random edge-sampling proofs.
 - [`MooreBounds.lean`](Papers/arxiv_2305_18647/MooreBounds.lean): Section 2 Moore bounds via edge-simple `k`-paths (`IsEdgeSimpleKPath`, Unweighted Dispersion `eq_of_isEdgeSimpleKPath_of_egirth_ge`, Weak, Medium, and Full Counting Lemmas including `\label{lem:moorefc}`, `card_edgeFinset_le_two_mul_rpow_of_egirth_ge`, and greedy `(2k - 1)`-spanner sparsity `\label{thm:sotasparse}` in `exists_isWeightedSpanner_card_le_two_mul_rpow`).

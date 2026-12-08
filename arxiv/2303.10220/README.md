@@ -166,7 +166,7 @@ standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 - **Copyright / Public Domain Dedication**: Dedicated to the public domain (2023) by the authors under the CC0 1.0 Universal Public Domain Dedication.
 - **Source Paper License**: CC0 1.0 Universal (CC0 1.0) Public Domain Dedication ([https://creativecommons.org/publicdomain/zero/1.0/](https://creativecommons.org/publicdomain/zero/1.0/); full legal code: [https://creativecommons.org/publicdomain/zero/1.0/legalcode](https://creativecommons.org/publicdomain/zero/1.0/legalcode))
 - **Disclaimer of Warranties**: Pursuant to Section 4(b) of the CC0 1.0 Universal legal code, the source work is provided on an "as-is" basis, without any representations or warranties of any kind, express, implied, statutory, or otherwise.
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2303_10220.lean` and `Papers/arxiv_2303_10220/*.lean`) and companion documentation (`README.md`) constitute an AI-generated mathematical formalization adapted from `arXiv:2303.10220v1`. Mathematical definitions, derivations, and theorem statements have been translated into Lean 4 and verified mechanically. No endorsement by, or affiliation with, the original authors is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2303_10220/` and `Papers/arxiv_2303_10220/*.lean`) and companion documentation (`README.md`) constitute an AI-generated mathematical formalization adapted from `arXiv:2303.10220v1`. Mathematical definitions, derivations, and theorem statements have been translated into Lean 4 and verified mechanically. No endorsement by, or affiliation with, the original authors is implied.
 
 ## Scope & Verification
 

@@ -38,7 +38,7 @@ All mathematical definitions, constructions, propositions, theorems, string-diag
 
 ## Module Structure
 
-All paper-specific declarations live in `Papers/arxiv_2305_03820/` under `namespace Papers.arxiv_2305_03820` and are re-exported by `Papers/arxiv_2305_03820.lean`:
+All paper-specific declarations live in `Papers/arxiv_2305_03820/` under `namespace Papers.arxiv_2305_03820` under `Papers/arxiv_2305_03820/`:
 
 | Module | Paper sections / labels | Main contents |
 |:--- |:--- |:--- |

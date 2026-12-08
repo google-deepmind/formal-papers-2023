@@ -151,7 +151,7 @@ rather than claims proved in the paper.
 
 ## Module Map
 
-- **`Papers/arxiv_2303_03618.lean`**: top-level umbrella re-exporting all six submodules.
+- **`Papers/arxiv_2303_03618/`**: top-level umbrella re-exporting all six submodules.
 - **`Papers/arxiv_2303_03618/Basic.lean`** (Section 1 & Section 3 setup): Coxeter monoid
   properties (`wordProd_bruhatLE_demazureProd`, `demazureProd_eq_wordProd_of_isReduced`,
   `length_demazureProd_eq_length_iff_isReduced`, `simple_demazureMul_eq_ite`), Bruhat lower

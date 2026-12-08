@@ -48,7 +48,7 @@ All disproof theorems above (`Papers.arxiv_2302_01081.ZMod.tableOne_row_ten_col_
 
 All declarations live in `namespace Papers.arxiv_2302_01081`:
 
-- `Papers/arxiv_2302_01081.lean`: top-level module importing and re-exporting all paper modules.
+- `Papers/arxiv_2302_01081/`: top-level module importing and re-exporting all paper modules.
 - `Papers/arxiv_2302_01081/TableOne.lean`: Section 2, Example 2.1 / Table 1 (algebraic subsets of `ZMod 4`, Column 2 characterizations, counterexamples for Row 10 and Rows 12–15, Column 4 nodal polynomials, and monic/general minimal-degree optimality).
 - `Papers/arxiv_2302_01081/GeometricPoints.lean`: Section 1 (solution functors, affine representability, field-valued geometric points, equivalence of points, loci, and `PrimeSpectrum A`), re-exporting `TableOne.lean`.
 - `Papers/arxiv_2302_01081/Defs.lean`: Section 1 (`ProperSpectrum A`), Section 2 (Proposition 2.2 Galois connection and algebraic properties of $\mathcal{V}$ and $\mathcal{I}$, Remark 2.3 Zariski comparison), and Section 2.1 opening (the $k$-topology, open embedding into `Topology.WithLower (Ideal A)`, and subspace embedding of `PrimeSpectrum A`).

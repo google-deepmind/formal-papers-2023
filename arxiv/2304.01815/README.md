@@ -20,7 +20,7 @@ Three local discrepancies in the source preprint (convexity hypothesis in Lemma 
 
 ## Module Map
 
-- [`Papers/arxiv_2304_01815.lean`](Papers/arxiv_2304_01815/): umbrella module re-exporting all five submodules.
+- [`Papers/arxiv_2304_01815/`](Papers/arxiv_2304_01815/): umbrella module re-exporting all five submodules.
 - [`Papers/arxiv_2304_01815/Defs.lean`](Papers/arxiv_2304_01815/Defs.lean): matrix-vector operations, coercivity (`IsMatrixLowerBound`), gradient/Hessian operators, log-barrier optimization objects, time-varying CBF definitions, class-$\mathcal{LL}$ kernels, consolidated CBFs, weight adaptation law, filter-error predicates, and C-CBF-QP definitions.
 - [`Papers/arxiv_2304_01815/InteriorPoint.lean`](Papers/arxiv_2304_01815/InteriorPoint.lean): coercivity invertibility, coercive gradient-flow decay, strong-convexity error bounds, amended Lemma 1 (`feasible_optimization_solution`), and Note 1 counterexample (`counterexample_lemma1_nonconvex`).
 - [`Papers/arxiv_2304_01815/ControlBarrier.lean`](Papers/arxiv_2304_01815/ControlBarrier.lean): extended class-$\mathcal{K}$ comparison lemma, Theorem 1 (`cbf_invariance`, `cbf_invariance_of_isTimeVaryingCBF`), input-box supremum identities, Problem 1 consolidated CBF containment and weight monotonicity, and C-CBF derivative expansion.

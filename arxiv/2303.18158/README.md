@@ -8,7 +8,7 @@ Formalization in Lean 4 (`v4.36.0`, `module` system) of all theoretical results 
 > Soroosh Shafiee and Fatma Kılınç-Karzan, *Constrained Optimization of Rank-One Functions with
 > Indicator Variables*, `arXiv:2303.18158v2`.
 
-Umbrella module: [`Papers/arxiv_2303_18158.lean`](Papers/arxiv_2303_18158/)
+Package modules: [`Papers/arxiv_2303_18158/`](Papers/arxiv_2303_18158/)
 (`Papers.arxiv_2303_18158`). All paper declarations live in `namespace Papers.arxiv_2303_18158`.
 
 Section 4 (`sections/numerical.tex`, JuMP/MOSEK 10 numerical experiments on sparse nonnegative

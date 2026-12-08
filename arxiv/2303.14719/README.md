@@ -86,7 +86,7 @@ The notes below record four statement discrepancies encountered while formalizin
 | `Papers/arxiv_2303_14719/MetricalTheory.lean` | Theorem 1.2, Section 4 | `badRotationSet`, `measure_badRotationSet_le`, `sum_inv_norm_pow_le`, `sigmaD`, `metrical_theorem`, `metrical_theorem_isBigO` |
 | `Papers/arxiv_2303_14719/UnipotentShear.lean` | Eq. (1.2), unipotent shears $T(\mathbf{x})$, Note 4 counterexamples, unipotent projective-distance measure bound | `unipotentShearMat`, `unipotentShearGL`, `rotatedSetUnion`, `metricalTheorem'_literal_counterexample`, `metricalTheorem'_forall_rotations_counterexample`, `volume_unipotentShear_sineDist_lt_le` |
 | `Papers/arxiv_2303_14719/UnipotentMetrical.lean` | Theorem 1.3 repairs and corollaries | `metrical_theorem'_right_shear`, `metrical_theorem'_right_shear_isBigO`, `metrical_theorem'_dim_one`, `metrical_theorem'_upper_triangular`, `metrical_theorem'_left_shear`, `metrical_theorem'_left_shear_isBigO`, `exists_specialOrthogonal_mulVec_last_eq` |
-| `Papers/arxiv_2303_14719.lean` | Paper umbrella | Re-exports all six paper modules |
+| `Papers/arxiv_2303_14719/` | Paper umbrella | Re-exports all six paper modules |
 
 ## Source Correspondence
 

@@ -22,7 +22,7 @@ inside `namespace Papers.arxiv_2304_08648`.
 
 ## Module Structure
 
-- `Papers/arxiv_2304_08648.lean`: Top-level umbrella re-exporting all eight submodules.
+- `Papers/arxiv_2304_08648/`: Top-level umbrella re-exporting all eight submodules.
 - `Papers/arxiv_2304_08648/Defs.lean`: $L_\infty$ norm properties (Proposition 1), problem
   instances, optimal offline cost `opt`, lower bounds on `opt` (Lemma 1), and general packings.
 - `Papers/arxiv_2304_08648/Algorithms.lean`: Any Fit packing framework (Algorithm 1), Move To

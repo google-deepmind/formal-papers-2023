@@ -55,7 +55,7 @@ The notes below record three minor statement discrepancies observed while formal
 
 - **Formalized Version**: `arXiv:2301.08538v1` (`main.tex`, dated January 19, 2023).
 - **Coverage**: Every definition, notation, lemma, proposition, theorem, corollary, remark, and concrete multiparameter example across the Introduction and Sections 1–4 of `arXiv:2301.08538v1` is formalized with zero omitted sections.
-- **Namespace**: All declarations and scoped instances reside in `namespace Papers.arxiv_2301_08538` and are re-exported via `Papers/arxiv_2301_08538.lean`.
+- **Namespace**: All declarations and scoped instances reside in `namespace Papers.arxiv_2301_08538` under `Papers/arxiv_2301_08538/`.
 
 ## Mathematical Overview
 
@@ -79,4 +79,4 @@ More sharply (`isEncodedBy_convexProj_iff_isSDetermined_extBox`), $M$ is encoded
 | Section 4 (*Finitely determined modules*, main theorems, lines 528–720) | `Papers/arxiv_2301_08538/FinitelyDetermined.lean` | Convex projections `convexProjFunctor`, `IsFinitelyDetermined`, Remark 4.1 (`isEncodedBy_convexProjFunctor_iff`), step-isomorphism criterion (`isFinitelyDetermined_iff_step_isIso`), Proposition 4.2 (`isEncodedBy_convexProj_of_isSDetermined_Icc`, `isSDetermined_Icc_of_isEncodedBy_convexProj`), Proposition 4.3 (`betaCart_alphaCart_intToExtGrid_eq_convexProj`), Proposition 4.5 (`coinduceExtObjIsoBeta_of_isEncodedBy_convexProj`, `coinduceExtObjIsoBetaOfIsSDeterminedExtBox`), Remark 4.6 (`isPointwiseFP_coinduceExt_of_isFinitelyDetermined`), Theorem 4.7 (`finitelyDetermined_tfae`, `isFinitelyDetermined_iff_isFinitelyPresentedMod_coinduceExt`), and Corollary 4.8 (`isEncodedBy_convexProj_iff_isSDetermined_extBox`). |
 | Section 4 (*Finitely determined modules*, births/deaths & examples, lines 722–777) | `Papers/arxiv_2301_08538/BirthDeathExamples.lean` | Element-level and colimit-level births/deaths (`IsElementBornAt`, `IsElementDiesAt`, Remark 4.9 `strictLowerHom`, `IsBirthPoint`, `IsDeathPoint`), Example 4.10 (`lowerQuadrantMod`, `exact_lowerQuadrantPresentation`, birth/death classification), Example 4.11 (`halfPlaneMod`, `isFinitelyGeneratedMod_coinduce_halfPlaneMod`, `not_isFinitelyPresentedMod_coinduce_halfPlaneMod`), and `joint_intended_domain_nonvacuity`. |
 | Section 4 (*Finitely determined modules*, Perling comparison, lines 778–838) | `Papers/arxiv_2301_08538/AdmissibleSublattice.lean` | `IsJoinSublattice` (`isJoinSublattice_iff_hatSet_eq`, `singleton_zero_hatSet_eq_and_empty_mub_notMem`), `zipFunctor`, `unzipFunctor`, Remark 4.12 (`tildeExtendFunctor`, `unzipFunctorNatIsoResAlphaTildeExtend`), `IsAdmissible`, and Proposition 4.13 (`isAdmissible_iff_isSDetermined`). |
-| Umbrella export | `Papers/arxiv_2301_08538.lean` | Re-exports all seven modules above. |
+| Umbrella export | `Papers/arxiv_2301_08538/` | Re-exports all seven modules above. |

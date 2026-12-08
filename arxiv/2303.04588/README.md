@@ -125,7 +125,7 @@ Lean axioms.
 | File | Contents |
 |:--- |:--- |
 | [PaperLib/Combinatorics/SimpleGraph/GroupMagic.lean](https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Combinatorics/SimpleGraph/GroupMagic.lean) | Paper-independent `IsGroupEdgeMagicLabeling`, `IsVertexMagicLabeling`, `IsVertexMagic`, `IsGroupVertexMagic`, weak/strong support vertices, regularity theorem, `ZMod 2` parity characterization, and Kamatchi intersection obstruction |
-| [Papers/arxiv_2303_04588.lean](Papers/arxiv_2303_04588/) | Root export umbrella for `Papers.arxiv_2303_04588` |
+| [Papers/arxiv_2303_04588/](Papers/arxiv_2303_04588/) | Root export umbrella for `Papers.arxiv_2303_04588` |
 | [Defs.lean](Papers/arxiv_2303_04588/Defs.lean) | `IsGroupSquare`, `HasGroupSquare`, `IsInvolution`, `IsGeneralizedSun` (Def 2.1), `attachPendants` neighborhood-sum/support API, `finEdgeListGraph`, `stemHubCore`, and families `G_1`–`G_4`, `H_1`–`H_9`, `M_1`–`M_{14}` (Figures 1–4) |
 | [GeneralizedSun.lean](Papers/arxiv_2303_04588/GeneralizedSun.lean) | Section 2: support-vertex rigidity, Proposition 2.2, Lemma 2.3, Lemma 2.4, `ZMod 2` remark, Lemma 2.5, Lemma 2.6 |
 | [UnicyclicSmallDiam.lean](Papers/arxiv_2303_04588/UnicyclicSmallDiam.lean) | Diameter-`1` (`C_3`), diameter-`2` classification (Theorem 3.1), diameter-`3` families `G_1`–`G_4` (Proposition 3.2, Theorem 3.3 + `C_6`, `C_7` counterexamples), and iterated pruning dichotomy for `(ZMod 2)`-magic unicyclic graphs of diameter `≤ 4` |

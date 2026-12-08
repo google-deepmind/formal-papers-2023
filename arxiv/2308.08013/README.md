@@ -4,7 +4,7 @@
 
 **Paper**: Ronnie Pavlov, *Minimal zero entropy subshifts can be unrestricted along any sparse set* (`psarnakv4.tex`).
 
-**Umbrella module**: `Papers.arxiv_2308_08013` (`Papers/arxiv_2308_08013.lean`).
+**Umbrella module**: `Papers.arxiv_2308_08013` (`Papers/arxiv_2308_08013/`).
 
 ## Formalization Notes
 

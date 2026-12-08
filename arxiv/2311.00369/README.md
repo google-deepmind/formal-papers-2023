@@ -55,7 +55,7 @@ Empirical simulation runs, gradient-descent trajectories in JAX, MATLAB System I
 
 ## Module Map
 
-- `Papers/arxiv_2311_00369.lean`: Top-level umbrella re-exporting all formalization modules.
+- `Papers/arxiv_2311_00369/`: Top-level umbrella re-exporting all formalization modules.
 - `Papers/arxiv_2311_00369/NonsingularGaussian.lean`: Section 2 nonsingular Gaussian ML and Section 5.1 variable-projection minimization over $\lambda$.
 - `Papers/arxiv_2311_00369/SingularReduction.lean`: Section 3 block-SVD reduction of singular linear-Gaussian models.
 - `Papers/arxiv_2311_00369/DynamicNetwork.lean`: Section 4 ARMAX Toeplitz and Kronecker-product dynamic network reduction.

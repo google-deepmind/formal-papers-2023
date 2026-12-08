@@ -81,4 +81,4 @@ This formalization covers all formalizable mathematical statements and proofs of
 - **`Papers/arxiv_2304_02345/ConstantOneIntegral.lean`** (`Section 2`): lower bound `≥ 78 / 10` on the normalized constant-1 kernel integral (`integral_radialKernelWeight_ge`).
 - **`Papers/arxiv_2304_02345/LocalizedStep5.lean`** (`Section 2`): localized Step 5 inequality (`localized_step5_ineq`).
 - **`Papers/arxiv_2304_02345/MainCorollary.lean`** (`Sections 1, 2`): full assembly of Corollary 3 (`main_corollary_bounded_pow_six`, `main_corollary_bounded`, `main_corollary_of_le_pow_six`, `main_corollary_of_le`, `main_corollary`, `main_corollary_interval`, `extensionRatio_const_eq`).
-- **`Papers/arxiv_2304_02345.lean`**: umbrella module exporting all declarations in `Papers.arxiv_2304_02345`.
+- **`Papers/arxiv_2304_02345/`**: umbrella module exporting all declarations in `Papers.arxiv_2304_02345`.

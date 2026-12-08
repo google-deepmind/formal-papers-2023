@@ -25,7 +25,7 @@ context-based representations to a simple inductive proof of the refocusing theo
 reduction-based and reduction-free normalization.
 
 All declarations live in `namespace Papers.arxiv_2302_10455` and are re-exported by
-`Papers/arxiv_2302_10455.lean`.
+`Papers/arxiv_2302_10455/`.
 
 ## Module Structure
 
@@ -36,7 +36,7 @@ All declarations live in `namespace Papers.arxiv_2302_10455` and are re-exported
 | `Papers/arxiv_2302_10455/ContextSOS.lean` | Section 7 | `ControlFrame`, `Context`, `recomposeIO`, `recomposeOI`, `recomposeIO_eq_recomposeOI_reverse`, `ValueOrDecompositionOI`, `decomposeOI`, `decomposeCK_eq_decomp_iff_decomposeOI`, `ValueOrDecompositionCK`, `decomposeTermCK`, `decomposeCK`, `thereAndBackCK_value`, `thereAndBackCK_decomp`, `Corr`, `Corr.unique`, `decomposeCK_yields_corr`, `reduceCK`, `reduceD_eq_reduceCK`, `iterateCKRB`, `normalizeCKRB`, `normalizeD_eq_normalizeCKRB`, `iterateCKRF`, `normalizeCKRF` |
 | `Papers/arxiv_2302_10455/Refocusing.lean` | Sections 8, 5.4, 1.2, 10.1 | `refocusing_corr`, `refocusing_aux`, `refocusing`, `iterateCKRB_eq_iterateCKRF_of_corr`, `iterateCKRB_eq_iterateCKRF`, `normalizeCKRB_eq_normalizeCKRF`, `normalizeD_eq_normalizeCKRF`, `ValueOrDecompositionCK.toCC`, `refocusing_cc`, `iterateCCRB_eq_iterateCCRF`, `normalizeCCRB_eq_normalizeCCRF`, `normalizeD_eq_normalizeCCRF`, `example1_reduction_sequence`, `example2_reduction_sequence`, `refocusing_aux_nonvacuity` |
 | `Papers/arxiv_2302_10455/Defunctionalization.lean` | Appendix A, Section 3 | `valueOrTermOrStuckEquivSum`, `valueOrTermOrStuckArrowEquiv` (via `Mathlib`'s `Equiv.sumArrowEquivProdArrow`), `TermArrowTerm`, `applyTermArrowTerm`, `ValueOrDecompositionCCDef`, `decomposeTermCCDef`, `decomposeCCDef`, `reduceCCDef`, `termArrowTermEquivContext`, `applyTermArrowTerm_eq_recomposeIO`, `reduceD_eq_reduceCCDef` |
-| `Papers/arxiv_2302_10455.lean` | Top-level export | Re-exports all five modules above |
+| `Papers/arxiv_2302_10455/` | Top-level export | Re-exports all five modules above |
 
 ## Correspondence with Source Claims
 

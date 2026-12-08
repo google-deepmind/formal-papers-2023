@@ -162,4 +162,4 @@ theorems.
 | Sec. 4 | `GeneralEigenpoly.lean`, `GeneralOrthogonality.lean` | Adjacent product eigenrelation, hierarchical products $\mathcal{R}^{(i)}$, generalized forward/backward recursions, Main Theorem constructing the complete orthogonal eigenbasis $\{\mathcal{P}_{\mathbf{m}}\}_{\mathbf{m} \in \mathcal{X}}$ |
 | Sec. 5 | `BivariateKrawtchouk.lean`, `MultivariateKrawtchoukOps.lean`, `MultivariateKrawtchouk.lean` | Multivariate Krawtchouk operators $\widetilde{\mathcal{H}}_{KT}, \widetilde{\mathcal{H}}_{Ki}$, multinomial weight $W_K$, type-one/type-two Krawtchouk polynomials, Main Theorem (K), completeness, $b \to +\infty$ limit |
 | Sec. 6 | `MultivariateMeixnerOps.lean`, `MultivariateMeixner.lean` | Multivariate Meixner operators $\widetilde{\mathcal{H}}_{MT}, \widetilde{\mathcal{H}}_{Mi}$, negative multinomial weight $W_M$ on $\mathbb{N}_0^n$, type-one/type-two Meixner polynomials, Main Theorem (M), `tsum` orthogonality, completeness, $b \to +\infty$ limit |
-| Umbrella | `Papers/arxiv_2305_09170.lean` | Re-exports all 21 formalization modules |
+| Umbrella | `Papers/arxiv_2305_09170/` | Re-exports all 21 formalization modules |

@@ -5,7 +5,7 @@
 - **Authors**: Guglielmo Beretta, Alessandro Torcinovich, and Marcello Pelillo
 - **Preprint Version**: `arXiv:2305.08519v2` (updated December 23, 2024; originally submitted May 15, 2023)
 - **Journal Publication**: *On generalized KKT points for the Motzkin-Straus program*, *Journal of Global Optimization* (2024), DOI `10.1007/s10898-024-01457-2`
-- **Umbrella Module**: `Papers.arxiv_2305_08519` (`Papers/arxiv_2305_08519.lean`)
+- **Umbrella Module**: `Papers.arxiv_2305_08519` (`Papers/arxiv_2305_08519/`)
 
 ## Source & Attribution
 

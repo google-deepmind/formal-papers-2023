@@ -55,7 +55,7 @@ The four items below record the exact conditions under which literal statements 
 
 ## Module Map
 
-- [`Papers/arxiv-2304.07252.lean`](Papers/arxiv_2304_07252/) — Top-level umbrella module re-exporting all submodules.
+- [`Papers/arxiv_2304_07252/`](Papers/arxiv_2304_07252/) — Top-level umbrella module re-exporting all submodules.
 - [`Basic.lean`](Papers/arxiv_2304_07252/Basic.lean) — **Sections 1–2 & shared kernel/Hankel API**:
   - Abstract paired operators `generalPairedOp` ($S_{A,B} = AP + BQ$) and `generalTransposedPairedOp` ($\Sigma_{A,B} = PA + QB$) on complex normed/Hilbert spaces, plus their adjoints (`adjoint_generalPairedOp`, `adjoint_generalTransposedPairedOp`).
   - Circle $L^2(\mathbb{T})$ orthogonal projections `hardyProj` ($P^+$) and `cohardyProj` ($P^-$), paired/transposed paired operators `pairedOp` and `transposedPairedOp`, kernels `pairedKernel` / `pairedKernelPlus` / `pairedKernelMinus` / `pairedAdjointKernel`, Hankel operators `ambientHankel` / `ambientDualHankel` / `restrictedDualHankel`, direct sum `hankelKerSum`, and nondegeneracy predicate `IsNondegeneratePair`.

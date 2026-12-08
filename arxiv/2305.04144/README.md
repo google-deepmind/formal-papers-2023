@@ -147,4 +147,4 @@ Every compiled mathematical definition, lemma, theorem, corollary, proposition, 
 | `Papers/arxiv-2305.04144/TrigCosineB.lean` | Section 4 Example 1 Case 2B Family 3 (`case2BFamily3System`, Items 1–15, repaired equivalences, and Item 14 / Item 15 / zero-$B$ counterexamples). |
 | `Papers/arxiv-2305.04144/PolynomialExample.lean` | Section 4 Example 3 general rank-2 biorthogonal/proportional covariance construction on $[0, 1]$ and concrete polynomial specialization ($B = -A$, $A^2 = A$, $A B = B A^2 = -A$, $A B = B A$). |
 | `Papers/arxiv-2305.04144/LaurentExample.lean` | Section 4 Example 4 Laurent polynomial operators on $[1, 2]$, exact 4-equation scalar equivalence `ex4LaurentOp_comp_eq_smul_comp_sq_iff_system`, printed-system counterexample, and non-commuting special family. |
-| `Papers/arxiv-2305.04144.lean` | Top-level umbrella re-exporting all modules of `Papers.arxiv_2305_04144`. |
+| `Papers/arxiv_2305_04144/` | Top-level umbrella re-exporting all modules of `Papers.arxiv_2305_04144`. |

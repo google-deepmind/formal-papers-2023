@@ -69,7 +69,7 @@ All discrepancies below occur in the compiled manuscript under its standing hypo
 
 ### Paper Formalization (`namespace Papers.arxiv_2308_07088`)
 
-- `Papers/arxiv_2308_07088.lean`: public export umbrella for all paper modules.
+- `Papers/arxiv_2308_07088/`: public export umbrella for all paper modules.
 - `Papers/arxiv_2308_07088/MultiStepGospa.lean`: Sections 3 & 4.1 (`msGospa`, `mmsGospaOn`,
   `mmsGospa`, `ammsGospa`, cardinality `≤ 1` reduction to `{∅, singleton}`, general min-expectation
   interchange `iInf_integral_ge_integral_iInf_finite` with exact a.e.-minimizer equivalence

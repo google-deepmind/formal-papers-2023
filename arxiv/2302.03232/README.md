@@ -22,7 +22,7 @@ In particular:
 
 ## Module Map
 
-All paper declarations live in `namespace Papers.arxiv_2302_03232` and are exported through `Papers/arxiv-2302.03232.lean`:
+All paper declarations live in `namespace Papers.arxiv_2302_03232` under `Papers/arxiv_2302_03232/`:
 
 - **`Papers/arxiv-2302.03232/Defs.lean`** — Core definitions and API lemmas for squared Euclidean OT, continuous and discrete LOT embeddings/discrepancies, static OPT, truncated tangent norms, LOPT embeddings (Definition 3.2, Eq. (33), `arxiv.tex:L428-434`), LOPT discrepancy (Definition 3.3, Eq. (35), `arxiv.tex:L446-451`), discrete OPT barycentric projections (Definition 3.4, Eqs. (36)–(38)), and OPT/LOPT interpolating curves (Section 3.5).
 - **`Papers/arxiv-2302.03232/DiscreteLOT.lean`** — Section 2 and Appendices B–C: continuous Benamou–Brenier and Monge-map LOT identities, primal attainment and compact-support finiteness, discrete OT geodesic (Eq. (20)), matrix–measure OT equivalence, Lemma 2.1 (`arxiv.tex:L304-307`), Lemma C.1 (`arxiv.tex:L1022-1025`), Proposition 2.2 (`arxiv.tex:L351-356`), and 2D mass-splitting and non-injectivity witnesses.

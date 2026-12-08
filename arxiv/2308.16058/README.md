@@ -114,7 +114,7 @@ counterexamples and adjusted formulations below compile unconditionally under st
 
 ### Paper Modules (`Papers.arxiv_2308_16058`)
 
-- [`Papers/arxiv_2308_16058.lean`](Papers/arxiv_2308_16058/): Root umbrella importing all four
+- [`Papers/arxiv_2308_16058/`](Papers/arxiv_2308_16058/): Root umbrella importing all four
   paper modules.
 - [`Papers/arxiv_2308_16058/Model.lean`](Papers/arxiv_2308_16058/Model.lean): Exogenous specification (`ThinningRates`),
   recursive shape/rate parameters (`ratePred`, `rateFilt`, `shapePred`, `shapeFilt`),

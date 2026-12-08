@@ -7,7 +7,7 @@ Lean 4 formalization of:
 - **Authors**: Jake Roth and Ying Cui
 - **Title**: *On $O(n)$ Algorithms for Projection onto the Top-$k$-sum Sublevel Set* (`v1` preprint titled *On $O(n)$ Algorithms for Projection onto the Top-$k$-sum Constraint*)
 - **Source**: `arXiv:2310.07224v2` (https://arxiv.org/abs/2310.07224; *Mathematical Programming Computation*, 2024, DOI: https://doi.org/10.1007/s12532-024-00273-9)
-- **Umbrella module**: `Papers.arxiv_2310_07224` (`Papers/arxiv_2310_07224.lean`)
+- **Umbrella module**: `Papers.arxiv_2310_07224` (`Papers/arxiv_2310_07224/`)
 
 ## Formalization Notes
 

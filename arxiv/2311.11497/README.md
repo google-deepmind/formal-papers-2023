@@ -165,7 +165,7 @@ permutation-group carriers) are documented in `## Formalization Notes`.
 
 ## Module Map
 
-- `Papers/arxiv_2311_11497.lean`: top-level umbrella module re-exporting all paper modules.
+- `Papers/arxiv_2311_11497/`: top-level umbrella module re-exporting all paper modules.
 - `Papers/arxiv_2311_11497/Existence.lean`: Theorem 1.1 and the concrete
   degree-$6$ witness (`exists_transitive_subgroup_normal_transitive_and_nonTransitive`,
   `exists_transitive_subgroup_witness_six`).

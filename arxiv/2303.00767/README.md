@@ -16,7 +16,7 @@ Lean 4 formalization of the hybrid Quantum-Assisted Digital Signature (Q-DS) pro
 
 ## Overview & Module Structure
 
-- `Papers/arxiv_2303_00767.lean`: root re-export module for `Papers.arxiv_2303_00767`.
+- `Papers/arxiv_2303_00767/`: root re-export module for `Papers.arxiv_2303_00767`.
 - `Papers/arxiv_2303_00767/Protocol.lean`: Distribution Phase and Messaging Phase (`main.tex:126-189`, Eq. (1)), permutation group cardinality `|S_n| = n!`, exchanged and known block sets (`exchangedIndices`, `bobKnownBlocks`, `charlieKnownBlocks`), key concatenation and block splitting (`Cslib.BitString`, `Cslib.BitString.block`), One-Time Pad encryption and `Cslib.Crypto.Protocols.PerfectSecrecy.otp` perfect-secrecy bridge, coincidence/error-threshold duality, and honest-execution completeness (`honest_execution_accepted`).
 - `Papers/arxiv_2303_00767/IntegrityForgery.lean`: Integrity analysis (Section II.A, Table I, `main.tex:194-215`) and Forgery analysis (Section II.B, Table II, `main.tex:217-246`), exact mismatch counting, key-guessing probability `P_guess = 1 / 2^(l / 2)` with verified numerical bounds for `l = 112` and `l = 256`, OTP key-extraction necessity of block hashing, block-hash preimage reduction, and uniform OTP ciphertext distribution.
 - `Papers/arxiv_2303_00767/Repudiation.lean`: Repudiation analysis (Section II.C, Table III, Eq. (2), `main.tex:248-274`), exact uniformity of exchanged block subsets under `γ ~ Unif(S_n)`, derivation of Eq. (2) (`repudiationProb`), general-threshold repudiation probability via `TauCeti.Probability.hypergeometricMeasure`, strict monotonicity in error count `e`, exponential upper bound `2^(-e)`, and numerical verifications for `(n, e) = (32, 7)` (`≈ 0.34%`) and `(32, 4)` (`≈ 0.05`).

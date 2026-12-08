@@ -16,7 +16,7 @@ Formalization of Alessandro Benfenati, Emilie Chouzenoux, Giorgia Franchini, Sal
 
 ## Scope
 
-- **Namespace**: All declarations live strictly inside `namespace Papers.arxiv_2308_16858` and are exported by [`Papers/arxiv-2308.16858.lean`](Papers/arxiv_2308_16858/).
+- **Namespace**: All declarations live strictly inside `namespace Papers.arxiv_2308_16858` under [`Papers/arxiv_2308_16858/`](Papers/arxiv_2308_16858/).
 - **Mathematical scope**: All mathematical definitions, propositions, theorems, remarks, and algorithms in Sections 1–4 of `arXiv:2308.16858v1` are formalized on canonical `Mathlib` and `PaperLib` carriers (`EuclideanSpace ℝ`, `Matrix`, Householder QR decompositions, Kurdyka–Łojasiewicz descent, and $\mathbb{R}_{\mathrm{an},\exp}$ o-minimal definability). Where the preprint contains literal formula, quantifier, or intermediate-argument discrepancies (see [Formalization Notes](#formalization-notes)), the formalization supplies both public Lean counterexamples refuting the literal misstatements and repaired proofs establishing all intended theorems (including Theorem 1's stationary-point and unique-minimizer convergence). Section 5 empirical dataset benchmarks (`a1a`, `cina0`, `w8a`) and plots are outside formal theorem scope.
 
 ## Module Architecture

@@ -14,7 +14,7 @@ All mathematical results in this formalization are proved under standard Lean ax
 - **Source Preprint**: [https://arxiv.org/abs/2308.08811](https://arxiv.org/abs/2308.08811) (`arXiv:2308.08811v1`, submitted 2023-08-17)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), canonical license URL `https://creativecommons.org/licenses/by/4.0/`, full legal code `https://creativecommons.org/licenses/by/4.0/legalcode`
 - **Disclaimer of Warranties**: Provided without warranties of any kind, as set forth in Section 5 of the Creative Commons Attribution 4.0 International License (`https://creativecommons.org/licenses/by/4.0/legalcode`).
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2308_08811.lean`, the modules under `Papers/arxiv_2308_08811/`, and `README.md`) is an AI-generated adaptation of the source preprint, translating and formalizing its mathematical definitions, analytical expressions, and proofs. No endorsement by, sponsorship from, or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2308_08811/`, the modules under `Papers/arxiv_2308_08811/`, and `README.md`) is an AI-generated adaptation of the source preprint, translating and formalizing its mathematical definitions, analytical expressions, and proofs. No endorsement by, sponsorship from, or affiliation with the original authors or copyright holders is implied.
 
 ## Scope & Mathematical Coverage
 

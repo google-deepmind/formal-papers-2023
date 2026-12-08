@@ -50,7 +50,7 @@ This formalization covers all compiled definitions, lemmas, main theorem, and Se
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2306_00304.lean` | Umbrella export importing all 8 paper leaves |
+| `Papers/arxiv_2306_00304/` | Umbrella export importing all 8 paper leaves |
 | `Papers/arxiv_2306_00304/GenFun.lean` | `intervalProdUnit`, `Laurentβ`, `genSeriesBracket`, `genSeriesDoubleBracket`, `flaggedSkewGrothendieck`, `flaggedSkewGrothendieckDouble`, coincidence theorem + separation witness, formal residue lemma in `DoubleLaurentβ` |
 | `Papers/arxiv_2306_00304/VertexInterval.lean` | Extended interval couplings `intervalCoupling`, `expPosVertex`, `expNegBetaUnit`, Weyl & fermion conjugations, `grothBetaUnit`/`grothZUnit` factorizations, Fock mode-vanishing bounds |
 | `Papers/arxiv_2306_00304/VertexComm.lean` | Operator-level mode commutation laws `\eqref{eq:comm_Groth}` and `\eqref{eq:comm_dual_Groth}` with arbitrary sandwich factors |

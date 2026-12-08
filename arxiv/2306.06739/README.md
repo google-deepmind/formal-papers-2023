@@ -24,7 +24,7 @@ All declarations reside in `namespace Papers.arxiv_2306_06739` and reuse canonic
 
 ## Module Organization
 
-- `Papers/arxiv_2306_06739.lean`: Root umbrella module re-exporting all six submodules.
+- `Papers/arxiv_2306_06739/`: Root umbrella module re-exporting all six submodules.
 - `Papers/arxiv_2306_06739/Defs.lean`: Definition 1 (one-hot maps), category encodings, balanced binary trees (Section 2.1), and exact/approximate HE models (Section 2.2) with nontrivial witnesses (`polyNoiseExactHE`, `exactToApproxHE`).
 - `Papers/arxiv_2306_06739/Circuits.lean`: Reusable arithmetic circuits (`prodTreeCircuit`, `sumTreeCircuit`, `pointwiseMulCircuit`, `dotProductCircuit`) with exact multiplication count (`mulCount`) and multiplicative depth (`mulDepth`) theorems.
 - `Papers/arxiv_2306_06739/CRTConversion.lean`: Sections 3, 4.1, 4.2, and Appendix B (`oneHotToNumeric`, `crtToOneHot`, `HierCRTTree`, arithmetic circuits, ExactHE invariance, and worked examples).

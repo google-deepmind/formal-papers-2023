@@ -73,7 +73,7 @@ All numbered theorems, propositions, and corollaries in Sections 3–5 hold as s
 
 | Module | Sections Covered | Summary |
 |:--- |:--- |:--- |
-| `Papers/arxiv-2310.19414.lean` | Sections 1–5 | Umbrella module re-exporting all five paper modules. |
+| `Papers/arxiv_2310_19414/` | Sections 1–5 | Umbrella module re-exporting all five paper modules. |
 | `Papers/arxiv-2310.19414/Basic.lean` | Sections 1–2, 3 (part), 4 (part) | Partition-preserving transformations, character homomorphism $\chi^{(f)}$ (`partitionChar`), $T_{\mathbb{S}(I)}(X, \mathcal{P})$ (`charSubsemigroup`, `charSubsemigroupEnd`, `charSubmonoid`), character epimorphism (`charHom_surjective`, `charMonoidHom_surjective`), trivial partitions (`IsTrivialPartition`), block mappings (`inducedBlockMap`), and unit characterizations (`isUnit_charSubmonoid_iff`). |
 | `Papers/arxiv-2310.19414/Regularity.lean` | Section 3 | Regular elements (`isVonNeumannRegularElem_charSubsemigroup_iff`), regular semigroups (`isRegular_charSubsemigroup_iff`), subgroup-of-permutations corollary (`isRegular_charSubsemigroup_of_subgroup_perm`), Pei's $T(X, \mathcal{P})$ regularity theorem (`isRegular_equivPreserving_partition_iff`), idempotents (`isIdempotentElem_charSubsemigroup_iff`), inverse semigroups (`hasUniqueInverses_charSubsemigroup_iff`), and non-degenerate witnesses on `Fin 3`. |
 | `Papers/arxiv-2310.19414/UnitRegularity.lean` | Section 4 | Kernel-transversal and collapse/deficiency cardinal bridges, unit-regular elements (`isUnitRegularElem_charSubmonoid_iff`), unit-regular semigroups (`isUnitRegular_charSubmonoid_iff`), unit-regularity of $T(X, \mathcal{P})$ (`isUnitRegular_equivPreserving_iff`), and non-degenerate witness on `Fin 4`. |

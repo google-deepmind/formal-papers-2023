@@ -150,7 +150,7 @@ in [`SourceCounterexamples.lean`](Papers/arxiv_2303_05582/SourceCounterexamples.
 ## Module Map
 
 All declarations reside inside `namespace Papers.arxiv_2303_05582` and are exported by
-[`Papers/arxiv-2303.05582.lean`](Papers/arxiv_2303_05582/):
+[`Papers/arxiv_2303_05582/`](Papers/arxiv_2303_05582/):
 
 - [`Defs.lean`](Papers/arxiv_2303_05582/Defs.lean): Spectral (`opNorm`) and Frobenius (`frobNorm`) norms on finite real
   matrices; redundant analysis operators and frame bounds (`frameOpMat`, `analysisRow`,

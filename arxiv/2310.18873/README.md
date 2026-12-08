@@ -38,7 +38,7 @@ The notes below record one statement discrepancy encountered when formalizing Pi
 - **Source**: https://arxiv.org/abs/2310.18873 — formalized version: `arXiv:2310.18873v1` (submitted 2023-10-28)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — https://creativecommons.org/licenses/by/4.0/ (full legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The source preprint is provided without warranties of any kind, as set forth in Section 5 of `CC BY 4.0` (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2310_18873.lean` and `Papers/arxiv_2310_18873/*.lean`) and companion documentation (`Papers/arxiv_2310_18873/README.md`) are an AI-generated formalization adapted from `arXiv:2310.18873v1`, translating the mathematical definitions, statements, and proofs into machine-checked Lean 4 code. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2310_18873/` and `Papers/arxiv_2310_18873/*.lean`) and companion documentation (`Papers/arxiv_2310_18873/README.md`) are an AI-generated formalization adapted from `arXiv:2310.18873v1`, translating the mathematical definitions, statements, and proofs into machine-checked Lean 4 code. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Overview
 

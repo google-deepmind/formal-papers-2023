@@ -99,7 +99,7 @@ Each discrepancy has a compiling counterexample on explicit Schwartz test fields
 ## Module Map
 
 All declarations live strictly inside `namespace Papers.arxiv_2301_00787` and are re-exported by
-[`../arxiv_2301_00787.lean`](Papers/arxiv_2301_00787/).
+[`Papers/arxiv_2301_00787/`](Papers/arxiv_2301_00787/).
 
 - [`TensorCalculus.lean`](Papers/arxiv_2301_00787/TensorCalculus.lean) — 4D Minkowski spacetime `Spacetime4` and 3D Cauchy
   slice `Space3`, Levi-Civita tensor `eps3` and contractions, Schwartz partial derivatives with

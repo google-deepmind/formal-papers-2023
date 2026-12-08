@@ -24,7 +24,7 @@ All declarations in `Papers/arxiv_2304_07760/` reside strictly inside `namespace
 
 | Module | Contents & Source Mapping |
 | :--- | :--- |
-| [`Papers/arxiv_2304_07760.lean`](Papers/arxiv_2304_07760/) | Top-level export aggregating all six paper modules |
+| [`Papers/arxiv_2304_07760/`](Papers/arxiv_2304_07760/) | Top-level export aggregating all six paper modules |
 | [`Basic.lean`](Papers/arxiv_2304_07760/Basic.lean) | Invariant Laplacian `invLaplacian` ($\Delta_\vartheta$), hyperbolic Laplacian `hypLaplacian` ($\Delta_h$), classical Dirichlet predicate `IsInvHarmonicDirichletSol`, special cases $\vartheta = 0$ and $\vartheta = n/2 - 1$, orthogonal invariance, and ground-state drift maximum principle |
 | [`PoissonKernel.lean`](Papers/arxiv_2304_07760/PoissonKernel.lean) | Normalizing constant `poissonConst`, kernel `invPoissonKernel` ($P_\vartheta$), Poisson integral `invPoissonIntegral` ($\mathcal{P}_\vartheta[\phi]$), `invPoissonExtension`, smoothness and $\Delta_\vartheta$-harmonicity, coordinate derivative formula (Lemma 2.2), hypergeometric spherical integrals (Lemma 2.3), and boundedness for $\vartheta > 0$ (Lemma 2.4) |
 | [`DirichletExistence.lean`](Papers/arxiv_2304_07760/DirichletExistence.lean) | Boundary convergence, existence, and uniqueness of `invPoissonExtension` for $n \ge 2$ and $\vartheta > -1/2$ (Lemma 2.1, existence and uniqueness) |

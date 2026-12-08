@@ -15,7 +15,7 @@ hypotheses, and zero omitted compiled results. All paper declarations live insid
 - **Source**: [https://arxiv.org/abs/2307.01272](https://arxiv.org/abs/2307.01272) (`arXiv:2307.01272v1`, submitted 3 July 2023; published in *Boletín de la Sociedad Matemática Mexicana* **30** (2024), Article 2)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original work is licensed without warranties of any kind, as set forth in Section 5 of the `CC BY 4.0` legal code ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2307_01272.lean` and `Papers/arxiv_2307_01272/` together with `README.md` constitute an AI-generated formalization adapted from `arXiv:2307.01272v1`, translating its mathematical definitions, statements, and generating-function proofs into machine-checked Lean 4 code. No endorsement by or affiliation with the original author or copyright holder is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2307_01272/` and `Papers/arxiv_2307_01272/` together with `README.md` constitute an AI-generated formalization adapted from `arXiv:2307.01272v1`, translating its mathematical definitions, statements, and generating-function proofs into machine-checked Lean 4 code. No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Mathematical Scope
 

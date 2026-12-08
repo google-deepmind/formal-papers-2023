@@ -117,7 +117,7 @@ discrepancies in the compiled source together with their counterexamples and rep
 
 ## Module Map
 
-Umbrella entrypoint: `Papers/arxiv_2305_19335.lean` (`Papers.arxiv_2305_19335`).
+Umbrella entrypoint: `Papers/arxiv_2305_19335/` (`Papers.arxiv_2305_19335`).
 
 | Module | Sections | Key Formalized Results |
 | :--- | :--- | :--- |

@@ -16,7 +16,7 @@ A complete Lean 4 formalization of Gergely Csáji, *"A Simple 1.5-approximation 
 
 ## Scope & Overview
 
-This formalization covers all compiled definitions, lemmas, claims, theorems, remarks, and the worked example in `main.tex` under `namespace Papers.arxiv_2304_02558`, exported through [Papers/arxiv_2304_02558.lean](Papers/arxiv_2304_02558/):
+This formalization covers all compiled definitions, lemmas, claims, theorems, remarks, and the worked example in `main.tex` under `namespace Papers.arxiv_2304_02558`, exported through [Papers/arxiv_2304_02558/](Papers/arxiv_2304_02558/):
 
 - **Section 2 (`Defs.lean`)**: Bipartite multigraphs allowing parallel contracts, weak stability, $\Delta$-min and $\Delta$-max stability, critical vertices and critical edges, free agents and free edges, $c\gamma$-min, $c\gamma$-max, and unified $c\gamma$-stability, together with exact reductions between them.
 - **Section 3.1 (`AllCritical.lean`)**: The $E_c = E$ edge-duplication construction ($s + t + 4$ copies), Claims 1–3, and **Theorem 1** ($\frac{3}{2}$-approximation in $\mathcal{O}((s + t)|E|)$ Gale–Shapley rounds), plus the worked example (`main.tex:224-230`) in `Witnesses.lean`.
@@ -36,7 +36,7 @@ This formalization covers all compiled definitions, lemmas, claims, theorems, re
 
 | File | Description |
 | :--- | :--- |
-| [Papers/arxiv_2304_02558.lean](Papers/arxiv_2304_02558/) | Top-level umbrella re-exporting all submodules |
+| [Papers/arxiv_2304_02558/](Papers/arxiv_2304_02558/) | Top-level umbrella re-exporting all submodules |
 | [Defs.lean](Papers/arxiv_2304_02558/Defs.lean) | Section 2 models, stability notions, and reductions |
 | [GaleShapley.lean](Papers/arxiv_2304_02558/GaleShapley.lean) | Strict multigraphs and iterative Gale–Shapley algorithm |
 | [Combinatorics.lean](Papers/arxiv_2304_02558/Combinatorics.lean) | Alternating-chain bound and 3-edge symmetric-difference bound |

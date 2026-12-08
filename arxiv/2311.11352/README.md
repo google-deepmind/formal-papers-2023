@@ -294,7 +294,7 @@ theorems, and are outside the formalization scope.
 
 ## Module Structure
 
-- `Papers/arxiv-2311.11352.lean`: Root export module.
+- `Papers/arxiv_2311_11352/`: Root export module.
 - `Papers/arxiv-2311.11352/BellDistribution.lean`: Bell numbers, Dobiński formula, EGF, PMF, PGF,
   moments, overdispersion, Poisson comparisons, identifiability, stochastic monotonicity, infinite
   divisibility, and compound-Poisson representation (Section 2).

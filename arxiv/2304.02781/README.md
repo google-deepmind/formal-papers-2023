@@ -55,7 +55,7 @@ cannot be decided in deterministic quasi-polynomial time (`SAT ∉ QuasiP encCNF
 ## Module Structure
 
 All declarations reside in `namespace Papers.arxiv_2304_02781` and are exported by
-`Papers/arxiv_2304_02781.lean`:
+`Papers/arxiv_2304_02781/`:
 
 - `Papers/arxiv_2304_02781/Defs.lean`: `FinDecisionTree`, `FinDecisionTreeInput`, preorder token
   encodings `encFinDecisionTree` and `encFinDecisionTreeInput`, `QuasiP`, `Consistent`, `evalProb`,

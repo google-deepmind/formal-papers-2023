@@ -20,7 +20,7 @@ Every mathematical definition, differential equation, conservation law, asymptot
 
 ## Module Structure
 
-- `Papers/arxiv_2302_08335.lean` — Top-level re-export module.
+- `Papers/arxiv_2302_08335/` — Top-level re-export module.
 - `Papers/arxiv_2302_08335/Kinematics.lean` — Section 2: `RockingCan`, Euler frames `rotGI`/`rotIB`/`rotGB`, no-slip kinematics, Newton–Euler balance, non-dimensional ODEs, and the planar non-spinning pendulum subsystem.
 - `Papers/arxiv_2302_08335/Frictionless.lean` — Appendices B & C: frictionless Lagrangian, Euler–Lagrange equations, cyclic angular momenta `angMomB`/`angMomG`, slipping ODE expansion, and intermediate-frame tangential friction.
 - `Papers/arxiv_2302_08335/Equilibria.lean` — Section 3: static equilibrium, balanced steady states, straight-line Jacobian characteristic polynomial and critical spin, general steady rolling, circular orbits, and stationary rest orbits.

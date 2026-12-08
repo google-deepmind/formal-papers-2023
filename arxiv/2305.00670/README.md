@@ -18,7 +18,7 @@
 
 | Module | Contents |
 | :--- | :--- |
-| [Papers/arxiv_2305_00670.lean](Papers/arxiv_2305_00670/) | Umbrella module re-exporting all components |
+| [Papers/arxiv_2305_00670/](Papers/arxiv_2305_00670/) | Umbrella module re-exporting all components |
 | [Papers/arxiv_2305_00670/Defs.lean](Papers/arxiv_2305_00670/Defs.lean) | Shared definitions: `lineGraph`, `linePathIdeal`, `pathSegmentGen`, `pathSegmentPowExp`, `pathIdealGamma`, `monomialIdealSupport`, `pathPowOrderEnum`, `pathPowColonVars`, and `pathIdealAddSuffix` |
 | [Papers/arxiv_2305_00670/LinePathIdeal.lean](Papers/arxiv_2305_00670/LinePathIdeal.lean) | Stars and bars (Equation `(1.1)`), segment-power exponents and injectivity (Lemma 2.1), minimal generator count `(s + n - t).choose s`, and Fact `(⋄)` prefix degrees |
 | [Papers/arxiv_2305_00670/GammaAndSplitting.lean](Papers/arxiv_2305_00670/GammaAndSplitting.lean) | $\Gamma(n, t)$ arithmetic identities (Lemma 3.2), monomial-ideal support API, and short-exact-sequence / disjoint-support regularity laws (Lemmas 3.3 and 3.4) |

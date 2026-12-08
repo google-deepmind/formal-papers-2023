@@ -129,7 +129,7 @@ and Corollary B specializes this identity to an autonomous continuous map $T : X
 ## Section-to-Module Mapping
 
 All public Lean declarations live in `namespace Papers.arxiv_2303_10132` and are re-exported
-from [`Papers/arxiv_2303_10132.lean`](Papers/arxiv_2303_10132/).
+from [`Papers/arxiv_2303_10132/`](Papers/arxiv_2303_10132/).
 
 | Source (`arXiv:2303.10132v1`) | Lean Module | Key Declarations |
 |:--- |:--- |:--- |

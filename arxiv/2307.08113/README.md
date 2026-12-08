@@ -35,7 +35,7 @@ All definitions, facts, main theorem, and examples from `main.tex` are formalize
 
 | File | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2307_08113.lean` | Umbrella re-exporting all modules for the paper |
+| `Papers/arxiv_2307_08113/` | Umbrella re-exporting all modules for the paper |
 | `Papers/arxiv_2307_08113/SingularPebbling.lean` | Section 1 definitions and Section 2 preliminary facts (Facts 2.1–2.3) |
 | `Papers/arxiv_2307_08113/MainResults.lean` | Section 3 results (Theorem 3.1, Examples 3.2–3.3, small-graph evaluations) |
 | `## Formalization Notes` | Formalization notes record (`None.`) |

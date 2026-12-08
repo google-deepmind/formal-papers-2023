@@ -124,7 +124,7 @@ repairs documented in [Formalization Notes](#formalization-notes)):
 | `Papers/arxiv_2305_05112/Probabilistic.lean` | Sections IV-A, IV-C (Lemma 3, concentration), & V | `tropicalErrorEvent`, `errorProb`, `IsProbTropicalCode`, `rowMeasure`, `iidMatrixMeasure`, `rowIsolationIndicator`, `lemma_chernoff`, `measureReal_not_isDoublyDisjunctMatrix_le`, `directTestThreshold`, `doubledDisjunctTestThreshold`, `directTestThreshold_lt_doubledDisjunctTestThreshold` |
 | `Papers/arxiv_2305_05112/Performance.lean` | Sections IV-C (Theorem 3) & V (Methods 1–3, asymptotics, witnesses) | `isProbTropicalCode_of_nonneg_solution_designSystem`, `constructedDoublyDisjunctPMF`, `expTestThreshold`, `thm_performance`, `method1_isTropicalCode_of_isDisjunctMatrix`, `method2_isProbTropicalCode_of_disjunctTestThreshold`, `comparison_method3_vs_method2`, `expTestThreshold_isLittleO_sq_log_of_linear`, `exists_intended_domain_probabilistic_witness` |
 | `Papers/arxiv_2305_05112/Errata.lean` | Source discrepancies necessity bounds & counterexamples | `one_div_le_of_isValidRowDistribution_one`, `le_weightIsolationRatio_of_isValidRowDistribution`, `lemma_construction_counterexample_d_eq_one`, `thm_performance_counterexample_d_eq_one`, `eq_grossbound_counterexample`, `exp_doublyDisjunct_intermediate_step_counterexample` |
-| `Papers/arxiv_2305_05112.lean` | Paper umbrella | Re-exports all modules of `Papers.arxiv_2305_05112` |
+| `Papers/arxiv_2305_05112/` | Paper umbrella | Re-exports all modules of `Papers.arxiv_2305_05112` |
 
 ## Formalization Notes
 

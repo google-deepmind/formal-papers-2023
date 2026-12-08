@@ -26,7 +26,7 @@ Binary Entropy Function"* (`arXiv:2301.09664v1`, January 23, 2023;
   https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY
   4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2301_09664.lean` and
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2301_09664/` and
   `Papers/arxiv_2301_09664/BinaryEntropyInequality.lean`) and companion `README.md`
   files are an AI-generated mathematical formalization adapted from the source preprint.
 - **Non-Endorsement Notice**: No endorsement by or affiliation with the original authors or
@@ -85,4 +85,4 @@ following Boppana's differential-calculus proof step by step:
 | Module | Paper sections & content | Key declarations (in `Papers.arxiv_2301_09664`) |
 |:--- |:--- |:--- |
 | [BinaryEntropyInequality.lean](Papers/arxiv_2301_09664/BinaryEntropyInequality.lean) | Section 1 (`main.tex:40–98`) & Section 2 (`main.tex:99–165`): piecewise & global $h$, gap function $f$, exact differentiability domains of $f, f', f''$, derivatives $f', f'', f'''$, cubic polynomial $p$, root count, three-fold Rolle's theorem, double root at $\phi^{-1}$, positivity near $0^+$, main inequality, equality characterization, and optimality of $\phi$ | `binEntropy_eq_ite_Icc`, `binEntropy_eq_ite_abs`, `entropyGap`, `differentiableAt_entropyGap_iff`, `deriv_entropyGap`, `differentiableAt_deriv_entropyGap_iff`, `iteratedDeriv_two_entropyGap`, `differentiableAt_iteratedDeriv_two_entropyGap_iff`, `cubicPoly`, `iteratedDeriv_three_entropyGap`, `exists_neg_root_cubicPoly`, `card_nonneg_roots_cubicPoly_le_two`, `entropyGap_eq_zero_iff_of_mem_Icc`, `iteratedDeriv_two_entropyGap_inv_goldenRatio_ne_zero`, `entropyGap_nonneg_or_nonpos_on_Icc`, `exists_pos_entropyGap_pos`, `goldenRatio_mul_mul_binEntropy_le_binEntropy_sq`, `goldenRatio_mul_mul_binEntropy_lt_binEntropy_sq`, `binEntropy_sq_eq_goldenRatio_mul_mul_binEntropy_iff`, `forall_Icc_mul_mul_binEntropy_le_binEntropy_sq_iff`, `goldenRatio_mul_half_mul_log_two_lt_binEntropy_quarter` |
-| [../arxiv-2301.09664.lean](Papers/arxiv_2301_09664/) | Paper umbrella module | Re-exports `Papers.arxiv_2301_09664.BinaryEntropyInequality` |
+| [Papers/arxiv_2301_09664/](Papers/arxiv_2301_09664/) | Paper umbrella module | Re-exports `Papers.arxiv_2301_09664.BinaryEntropyInequality` |

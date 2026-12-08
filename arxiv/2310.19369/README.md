@@ -194,7 +194,7 @@ assumptions, and gives the amended statement.
 - **Source**: [https://arxiv.org/abs/2310.19369](https://arxiv.org/abs/2310.19369) (`arXiv:2310.19369v1`, submitted 2023-10-30; LaTeX source `bare_jrnl.tex`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: Provided "as is" without warranties of any kind; see Section 5 of the CC BY 4.0 legal code ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation & Non-Endorsement Notice**: This directory (`Papers/arxiv_2310_19369.lean`, `Papers/arxiv_2310_19369/*.lean`, and `README.md`) is an AI-generated Lean 4 formalization adapted from `arXiv:2310.19369v1` (with definitions, optimization models, LP strong-duality proofs, combinatorial refinement counts, benchmark witnesses, and errata repairs translated and verified in Lean 4). No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation & Non-Endorsement Notice**: This directory (`Papers/arxiv_2310_19369/`, `Papers/arxiv_2310_19369/*.lean`, and `README.md`) is an AI-generated Lean 4 formalization adapted from `arXiv:2310.19369v1` (with definitions, optimization models, LP strong-duality proofs, combinatorial refinement counts, benchmark witnesses, and errata repairs translated and verified in Lean 4). No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ---
 
@@ -215,7 +215,7 @@ This formalization covers the compiled mathematical content of `bare_jrnl.tex` (
 
 | Module | Paper Coverage | Core Declarations (`Papers.arxiv_2310_19369.*`) |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2310_19369.lean` | Root umbrella export | Re-exports all 17 submodules |
+| `Papers/arxiv_2310_19369/` | Root umbrella export | Re-exports all 17 submodules |
 | [`EconomicDispatch.lean`](Papers/arxiv_2310_19369/EconomicDispatch.lean) | §II-A `(1a)–(1c)`, LP bridge & strong duality | `edFullObj`, `IsEdFullOptimal`, `isEdFullOptimal_iff_forall_hourly`, `edHourly_complementary_slackness_iff`, `exists_edHourlyDualOptimal_of_isEdHourlyOptimal` |
 | [`BasisAggregation.lean`](Papers/arxiv_2310_19369/BasisAggregation.lean) | §II-A `(2a)–(2c)`, Note 1, `Finpartition` TSA, 6h benchmark | `edAggWeightedObj`, `edAggPrintedObj_ne_edFullObj_counterexample`, `edAggWeighted_opt_le_edFull_opt`, `edAggWeighted_exact_of_shared_dual`, `basisOriented_ed_zero_error`, `edAggWeighted_lt_edFull_across_regimes` |
 | [`ThreeRegimeCost.lean`](Papers/arxiv_2310_19369/ThreeRegimeCost.lean) | §II-B 3-regime piecewise-linear cost & `(1)`/`(2)` LP bridge | `threeRegimeHourlyCost`, `aggregatedThreeRegimeCost_le_fullThreeRegimeCost`, `threeRegime_cluster_zero_error_iff`, `edFullObj_eq_fullThreeRegimeCost_of_isEdFullOptimal`, `edAggWeightedObj_eq_aggregatedThreeRegimeCost` |

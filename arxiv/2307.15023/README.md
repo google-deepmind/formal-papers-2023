@@ -53,7 +53,7 @@ carriers:
 
 | Module | Contents |
 |---|---|
-| `Papers/arxiv_2307_15023.lean` | Root umbrella re-exporting all 9 submodules |
+| `Papers/arxiv_2307_15023/` | Root umbrella re-exporting all 9 submodules |
 | `Papers/arxiv_2307_15023/Defs.lean` | System model, Rayleigh channel law `CN(0, α_c I_M)`, C-C/S-C/Pareto/FDSAC rates & regions, Gamma/independence laws |
 | `Papers/arxiv_2307_15023/SensingMI.lean` | Sensing echo channel model, Lemma 1 (`I(Y_s; β \| X)` and `I(Y_s; G \| X)`), and non-vacuity witness |
 | `Papers/arxiv_2307_15023/ExtremeDesigns.lean` | Sections III-A & III-B (Appendices B–C): Eqs. (5), (10), Theorems 1–6, Remarks 1–8 |

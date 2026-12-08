@@ -33,7 +33,7 @@ Every compiled definition, lemma, proposition, theorem, corollary, remark, and o
 - `Papers.arxiv_2305_05123.PropThreeThree` (`Papers/arxiv_2305_05123/PropThreeThree.lean`): Subspace embedding and general-dimension characterization for nonexpansive maps carrying an OSP onto a COSP (Proposition 3.3).
 - `Papers.arxiv_2305_05123.MainResults` (`Papers/arxiv_2305_05123/MainResults.lean`): Main theorems (Theorem 1.5, Theorem 1.4, Theorem 1.3) and joint non-vacuity checks.
 - `Papers.arxiv_2305_05123.OptimalityExamples` (`Papers/arxiv_2305_05123/OptimalityExamples.lean`): Infinite-dimensional counterexamples (Examples 4.1, 4.2, and the proper-subspace extension example) and joint non-vacuity checks.
-- `Papers.arxiv_2305_05123` (`Papers/arxiv_2305_05123.lean`): Root module re-exporting the full paper formalization.
+- `Papers.arxiv_2305_05123` (`Papers/arxiv_2305_05123/`): Root module re-exporting the full paper formalization.
 
 ## Result Correspondence
 

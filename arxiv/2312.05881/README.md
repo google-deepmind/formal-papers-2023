@@ -23,7 +23,7 @@ This package formalizes all mathematical definitions, reductions, formulations, 
 
 ## Module Structure
 
-Root export module: [`Papers/arxiv_2312_05881.lean`](Papers/arxiv_2312_05881/) (`namespace Papers.arxiv_2312_05881`).
+Package modules: [`Papers/arxiv_2312_05881/`](Papers/arxiv_2312_05881/) (`namespace Papers.arxiv_2312_05881`).
 
 | Module | Contents |
 | :--- | :--- |

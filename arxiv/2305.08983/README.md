@@ -70,7 +70,7 @@ megatheorems or open-conjecture assumptions:
 | Sec. 5.1 (Test A), Sec. 5.2 (Test B & thick-diffusion limit) | `Papers/arxiv_2305_08983/BenchmarksAndDiffusion.lean` | `discreteChangeRate`, `testAMesh`, `testAStepCoeff`, `testA_joint_solvability_and_memory`, `testBMesh`, `testBStepCoeff`, `diffusiveStepCoeff_realizes_testB`, `diffusive_modal_l2_bounded`, `tendsto_diffusive_anisotropy_zero`, `tendsto_diffusive_interior_jump_zero`, `tendsto_diffusive_ficks_law`, `tendsto_diffusive_sub_ref_zero` |
 | Sec. 3 (Algorithm 1 SM sweep), Sec. 4.3 & Sec. 5.2 non-vacuity witnesses | `Papers/arxiv_2305_08983/NonVacuityWitnesses.lean` | `IsTwoLevelSMSweepStep`, `isTwoLevelSMSweepStep_of_isLDBEStep`, `exists_nondegenerate_isBetaPhiBarStep_and_isBetaLRStep`, `exists_coupled_nonzero_beta_step`, `exists_nonzero_testB_diffusive_step`, `exists_nonzero_testB_diffusive_family` |
 | Sec. 5.2 asymptotic thick-diffusion & $\beta_{LR}$ limit witnesses | `Papers/arxiv_2305_08983/DiffusiveLimitWitnesses.lean` | `exists_nonzero_ficks_law_diffusive_limit_witness`, `exists_nonzero_diffusive_betaLR_witness` |
-| Umbrella re-export | `Papers/arxiv_2305_08983.lean` | Re-exports all seven modules under `Papers.arxiv_2305_08983` |
+| Umbrella re-export | `Papers/arxiv_2305_08983/` | Re-exports all seven modules under `Papers.arxiv_2305_08983` |
 
 ## Formalization Notes
 

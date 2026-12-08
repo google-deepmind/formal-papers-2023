@@ -13,7 +13,7 @@ Inequality for Uniform Matroids of Rank 2"* (`arXiv:2306.17716v1`).
 - **Source**: [arXiv:2306.17716v1](https://arxiv.org/abs/2306.17716) (`https://arxiv.org/abs/2306.17716`, `arXiv:2306.17716v1`, categories `cs.GT`, `math.OC`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), canonical URL `https://creativecommons.org/licenses/by/4.0/`, full legal code `https://creativecommons.org/licenses/by/4.0/legalcode`
 - **Disclaimer of Warranties**: The original work and this adaptation are provided without warranties of any kind (see Section 5 of CC BY 4.0 at `https://creativecommons.org/licenses/by/4.0/legalcode`).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_17716.lean` and `Papers/arxiv_2306_17716/*.lean`) and companion documentation (`README.md`) are an AI-generated Lean 4 formalization adapted from `arXiv:2306.17716v1`. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_17716/` and `Papers/arxiv_2306_17716/*.lean`) and companion documentation (`README.md`) are an AI-generated Lean 4 formalization adapted from `arXiv:2306.17716v1`. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 
@@ -39,4 +39,4 @@ Inequality for Uniform Matroids of Rank 2"* (`arXiv:2306.17716v1`).
 | Section 1.6, Claims 1–3 & `\eqref{eq:main}` | `Papers/arxiv_2306_17716/Comparison.lean` | `prophet_vs_gambler_claim1`, `prophet_vs_gambler_claim2`, `prophet_vs_gambler_claim3`, `prefix_prophet_le_two_gambler`, `weighted_prophet_le_two_gambler_fin` |
 | Section 1 & 1.6, `[0, 1]` tie-breaking & symmetry | `Papers/arxiv_2306_17716/TieBreak.lean` | `tieBreakLex`, `unitTieBreakMeasure`, `sum_onlineThresholdSelect_tieBreakLex_eq_of_injective`, `lintegral_flipCfg_prophet_le_two_gambler` |
 | Section 1 & 1.6, Theorem 1.1 | `Papers/arxiv_2306_17716/MainTheorem.lean` | `twoPoint_prophet_le_two_gambler`, `lintegral_sspi_rank_two_competitive`, `lintegral_algorithmOneRule_rank_two_competitive_of_nullSingletonClass`, `pointwise_sspi_rank_two_competitive`, `sspi_rank_two_competitive`, `algorithmOneRule_rank_two_competitive_of_nullSingletonClass` |
-| Umbrella re-export | `Papers/arxiv_2306_17716.lean` | Re-exports all modules above |
+| Umbrella re-export | `Papers/arxiv_2306_17716/` | Re-exports all modules above |

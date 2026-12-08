@@ -39,7 +39,7 @@ This formalization covers the mathematical definitions, identities, equations of
 
 ## Module Map
 
-- `Papers/arxiv_2304_04500.lean`: Root umbrella module re-exporting all modules below.
+- `Papers/arxiv_2304_04500/`: Root umbrella module re-exporting all modules below.
 - `Papers/arxiv_2304_04500/MotzkinSystem.lean`: Motzkin polynomial coefficients, Motzkin polynomials, connection to `Nat.motzkin`, and Motzkin equations of motion.
 - `Papers/arxiv_2304_04500/BinomialModel.lean`: Binomial Hamiltonian system, equations of motion, conservation-law flux identities, integral conservation, and traveling-wave witness.
 - `Papers/arxiv_2304_04500/PoissonInvolution.lean`: Variational derivatives, field-theoretic Poisson bracket, exact total-derivative expansion, complete Liouville involution, and periodic witness.

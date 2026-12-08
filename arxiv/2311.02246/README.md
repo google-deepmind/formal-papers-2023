@@ -73,4 +73,4 @@ This formalization covers all compiled definitions, lemmas, and theorems across 
 | Section 1 (Introduction & Main Result) | Set-family restrictions, hereditary rank $\ge n$, Theorem 1 | `Papers/arxiv_2311_02246/ComplexSpread.lean`, `Papers/arxiv_2311_02246/MainTheorem.lean` |
 | Section 2 (Preliminaries) | $r$-spread & $(r, q)$-spread families, Theorem 2, Theorem 3 | `Papers/arxiv_2311_02246/TaoSpread.lean`, `Papers/arxiv_2311_02246/MainTheorem.lean` |
 | Section 3 (Proof of Theorem 1) | Lemma 4, Theorem 5, Theorem 6, Lemma 7, Proof of Theorem 1 | `Papers/arxiv_2311_02246/ComplexSpread.lean`, `Papers/arxiv_2311_02246/MainTheorem.lean` |
-| Paper Umbrella | Re-exports all paper modules | `Papers/arxiv_2311_02246.lean` |
+| Paper Umbrella | Re-exports all paper modules | `Papers/arxiv_2311_02246/` |

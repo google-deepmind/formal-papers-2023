@@ -18,7 +18,7 @@ integers closed under taking subsets* (`arXiv:2306.10895v2`).
   https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of
   CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_10895.lean`,
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_10895/`,
   `Papers/arxiv_2306_10895/*.lean`) and companion documentation (`README.md`,
   `formalization.yaml`) are an AI-generated mathematical formalization adapted from the source
   preprint, translating its definitions, statements, and proofs into Lean 4 with repaired
@@ -115,7 +115,7 @@ All line references below refer strictly to the compiled text of
 
 | Source section | Lean module | Key formalized items (`Papers.arxiv_2306_10895.*`) |
 | :--- | :--- | :--- |
-| Umbrella re-export | [`Papers/arxiv_2306_10895.lean`](Papers/arxiv_2306_10895/) | Re-exports all 12 submodules |
+| Umbrella re-export | [`Papers/arxiv_2306_10895/`](Papers/arxiv_2306_10895/) | Re-exports all 12 submodules |
 | Sections 1–2 (Condition `(I)`, metric `ρ`) | [`Preliminaries.lean`](Papers/arxiv_2306_10895/Preliminaries.lean) | `isLowerSet_setPNat_iff`, `charEquiv`, `firstDiffPos`, `rho`, `instMetricSpaceSetPNat`, `charEquivHomeomorph`, `nthPos` |
 | Section 4 (`𝒥⁺`, greedy map `ℱ`, family `𝒜_𝒥`) | [`GeneralFramework.lean`](Papers/arxiv_2306_10895/GeneralFramework.lean) | `CoInfiniteOnFinset`, `forbFamily`, `prefixPlusOp`, `plusOp`, `disjoint_plusOp_iff_mem_forbFamily`, `isLowerSet_forbFamily`, `perfect_forbFamily`, `greedyF`, `lipschitz_greedyF`, `continuous_greedyF` |
 | Section 4 (`𝒥_i`, inverse `𝒢`, Cantor space) | [`GeneralInverse.lean`](Papers/arxiv_2306_10895/GeneralInverse.lean) | `prefixOp`, `ternarySeq`, `nonStarSet`, `greedyG`, `continuous_greedyG`, `surjective_greedyG`, `greedyG_greedyF`, `greedyF_greedyG`, `forbFamilyHomeomorph`, `isCantorSpace_forbFamily` |

@@ -18,7 +18,7 @@ All declarations live in `namespace Papers.arxiv_2302_06776`, reuse `EuclideanSp
 
 ## Module Overview
 
-- `Papers/arxiv_2302_06776.lean` — Top-level module re-exporting all submodules.
+- `Papers/arxiv_2302_06776/` — Top-level module re-exporting all submodules.
 - `Papers/arxiv_2302_06776/Orientations.lean` — Planar linear algebra (`Plane`, `det2`, `dot2`, Cramer's rule) and clockwise-ordered symmetric spanning orientation sets (`OrientationSet`, `cwDir`, `cwNext`, `cwPrev`, `phi`).
 - `Papers/arxiv_2302_06776/Defs.lean` — $C$-oriented segments (`OrientedSegment`), sub-intervals (`SubInterval`), rays/lines, `PT`, `psi`, `deltaRegion`, $C$-oriented paths (`COrientedPath`), tours (`IsTour`, `IsMinLinkTour`, `AllLinksPos`), and `ProblemInstance` with `minLinkDist`, `reachableSet`, `IMax`, `IPlusMax`, and `deltaSet`.
 - `Papers/arxiv_2302_06776/PathSurgery.lean` — Path appending/concatenation (`appendLinks`, `concat`), prefix/suffix splitting (`takePos`, `dropPos`), zero-length link simplification (`simplify`), and single-link segment steps (`segStepPath`).

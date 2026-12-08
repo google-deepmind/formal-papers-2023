@@ -53,7 +53,7 @@ All results are proved under standard Lean axioms (`propext`, `Classical.choice`
 
 | Source section | Lean module | Key formalized results |
 |:--- |:--- |:--- |
-| Umbrella export | [Papers/arxiv_2308_11718.lean](Papers/arxiv_2308_11718/) | Re-exports all nine modules of the formalization |
+| Umbrella export | [Papers/arxiv_2308_11718/](Papers/arxiv_2308_11718/) | Re-exports all nine modules of the formalization |
 | Section 2.1 (Valuations & series) | [Background.lean](Papers/arxiv_2308_11718/Background.lean) | Extended valuation `ratExtVal`, $p$-adic absolute value & completion (`padic_completion_properties`), base-$p$ digit & Laurent series (`padicInt_digitSeries_and_congruences`, `existsUnique_padic_laurentSeries`) |
 | Section 2.2 (Sequence valuation trees) | [ValuationTrees.lean](Papers/arxiv_2308_11718/ValuationTrees.lean) | $\mathbb{N}$-indexed valuation trees (`nodeTerms`, `digitPrefix`, `treeNodes`, `terminatingTreeNodes`, `nonTerminatingTreeNodes`, `IsTerminatingNode`, `IsNonTerminatingNode`, `IsInfiniteTree`, `IsInfiniteBranch`), König's lemma (`isInfiniteTree_iff_exists_isInfiniteBranch`), branch–$\mathbb{Z}_p$ bijection (`existsUnique_padicInt_appr_eq_of_branch`) |
 | Section 2.2 (Polynomial trees & examples) | [PolynomialTrees.lean](Papers/arxiv_2308_11718/PolynomialTrees.lean) | Polynomial sequence `polySeq`, Almodovar et al. branch–root correspondence (`existsUnique_padicInt_root_of_isInfiniteBranch`, `isInfiniteBranch_appr_of_aeval_eq_zero`, `isInfiniteTree_polySeq_iff_exists_padicInt_root`), closed-form periodicity (`exists_periodic_ratExtVal_of_forall_aeval_ne_zero`), Examples 2.6 & 2.9 |

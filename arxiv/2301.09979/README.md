@@ -91,7 +91,7 @@ degrees, vertex covers, cycles, paths, and complete multipartite graphs via exis
 `SimpleGraph.pathGraph`, `SimpleGraph.completeBipartiteGraph`, `SimpleGraph.IsCompleteMultipartite`).
 
 All declarations live inside `namespace Papers.arxiv_2301_09979` and are re-exported by
-`Papers/arxiv_2301_09979.lean`:
+`Papers/arxiv_2301_09979/`:
 
 - **`Basic.lean`** (Sections 1–2):
   - `IsTotalCoalition`, `IsTotalCoalitionPartition`, `totalCoalitionGraph`, `totalCoalitionNumber`,

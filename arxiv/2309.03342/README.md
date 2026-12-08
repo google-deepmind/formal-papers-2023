@@ -77,7 +77,7 @@ Every compiled mathematical result in `amsproc-template.tex` (`arXiv:2309.03342v
 
 | File | Contents |
 |---|---|
-| `Papers/arxiv_2309_03342.lean` | Umbrella export for the formalization |
+| `Papers/arxiv_2309_03342/` | Umbrella export for the formalization |
 | `Papers/arxiv_2309_03342/ContourIntegral.lean` | Hobson secant sum, Section 1 & 3 contour integrals (Eqs. (1.1), (1.3), (3.1)–(3.7)), contour proof of Theorem 4.1 |
 | `Papers/arxiv_2309_03342/MainTheorem.lean` | Theorem 4.1 (Eq. (4.1)), $k$-derivative, and Hurwitz–Lerch special-value bridges |
 | `Papers/arxiv_2309_03342/DoubleSeries.lean` | Section 4 Examples 4.2–4.8 (Eqs. (4.2)–(4.8)) |

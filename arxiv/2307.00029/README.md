@@ -156,7 +156,7 @@ the proved amended statement in `namespace Papers.arxiv_2307_00029`.
 ## Scope
 
 - **Namespace**: All declarations live inside `namespace Papers.arxiv_2307_00029` and are
-  re-exported by `Papers/arxiv_2307_00029.lean`.
+  re-exported by `Papers/arxiv_2307_00029/`.
 - **Canonical carriers**: Planar binary trees, Catalan enumeration, free non-associative algebras,
   Bochner integration, bounded continuous function spaces, continuous/discrete Fourier transforms,
   and modified Bessel functions are stated directly on shared `Mathlib` and `TauCeti` carriers

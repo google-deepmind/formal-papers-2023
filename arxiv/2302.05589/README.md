@@ -62,7 +62,7 @@ repaired form alongside all downstream results; see `## Formalization Notes` bel
 
 ## Module Map
 
-- [Papers/arxiv_2302_05589.lean](Papers/arxiv_2302_05589/): Public umbrella importing all ten leaf modules below.
+- [Papers/arxiv_2302_05589/](Papers/arxiv_2302_05589/): Public umbrella importing all ten leaf modules below.
 - [DelayJets.lean](Papers/arxiv_2302_05589/DelayJets.lean): Planar point vector fields, first and second prolongations, Lie brackets, second-order two-delay DODEs, method-of-steps reduction on `[t_n, t_{n+1}]`, and `PointVectorField 1` bridges (Sections 1–2).
 - [DelayOperators.lean](Papers/arxiv_2302_05589/DelayOperators.lean): Delay 1-jet calculus, symmetric three-point 1-jets, shift operators `S₊, S₋`, delay-uniformity characterizations, symmetry criteria, Hermite cubic jet realizability, and curve/jet variational and Noether operators (Section 2).
 - [LagrangianInvariance.lean](Papers/arxiv_2302_05589/LagrangianInvariance.lean): One-parameter Lie point flows, action reparametrization pullback, group-parameter Lie derivative, bidirectional delay Lagrangian invariance criteria, and the `τ = 0` classical Noether bridge (Section 3).

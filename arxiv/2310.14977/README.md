@@ -20,7 +20,7 @@ The paper introduces the generalized $M$-turnstile streaming model for any commu
 
 ## Module Structure
 
-- `Papers/arxiv_2310_14977.lean` — Root entry module re-exporting all submodules.
+- `Papers/arxiv_2310_14977/` — Root entry module re-exporting all submodules.
 - `Papers/arxiv_2310_14977/Turnstile.lean` — Vector norms (`hammingNorm`, `l1Norm`, `linfNorm`, `modPrimeHammingNorm`), the $M$-turnstile model (`def:fturnstile`) and its $\mathbb{N}$-, $\mathbb{Z}$-, and $F$-turnstile specializations as `Cslib.Streaming.Algorithm`s, PCSA (`def:pcsa_sa`) and $F$-PCSA (`def:fpcsa_sa`) sketches with linear invariant and bit-space bound (`Cslib.Streaming.Algorithm.SpaceLE`), Lemma 1 (`lem:idem`), and the conditional cell law of `FIELDMAP`.
 - `Papers/arxiv_2310_14977/Density.lean` — Limiting density `nu` (`def:nu`), telescoping shift normalization $\sum_{i \in \mathbb{Z}} \nu(i + u, r) = 1$, probability measure `nuMeasure`, base-2 MGF `phi` (`def:phi`), exact telescoping product identity $\prod_{j=1}^\infty \frac{1 + e^{-x/2^j}}{2} = \frac{1 - e^{-x}}{x}$, and Lemma 4 (`lem:sub_exponential`).
 - `Papers/arxiv_2310_14977/Asymptotics.lean` — Moment bounds (`eq:moment_bound`), Lemma 5 (`lem:taylor_expansion`), asymptotic constants `psiExpectation` and `psiVariance`, Theorem 6 (`thm:psi_asym`), and the uniform bound $(\log 2)^2 \psi_{\mathbb{V}}(q) < 79$.

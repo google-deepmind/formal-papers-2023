@@ -21,7 +21,7 @@ All results are proved unconditionally under standard Lean axioms (`propext`, `C
 ## Module Overview
 
 All declarations live inside `namespace Papers.arxiv_2305_04168` and are re-exported by
-[`Papers/arxiv_2305_04168.lean`](Papers/arxiv_2305_04168/).
+[`Papers/arxiv_2305_04168/`](Papers/arxiv_2305_04168/).
 
 | Module | Source section | Contents |
 | :--- | :--- | :--- |

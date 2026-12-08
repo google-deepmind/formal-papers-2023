@@ -34,7 +34,7 @@ This formalization covers 100% of the quantitative scaling formulas, criticality
 
 ## Module Structure
 
-- `Papers/arxiv-2308.08411.lean` — Root module importing and exporting all sub-modules.
+- `Papers/arxiv_2308_08411/` — Root module importing and exporting all sub-modules.
 - `Papers/arxiv-2308.08411/Criticality.lean` — Section 2 regularity levels, criticality regimes, and second-iteration scaling exponents.
 - `Papers/arxiv-2308.08411/Interactions.lean` — Sections 3.1.1, 3.2, and 3.3 high-high-to-low thresholds, Gibbs margins, and kinetic time scales.
 - `Papers/arxiv-2308.08411/LatticeBounds.lean` — Canonical lattice/dyadic-shell definitions, polynomial divisor growth bound, and Gaussian-integer sum-of-two-squares bound.

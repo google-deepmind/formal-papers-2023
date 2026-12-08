@@ -55,7 +55,7 @@ This formalization covers every definition, equation, remark, proposition, Appen
 
 ## Module Map
 
-- `Papers/arxiv_2301_09020.lean`: top-level module importing all four paper modules.
+- `Papers/arxiv_2301_09020/`: top-level module importing all four paper modules.
 - `Papers/arxiv_2301_09020/Basic.lean`: Efron's kernel, conditional expectation under independent censoring, iterative scheme, Rogers convergence, and self-consistency equations (Section 2.1).
 - `Papers/arxiv_2301_09020/Volterra.lean`: Volterra characterization of $\widehat{K}(t)$ (Proposition 1), simultaneous-jump remarks, Gill's identity, product-limit equivalence (Proposition 2), right-tail comparisons, and left-continuous self-consistency (Section 2.2).
 - `Papers/arxiv_2301_09020/IPCW.lean`: IPCW CDF equivalence (Proposition 3), total IPCW weight identity and direct survival characterization (Proposition 4), and both Supplementary Appendix alternative proofs (Section 2.3 and Supplementary Appendix).

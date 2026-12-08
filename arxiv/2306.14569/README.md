@@ -20,7 +20,7 @@ carriers.
 ## Overview & Module Structure
 
 All declarations live in `namespace Papers.arxiv_2306_14569` and are re-exported from
-`Papers/arxiv_2306_14569.lean`.
+`Papers/arxiv_2306_14569/`.
 
 | Module | Paper Section(s) | Main Contents |
 | :--- | :--- | :--- |

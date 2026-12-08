@@ -110,7 +110,7 @@ The formalization builds directly on upstream `Mathlib` and `PaperLib` carriers:
 
 | Module | Mathematical Role |
 |:--- |:--- |
-| [Papers/arxiv-2301.09958.lean](Papers/arxiv_2301_09958/) | Root export umbrella re-exporting all 9 submodules |
+| [Papers/arxiv_2301_09958/](Papers/arxiv_2301_09958/) | Root export umbrella re-exporting all 9 submodules |
 | [MvLaurentSeries.lean](Papers/arxiv_2301_09958/MvLaurentSeries.lean) | Multivariate Laurent series ring $\mathbb{F}_2((A))$, embeddings from $\mathbb{F}_2[[1/A]]$ and $\mathbb{F}_2[A]$, valuation $\mathrm{val}$, ultrametric norm $2^{-\mathrm{val}}$, completeness, Frobenius sum additivity |
 | [LaurentSeriesCF.lean](Papers/arxiv_2301_09958/LaurentSeriesCF.lean) | Finite and infinite continued fractions $\mathrm{CF}(\mathbf{u})$ in $\mathbb{F}_2((A))$, matrix convergent formulas, subsequence quotient convergence, specialization $\mathbb{F}_2((A)) \to \mathbb{F}_2((1/z))$ |
 | [AlgebraicDegree.lean](Papers/arxiv_2301_09958/AlgebraicDegree.lean) | Degree bounds over $\mathbb{F}_2(A)$ from polynomial/Frobenius equations, inversion degree preservation, quadratic algebraicity of eventually periodic CFs |

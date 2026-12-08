@@ -56,7 +56,7 @@ Where the paper relies on its standing assumption from Section 4 that the PDCF $
 
 ## Module Map
 
-Root barrel export: [`Papers/arxiv-2304.06932.lean`](Papers/arxiv_2304_06932/).
+Root barrel export: [`Papers/arxiv_2304_06932/`](Papers/arxiv_2304_06932/).
 
 | Module | Paper Sections | Key Formalized Contents |
 |:--- |:--- |:--- |

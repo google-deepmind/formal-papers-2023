@@ -25,7 +25,7 @@ All declarations live in `namespace Papers.arxiv_2308_02324`, contain zero `sorr
 
 | Module | Paper Section | Key Formalized Definitions and Theorems |
 | :--- | :--- | :--- |
-| [`../arxiv_2308_02324.lean`](Papers/arxiv_2308_02324/) | Umbrella | Exports all eight submodules below. |
+| [`Papers/arxiv_2308_02324/`](Papers/arxiv_2308_02324/) | Umbrella | Exports all eight submodules below. |
 | [`Model.lean`](Papers/arxiv_2308_02324/Model.lean) | Sec. II.B | `blockageKernel`, `blockageProb`, `blockageStationaryMeasure`, `blockageKernel_invariant`, `eq_blockageStationaryMeasure_of_invariant`, `hasLaw_eval_of_invariant_markovChainLaw`, `activeCount`, `hasLaw_activeCount_binomial`, `prob_activeCount_pos`, `channelCoeff`, `channelVec`, `IsAdmissibleCSITPolicy`, `instCapacityRate`, `phaseMeasure`, `modelMeasure` |
 | [`LogCosineIntegral.lean`](Papers/arxiv_2308_02324/LogCosineIntegral.lean) | App. A (Lemma 1 `lem:closedform`, Lemma 2 `lem:monotone`) | `integral_zero_two_pi_log_one_add_mul_cos`, `integral_zero_pi_log_one_add_mul_cos`, `expected_log_one_add_norm_sq_phaseShift`, `expected_log_one_add_mul_norm_sq_phaseShift`, `closedFormGain`, `strictMonoOn_closedFormGain`, `closedFormGain_pos_gt` |
 | [`Capacity.lean`](Papers/arxiv_2308_02324/Capacity.lean) | Sec. II.C (Prop. 1 `prop:C`, Cor. 1, Prop. 2 `prop:C_out`, Fig. 2 CCDF) | `ergodicCapacity`, `ergodicCapacity_eq_sum_binomial`, `IsAdmissibleCSITPolicyAE`, `integral_prod_blockage_phase`, `integral_re_quadForm_channelVec`, `ergodicCapacity_eq_sSup_csit`, `ergodicCapacity_eq_sSup_csit_ae`, `ergodicCapacity_eq_sSup_noCSIT`, `outageRate`, `outageCapacity`, `outageCapacity_eq_max`, `ergodicCapacity_eq_integral_ccdf`, `outageCapacity_le_ergodicCapacity`, `ergodicCapacity_nonvacuity_modelMeasure` |

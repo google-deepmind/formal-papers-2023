@@ -25,7 +25,7 @@ Two localized statement discrepancies in the source text are refuted under stand
 
 ## Module Architecture
 
-- [`Papers/arxiv_2301_13177.lean`](Papers/arxiv_2301_13177/): umbrella module re-exporting all 13 submodules.
+- [`Papers/arxiv_2301_13177/`](Papers/arxiv_2301_13177/): umbrella module re-exporting all 13 submodules.
 - [`PolynomialDecay.lean`](Papers/arxiv_2301_13177/PolynomialDecay.lean): asymptotic relations (`AsympLe`, `AsympGe`, `AsympEq`), lower and upper polynomial decay rates (`lowerDecayRate`, `upperDecayRate`), three-way lower-rate equivalence (Lemma 7), monotonicity ordering (Lemma 8), two-sided bounds (Lemma 9), and explicit Korobov, classical Sobolev, Hermite (PG)/(EG), polylogarithmic, and block-sequence computations (Section 2.2.3 and Appendix, Remark 3).
 - [`UnivariateRKHS.lean`](Papers/arxiv_2301_13177/UnivariateRKHS.lean): univariate RKHS $H(k)$ and $H(1+k)$, compact solution operators (`univKerSolOp`, `univSolOp`), ordered spectral decomposition (`univEigval`, `univEigfun`), and ANOVA condition (`IsAnovaKernel`, Definition 1, Remark 1, item 1).
 - [`SubspaceRKHS.lean`](Papers/arxiv_2301_13177/SubspaceRKHS.lean): product weights (`ProductWeights`, `ActiveSubsets`), tensor-product RKHS $H_{\mathbf{u}}$ (`SubspaceRKHS`), product eigenbasis (`prodEtaBasis`), solution/Gram operators (`subspaceSolOp`, `subspaceGramOp`), and SVD (Section 2.2.3).

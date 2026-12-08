@@ -84,7 +84,7 @@ together with explicit counterexample theorems proved under standard Lean axioms
 
 | Module | Contents & Scope |
 |:--- |:--- |
-| [Papers/arxiv_2304_10202.lean](Papers/arxiv_2304_10202/) | Top-level umbrella re-exporting all seven paper modules |
+| [Papers/arxiv_2304_10202/](Papers/arxiv_2304_10202/) | Top-level umbrella re-exporting all seven paper modules |
 | [PaperLib/Combinatorics/Digraph/Circumference.lean](https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Combinatorics/Digraph/Circumference.lean) | Digraph circumference (`Digraph.circumference`), full basic API, Bondy's 1976 chromatic-circumference theorem, orientation corollaries, and tightness/necessity witnesses |
 | [Defs.lean](Papers/arxiv_2304_10202/Defs.lean) | Canonical definitions on `Digraph`, `SimpleGraph`, and `Quiver`: arc-weight predicates (`IsNonnegArcWeight`, `IsGeOneArcWeight`, `InWeightClassOmega`), `totalWeight`, `imbalance`, `rPlus`, `dicutWeight`, `mac`, `minDicutWeight`, `underlyingWeight`, `graphCutWeight`, `macGraph`, `theta`, `lFun`, `fTheta`, `MultiplicityQuiver`, `hMu`, `hOmega`, `maxPathOrder`, `cNu`, `nStar`, `kTwo` |
 | [BasicBounds.lean](Papers/arxiv_2304_10202/BasicBounds.lean) | Section 1 Eqs. (1)–(2) and Section 2.1: Theorem 2.1(a)–(d), strong-digraph balanced weight construction, Proposition 2.2 with regular-tournament $T_k$ tightness, Theorem 2.3 (Gallai–Hasse–Roy–Vitaver), Theorem 2.4 with $T_k$ tightness, class $\mathcal{B}(D)$, Lemma 2.5, and Corollary 2.6 |

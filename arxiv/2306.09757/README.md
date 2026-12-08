@@ -40,7 +40,7 @@ Multiple Steady States** by Jacopo Piccini, Elias August, Sigurdur Hafstein, and
 
 | Module | Contents |
 | --- | --- |
-| `Papers/arxiv_2306_09757.lean` | Umbrella module re-exporting all six submodules |
+| `Papers/arxiv_2306_09757/` | Umbrella module re-exporting all six submodules |
 | `Papers/arxiv_2306_09757/Defs.lean` | Autonomous & switched systems (Eq. (1)), Definitions 1–3, ultimate boundedness, piecewise-differentiable monotonicity, `IsSumSq` polynomial & Fréchet gradient bridge |
 | `Papers/arxiv_2306_09757/AbsorbingSet.lean` | Theorem 1, ultimate boundedness corollaries, Theorem 2, Theorem 3 counterexample + sharp repair, 2D non-vacuity witness |
 | `Papers/arxiv_2306_09757/LinearStability.lean` | Homogeneity of linear switched solutions, matrix exponential trajectories & origin interiority, Theorem 4, Corollary 1, 2D non-vacuity witness |

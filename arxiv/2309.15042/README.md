@@ -14,7 +14,7 @@
 
 ## Mathematical Scope
 
-This directory formalizes `arXiv:2309.15042v2` in Lean 4 inside `namespace Papers.arxiv_2309_15042` (exported via `Papers/arxiv_2309_15042.lean`). Every compiled definition, preliminary proposition, theorem, proof argument, and mathematical remark of the paper is proved under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with zero custom megatheorems and zero unproved external hypotheses:
+This directory formalizes `arXiv:2309.15042v2` in Lean 4 inside `namespace Papers.arxiv_2309_15042` (exported via `Papers/arxiv_2309_15042/`). Every compiled definition, preliminary proposition, theorem, proof argument, and mathematical remark of the paper is proved under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with zero custom megatheorems and zero unproved external hypotheses:
 
 1. **Function-space foundations (`PaperLib`)**:
    - Countable bounded-sum F-metrics, cofinal seminorm towers, completeness, and topological vector space structure (`PaperLib.Topology.Baire.CountableFMetric`), together with the general Siskaki and Nestoridis–Thirios $G_\delta$-density dichotomies (`PaperLib.Topology.Baire.SiskakiUnbounded`).

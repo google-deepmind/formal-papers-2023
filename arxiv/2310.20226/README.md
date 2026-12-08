@@ -39,7 +39,7 @@ All declarations live inside `namespace Papers.arxiv_2310_20226` (organized unde
 | `Papers/arxiv_2310_20226/PrimePowerBounds.lean` | 799 | Critical lift partition `ZMod.criticalLiftFinset`, Lemmas 3.1–3.4, and Theorem 1.1 ($M(p^r)$) |
 | `Papers/arxiv_2310_20226/ValueSetCRT.lean` | 398 | CRT value-set bijections (`valueSetModCoprimeEquivPi`, `valueSetModEquivPi`), Lemma 4.1, permutation CRT criterion, and Lemma 4.2 |
 | `Papers/arxiv_2310_20226/CompositeBounds.lean` | 692 | Prime-factor bound $m(p)$ (`Nat.primeFactorValueBound`), reduction of $M(m)$ to $\max_{p \mid m} m(p)$, Theorem 4.1 (`maxNonPermValueSetCard_composite`, rational and product forms), and concrete witnesses |
-| `Papers/arxiv_2310_20226.lean` | — | Pure re-export umbrella module |
+| `Papers/arxiv_2310_20226/` | — | Pure re-export umbrella module |
 
 ## Section-to-Module Mapping
 

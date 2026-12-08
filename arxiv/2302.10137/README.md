@@ -27,7 +27,7 @@ This formalization covers all 31 numbered lemmas and both figures of `main.tex`,
 
 ## Module Structure
 
-All declarations live in `namespace Papers.arxiv_2302_10137` and are re-exported by `Papers/arxiv_2302_10137.lean`:
+All declarations live in `namespace Papers.arxiv_2302_10137` under `Papers/arxiv_2302_10137/`:
 
 - **`Papers/arxiv_2302_10137/Types.lean`**: Kinds (`Kind`, `kindEquivNat : Kind ≃ ℕ`), type formers (`TyFormer`), pre-types (`PreType`), free type variables, type-variable substitution, kinding (`HasKind`), and Lemmas 1–6.
 - **`Papers/arxiv_2302_10137/Terms.lean`**: Constants (`ConstName`), typed variables (`TermVar`), locally nameless pre-terms (`PreTerm`) and locally closed `α`-quotiented terms (`Term`), logical connectives/quantifiers (with `⟷` coinciding with `=` at `Prop`), cofinite typing (`HasTypeRaw`, `HasType`), and Lemmas 7–18.

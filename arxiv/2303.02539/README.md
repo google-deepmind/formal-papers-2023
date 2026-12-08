@@ -68,7 +68,7 @@ Every formalizable definition, proposition, theorem, algorithmic invariant, work
 
 | Module | Coverage |
 |:--- |:--- |
-| [Papers/arxiv_2303_02539.lean](Papers/arxiv_2303_02539/) | Top-level re-export umbrella for all 12 submodules |
+| [Papers/arxiv_2303_02539/](Papers/arxiv_2303_02539/) | Top-level re-export umbrella for all 12 submodules |
 | [TropicalTorus.lean](Papers/arxiv_2303_02539/TropicalTorus.lean) | Section 2: semiring ops, `TropProjTorus`, `tropDist`, balls, `tconv`, `tropProj` |
 | [HyperplanesAndTrunks.lean](Papers/arxiv_2303_02539/HyperplanesAndTrunks.lean) | Section 2: hyperplanes, sectors, arrangements, covector cells, Theorem 2.15, `tropDim` |
 | [TrunksAndTentacles.lean](Papers/arxiv_2303_02539/TrunksAndTentacles.lean) | Sections 2 & 4.3: dimension interior theorem, `iTrunk`, `topTrunk`, `IsPseudoVertex` |

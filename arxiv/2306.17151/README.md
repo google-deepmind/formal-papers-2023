@@ -2,7 +2,7 @@
 
 > This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
 
-Lean 4 formalization of **Jaouad Mourtada, Tomas Vaškevičius, and Nikita Zhivotovskiy**, *Local Risk Bounds for Statistical Aggregation* (COLT 2023; preprint `arXiv:2306.17151v1`), packaged under `namespace Papers.arxiv_2306_17151` and exported by [Papers/arxiv_2306_17151.lean](Papers/arxiv_2306_17151/).
+Lean 4 formalization of **Jaouad Mourtada, Tomas Vaškevičius, and Nikita Zhivotovskiy**, *Local Risk Bounds for Statistical Aggregation* (COLT 2023; preprint `arXiv:2306.17151v1`), packaged under `namespace Papers.arxiv_2306_17151` and exported by [Papers/arxiv_2306_17151/](Papers/arxiv_2306_17151/).
 
 ## Source & Attribution
 
@@ -31,7 +31,7 @@ Lean 4 formalization of **Jaouad Mourtada, Tomas Vaškevičius, and Nikita Zhivo
 
 | Module | Scope |
 | :--- | :--- |
-| [Papers/arxiv_2306_17151.lean](Papers/arxiv_2306_17151/) | Root export umbrella re-exporting all 22 modules |
+| [Papers/arxiv_2306_17151/](Papers/arxiv_2306_17151/) | Root export umbrella re-exporting all 22 modules |
 | [`Basic.lean`](Papers/arxiv_2306_17151/Basic.lean) | Risks, variances, progressive mixtures, online-to-batch identity, local/global entropic complexities, Lemma 1 |
 | [`QAggregation.lean`](Papers/arxiv_2306_17151/QAggregation.lean) | Exponential weights, unconditional $Q$-aggregation existence/uniqueness, Lemma 2, Proposition 5 (representer theorem, Appendix A.2), two-expert sanity check |
 | [`FixedDesign.lean`](Papers/arxiv_2306_17151/FixedDesign.lean) | Stein's Unbiased Risk Estimator (SURE), Theorem 1 (Gaussian exponential weights), Theorem 2 (sub-Gaussian $Q$-aggregation) |

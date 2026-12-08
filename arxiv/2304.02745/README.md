@@ -29,7 +29,7 @@ additional lemmas carry sharp refinements accompanied by compiling counterexampl
 ## Module Layout
 
 All declarations live in `namespace Papers.arxiv_2304_02745` and are exported by
-`Papers/arxiv_2304_02745.lean`. Upstream shared carriers reused directly include
+`Papers/arxiv_2304_02745/`. Upstream shared carriers reused directly include
 `Mathlib.Analysis.Convex.Body` (`ConvexBody`), `Mathlib.Analysis.Convex.Hull` (`convexHull`),
 `Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace` (`MeasureTheory.volume`), and
 `PaperLib.Geometry.Euclidean.ProjectiveConic` (`EuclideanGeometry.affineToProj`,

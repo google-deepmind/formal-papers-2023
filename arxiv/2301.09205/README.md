@@ -28,7 +28,7 @@ The paper reformulates the Adler–Konheim–McAndrew open-cover topological ent
 
 | Module | Paper sections | Mathematical contents |
 | :--- | :--- | :--- |
-| `Papers/arxiv_2301_09205.lean` | All | Re-export umbrella for the eleven formalization modules. |
+| `Papers/arxiv_2301_09205/` | All | Re-export umbrella for the eleven formalization modules. |
 | `Papers/arxiv_2301_09205/Defs.lean` | Sections 2–6 | Shared carriers: reverse-ordered scale preorders `EpsCat` ($(0, 1]^{\mathrm{op}}$) and `UnitScaleCat` ($[0, 1]^{\mathrm{op}}$), bundled `OpenCover` and `UniformDiskCover`, `CommaQualifier`, `IsQualifyingPair`, `IsOrderedQualifyingPair`, `IsPaperQualifyingPair`, `PreRightAdjoint`, `PostRightAdjoint`, `EntanglementEdge`, `RatesCat` ($\mathbb{N} \Rightarrow \mathbb{R}_{\ge 0\infty}$), `NonemptyFinset`, and `EntropyQuiver`. |
 | `Papers/arxiv_2301_09205/ScaleAndCovers.lean` | Sections 2, 6 | Order properties of `EpsCat` and `UnitScaleCat`, capped rescaling functors `timesEps` and `divEps` (Equation `(18)`, Lemma 6.2), open-cover refinement preorder with finite coproducts via cover joins `OpenCover.join`, uniform disk cover functors `iotaUDC`, `grainFunctor`, and `freeUDC`, and non-fullness of $\iota_{\mathrm{UDC}} \circ \mathrm{Free}$ on $[0, 1]$. |
 | `Papers/arxiv_2301_09205/LebesgueAndDiameter.lean` | Sections 2, 6, 7.1 | Assumptions 1–3 (`uniformDiskCover_assumptions`, Lemma 2.1), pointwise right Kan extension realization of `lebesgueFunctor` and pointwise left Kan extension realization of `circumRadFunctor` alongside `diamFunctor` and their factor-of-$2$ comparison (Lemma 2.2), $2.01$-expansion `expandUDC` (Equation `(21)`), and exhaustive sequence `exhaustiveUDC` (Equation `(22)`). |

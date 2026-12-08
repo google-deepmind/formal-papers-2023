@@ -46,7 +46,7 @@ The notes below record minor discrepancies identified in `main.tex` (`arXiv:2312
 
 ## Overview & Module Map
 
-All declarations live in `namespace Papers.arxiv_2312_07455` and are exported through [`Papers/arxiv_2312_07455.lean`](Papers/arxiv_2312_07455/):
+All declarations live in `namespace Papers.arxiv_2312_07455` under [`Papers/arxiv_2312_07455/`](Papers/arxiv_2312_07455/):
 
 - [`Papers/arxiv_2312_07455/Bipartition.lean`](Papers/arxiv_2312_07455/Bipartition.lean) (re-exporting `Bipartition/Tree.lean`, `Bipartition/Network.lean`, `Bipartition/Existence.lean`, and `Bipartition/Grid.lean`):
   - Subvector restrictions, gluing (`subvec`, `glueSubvec`, `splitSubvecEquiv`), the functional tensor forward map (`functionalTensorEval`), and the multidimensional `L^2` Parseval identity (`integral_functionalTensorEval_mul`).

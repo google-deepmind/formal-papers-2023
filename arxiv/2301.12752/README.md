@@ -22,7 +22,7 @@ and evaluates the double integral explicitly in terms of the error function (`Ta
 
 ## Mathematical Scope & Namespace
 
-- **Namespace**: Every declaration is encapsulated inside `namespace Papers.arxiv_2301_12752` and re-exported by [`Papers/arxiv-2301.12752.lean`](Papers/arxiv_2301_12752/).
+- **Namespace**: Every declaration is encapsulated inside `namespace Papers.arxiv_2301_12752` and re-exported by [`Papers/arxiv_2301_12752/`](Papers/arxiv_2301_12752/).
 - **Formalized scope**: Every sound mathematical definition, lemma, proposition, theorem, and corollary in the Abstract, Sections 1.1, 2, 3, 3.1, 3.2, 3.3, Appendix A, and Appendix B of `arXiv:2301.12752v2` is formalized, with `Section 2, Lemma 2.3` disproved under all standing hypotheses and exact repaired formulas proved for the algebraic prefactor and amplitude-duplication discrepancies documented in `## Formalization Notes`. Narrative motivational remarks (the full 3D integro-differential RTE motivation in Section 1.1 Equations (1.1)–(1.8), parabolic refractive-index wave analogies in Section 2 Equations (2.11)–(2.15), qualitative illustration curves in Figures 1–3—where Figure 3 plots the `1/4` exponent prefactor curves `0.16 = (1/4)(0.8)^2` and `0.0625 = (1/4)(0.5)^2` for $\psi_o = 1\text{ W cm}^{-2}$—and multi-dimensional white-noise Dirac-delta remarks) are expository background rather than theorem claims.
 
 ## Module Organization & Source Mapping

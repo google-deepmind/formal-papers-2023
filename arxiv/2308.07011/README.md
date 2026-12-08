@@ -35,7 +35,7 @@ This formalization covers all compiled mathematical definitions, lemmas, theorem
 
 ## Module Map
 
-- `Papers/arxiv-2308.07011.lean`: root export module.
+- `Papers/arxiv_2308_07011/`: root export module.
 - `Papers/arxiv-2308.07011/DerivativeRecurrence.lean`: discrete Painlevé II recurrences, shift bridges, and Lemma 1 (plus converse).
 - `Papers/arxiv-2308.07011/BesselMoments.lean`: Bessel moment recurrence basis, large-order asymptotics, and Periwal–Shevitz unit-circle measure.
 - `Papers/arxiv-2308.07011/UniqueSolution.lean`: Lemma 2, Theorem 1, unshifted $x_0 = \pm 1$ uniqueness, sharpness, and non-vacuity benchmarks.

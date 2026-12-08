@@ -56,7 +56,7 @@ Where Conjecture 5.20 is assumed in Corollary 5.21 and Theorem 5.23, it is model
 
 | Module | Source Reference (`main.tex`) | Content |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2306_17655.lean` | Sections 1–5 | Root umbrella exporting all formalization modules |
+| `Papers/arxiv_2306_17655/` | Sections 1–5 | Root umbrella exporting all formalization modules |
 | `Papers/arxiv_2306_17655/SkewProduct.lean` | Section 2 (lines 139–281) | Admissible hulls, skew-products, autonomous actions, and $\mathbb{Z}$-difference equations |
 | `Papers/arxiv_2306_17655/GroupoidCotranslation.lean` | Section 3 (lines 283–358, 411–517) | Groupoids, cotranslations, inverse cotranslations, and group presentations |
 | `Papers/arxiv_2306_17655/SkewCotranslationEquiv.lean` | Section 3 (lines 360–410) | Correspondence between skew-products and cotranslations (Theorem 3.8 & Remark 3.9) |

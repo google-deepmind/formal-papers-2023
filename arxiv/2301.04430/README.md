@@ -86,7 +86,7 @@ The notes below record the six mathematical statement and proof-step discrepanci
 
 | Module | Contents & Source Sections |
 |:--- |:--- |
-| `Papers/arxiv-2301.04430.lean` | Root module re-exporting all 15 paper modules |
+| `Papers/arxiv_2301_04430/` | Root module re-exporting all 15 paper modules |
 | [`Model.lean`](Papers/arxiv_2301_04430/Model.lean) | Federated objective, monotone norms, coordinatewise inverses, stopping-round calculus, Assumptions 1–5 (`sec:model_setup`, `ass:q_suff_stat`–`ass:markov`, `ass:unique_stationary`) |
 | [`NACFLAndQSGD.lean`](Papers/arxiv_2301_04430/NACFLAndQSGD.lean) | Planar FFW geometry, NAC-FL recurrences, higher-congestion higher-compression monotonicity, QSGD quantizer, AR(1)/BTD processes, Fixed-Bit/Fixed-Error policies (`algo:gradient-based`, `eq:nac-fl-1`, Section 4.1, `eq:scalar_ar`) |
 | [`TypesAndErgodicity.lean`](Papers/arxiv_2301_04430/TypesAndErgodicity.lean) | Empirical/joint/conditional types, Typical Averaging Lemma, convexity reduction to stationary policies, Markov chain Chernoff concentration, stopping-round upper bound (`app:proof_stationary_q`) |

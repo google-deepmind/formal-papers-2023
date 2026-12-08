@@ -72,7 +72,7 @@ It formalizes all compiled mathematical content in `Submission.tex` (`arXiv:2308
 
 | Source Section / Item | Lean Module | Key Declarations (`Papers.arxiv_2308_04331`) |
 |:--- |:--- |:--- |
-| Root umbrella export | [arxiv-2308.04331.lean](Papers/arxiv_2308_04331/) | Re-exports all six submodules |
+| Root umbrella export | [Papers/arxiv_2308_04331/](Papers/arxiv_2308_04331/) | Re-exports all six submodules |
 | Sec. II: Problem formulation & weight (Definition 1) | [WeightBound.lean](Papers/arxiv_2308_04331/WeightBound.lean) | `blockCol`, `encodedSubmatrix`, `workerSupport`, `submatrixWorkers`, `HasHomogeneousWeight`, `HasBoundedWeight`, `IsStragglerResilient`, `isStragglerResilient_of_submatrix_inv` |
 | Sec. III: Prop. 1 & Cor. 1 | [WeightBound.lean](Papers/arxiv_2308_04331/WeightBound.lean) | `optWeight`, `min_weight_lower_bound`, `min_weight_lower_bound_of_homogeneous`, `optWeight_eq_add_one_of_sq_lt`, `ceil_half_le_optWeight_and_le_of_le_sq` |
 | Sec. IV-A1 & IV-A2: Complexity & LCM comparisons | [WeightBound.lean](Papers/arxiv_2308_04331/WeightBound.lean), [PrivateScheme.lean](Papers/arxiv_2308_04331/PrivateScheme.lean) | `one_sub_pow_le_mul`, `optWeight_le_min_add_one`, `optWeight_lt_min_add_one_of_sq`, `blockCol_le_lcm`, `lcm_eq_mul_of_coprime`, `blockCol_lt_lcm_of_pos`, `matrixCondNum`, `worstCaseCondNum`, `matrixCondNum_le_worstCaseCondNum` |

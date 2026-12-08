@@ -22,7 +22,7 @@ All definitions, lemmas, propositions, theorems, and corollaries in the compiled
 
 ## Module Map
 
-- `Papers/arxiv_2307_10465.lean`: Top-level export module re-exporting all submodules below.
+- `Papers/arxiv_2307_10465/`: Top-level export module re-exporting all submodules below.
 - `Papers/arxiv_2307_10465/Defs.lean`: Scoped first-order structures (`Language.ring`, `Language.booleanAlgebra`), idempotent Boolean algebra `IdemBool R`, stalks `Stalk R e`, examples of connected rings (Section 1), Boolean ring operations, one-sorted translation of `L_B` into `L_ring` (Remark `onesort`), stalk isomorphisms (Lemma `localized` and its Corollary), atomic joins (Lemma `vee`), Boolean partitions, `partFormula`, `starFormula`, and Axioms 1–5.
 - `Papers/arxiv_2307_10465/BooleanValues.lean`: Boolean truth value preservation (Lemmas `conjunction`, `negation`, `disjunction`), DNF partition sequences, verification of Axioms 1–5 for products of connected commutative unital rings (including Lemma `axiom5`), and first-order definability and elementary invariance of Axioms 1–5.
 - `Papers/arxiv_2307_10465/FefermanVaught.lean`: Effective uniform Feferman–Vaught reduction (Theorem `FVunital`), canonical elementary embedding `IdemBool R ↪ₑ IdemBool (∏_e R_e)`, Corollary `corFVunital` (`R ≡ ∏_e R_e`), the necessary and sufficient characterization of models of Axioms 1–5, and a non-vacuity witness on `ℕ → ℤ`.

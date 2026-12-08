@@ -63,7 +63,7 @@ are not formalized.
 | [IntervalAnalysis.lean](Papers/arxiv_2308_00431/IntervalAnalysis.lean) | §3.1, §3.2, §4 (`324-333, 370, 499`) | `IntInterval`, `IntInterval.add_sound`, `IntInterval.mulNonneg_sound`, `bitwidthReduction_unsigned`, `bitwidthReduction_signed`, `verilog_add_example_exact`, `standardizeWidth_mul_unsigned`, `standardizeWidth_shl_unsigned` |
 | [Extraction.lean](Papers/arxiv_2308_00431/Extraction.lean) | §3.3, Eqs. (1)–(6) (`374-451, 489-491`) | `EGraph.reachStep_terminates`, `EGraph.mem_lfp_reachStep_iff`, `EGraph.coloring_partition`, `EGraph.sharedClasses_eq_univ_of_same_root`, `EGraph.ilpObjective_le_iff_lex`, `EGraph.ilpObjective_maximizer_lex_optimal`, `EGraph.extractTerm_represents`, `EGraph.extractTerm_eval_eq`, `EGraph.extractTerm_spec_eq_impl_of_same_root`, `EGraph.selected_reaches_root_of_parents`, `EGraph.exists_ilp_maximizer` |
 | [CaseStudy.lean](Papers/arxiv_2308_00431/CaseStudy.lean) | §1, §4, Fig. 1 (`104-148, 482-501`) | `specCircuit`, `implCircuit`, `caseStudy_waterfall_chain`, `caseStudy_expr_equiv`, `caseStudy_verilog_equiv`, `renorm_mul_equiv_general`, `lzc`, `denormal_mantissa_product_nat`, `denormal_mantissa_verilog_equiv`, `nonvacuity_caseStudy_egraph_ilp` |
-| [arxiv-2308.00431.lean](Papers/arxiv_2308_00431/) | Umbrella | Public re-export of all six modules |
+| [Papers/arxiv_2308_00431/](Papers/arxiv_2308_00431/) | Umbrella | Public re-export of all six modules |
 
 ### Upstream Libraries Reused
 

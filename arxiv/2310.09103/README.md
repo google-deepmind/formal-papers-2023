@@ -37,7 +37,7 @@ Lean axioms).
 
 ## Module Structure
 
-- [`Papers/arxiv_2310_09103.lean`](Papers/arxiv_2310_09103/): umbrella module re-exporting all
+- [`Papers/arxiv_2310_09103/`](Papers/arxiv_2310_09103/): umbrella module re-exporting all
   seven paper modules.
 - [`Algorithm.lean`](Papers/arxiv_2310_09103/Algorithm.lean): Section 2.1 and Properties 1–4 of Section 2.2 — least
   positive residue division (`leastPosQuot`, `leastPosRem`, `leastPosDiv_spec`,

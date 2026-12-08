@@ -110,4 +110,4 @@ Lean axioms (with no external megatheorems or conditional hypotheses):
 | `Papers/arxiv_2311_11639/LindbladChannel.lean` | `pauliConjugationCLM`, `splGeneratorCLM`, `splWeight`, `splFactorChannelCLM`, `commute_pauliConjugationCLM`, and `exp_splGeneratorCLM_eq_noncommProd` (Eq. (1)) |
 | `Papers/arxiv_2311_11639/BoundedClique.lean` | `tableOnePauli` (Table 1), `theorem_SIV_vandenBerg2023` (Theorem 1), `exists_nine_pauliStrings_of_colorable_four` and `exists_tableOne_extension_iff_colorable_four` (Theorem 2), `not_exists_nine_pauliStrings_completeGraph`, and `counterexampleGraph` |
 | `Papers/arxiv_2311_11639/FullConnectivity.lean` | Column triples `sigmaX`–`sigmaZ` and `sigma0`–`sigma2` (Eqs. (2)–(3)), divide-and-conquer table (`fullConnectivityBlockTable`, `fullConnectivityPauliStrings`, Figs. 2–3), and `theorem_full_connectivity` (Theorem 3) |
-| `Papers/arxiv_2311_11639.lean` | Top-level umbrella module |
+| `Papers/arxiv_2311_11639/` | Top-level umbrella module |

@@ -166,5 +166,5 @@ standing assumption of Section 2 (`main.tex` lines 143–146).
 | `Papers/arxiv_2301_00283/ErrataCounterexamples.lean` | Concrete $n = 2$ counterexamples for Section 3 display-formula and remark discrepancies |
 | `Papers/arxiv_2301_00283/ScalingLimit.lean` | Theorem 4.1 (`thm:ScalingLimit`) and intermediate Section 4 limit identities |
 | `Papers/arxiv_2301_00283/BiasedChainLimit.lean` | Exact `biasedChain` Jacobi spectrum, $p \neq 1/2$ spectral-gap dichotomy, uniform `[0, 1]` scaling limit, and joint non-vacuity witness |
-| `Papers/arxiv_2301_00283.lean` | Root umbrella export module |
+| `Papers/arxiv_2301_00283/` | Root umbrella export module |
 | `## Formalization Notes` | Compiled-source statement discrepancies and counterexample index |

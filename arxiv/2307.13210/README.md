@@ -143,4 +143,4 @@ verified **under standard Lean axioms** (`propext`, `Classical.choice`, `Quot.so
 | [`WeightedUbiquity.lean`](Papers/arxiv_2307_13210/WeightedUbiquity.lean) | Section 2.3 & Section 3.1 (Proposition 1, dyadic separation) |
 | [`MeasureDichotomy.lean`](Papers/arxiv_2307_13210/MeasureDichotomy.lean) | Section 1.1 & Section 3.2 (Theorem 1, Corollary 1, Borel–Cantelli proof) |
 | [`HausdorffDimension.lean`](Papers/arxiv_2307_13210/HausdorffDimension.lean) | Section 1.1 & Section 3.3 (Covering upper bound, Theorem 2, Theorem 3, Remark, counterexample) |
-| [`../arxiv_2307_13210.lean`](Papers/arxiv_2307_13210/) | Top-level umbrella module exporting the complete `Papers.arxiv_2307_13210` library |
+| [`Papers/arxiv_2307_13210/`](Papers/arxiv_2307_13210/) | Top-level umbrella module exporting the complete `Papers.arxiv_2307_13210` library |

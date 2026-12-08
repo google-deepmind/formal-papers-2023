@@ -203,7 +203,7 @@ Subsection 7.1 post-action risk-sensitive optimality on unreachable states) are 
 ## Module & Section Mapping
 
 All paper-specific declarations live inside `namespace Papers.arxiv_2308_02148` and are exported by
-[`Papers/arxiv_2308_02148.lean`](Papers/arxiv_2308_02148/):
+[`Papers/arxiv_2308_02148/`](Papers/arxiv_2308_02148/):
 
 | Source section (`adps_3.tex`) | Module | Key declarations |
 |:--- |:--- |:--- |

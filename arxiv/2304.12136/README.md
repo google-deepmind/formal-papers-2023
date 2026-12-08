@@ -75,7 +75,7 @@ Rolf J. Lorentzen, *Review of ensemble gradients for robust optimisation*, `arXi
   (see Section 5 of CC BY 4.0 at
   [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
 - **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2304_12136/` and
-  `Papers/arxiv_2304_12136.lean`, together with this `README.md`, are an
+  `Papers/arxiv_2304_12136/`, together with this `README.md`, are an
   AI-generated formalization adapted from the source preprint. Mathematical statements and proofs
   have been translated and verified in Lean 4, with three minor formula discrepancies in Appendices
   A and C documented with counterexamples and repaired statements in `## Formalization Notes`. No endorsement by
@@ -143,7 +143,7 @@ Specifically:
 | §2.3 (`eq:cov_grad`, `eq:ensgrad_lim`) | `Papers/arxiv_2304_12136/MultivariateStein.lean` | `multivariate_stein_lemma_cov`, `multivariate_stein_lemma`, `tendsto_ensembleGrad_eq_integral_grad_ae` |
 | §3.2, §4.1–§4.3 (robust estimator asymptotics) | `Papers/arxiv_2304_12136/RobustAsymptotics.lean` | `tendsto_plainEnOptGrad_ae`, `tendsto_fragileGrad_ae`, `tendsto_pairedGrad_ae`, `tendsto_stosagGrad_ae` |
 | Fig. 1, §7 (analytical benchmarks) | `Papers/arxiv_2304_12136/Benchmarks.lean` | `rastriginObjective_nonneg`, `rastriginObjective_eq_zero_iff`, `hermiteTestLoss`, `plainEnOptGrad_hermiteTestLoss_zero`, `stosagGrad_hermiteTestLoss_one_fullRank`, `pairedGrad_hermiteTestLoss_one_fullRank`, `robustObjective_hermiteTestLoss_two_eq_fragile_add_const`, `fragileGrad_hermiteTestLoss_two_eq_plainEnOptGrad` |
-| Umbrella | `Papers/arxiv_2304_12136.lean` | Re-exports all modules above |
+| Umbrella | `Papers/arxiv_2304_12136/` | Re-exports all modules above |
 
 ## Building
 

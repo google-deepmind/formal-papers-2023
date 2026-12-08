@@ -28,7 +28,7 @@ Lean 4 formalization of Arpan Kanrar and Wolfgang Rump, *"Involutive Yang-Baxter
 | §3 Frobenius actions & Huppert V.8.3 / V.8.17 | [`FrobeniusAction.lean`](Papers/arxiv_2312_06691/FrobeniusAction.lean) | `IsFrobeniusAction`, `IsFrobeniusGroup`, `IsFrobeniusAction.kernel`, `IsFrobeniusAction.kernel_isComplement'_stabilizer`, `IsFrobeniusAction.existsUnique_fixedPoint_of_isComplement'` |
 | §3 Odd dihedral models & Example 2 | [`DihedralModels.lean`](Papers/arxiv_2312_06691/DihedralModels.lean) | `isFrobeniusGroup_dihedralGroup`, `DihedralReflections`, `reflConjEquivOfStabilizer`, `natCard_eq_two_mul_or_isFrobeniusAction_of_mulEquiv_dihedralGroup`, `Example2Carrier`, `DihedralRegularCycleSet` |
 | §3 Thm. 1, coverings, Prop. 4, Thm. 2, Remark | [`MainResults.lean`](Papers/arxiv_2312_06691/MainResults.lean) | `not_isFrobeniusAction_permGroup`, `IsCycleSetCovering`, `fundamentalGroup`, `UniversalCoveringCycleSet`, `isCycleSetCovering_universalCoveringProj`, `isFrobeniusGroup_dihedralGroup_of_odd`, `natCard_eq_two_mul_of_dihedral_indecomposable`, `RamirezVendraminQuestion316` |
-| Barrel export | [`../arxiv-2312.06691.lean`](Papers/arxiv_2312_06691/) | Re-exports all eight submodules in `namespace Papers.arxiv_2312_06691` |
+| Barrel export | [`Papers/arxiv_2312_06691/`](Papers/arxiv_2312_06691/) | Re-exports all eight submodules in `namespace Papers.arxiv_2312_06691` |
 
 ## Formalization Notes
 

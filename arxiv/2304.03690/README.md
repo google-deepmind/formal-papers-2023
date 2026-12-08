@@ -37,7 +37,7 @@ $hp$-HDG Frameworks for Friedrichs' PDE systems"* (`arXiv:2304.03690v1`, 2023-04
 
 | Module | Paper Section(s) | Main Contents |
 | :--- | :--- | :--- |
-| [Papers/arxiv_2304_03690.lean](Papers/arxiv_2304_03690/) | All | Root umbrella re-exporting all 17 modules |
+| [Papers/arxiv_2304_03690/](Papers/arxiv_2304_03690/) | All | Root umbrella re-exporting all 17 modules |
 | [SpectralSplitting.lean](Papers/arxiv_2304_03690/SpectralSplitting.lean) | Sec. 3.3, 5; App. B | `CFC.abs` spectral splitting, `JointlyInjectiveCol`, `d = 3` `(F1.c)` counterexample, closed-form elliptic & convection-diffusion `\|A\|` |
 | [ReducedGodunovFlux.lean](Papers/arxiv_2304_03690/ReducedGodunovFlux.lean) | Sec. 3.3.2; App. B | Godunov flux reduction under `(F.1)`/`(F.2)`, Schur Gram invertibility, `σ*` elimination, `eq:flux5` fix |
 | [FriedrichsSystem.lean](Papers/arxiv_2304_03690/FriedrichsSystem.lean) | Sec. 2, 3, 5 | `OneFieldFriedrichs`, `TwoFieldFriedrichs`, `(A.1)–(A.6)`, `(A4.a)–(A4.b)` + literal erratum, `(M.1)–(M.2)` admissibility |

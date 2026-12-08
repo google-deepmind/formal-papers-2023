@@ -22,7 +22,7 @@ preservation, and fixed-point / return-chain analysis.
 ## Module Structure
 
 All declarations live inside `namespace Papers.arxiv_2312_03369` and are exported via
-`Papers/arxiv_2312_03369.lean`:
+`Papers/arxiv_2312_03369/`:
 
 | Module | Contents |
 | --- | --- |

@@ -40,7 +40,7 @@ Two typographical notes and one proof-range boundary note in the compiled LaTeX 
 
 | Module | Source Correspondence (`arXiv:2310.04544v1`) | Main Declarations |
 | :--- | :--- | :--- |
-| [`Papers/arxiv-2310.04544.lean`](Papers/arxiv_2310_04544/) | Top-level entry point | Re-exports all paper modules |
+| [`Papers/arxiv_2310_04544/`](Papers/arxiv_2310_04544/) | Top-level entry point | Re-exports all paper modules |
 | [`Papers/arxiv-2310.04544/Defs.lean`](Papers/arxiv_2310_04544/Defs.lean) | eqs. (1.1)–(1.11), eq. (2.1), eqs. (2.3)–(2.6), eq. (3.6) | `zetaZeroCountBox`, `zetaZeroCountUpper`, `isUpperDensityExponentBound_iff`, `densityExponent` (`A(σ)`), `densityExponentEta` (`B(η)`), `lindelofMu` (`μ(α)`), `lindelofHypothesis_iff_lindelofMu_half`, `lindelofMu_one`, `lindelofMu_alphaSeq_le`, `uSeq` (`u_ℓ(η)`), `vSeq` (`v_ℓ(η)`), `uSeq_le`, `vSeq_le`, `mollifierPoly`, `mollifierCoeff` |
 | [`Papers/arxiv-2310.04544/PerronContour.lean`](Papers/arxiv_2310_04544/PerronContour.lean) | eq. (3.2), eqs. (3.5)–(3.6) | `iterDivCount_le_rpow`, `sum_iterDivCount_sq_div_le`, `norm_sum_Ioc_cpow_neg_le_of_ge`, `perronWeightedSum`, `perronWeightedSum_natCast` |
 | [`Papers/arxiv-2310.04544/PerronShift.lean`](Papers/arxiv_2310_04544/PerronShift.lean) | Section 3 (Perron kernel Mellin transform) | `logPerronKernel`, `exists_entire_logPerronKernel`, `mellin_logPerronKernel_cpow_neg` |

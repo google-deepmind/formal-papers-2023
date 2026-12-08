@@ -160,7 +160,7 @@ lake build
 
 | Module | Contents & Source Correspondence (`arXiv:2307.15985`) |
 |---|---|
-| [`Papers/arxiv-2307.15985.lean`](Papers/arxiv_2307_15985/) | Umbrella module re-exporting all eight paper leaves. |
+| [`Papers/arxiv_2307_15985/`](Papers/arxiv_2307_15985/) | Umbrella module re-exporting all eight paper leaves. |
 | [`Papers/arxiv-2307.15985/LatticePaths.lean`](Papers/arxiv_2307_15985/LatticePaths.lean) | Generalized Dyck paths `NLP`, `UHDPath`, `GRP`, Callan's bijection (Lemma 21, Figure 1, Example 23), odd-height peak blocks, and `riordanDyckEquiv` (Lemma 24, `riordanDyck_example_four_two`). |
 | [`Papers/arxiv-2307.15985/PathBijections.lean`](Papers/arxiv_2307_15985/PathBijections.lean) | Odd-peak subset interleaving (Lemma 27), odd-length splitting (Lemma 30), and the two-row SYT–Dyck bijection (Remark 20). |
 | [`Papers/arxiv-2307.15985/Defs.lean`](Papers/arxiv_2307_15985/Defs.lean) | Normalized immanants, Chan--Lam coefficients `alpha` / `twoRowAlpha`, tree expansions (Lemma 3, Equation (5)), zero-row dimension (Remark 6), hook closed forms, and branching (Lemma 4). |

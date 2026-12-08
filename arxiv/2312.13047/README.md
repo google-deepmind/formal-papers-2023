@@ -4,7 +4,7 @@
 
 Complete Lean 4 formalization of **Wojciech Bielas, Mateusz Kula, and Szymon Plewik**, *"On compact subsets of the reals"*, `arXiv:2312.13047v1` (`math.GN`, submitted 20 December 2023).
 
-All definitions, intermediate lemmas, propositions, theorems, corollaries, counterexamples, and non-vacuity witnesses are proved with zero `sorry` under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) inside `namespace Papers.arxiv_2312_13047` and exported via `Papers/arxiv-2312.13047.lean`.
+All definitions, intermediate lemmas, propositions, theorems, corollaries, counterexamples, and non-vacuity witnesses are proved with zero `sorry` under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) inside `namespace Papers.arxiv_2312_13047` and exported via `Papers/arxiv_2312_13047/`.
 
 ## Formalization Notes
 

@@ -170,7 +170,7 @@ line-search/scaling operators, and global minimum proofs for Section 3:
 | `Papers/arxiv_2308_09556/LyapunovConditions.lean` | Theorem 2.1 (`130-210`), Corollary 2.1 (`213-263`), Remark 1 (`225-232`) | `approxLeastSquaresObj_eq_frobenius`, `isBestQuadApprox_iff_isNscSystem`, `isUnscaledBestQuadApprox_iff_isNscSystem`, `isNscSystem_of_lyapunovEq`, `exists_isNscSystem_iff_exists_lyapunov`, `cor_nsc_unique_step`, `cor_nsc_existsUnique_step`, `exists_trustRegion_minimizer_of_nonneg`, `exists_trustRegion_minimizer`, `exists_trustRegion_bestQuadApprox_of_lyapunov` |
 | `Papers/arxiv_2308_09556/ConsistencyAndRastrigin.lean` | Theorem 2.2 & Remarks (`275-366`), Theorem 2.3 (`370-475`) | `integrable_quadGradResidual_of_secondMoment`, `quadGradResidual_self_le_sq`, `quadGradResidual_affine_lower_bound`, `consistency_of_con`, `argmin_sameSecondDeriv_iff_eq_firstDeriv`, `scaledMeasure_multivariateGaussian_zero`, `integral_sin_mul_sin_multivariateGaussian`, `rastrigin_residual_bound_sharp`, `rastrigin_residual_bound` |
 | `Papers/arxiv_2308_09556/WitnessesAndErrata.lean` | Sec. 3 minima (`483, 560, 571-604, 659`), concrete instances, formalization-note counterexamples | `levyFun_nonneg`, `levyFun_one`, `salomonFun_nonneg`, `salomonFun_zero`, `rcigarFunWith_nonneg`, `rcigarFun_nonneg`, `isMinOn_exp1Objective_zero`, `thm_nsc_cor_nsc_witness_fin2`, `thm_lanc_witness_fin2`, `thm_resb_witness_fin2`, `erratum_*` |
-| `Papers/arxiv_2308_09556.lean` | Public umbrella | Re-exports all four submodules |
+| `Papers/arxiv_2308_09556/` | Public umbrella | Re-exports all four submodules |
 
 ## Verification
 

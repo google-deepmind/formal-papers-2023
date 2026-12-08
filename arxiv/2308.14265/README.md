@@ -18,7 +18,7 @@ None.
 - **Source**: [https://arxiv.org/abs/2308.14265](https://arxiv.org/abs/2308.14265) (`arXiv:2308.14265v1`, submitted 2023-08-27; arXiv `math.OC`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); full legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2308_14265.lean` and `Papers/arxiv_2308_14265/*.lean`) and companion `README.md` is an AI-generated mathematical formalization adapted from `arXiv:2308.14265v1`.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2308_14265/` and `Papers/arxiv_2308_14265/*.lean`) and companion `README.md` is an AI-generated mathematical formalization adapted from `arXiv:2308.14265v1`.
 - **Non-Endorsement Notice**: No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Mathematical Scope
@@ -40,7 +40,7 @@ All definitions and theorems are formalized and proved in **standard Lean axioms
 
 | Paper Section (`arXiv:2308.14265v1`) | Lean Module | Key Declarations |
 |:--- |:--- |:--- |
-| Umbrella export | `Papers/arxiv_2308_14265.lean` | Re-exports all eight modules below |
+| Umbrella export | `Papers/arxiv_2308_14265/` | Re-exports all eight modules below |
 | §II-B Definitions II.1–II.2 (CVaR, worst-case CVaR, stochastic minimax) | `Papers/arxiv_2308_14265/WorstCaseCVaR.lean` | `erealCvarObj`, `erealCVaR`, `cvar`, `erealWcCVaR`, `wcCVaR`, `HasQuadGrowth`, `erealWcCVaR_eq_iInf_iSup`, `wcCVaR_eq_sInf_sSup` |
 | §II-B & §III Moment matrices & quadratic moment–SDP duality (`\eqref{eq:Ome}`, `\eqref{eq:omega_w}`, Lemma II.4) | `Papers/arxiv_2308_14265/MomentMatrixDuality.lean` | `homogVec`, `secondMomentMatrix`, `mem_meanCovAmbiguitySet_iff_secondMomentMatrix`, `integral_homogVec_mul_iid_eq`, `quadLoss`, `IsQuadCVaRSDPFeasible`, `sSup_integral_max_quadLoss_eq_sInf_sdp`, `sSup_integral_max_inner_sub_eq` |
 | §II-B Proposition II.3, Remark II.8, §III `\eqref{eq:sys}`, §IV Definition IV.1 | `Papers/arxiv_2308_14265/RiskCBFCore.lean` | `wcCVaR_add_le`, `wcCVaR_const_mul`, `wcCVaR_mono`, `wcCVaR_add_const`, `isCoherentRiskMeasure_quadGrowthWcCVaR`, `vecWcCVaR`, `controlAffineStep`, `IsRiskCBFAdmissible`, `IsRiskAwareCBF`, `IsPolyRiskCBFAdmissible` |

@@ -16,7 +16,7 @@ The concluding paragraph of Section 4 (`ProjectiveActions.tex:603–605`) discus
 
 ## Module Map
 
-All paper declarations live in `namespace Papers.arxiv_2303_17794` and are exported by `Papers/arxiv-2303.17794.lean`:
+All paper declarations live in `namespace Papers.arxiv_2303_17794` under `Papers/arxiv_2303_17794/`:
 
 | Module | Contents | Source correspondence |
 | :--- | :--- | :--- |

@@ -27,7 +27,7 @@ discussion rather than formal mathematical claims.
 
 ## Module Structure
 
-- `Papers/arxiv_2310_02022.lean` — Root re-export umbrella (`Papers.arxiv_2310_02022`).
+- `Papers/arxiv_2310_02022/` — Root re-export umbrella (`Papers.arxiv_2310_02022`).
 - `Papers/arxiv_2310_02022/Defs.lean` — Fixed-length binary fingerprints (`Fingerprint fl := Cslib.BitString fl`), pointwise submask order `F₁ ≤ F₂`, bitwise join centroids `listCentroid`, `BallTree`, `BallTree.CentroidInvariant`, and `BallTree.IsCompleteOfDepth`.
 - `Papers/arxiv_2310_02022/Split.lean` — Algorithm 4 (`SplitFingerprints`), imbalance objective `| |ℱ| - 2k |`, optimal coordinate selection `bestSplitBit` via `List.argmin`, `takeLastElements` / `dropLastElements`, exact partition conservation, `⌊n/2⌋` / `⌈n/2⌉` balance, and left-subtree pruning lemmas.
 - `Papers/arxiv_2310_02022/Tree.lean` — Algorithm 3 (`BuildTree`) and Algorithm 1 (`FindInSubtree`), complete-tree depth/leaf/node counts (`2^(d-1)` leaves, `2^d - 1` nodes), pairwise-disjoint leaf partitions, balanced leaf cardinality bounds `[⌊n / 2^(d-1)⌋, ⌈n / 2^(d-1)⌉]`, exact subtree search correctness, and quantitative pruning bounds.

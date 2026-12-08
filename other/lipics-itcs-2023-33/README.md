@@ -16,7 +16,7 @@ Lean 4 (`v4.36.0`) formalization of Arkadev Chattopadhyay, Nikhil S. Mande, Swag
 
 ## Formalized Results
 
-All public declarations live in `namespace Papers.lipics_itcs_2023_33` and are exported via `Papers/lipics_itcs_2023_33.lean`:
+All public declarations live in `namespace Papers.lipics_itcs_2023_33` under `Papers/lipics_itcs_2023_33/`:
 
 | Paper Item | Lean Declaration(s) | Module |
 | :--- | :--- | :--- |

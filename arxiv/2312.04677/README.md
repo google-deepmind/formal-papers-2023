@@ -22,7 +22,7 @@ All theorems and polynomial-quotient constructions are stated on canonical `Math
 
 ## Module Map
 
-All declarations live inside `namespace Papers.arxiv_2312_04677` and are exported by `Papers/arxiv_2312_04677.lean`.
+All declarations live inside `namespace Papers.arxiv_2312_04677` under `Papers/arxiv_2312_04677/`.
 
 | Module | Contents | Paper correspondence |
 | :--- | :--- | :--- |

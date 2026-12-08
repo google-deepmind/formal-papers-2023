@@ -43,7 +43,7 @@ Lean 4 formalization of Balázs Bursics and Péter Komjáth, *"A coloring of the
 
 ## Module Structure
 
-- `Papers/arxiv_2302_12215.lean` — root import module for `Papers.arxiv_2302_12215`.
+- `Papers/arxiv_2302_12215/` — root import module for `Papers.arxiv_2302_12215`.
 - `Papers/arxiv_2302_12215/PlaneGeometry.lean` — planar lines, positive-radius circles, `planarCurves`, pairwise intersection bounds ($\lvert e_1 \cap e_2 \rvert \le 2$), and continuum cardinality bounds.
 - `Papers/arxiv_2302_12215/TriangleThales.lean` — `IsRightTriangle`, `ArePerpLines`, `perpLineThrough`, `thalesCircle`, `AreAntipodalOn`, `antipodalPoint`, and `circumcircleOfTriple` with Thales and converse theorems.
 - `Papers/arxiv_2302_12215/SkolemDecomposition.lean` — continuous $\omega_1$-filtration `PlanarSkolemDecomposition` with closure properties (1)--(5), birth-stage ordinals, Claim 2, and successor-stage intersection bounds.

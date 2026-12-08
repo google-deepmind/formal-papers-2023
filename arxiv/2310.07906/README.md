@@ -20,7 +20,7 @@ All declarations live strictly in `namespace Papers.arxiv_2310_07906` and reuse 
 
 | Module | Contents |
 |:--- |:--- |
-| [Papers/arxiv_2310_07906.lean](Papers/arxiv_2310_07906/) | Root export umbrella re-exporting all eight modules |
+| [Papers/arxiv_2310_07906/](Papers/arxiv_2310_07906/) | Root export umbrella re-exporting all eight modules |
 | [FTISS.lean](Papers/arxiv_2310_07906/FTISS.lean) | Section 2: `GKL` class `IsGeneralClassKL`, `L^∞_loc` norms `IsLocallyEssBounded`/`essSupNorm`, Carathéodory ODEs `IsCaratheodorySol`, FTISS & FTISS Lyapunov functions (`ftiss_of_ftissLyapunov`, Lemma 2.1) |
 | [Leibniz.lean](Papers/arxiv_2310_07906/Leibniz.lean) | Intrinsic moving-interval Leibniz differentiation rule and continuity on moving slabs (`movingSlab`, `movingOpen`, `hasDerivAt_moving_intervalIntegral`, `hasDerivAt_moving_intervalIntegral_Ici`) |
 | [Model.lean](Papers/arxiv_2310_07906/Model.lean) | Section 3: physical bundle `TCLParams`, Table 1 bundle `table1TCLParams`, drifts, deadband admissibility `(U)`, forced-switch flux `(G1)`–`(G3)`, regularity `(F1)`–`(F3)`, PDEs, BCs, Remark 3.1 (`satisfiesFluxBCs_iff_satisfiesDerivBCs`), total power |

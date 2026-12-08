@@ -34,7 +34,7 @@ All mathematical definitions, boundary value problems, variational formulations,
 | Section 4, Appendix B | [`RadialSolutions.lean`](Papers/arxiv_2302_10457/RadialSolutions.lean) | Radial operators, Bessel/Laurent ODE bases, non-vanishing of $g_1, g_2, \zeta^\varepsilon$, closed-form cylindrical solutions, and uniqueness |
 | Section 3.2.2, Appendix A.2, Section 5 | [`AsymptoticConvergence.lean`](Papers/arxiv_2302_10457/AsymptoticConvergence.lean) | Meridian spaces $L^2_\alpha, H^1_1, V^1_{1,\Gamma^m}$, Remark 1 axis null-trace, Remark 2 conjugation symmetry, operators $C_0, C_1, \mathrm{B}_0$, Table 1 bounds, and $O(\varepsilon)/O(\varepsilon^2)$ convergence rates |
 | Appendix A.1–A.3 | [`MultiscaleExpansion.lean`](Papers/arxiv_2302_10457/MultiscaleExpansion.lean) | Exact tubular coordinate expansions of $\mathrm{D}$ and $\mathrm{B}$, $\delta$-scaled expansion with $R_\delta$, interface recurrence coefficient checks, and cylindrical Hankel-ray boundary-layer validation |
-| Top-level module | [`../arxiv-2302.10457.lean`](Papers/arxiv_2302_10457/) | Public re-export of all paper modules inside `namespace Papers.arxiv_2302_10457` |
+| Top-level module | [`Papers/arxiv_2302_10457/`](Papers/arxiv_2302_10457/) | Public re-export of all paper modules inside `namespace Papers.arxiv_2302_10457` |
 | Supporting theory | [`PaperLib/Analysis/SpecialFunctions/ModifiedBessel/HankelRay.lean`](https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Analysis/SpecialFunctions/ModifiedBessel/HankelRay.lean) | Complex Lommel Wronskian, scaled radial modified Bessel ODE basis, and second-order Hankel ray asymptotics |
 
 ## Formalization Notes

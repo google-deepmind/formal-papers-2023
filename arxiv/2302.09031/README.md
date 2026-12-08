@@ -74,7 +74,7 @@ Notes on explicit mathematical scope (documented in Lean docstrings and `## Form
 
 | Module | Compiled Source Scope | Key Declarations |
 |:--- |:--- |:--- |
-| [Papers/arxiv_2302_09031.lean](Papers/arxiv_2302_09031/) | Umbrella re-export (`arXiv:2302.09031v2`) | Public imports of all 8 leaf modules |
+| [Papers/arxiv_2302_09031/](Papers/arxiv_2302_09031/) | Umbrella re-export (`arXiv:2302.09031v2`) | Public imports of all 8 leaf modules |
 | [BaseExtension.lean](Papers/arxiv_2302_09031/BaseExtension.lean) | Sec. 2 (`L452–589`), Fig. 1, Sec. 3 (`L659–690`) | `BaseRule`, `Base`, `BaseDeriv`, `BValid`, `BConseq`, `Valid`, `NJDeriv`, `FlatteningData`, `baseN`, `bValid_iff_bValid_flat_of_baseN_subset`, `Valid.of_njProvable`, `njProvable_of_valid` |
 | [ConsequenceRelations.lean](Papers/arxiv_2302_09031/ConsequenceRelations.lean) | Sec. 4 (`L1182–1261`), Appendix A (`L2232–2305`) | `KripkeOmega`, `terminalPresheaf`, `kripkeOmegaOrderIsoSubfunctorOne`, `IsFinitaryConseqRel`, `generatedFinitaryConseq_max`, `IsInfinitaryConseqRel`, `maxInfinitaryConseq_max` |
 | [WorldCategory.lean](Papers/arxiv_2302_09031/WorldCategory.lean) | Sec. 3 (`L710–858`), Sec. 4 (`L1269–1300`) | `BaseCtx`, `BaseCtx.instCategory`, `presheafRightAdjointObjEquiv`, `deltaAtomsAdjunction`, `ExtWorldCat`, `ExtWorldCtxCat`, `semObj`, `CatValid`, `CatBValid` |

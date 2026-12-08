@@ -187,7 +187,7 @@ hypotheses, together with the amended theorem proved in Lean 4.
   https://creativecommons.org/licenses/by/4.0/legalcode
 - **Disclaimer of Warranties**: The original work is licensed without warranties of any kind, as set
   forth in Section 5 of CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2310_02762.lean` and
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2310_02762/` and
   `Papers/arxiv_2310_02762/*.lean`) together with `README.md` are an AI-generated
   formalization adapted from the preprint `arXiv:2310.02762v1`, translating its definitions,
   theorems, and proofs into Lean 4 and documenting statement discrepancies encountered during
@@ -236,7 +236,7 @@ compiling counterexamples and amended statements in `## Formalization Notes`.
 
 | Paper Section (`arXiv:2310.02762v1`) | Module | Key Declarations |
 |:--- |:--- |:--- |
-| Umbrella re-export | `Papers/arxiv_2310_02762.lean` | Re-exports all four paper modules below |
+| Umbrella re-export | `Papers/arxiv_2310_02762/` | Re-exports all four paper modules below |
 | Section 1 (Introduction) & Section 2 ($m$-Hurwitz type poly-Bernoulli numbers) + Eq. `(5.1)` carrier | `Papers/arxiv_2310_02762/MHurwitzNumbers.lean` | `Papers.arxiv_2310_02762.hurwitzPolyBernoulli`, `Papers.arxiv_2310_02762.hasSum_hurwitzPolyBernoulli_div_factorial`, `Papers.arxiv_2310_02762.hasSum_hurwitzPolyBernoulli_one_div_factorial`, `Papers.arxiv_2310_02762.hurwitzPolyBernoulliPoly`, `Papers.arxiv_2310_02762.mHurwitzPolyBernoulli`, `Papers.arxiv_2310_02762.mHurwitzPolyBernoulli_eq_sum_signedStirlingFirst`, `Papers.arxiv_2310_02762.mHurwitzPolyBernoulliSeries_eq`, `Papers.arxiv_2310_02762.hasSum_mHurwitzPolyBernoulli_div_factorial`, `Papers.arxiv_2310_02762.mHurwitzPolyBernoulli_succ_left`, `Papers.arxiv_2310_02762.mHurwitzPolyBernoulli_one_succ_one`, `Papers.arxiv_2310_02762.mHurwitzPolyBernoulliPoly`, `Papers.arxiv_2310_02762.mHurwitzPolyBernoulliEval` |
 | Section 3 (The $m$-Stirling numbers of the second kind) | `Papers/arxiv_2310_02762/MStirlingNumbers.lean` | `Papers.arxiv_2310_02762.mStirlingSecond`, `Papers.arxiv_2310_02762.mStirlingSecond_eq_sum_ascPochhammer`, `Papers.arxiv_2310_02762.mStirlingSecondSeries_eq`, `Papers.arxiv_2310_02762.hasSum_mStirlingSecond_div_factorial`, `Papers.arxiv_2310_02762.mStirlingSecond_eq_sum_weightedStirlingSecond`, `Papers.arxiv_2310_02762.mStirlingSecond_eq_sum_signedStirlingFirst_mul_stirlingSecond`, `Papers.arxiv_2310_02762.mStirlingSecond_succ_left`, `Papers.arxiv_2310_02762.weightedMStirlingSecond`, `Papers.arxiv_2310_02762.weightedMStirlingSecond_succ_left`, `Papers.arxiv_2310_02762.mStirlingSecond_eq_sum_stanleyCompatCount` |
 | Section 4 ($m$-Hurwitz type poly-Bernoulli numbers with negative upper indices) | `Papers/arxiv_2310_02762/NegativeIndices.lean` | `Papers.arxiv_2310_02762.hurwitzPolyBernoulli_neg_natCast_eq_sum`, `Papers.arxiv_2310_02762.mHurwitzPolyBernoulli_neg_natCast_eq_sum`, `Papers.arxiv_2310_02762.mHurwitzPolyBernoulli_neg_natCast_succ_left`, `Papers.arxiv_2310_02762.mHurwitzPolyBernoulli_neg_natCast_zero_left`, `Papers.arxiv_2310_02762.hurwitzPolyBernoulli_neg_natCast_one_symm`, `Papers.arxiv_2310_02762.mHurwitzPolyBernoulli_neg_natCast_zero_right_one_symm` |

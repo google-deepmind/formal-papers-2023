@@ -4,7 +4,7 @@
 
 - **Authors**: Gladwin James V., Thomas Xavier, Nicy Sebastian
 - **Preprint**: `arXiv:2303.05060v1` (`stat.ME`, `math.ST`, `stat.TH`, 2023)
-- **Root Module**: `Papers.arxiv_2303_05060` (`Papers/arxiv_2303_05060.lean`)
+- **Root Module**: `Papers.arxiv_2303_05060` (`Papers/arxiv_2303_05060/`)
 - **Axioms**: Verified under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
 ## Scope & Mathematical Content
@@ -35,7 +35,7 @@ Section 4 of `arXiv:2303.05060v1` presents Monte Carlo simulation tables and an 
 
 | File | Description |
 | --- | --- |
-| `Papers/arxiv_2303_05060.lean` | Umbrella module re-exporting all formalization submodules |
+| `Papers/arxiv_2303_05060/` | Umbrella module re-exporting all formalization submodules |
 | `Papers/arxiv_2303_05060/Distribution.lean` | Pathway densities, $\mathrm{PGE\text{-}1}$ density/CDF/survival/hazard, canonical probability measure, and exponential specializations |
 | `Papers/arxiv_2303_05060/Properties.lean` | Moment generating function series, likelihood-ratio and stochastic ordering, and stress-strength reliability $R$ |
 | `Papers/arxiv_2303_05060/Estimation.lean` | Joint likelihood, log-likelihood, first-order score functions, and closed-form conditional MLEs |

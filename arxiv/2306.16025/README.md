@@ -97,7 +97,7 @@ $$\left\lfloor \frac{\lfloor \log_k (n / T) \rfloor}{4} \right\rfloor -
 - **Disclaimer of Warranties**: The original paper is licensed without warranties of any kind, as
   set forth in Section 5 (*Disclaimer of Warranties and Limitation of Liability*) of the CC BY 4.0
   legal code (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2306_16025.lean` and
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2306_16025/` and
   `Papers/arxiv_2306_16025/*.lean`) together with `README.md` constitute an
   AI-generated formalization adapted from `arXiv:2306.16025v1` by translating and formalizing its
   definitions, lemmas, cited background results, and main theorem in Lean 4. No endorsement by, or
@@ -126,7 +126,7 @@ is formalized unconditionally under standard Lean axioms only (`propext`, `Class
 | Section 1 (`line 70`): Yang–Chen coprime nonexistence & $(1, k)$ existence | `Papers/arxiv_2306_16025/Lemmas.lean` | `Papers.arxiv_2306_16025.not_exists_weightedRepCount_eq_compl_of_coprime`, `Papers.arxiv_2306_16025.yangChenMem`, `Papers.arxiv_2306_16025.yangChenSet`, `Papers.arxiv_2306_16025.yangChenSet_weightedRepCount_eq_compl`, `Papers.arxiv_2306_16025.exists_weightedRepCount_one_eq_compl` |
 | Section 2, Lemma 2.1 & Lemma 2.2 | `Papers/arxiv_2306_16025/Lemmas.lean` | `Papers.arxiv_2306_16025.forall_weightedRepCount_one_eq_compl_iff`, `Papers.arxiv_2306_16025.charNat_add_charNat_div_eq_one`, `Papers.arxiv_2306_16025.charNat_pow_mul_add_of_weightedRepCount_eq`, `Papers.arxiv_2306_16025.Icc_pow_mul_subset_or_subset_compl`, `Papers.arxiv_2306_16025.union_Icc_pow_mul_subset_or_subset_compl`, `Papers.arxiv_2306_16025.ncard_inter_pair_eq_one` |
 | Section 1 (`Problem 1`, `Theorem A`, `Theorem 1.1`) & Section 3 (equations `(3.1)`–`(3.9)`) | `Papers/arxiv_2306_16025/LowerBound.lean` | `Papers.arxiv_2306_16025.pow_log_mul_le_and_lt`, `Papers.arxiv_2306_16025.log_div_pow_add_one_add_eq`, `Papers.arxiv_2306_16025.disjoint_Icc_pow_mul_div_of_odd_lt`, `Papers.arxiv_2306_16025.sub_le_log_mul_add_one_of_le_mod_add`, `Papers.arxiv_2306_16025.natLog_sub_le_two_mul_weightedRepCount`, `Papers.arxiv_2306_16025.exists_pos_mul_log_le_weightedRepCount`, `Papers.arxiv_2306_16025.isBigO_log_weightedRepCount`, `Papers.arxiv_2306_16025.tendsto_weightedRepCount_atTop`, `Papers.arxiv_2306_16025.eventually_one_le_weightedRepCount` |
-| Umbrella re-export | `Papers/arxiv_2306_16025.lean` | Re-exports `Defs`, `Lemmas`, and `LowerBound` |
+| Umbrella re-export | `Papers/arxiv_2306_16025/` | Re-exports `Defs`, `Lemmas`, and `LowerBound` |
 
 ## Principal Formalized Statements
 

@@ -90,7 +90,7 @@ lines 1–618, excluding uncompiled draft material inside `\begin{comment}...\en
   [legal code](https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: This formalization is provided as-is without warranties (see
   Section 5 of the CC BY 4.0 license).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2309_07711.lean` and
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2309_07711/` and
   `Papers/arxiv_2309_07711/*.lean`) and companion documentation (`README.md`) are an
   AI-generated formalization adapted from the source preprint.
 - **Non-Endorsement**: Neither the original authors nor arXiv endorse or approve this adaptation.

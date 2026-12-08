@@ -34,7 +34,7 @@ axioms; see [Formalization Notes](#formalization-notes). Section 5 is a prose-on
 ## Module Structure
 
 All declarations live in `namespace Papers.arxiv_2303_06287` and are re-exported by the
-umbrella module `Papers/arxiv_2303_06287.lean`:
+umbrella module `Papers/arxiv_2303_06287/`:
 
 | Module | Paper Section | Key Formalized Results |
 | :--- | :--- | :--- |

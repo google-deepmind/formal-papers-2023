@@ -37,7 +37,7 @@ Formal record of mathematical discrepancies identified in `ARXIV.tex` (Carole Be
 
 ## Module Map & Source Correspondence
 
-All declarations live in `namespace Papers.arxiv_2303_17266` and are re-exported by [`Papers/arxiv_2303_17266.lean`](Papers/arxiv_2303_17266/).
+All declarations live in `namespace Papers.arxiv_2303_17266` under [`Papers/arxiv_2303_17266/`](Papers/arxiv_2303_17266/).
 
 | Module | Source Reference (`ARXIV.tex`) | Main Declarations |
 | --- | --- | --- |

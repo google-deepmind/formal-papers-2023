@@ -113,7 +113,7 @@ Lean counterexamples and sharp repaired theorems in `## Formalization Notes`.
 
 ## Module Map
 
-- [`Papers/arxiv_2310_12466.lean`](Papers/arxiv_2310_12466/): Root umbrella re-exporting all
+- [`Papers/arxiv_2310_12466/`](Papers/arxiv_2310_12466/): Root umbrella re-exporting all
   paper modules.
 - [`Defs.lean`](Papers/arxiv_2310_12466/Defs.lean): Extension parameter `mParam`, additive and multiplicative polynomial
   families `addPoly` and `mulPoly`, piecewise evaluation formulas, degrees and non-affinity,

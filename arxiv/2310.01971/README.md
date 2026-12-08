@@ -98,9 +98,9 @@ This repository formalizes the mathematical definitions, lemmas, propositions, a
 - `PaperLib/Optimization/VariationalAnalysis/LorentzSubdiff.lean` (`PaperLib.Optimization.VariationalAnalysis.LorentzSubdiff`): Bouligand and Clarke generalized Jacobians of Euclidean Lorentz cone metric projections across all six cone regions, symmetry and spectral bounds $[0, 1]$, and canonical selection `canonicalNegProjJacobian`.
 - Also imports existing canonical leaves `PaperLib.Optimization.Conic.LorentzJordan`, `PaperLib.Optimization.NonlinearProgramming.SecondOrder`, `PaperLib.Optimization.VariationalAnalysis.TangentConeCalculus`, and `PaperLib.Optimization.VariationalAnalysis.ClarkeJacobian`.
 
-### Paper Modules (`Papers/arxiv_2310_01971.lean` & `Papers/arxiv_2310_01971/`)
+### Paper Modules (`Papers/arxiv_2310_01971/` & `Papers/arxiv_2310_01971/`)
 
-1. `Papers/arxiv_2310_01971.lean`: Root module re-exporting all 12 paper modules with CC BY 4.0 attribution.
+1. `Papers/arxiv_2310_01971/`: Root module re-exporting all 12 paper modules with CC BY 4.0 attribution.
 2. `Papers/arxiv_2310_01971/Problem.lean`: `SocpProblem`, `IsC2`, `IsFeasible`, `IsLocalMin`, active-set partition (`zeroActiveSet`, `bdPosActiveSet`, `intActiveSet`), Lagrangian/gradients/Hessians, $\sigma$-term, feasibility measure $Q$, KKT, Robinson CQ, critical cone/subspace, BSONC, WSONC, WCR, and WCR–inner semicontinuity (Lemma 4.2).
 3. `Papers/arxiv_2310_01971/SequentialOptimality.lean`: `IsAKKT`, `IsStrictAKKTSeqAt`, `IsCAKKT`, CAKKT $\implies$ AKKT, `akkt2Matrix`, `IsAKKT2`, `IsCAKKT2`, and CAKKT2 $\implies$ AKKT2.
 4. `Papers/arxiv_2310_01971/LojasiewiczAndInequality.lean`: Generalized Łojasiewicz inequality (`HasGeneralizedLojasiewiczAt`), multiplier decay (Lemma 4.5), Assumption 4.6 (`HasLojasiewiczOrBoundedBoundaryMult`), and Lemma 4.7 (both Schur-complement unconditional and exact paper-parameter versions).

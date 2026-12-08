@@ -70,4 +70,4 @@ All line references below are to the compiled LaTeX source `main.tex` (`arXiv:23
 - `Papers/arxiv_2302_04145/TheoremOneTwo.lean`: Section 3 (Cases I–IV, Theorem 1.1, $n = -12$ repair, and Section 3 counterexamples).
 - `Papers/arxiv_2302_04145/TheoremOneThree.lean`: Section 4 (Cases I–IV, Theorem 1.2, and Section 4 counterexamples).
 - `Papers/arxiv_2302_04145/ConcludingRemarks.lean`: Section 5 ($d = 2N$ reductions, Examples 1–4, exponent-parity counterexamples, exceptional sets, $\mathbb{Z}[\sqrt{10}]$ classification, Question 5.1, and printed-$S_4$ counterexample).
-- `Papers/arxiv_2302_04145.lean`: top-level umbrella module re-exporting `Defs`, `TheoremOneTwo`, `TheoremOneThree`, and `ConcludingRemarks`.
+- `Papers/arxiv_2302_04145/`: top-level umbrella module re-exporting `Defs`, `TheoremOneTwo`, `TheoremOneThree`, and `ConcludingRemarks`.

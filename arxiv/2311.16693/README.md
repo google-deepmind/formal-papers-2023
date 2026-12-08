@@ -4,7 +4,7 @@
 
 **Authors:** Ashlyn Maria Mathai, Mahesh Kumar
 **Source:** [arXiv:2311.16693v1](https://arxiv.org/abs/2311.16693) (`main.tex`)
-**Lean Entrypoint:** [`Papers/arxiv_2311_16693.lean`](Papers/arxiv_2311_16693/)
+**Lean Entrypoint:** [`Papers/arxiv_2311_16693/`](Papers/arxiv_2311_16693/)
 **Verification Status:** Lean 4 (`v4.36.0`, `module` system), verified using standard axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`s and zero external `megatheorem`s.
 
 ## Formalization Notes
@@ -133,7 +133,7 @@ The notes below record mathematical discrepancies found in the compiled text of 
 - **Copyright Notice:** Copyright © 2023 Ashlyn Maria Mathai, Mahesh Kumar (retained under the Creative Commons license below).
 - **Source License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`, canonical URL: `https://creativecommons.org/licenses/by/4.0/`, legalcode: `https://creativecommons.org/licenses/by/4.0/legalcode`).
 - **Disclaimer of Warranties:** Provided without warranties of any kind (see Section 5 of CC BY 4.0).
-- **Modification / Adaptation Notice:** This Lean 4 formalization (`Papers/arxiv_2311_16693.lean` and all modules under `Papers/arxiv_2311_16693/`), together with `README.md`, is an AI-generated adapted work formalizing and proving the mathematics of `arXiv:2311.16693v1`, including explicit statement repairs where recorded in `## Formalization Notes`.
+- **Modification / Adaptation Notice:** This Lean 4 formalization (`Papers/arxiv_2311_16693/` and all modules under `Papers/arxiv_2311_16693/`), together with `README.md`, is an AI-generated adapted work formalizing and proving the mathematics of `arXiv:2311.16693v1`, including explicit statement repairs where recorded in `## Formalization Notes`.
 - **Non-Endorsement:** Neither the original authors nor their institutions sponsor or grant endorsement to this formalization.
 
 ## Mathematical Scope
@@ -154,7 +154,7 @@ This formalization covers all formal definitions, likelihoods, Bayes estimators,
 
 | Source Section / Content | Lean Module | Key Declarations |
 |:--- |:--- |:--- |
-| Root module export | [`Papers/arxiv_2311_16693.lean`](Papers/arxiv_2311_16693/) | Re-exports all 7 submodules |
+| Root module export | [`Papers/arxiv_2311_16693/`](Papers/arxiv_2311_16693/) | Re-exports all 7 submodules |
 | Sec. 1–2: Exponential lifetime, Type-I HCS, likelihood & MLE (Eqs. (1)–(4)) | [`HybridCensoring.lean`](Papers/arxiv_2311_16693/HybridCensoring.lean) | `exponentialPDFReal_inv_eq`, `hybridTerminationTime`, `hybridFailureCount`, `hybridTotalTimeOnTest`, `hybridExpLikelihood`, `hybridExpCondMLE_eq_cases`, `hybridExpLikelihood_lt_at_condMLE` |
 | Sec. 2: SEL & Linex Bayes estimators, $\chi^2$ bridge, Lindley approx. (Eqs. (5)–(14)) | [`BayesianEstimators.lean`](Papers/arxiv_2311_16693/BayesianEstimators.lean) | `sqErrorLoss`, `selBayesEstimate_le_sqErrorLoss`, `conjugate_inverseGamma_exp_likelihood`, `inverseGammaMeasure_chiSquared_bridge`, `selHybridEstimate`, `linexLoss`, `linexBayesEstimate_optimal`, `lindley_exp_neg_approx_formula` |
 | Sec. 3.1: Childs et al. exact PDF, normalization, moments (Eqs. (16)–(18)) | [`ChildsExactMoments.lean`](Papers/arxiv_2311_16693/ChildsExactMoments.lean) | `childsGammaKernel`, `childsShift`, `childsCoeff`, `childsTerm3Coeff`, `childsMlePDF`, `childsMleMean`, `childsMleSecondMoment`, `childsMleVar`, `integral_childsMlePDF_eq_one` |

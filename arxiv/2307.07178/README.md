@@ -43,7 +43,7 @@ All mathematical definitions, lemmas, theorems, corollaries, PDE/numerical-schem
 | Section 2.3, Section 3 Def. 2, Section 4.1 line 472, Section 5 line 701 | `Papers/arxiv_2307_07178/NonlinearObservability.lean` | `IsNonlinearOrbitUpTo`, `AreNonlinearEpsIndistinguishable`, `empiricalObsGramian`, `posSemidef_empiricalObsGramian`, `empiricalObsGramian_linear_univ_eq`, `empiricalObsRadius`, `empiricalPredictabilityRadius`, `empiricalObsRadius_eq_of_decoupled`, `IsEffectiveSubspace`, `IsEffectiveRegion`, `OutperformsWorstIndistinguishable`, `IsInadequateEstimator` |
 | Section 3–4 | `Papers/arxiv_2307_07178/BurgersDiscretization.lean` | `burgersResidualU`, `burgersResidualV`, `burgersNominalProfile`, `burgersFourierInit`, `fabricatedBoundary`, `sinusoidalBoundary`, `tanhBoundary`, `squareGridRegion`, `card_burgersEffectiveRegion50`, `posDef_implicitDiffusionMatrix`, `burgersSemiImplicitStep`, `burgersPeriodicStep_shiftGrid`, `stackedWindowObs`, `surrogateDAZeroANN`, `tsunamiSurrogateZeroANN`, `lipschitzWith_ann_realize_tanh` |
 | Section 5 | `Papers/arxiv_2307_07178/TsunamiPrediction.lean` | `shallowWaterMassResidual`, `shallowWaterMomentumResidual`, `tsunamiSeabed`, `tsunamiLeftDepth`, `tsunamiLeftVelocity`, `tsunamiLeftDepth_pos`, `tsunami_benchmark_grid_and_sensor_identities`, `shallowWaterFlux`, `shallowWaterLaxFriedrichsStep`, `shallowWaterLaxFriedrichsStep_eq_stencil`, `sum_Icc_shallowWaterLaxFriedrichsStep_fst`, `tsunamiPredictabilityRadius` |
-| Umbrella export | `Papers/arxiv_2307_07178.lean` | Re-exports all four modules in `namespace Papers.arxiv_2307_07178` |
+| Umbrella export | `Papers/arxiv_2307_07178/` | Re-exports all four modules in `namespace Papers.arxiv_2307_07178` |
 
 ## Formalization Notes & Notes
 

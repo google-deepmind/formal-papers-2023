@@ -92,7 +92,7 @@ Where compiled statements or proof steps in `arXiv:2306.10281v1` require correct
 
 | Module | Content | Source correspondence |
 |---|---|---|
-| `Papers/arxiv_2306_10281.lean` | Umbrella `public import` re-exporting all 17 paper modules | Full paper |
+| `Papers/arxiv_2306_10281/` | Umbrella `public import` re-exporting all 17 paper modules | Full paper |
 | `Papers/arxiv_2306_10281/Defs.lean` | Solution sets `sol`, Boole–Shannon synthesis `formulaOfSet`, `IsApproxEst`, `satSampleOracle`, `IsSatOracle`, adaptive `DetQueryCounter` and `RandQueryCounter`, `IsSatSampleApproxCounter`, `IsSatOracleApproxCounter` | Sections 1–2 |
 | `Papers/arxiv_2306_10281/YaoMinimax.lean` | Yao's minimax principle for finite/PMF tables (`yao_minimax_pmf`, `yao_minimax_finite_table`) and exact $2^n$-query counter witness (`exists_exact_queryCounter`) | Section 2 |
 | `Papers/arxiv_2306_10281/OracleReduction.lean` | Query deduplication `DetQueryCounter.dedup` and simulation reduction from $\mathsf{SAT}$-oracle counters to $\mathsf{SAT\textrm{-}Sample}$ counters (`exists_satSampleCounter_of_satOracleCounter`) | Section 1.1 / Reduction |

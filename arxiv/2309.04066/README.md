@@ -186,7 +186,7 @@ expansion carriers from `Mathlib`, `TauCeti`, and `PaperLib`.
 
 ## Module Map
 
-- [Papers/arxiv_2309_04066.lean](Papers/arxiv_2309_04066/) — Umbrella entry point re-exporting all
+- [Papers/arxiv_2309_04066/](Papers/arxiv_2309_04066/) — Umbrella entry point re-exporting all
   paper modules.
 - [Defs.lean](Papers/arxiv_2309_04066/Defs.lean) — Standing algebraic setup $F = \mathbb{Q}(\sqrt{d})$, $K = F(\sqrt{-p})$,
   roots of unity $\mu_K = \{\pm 1\}$ (`torsionOrder_K_eq_two`), relative conjugation `conjKF`, and

@@ -29,7 +29,7 @@ All definitions, propositions, remarks, theorems, and corollaries of `arXiv:2305
   - Complete proofs of the real eigenvalue counts (with algebraic multiplicity) for general and symmetric real matrices across all `24` classes: `descartesQ_one`–`descartesQ_five` and `descartesP_one`–`descartesP_five`, `descartesR_one`–`descartesR_six` and `descartesN_one`–`descartesN_six` in [`Eigenvalues.lean`](Papers/arxiv_2305_08861/Eigenvalues.lean), and `descartesQR_one`–`descartesQR_six` and `descartesPN_one`–`descartesPN_six` in [`EigenvaluesQR.lean`](Papers/arxiv_2305_08861/EigenvaluesQR.lean).
 - **Intended-Domain Non-Vacuity Witnesses** — [`Papers/arxiv_2305_08861/Witnesses.lean`](Papers/arxiv_2305_08861/Witnesses.lean):
   - Unconditional non-degenerate (`Fin 1`, `Fin 2`, and `Fin 3`) real matrix witnesses inhabiting all `24` matrix classes (`exists_witness_p_family`–`exists_witness_qr_family`), Remark `\label{obs1}` (1) inverse duality (`exists_witness_obs1_inv`), strict class separations (`exists_witness_q_not_p`–`exists_witness_symm_almostQR_not_almostPN`), symmetric joint-hypothesis witnesses (`exists_witness_descartesP`–`exists_witness_descartesQR`), both `0`- and `2`-eigenvalue disjunctive branches (`exists_witness_descartesR_almost_branches`, `exists_witness_descartesQR_almost_branches`), and literal-wording counterexamples (`exists_counterexample_literal_p0_def`, `exists_counterexample_literal_n0_def`, `exists_counterexample_literal_qr_def`).
-- **Root Export** — [`Papers/arxiv_2305_08861.lean`](Papers/arxiv_2305_08861/).
+- **Root Export** — [`Papers/arxiv_2305_08861/`](Papers/arxiv_2305_08861/).
 
 ## Formalization Notes
 

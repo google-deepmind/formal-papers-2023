@@ -76,7 +76,7 @@ vector-valued kernel regression*, `arXiv:2309.07779v5`
 
 ## Module Overview
 
-- `Papers/arxiv_2309_07779.lean` — Top-level entry point importing all ten paper modules.
+- `Papers/arxiv_2309_07779/` — Top-level entry point importing all ten paper modules.
 - `Papers/arxiv_2309_07779/Defs.lean` — Feature map `R : Ω → Y →L[ℝ] V`, adjoint evaluation
   `evalFeature`, operator kernel `opKernel`, pointwise rank operator `pointCovOp`, canonical
   `RKHS ℝ (FeatureRKHS R) Ω Y` instance (line 263), orthogonal-complement reduction

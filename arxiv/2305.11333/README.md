@@ -17,7 +17,7 @@ subsequence* (`arXiv:2305.11333v1`).
   https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY
   4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2305_11333.lean` and
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2305_11333/` and
   `Papers/arxiv_2305_11333/*.lean`) and this `README.md` file are an AI-generated mathematical
   formalization adapted from the `arXiv:2305.11333v1` preprint. No endorsement by or affiliation
   with the original authors or copyright holders is implied.

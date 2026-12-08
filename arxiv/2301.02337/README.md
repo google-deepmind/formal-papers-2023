@@ -30,7 +30,7 @@ This formalization covers all definitions, preliminary lemmas (**Lemmas 2.1–2.
 
 ### Paper Modules (`Papers/arxiv_2301_02337/`)
 
-- `Papers/arxiv_2301_02337.lean`: Top-level umbrella module re-exporting all modules of the formalization.
+- `Papers/arxiv_2301_02337/`: Top-level umbrella module re-exporting all modules of the formalization.
 - `Papers/arxiv_2301_02337/Preliminaries.lean`: Formalizes Section 2 (*Preliminaries*, Lemmas 2.1–2.4):
   - **Lemma 2.1**: `exists_isPiSylowizer_inf_eq`, `exists_isPiSylowizer_inf_eq_of_le`, plus subgroup/normal-subgroup sylowizer restriction lemmas (`isPiSylowizer_of_isHallPiSubgroup_of_isPiNumber_index`, `isPiSylowizer_inf_subgroupOf_of_isPiNumber_relIndex`, `isPiSylowizer_inf_normal_of_isPiNumber_index`).
   - **Lemma 2.2**: `isPiSylowizer_iff_le_and_map_quotient`, `isPiSylowizer_iff_le_and_sup_map_quotient`, `isPiSylowizer_comap_quotient_iff`, and `isPiSylowizer_comap_quotient_iff_map`.

@@ -16,7 +16,7 @@ Complete Lean 4 formalization of Kei Uchizawa and Haruki Abe, *"Exponential Lowe
 
 ## Module Overview
 
-- `Papers/lipics_mfcs_2023_85.lean` — root export module.
+- `Papers/lipics_mfcs_2023_85/` — root export module.
 - `Papers/lipics_mfcs_2023_85/Defs.lean` — two-part threshold circuits on `Cslib.Circuits.Circuit WeightedThreshold.signature (2 * n) 1`, communication matrices via `Cslib.Communication.communicationMatrix`, `CD_n`, `EQ_n`, `DISJ_{n,k}`, selective neural sets, piecewise decompositions, silent ranges, `b`-bit discretizers, discretized circuits, `sigmoid`, and `relu`.
 - `Papers/lipics_mfcs_2023_85/MatrixRank.lean` — matrix rank subadditivity and Hadamard-product submultiplicativity (Fact 1), exact rank of `DISJ_{n,k}` (Theorem 4), counterexample and exact rank `2^n - 1` of `CD_n` (Corollary 5), and exact rank `2^n` of `EQ_n`.
 - `Papers/lipics_mfcs_2023_85/LowerBound.lean` — conjunction matrix rank bound (Claim 7), sharp level-wise inclusion-exclusion formula (Claim 8), general field rank-energy-depth bound and `F_2` specialization (Theorem 1 / Theorem 6), and exponential lower bounds for `CD_n` and `EQ_n` (Corollaries 9 and 10).

@@ -114,7 +114,7 @@ Foundational concepts (`Set.IsAsymptoticAddBasisOfOrder`, `Set.IsMinimalAsymptot
 
 | File | Mathematical content |
 |:--- |:--- |
-| [`Papers/arxiv-2301.11148.lean`](Papers/arxiv_2301_11148/) | Top-level module re-exporting the paper modules |
+| [`Papers/arxiv_2301_11148/`](Papers/arxiv_2301_11148/) | Top-level module re-exporting the paper modules |
 | [`Lemmas.lean`](Papers/arxiv_2301_11148/Lemmas.lean) | Lemma 2.1 covering criterion, Lemma 2.2 dyadic modular carry decomposition (amended statement + Note 1 disproof), and Remark 1.4 ceiling base-`2` logarithm characterizations |
 | [`BinarySums.lean`](Papers/arxiv_2301_11148/BinarySums.lean) | Parity characterizations of `Set.binaryPowerBasis`, decidability-free truncated dyadic sums `binaryTruncSum`, and binary complement summand rigidity |
 | [`BalancedPrefixTheorem.lean`](Papers/arxiv_2301_11148/BalancedPrefixTheorem.lean) | Theorem 1.2 (simultaneous prefix-balance criterion in `ℕ` and `ℤ` forms) and deductions of Theorem D, Theorem A, and Theorem C |

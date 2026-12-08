@@ -44,7 +44,7 @@ All definitions and theorems are formulated directly on canonical `Mathlib` and 
 | Section 4 (, , , –, `\eqref{LimitCase_BestPossibility}`) | [SmoothClasses.lean](Papers/arxiv_2301_02017/SmoothClasses.lean) | `lemma_estimate_integral_psi`, `theorem2_M`, `theorem2_M_asymptotic`, `cor00`, `cor3`, `cor4`, `cor5`, `limitCase_bestPossibility` |
 | Section 5 | [LebesgueInequalities.lean](Papers/arxiv_2301_02017/LebesgueInequalities.lean) | `corollary_r_gt_one`, `corollary_r_eq_one`, `theorem_lebesgue_inequality_M`, `corollary_r_lt_one`, `corollary_Dq` |
 | Source discrepancy counterexamples | [Errata.lean](Papers/arxiv_2301_02017/Errata.lean) | `erratum_theorem2_eq_counterexample`, `erratum_lebesgue_M_swapped_counterexample` |
-| Export root | [arxiv-2301.02017.lean](Papers/arxiv_2301_02017/) | Public re-export of all paper modules |
+| Export root | [Papers/arxiv_2301_02017/](Papers/arxiv_2301_02017/) | Public re-export of all paper modules |
 
 ## Building & Checking
 

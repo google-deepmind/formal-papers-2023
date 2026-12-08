@@ -72,7 +72,7 @@ This formalization covers Sections 1–5 of `orl_main.tex` in real Hilbert space
 
 | Source Section | Lean Module | Key Declarations |
 |:--- |:--- |:--- |
-| Umbrella | `Papers/arxiv-2305.05009.lean` | Re-exports all four paper modules |
+| Umbrella | `Papers/arxiv_2305_05009/` | Re-exports all four paper modules |
 | Sections 1–2 | `Papers/arxiv-2305.05009/PLagrangian.lean` | `IsKKTPoint`, `isKKTPoint_iff_metricProj`, `extended_isMinOn_iff`, `rhoParam`, `pLagrangian`, `zHat`, `reducedPLagrangian`, `lambdaHat`, `isMinOn_pLagrangian_z`, `isMaxOn_reducedPLagrangian_lam`, `gradient_pLagrangian_x`, `gradient_pLagrangian_mu_at_zHat` |
 | Section 3 (Lemma 1) | `Papers/arxiv-2305.05009/Algorithm.lean` | `approxPLagrangian`, `isMinOn_approxPLagrangian_iff_metricProj`, `PLagState`, `gammaStep`, `pLagStep`, `pLagIter`, `xIter_succ_eq`, `muIter_succ_eq`, `norm_muIter_le`, `isBounded_range_muIter` |
 | Section 4 (Lemmas 2–5, Theorems 1–2) | `Papers/arxiv-2305.05009/Convergence.lean` | `lipschitzOnWith_grad_pLagrangian`, `pLagrangian_descent`, `norm_muIter_succ_sub_sq_le`, `norm_lamIter_succ_sub_sq_le`, `norm_muIter_succ_sub_lam_sq_eq`, `pLagrangian_sufficient_decrease`, `pLagrangian_tendsto_and_bounded`, `pLagrangian_tendsto_and_bounded_of_isBounded`, `summable_and_tendsto_norm_iter_succ_sub_zero`, `thm_sub_convergence`, `thm_sub_convergence_of_zBound`, `thm_sub_convergence_of_isBounded`, `thm_sub_convergence_of_zBound_of_isBounded`, `limitPoint_isKKTPoint_iff` |

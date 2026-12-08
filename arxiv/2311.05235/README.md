@@ -28,7 +28,7 @@ Rather than assuming strict associativity and unit constraints, the formalizatio
 
 | Module | Contents |
 |:--- |:--- |
-| [`Papers/arxiv_2311_05235.lean`](Papers/arxiv_2311_05235/) | Top-level re-export of all paper modules |
+| [`Papers/arxiv_2311_05235/`](Papers/arxiv_2311_05235/) | Top-level re-export of all paper modules |
 | [`Basic.lean`](Papers/arxiv_2311_05235/Basic.lean) | Braided Hopf objects, `coopHopfObj`, `IsModAlgebra`, `IsModCoalgebra`, Theorem `th.interest`, Schauenburg's braiding involution, finite objects, and dual-isomorphism compatibility |
 | [`Defs.lean`](Papers/arxiv_2311_05235/Defs.lean) | `HopfBrace`, `SHopfBrace`, `CocHopfBrace`, `CocHopfBraceFinite`, `BraceTriple`, `CocBraceTriple`, `BraceTripleFinite`, `CocBraceTripleFinite` |
 | [`HopfBraces.lean`](Papers/arxiv_2311_05235/HopfBraces.lean) | Structural Hopf brace identities (`η₁ = η₂`, `μ₂`, `Γ_{H₁}` module algebra, antipode identities), `s`-Hopf brace properties, and `CocHopfBrace C ⥤ SHopfBrace C` |

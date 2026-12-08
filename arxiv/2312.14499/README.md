@@ -53,7 +53,7 @@ The following discrepancies in `main.tex` (`arXiv:2312.14499v2`) were identified
 
 ## Module Map
 
-- [Papers/arxiv_2312_14499.lean](Papers/arxiv_2312_14499/): Public root module re-exporting all formalization components.
+- [Papers/arxiv_2312_14499/](Papers/arxiv_2312_14499/): Public root module re-exporting all formalization components.
 - [Papers/arxiv_2312_14499/Defs.lean](Papers/arxiv_2312_14499/Defs.lean): Quadratic forms $v^{\mathsf{T}} A v$, isotropic random vectors ($\mathbb{E}[v v^{\mathsf{T}}] = I_d$), Rademacher and standard Gaussian probe vectors, coordinate partial derivatives, Hessians, fourth-order derivative tensors, the biharmonic operator $\Delta^2 u = \Delta(\Delta u)$, PINN and HTE residual losses, SDGD probes, fourth-order tensor-vector products (TVPs), gPINN losses, and exact benchmark solutions.
 - [Papers/arxiv_2312_14499/ParabolicHTE.lean](Papers/arxiv_2312_14499/ParabolicHTE.lean):
   - Hutchinson trace identity `IsIsotropicProbe.integral_quadForm_eq_trace` and Monte Carlo unbiasedness `hteTraceEst_unbiased`.

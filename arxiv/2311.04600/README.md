@@ -68,7 +68,7 @@ Four statement discrepancies in the compiled TeX of `arXiv:2311.04600v3` (indica
 
 | Module | Summary |
 |:--- |:--- |
-| [`Papers/arxiv-2311.04600.lean`](Papers/arxiv_2311_04600/) | Top-level umbrella importing all 8 submodules |
+| [`Papers/arxiv_2311_04600/`](Papers/arxiv_2311_04600/) | Top-level umbrella importing all 8 submodules |
 | [`Defs.lean`](Papers/arxiv_2311_04600/Defs.lean) | USV embedding, `shannonDataRate`, `usvMeasure`, `kappaMap`, `clampedKappaMap`, `timeSharingOp`, `inclusionOp`, `SatisfiesWMVI`, `alcorTuple`, `alcor_coordinatewise_decoupling`, and constants `alcorA`, `alcorMuBar`, `alcorQ` |
 | [`WassersteinLipschitz.lean`](Papers/arxiv_2311_04600/WassersteinLipschitz.lean) | Product Bernoulli measure properties (`usvMeasure_eq_map_pi_bernoulli`, `integral_usvMeasure_coord`), 1-Wasserstein Lipschitz bound (`wassersteinEDist_usvMeasure_le`), `kappaMap_lipschitzOn`, and Lemma `lem:sufficientAss` (`timeSharingOp_lipschitzOn`, `exists_c_timeSharingOp_lipschitzOn`, `timeSharingOp_clamped_lipschitz`) |
 | [`OneStepBounds.lean`](Papers/arxiv_2311_04600/OneStepBounds.lean) | Young's inequality (`norm_sub_sq_le_young`), pointwise and conditional one-step inner product bounds (`lem:onestep_bounding`), `L²` closure and filtration adaptedness (`alcor_stronglyMeasurable_and_memLp`), minibatch variance reduction (`minibatch_variance_bound`, `eq:minibatchvar`), and intermediate bounds (`eq:onestep`, `eq:u:1`, `eq:u:2`, `eq:onestep_lastterm`, `eq:lyapunov_lastterm`) |

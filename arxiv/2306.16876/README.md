@@ -86,7 +86,7 @@ Two arithmetic and indexing steps in this derivation affect the displayed right-
 - **Source**: https://arxiv.org/abs/2306.16876v2 (`arXiv:2306.16876v2`, submitted 2023-06-29; `math.NA`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), https://creativecommons.org/licenses/by/4.0/ (full legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The original paper is licensed without warranties of any kind, as set forth in Section 5 (Disclaimer of Warranties and Limitation of Liability) of the CC BY 4.0 license (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv-2306.16876/`, `Papers/arxiv-2306.16876.lean`, and the accompanying documentation (`README.md`) constitute an AI-generated formalization adapted from `arXiv:2306.16876v1`, translating the mathematical definitions, statements, and proofs into Lean 4 and repairing one statement discrepancy in the Section 7 error-bound formula. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv-2306.16876/`, `Papers/arxiv_2306_16876/`, and the accompanying documentation (`README.md`) constitute an AI-generated formalization adapted from `arXiv:2306.16876v1`, translating the mathematical definitions, statements, and proofs into Lean 4 and repairing one statement discrepancy in the Section 7 error-bound formula. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 
@@ -144,4 +144,4 @@ postulates:
 | Sections 6 & 8 Schemes (`main.tex:501–603, 838–905`) | `Papers/arxiv-2306.16876/WaveletSchemes.lean` | `waveletResidual`, `waveletResidual_eq_singularDiffOp_sub`, `IsCollocationIVPSolution`, `IsTauIVPSolution`, `IsGalerkinSolution`, `isCollocationIVPSolution_ex3`, `isTauIVPSolution_ex3`, `isGalerkinSolution_ex3`, `exp_waveletApprox_ex4`, `exp_waveletApprox_ex5` |
 | Section 7 Tail & Cosine Estimates (`main.tex:673–760`) | `Papers/arxiv-2306.16876/TailEstimates.lean` | `tsum_le_integral_Ioi_of_antitoneOn`, `integral_Ioi_inv_sq_sub_one_sq`, `paperLiteralErrorNumerator_neg`, `abs_integral_dyadicCosPoint_mul_cos_le` |
 | Section 7 Convergence & Error Bounds (`main.tex:605–764`) | `Papers/arxiv-2306.16876/Convergence.lean` | `vietaLucasWaveletHilbertBasis`, `hasSum_vietaLucasWaveletLp_nat`, `tendstoUniformlyOn_truncatedWaveletSeries`, `gt_paperDoublyExpErrorBound_cubicBenchmark`, `norm_sub_truncatedWaveletSeriesLp_lt` |
-| Umbrella Export | `Papers/arxiv-2306.16876.lean` | Re-exports all seven modules |
+| Umbrella Export | `Papers/arxiv_2306_16876/` | Re-exports all seven modules |

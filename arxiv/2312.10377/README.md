@@ -47,7 +47,7 @@ Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero extra axi
 
 ## Module Overview
 
-- [`Papers/arxiv_2312_10377.lean`](Papers/arxiv_2312_10377/): Root module exporting all paper
+- [`Papers/arxiv_2312_10377/`](Papers/arxiv_2312_10377/): Root module exporting all paper
   submodules.
 - [`Defs.lean`](Papers/arxiv_2312_10377/Defs.lean): Gap words (`IsGapWord`, `gapWordSet`, `GapWordVertex`), gap-word
   induced subgraphs `subSimplifiedDeBruijnGraph` ($S_m(n, k)$) of

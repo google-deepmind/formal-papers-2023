@@ -41,7 +41,7 @@ Statement and proof-step discrepancies observed while formalizing compiled `main
 * **Source**: <https://arxiv.org/abs/2301.07217> (`arXiv:2301.07217v1`, `math.FA`, 2023-01-17)
 * **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) — <https://creativecommons.org/licenses/by/4.0/> (legalcode: <https://creativecommons.org/licenses/by/4.0/legalcode>)
 * **Disclaimer of Warranties**: Provided without warranties (see Section 5 of CC BY 4.0 at <https://creativecommons.org/licenses/by/4.0/legalcode>).
-* **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2301_07217.lean`, `Papers/arxiv_2301_07217/*.lean`, and `README.md`) is an AI-generated adapted work translating and formalizing the mathematical definitions, examples, statements, and proofs of the source preprint in Lean 4 (including statement repairs documented in `## Formalization Notes`). No endorsement by or affiliation with the original authors or copyright holders is implied.
+* **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2301_07217/`, `Papers/arxiv_2301_07217/*.lean`, and `README.md`) is an AI-generated adapted work translating and formalizing the mathematical definitions, examples, statements, and proofs of the source preprint in Lean 4 (including statement repairs documented in `## Formalization Notes`). No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope & Mathematical Conventions
 
@@ -57,4 +57,4 @@ Statement and proof-step discrepancies observed while formalizing compiled `main
 | Section 2 (`L142–493`) | `Papers/arxiv_2301_07217/IntegralOperatorFrame.lean` | Integral operator Bessel/frame/tight/Parseval predicates (Def 2.1, ), `R_T`/`R_T^*`/`S_T`, Theorems 2.3, 2.4, Def 2.5, Theorem 2.7 (+ L430 exponent formalization note), Def 2.8, Theorem 2.9 |
 | Section 2 Examples (`L162–237`, `L329–412`) | `Papers/arxiv_2301_07217/Examples.lean` | Diagonal `2×2` complex matrix Hilbert `C*`-module `DiagMat2`, Lebesgue measure on `[0, 1]` (`measureIcc01`), Example 2.2 frame (`1/4, 1/3`), Example 2.6 dual frame (`3, 4`) + Bochner duality identity, Theorem 2.3 & 2.9 non-vacuity witnesses |
 | Section 3 (`L495–587`) | `Papers/arxiv_2301_07217/Perturbation.lean` | `IsPositivelyConfined`, Note 3 (Theorem 3.1 `A / ‖K‖` vs `A / ‖K‖²`) counterexample and amended Theorem 3.1, Theorem 3.2 in `C*`-spectral order, non-degenerate `DiagMat2` witnesses |
-| Umbrella | `Papers/arxiv_2301_07217.lean` | Public re-export of all paper modules |
+| Umbrella | `Papers/arxiv_2301_07217/` | Public re-export of all paper modules |

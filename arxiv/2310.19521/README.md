@@ -33,7 +33,7 @@ extra axioms.
 
 | Module | Paper Section(s) | Key Formalized Results |
 |---|---|---|
-| `Papers/arxiv_2310_19521.lean` | Umbrella | Re-exports all 10 submodules |
+| `Papers/arxiv_2310_19521/` | Umbrella | Re-exports all 10 submodules |
 | `Papers/arxiv_2310_19521/Defs.lean` | Sec. 2–5.1, App. A–C | Shared definitions (`lagrangePoly`, `genDiffMatrix`, `calDMatrix`, `calLMatrix`, `blockL1D`, `IsDGSEM1DSolution`, `IsDGSEM2DSolution`, `IsDGSEM3DSolution`, `graphViscosity2D/3D`, `graphViscosityMinCoeff`, `blockL2D/2D0/2Dv`, `blockL3D/3D0/3Dv`, `linearScalingLimiter`) |
 | `Papers/arxiv_2310_19521/LagrangeDiff.lean` | Sec. 2.2, 3.2, 4.1, App. A, C.1 | `gllDiffMatrix_pow_succ_eq_zero`, `calDMatrix_eq_inv`, `rank_gllDiffMatrix`, `genDiffMatrix_last_last_pos`, `sum_weight_mul_genDiffMatrix`, `gll_sbp_entry`, `isNonsingularMMatrix_iff_semi_positive`, `isNonsingularMMatrix_of_strictlyRowDiagDominant`, `diffMatrix2D_pow_eq_zero`, `inv_one_sub_diffMatrix2D`, `diffMatrix3D_pow_eq_zero` |
 | `Papers/arxiv_2310_19521/OneDimMP.lean` | Sec. 3.1, 3.3, 5.1 | `discrete_entropy_ineq_1D`, `existsUnique_isDGSEM1DSolution`, `positivity_implies_mp_1D`, `cellAvg1D_linear_system`, `cellAvg1D_matrix_isNonsingularMMatrix`, `exists_lambda_min_mpp`, `dgsem1D_cellAvg_mp`, `exists_lambda_min_dgsem1D_cellAvg_mp`, `satisfiesStrictMPPCond_one`, `satisfiesMPPCond_two_iff`, `hyperbolic_system_roe_decouple`, `dgsem1D_geometric_source_positivity`, `dgsem1D_dirichlet_cellAvg_mp`, `linearScalingLimiter_preserves_avg`, `linearScalingLimiter_mem_Icc` |

@@ -66,7 +66,7 @@ Statement discrepancies and boundary-case conventions encountered while formaliz
 - **Source**: https://arxiv.org/abs/2310.12519 (`arXiv:2310.12519v1`, 2023-10-19)
 - **License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), https://creativecommons.org/licenses/by/4.0/ (legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The source preprint is provided under `CC BY 4.0` without warranties of any kind, as set forth in Section 5 of the Creative Commons Attribution 4.0 International Public License (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2310_12519.lean` and `Papers/arxiv_2310_12519/`, together with `README.md`, are an AI-generated formalization adapted from Shikui Shang's preprint `arXiv:2310.12519v1`, expressing its definitions, theorems, proofs, and minor boundary-case repairs in Lean 4.
+- **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2310_12519/` and `Papers/arxiv_2310_12519/`, together with `README.md`, are an AI-generated formalization adapted from Shikui Shang's preprint `arXiv:2310.12519v1`, expressing its definitions, theorems, proofs, and minor boundary-case repairs in Lean 4.
 - **Non-Endorsement Notice**: Nothing in this formalization constitutes or implies endorsement by Shikui Shang or any licensor of the original work.
 
 ## Scope

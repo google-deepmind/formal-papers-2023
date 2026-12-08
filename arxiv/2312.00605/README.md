@@ -73,7 +73,7 @@ General paper-independent foundations authored for this formalization live in `P
   (`clusterRingState_three_eq_bellLoop`, `bellLoop_ne_zero_iff`, `loop_twisted_holonomy_eq`).
 - [`ErrataWitnesses.lean`](Papers/arxiv_2312_00605/ErrataWitnesses.lean): genuine-carrier counterexamples for the six
   minor source discrepancies recorded under `## Formalization Notes` below.
-- [`../arxiv-2312.00605.lean`](Papers/arxiv_2312_00605/): root barrel module.
+- [`Papers/arxiv_2312_00605/`](Papers/arxiv_2312_00605/): root barrel module.
 
 ## Scope & Notes
 

@@ -85,7 +85,7 @@ This directory contains a complete, `sorry`-free Lean 4 formalization of `arXiv:
 - `Papers/arxiv-2309.15409/CycleModTwoLower.lean`: Literal Subclaim 3.1(b) equality for $\gamma$-sets (`exists_gammaSet_mem_cycleGraph_three_mul_add_two_of_dist_mod_three_ne_one`, `subclaim_3_1_b_card_layerSlice_eq_add_one`), counterexample to literal Subclaim 3.1(a) (`subclaim_3_1_a_counterexample`), $k + 2$ slice witness (`layerSlice_eq_add_two_gammaSet_example`), and Claim 3 (`claim_3_le_sierpinskiDominationNumber_cycleGraph_three_mul_add_two`).
 - `Papers/arxiv-2309.15409/CycleModTwoZero.lean`: Section 3.2 (`main.tex:516-681`) Theorem 3.9 (`t:thm-3k2Udom`), Claim 4 (`claim-3k2dom-2`), and Theorem 3.10 (`t:thm-3k2dom`).
 - `Papers/arxiv-2309.15409/MainTheorems.lean`: Theorem 3.8 (`t:thm-3k1dom`), Section 3.3 Theorem 3.11 (`t:thm-3kdom`), headline Theorems 3.2 (`t:thm-main-1`) and 3.3 (`t:thm-main-2`), and the Concluding remarks example (`concludingRemarksF`, `dominationNumber_sierpinskiProduct_concludingRemarksF`, `sierpinskiDominationNumber_cycleGraph_eighteen_cycleGraph_seven`).
-- `Papers/arxiv-2309.15409.lean`: Root umbrella module re-exporting all submodules.
+- `Papers/arxiv_2309_15409/`: Root umbrella module re-exporting all submodules.
 
 ## Paper-to-Lean Correspondence
 

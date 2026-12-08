@@ -157,7 +157,7 @@ Formalized results:
 | Section 2 (`bricard.tex`, ll. 131–160) | Octonion multiplication table & equivalence with `DivisionOctonionReal` | [`OctonionCounterexample.lean`](Papers/arxiv_2311_17209/OctonionCounterexample.lean) |
 | Section 3 (`bricard.tex`, ll. 161–184) | Theorem 3.1 (duality of Bricard and converse Bricard) | [`IncidenceProperties.lean`](Papers/arxiv_2311_17209/IncidenceProperties.lean) |
 | Section 4 (`bricard.tex`, ll. 185–236) | Theorem 4.1 (octonion counterexample to converse Bricard) | [`OctonionCounterexample.lean`](Papers/arxiv_2311_17209/OctonionCounterexample.lean) |
-| Umbrella re-export | Public entry point | [`../arxiv-2311.17209.lean`](Papers/arxiv_2311_17209/) |
+| Umbrella re-export | Public entry point | [`Papers/arxiv_2311_17209/`](Papers/arxiv_2311_17209/) |
 
 ## Verification
 

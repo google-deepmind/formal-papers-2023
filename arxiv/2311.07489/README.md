@@ -85,5 +85,5 @@ Shared categorical algebra foundations from `Mathlib` and `PaperLib` are used di
   (`IsCentralExtension`) and internal crossed modules with
   regularly epic `del` under `(SH)`, and joint non-abelian witnesses on `S₃ = Equiv.Perm (Fin 3)` in
   `GrpCat.{0}`.
-- `Papers/arxiv_2311_07489.lean` — Umbrella module re-exporting all eight leaf modules.
+- `Papers/arxiv_2311_07489/` — Umbrella module re-exporting all eight leaf modules.
 - `## Formalization Notes` — Formalization notes log (`None.`).

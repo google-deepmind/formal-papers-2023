@@ -33,7 +33,7 @@ This formalization covers Sections 2–4 of Nicholas Moehle's preprint *Optimal 
 | Section 3.1 (`e-relaxed-opt-ctrl`) | `Papers/arxiv_2306_06419/Convexity.lean` | `convexOn_kineticEnergy`, `convexOn_dragPower`, `convexOn_rrPower`, `concaveOn_accelKineticBound`, `IsFeasible.toRelaxedFeasible`, `convexCombRelaxed`, `convex_isRelaxedFeasible`, `exists_nonconvex_isFeasible`, `nonconvex_isRelaxedFeasible_of_neg_aMax` |
 | Section 3.2 (`s-tightness`) | `Papers/arxiv_2306_06419/Tightness.lean` | `recoverTrajectory`, `recoverTrajectory_isFeasible`, `recoverTrajectory_isFeasible_of_zero_aMax`, `recoverTrajectory_isFeasible_of_K_pos`, `recoverTrajectory_isFeasible_of_vMin_pos`, `recoverTrajectory_smooth_v_deriv`, `recoverTrajectory_smooth_isFeasible`, `smooth_positive_K_witness`, `optimal_equivalence_of_relaxed`, `optimal_equivalence_iff_of_relaxed`, `section32_omitted_xInit_disproof`, `gap_of_neg_aMax_at_zero_K` |
 | Section 4 (`t-params`, `f-pareto`) | `Papers/arxiv_2306_06419/Example.lean` | `quadEngine`, `quadEngineRootInv`, `quadEngine_fEngInv_eq`, `table1VehicleParams`, `table1_nonvacuous_witness`, `pareto_achievable_eq`, `pareto_efficient_iff_relaxed`, `pareto_weaklyEfficient_iff_relaxed`, `fixed_horizon_opt_isWeaklyEfficient`, `fixed_horizon_opt_isWeaklyEfficient_of_nonincreasing`, `fixed_horizon_opt_isEfficient`, `table1_pareto_achievable_eq`, `horizon_le_of_engine_lower_bound`, `quadEngine_horizon_le`, `table1_horizon_le` |
-| Umbrella & re-exports | `Papers/arxiv_2306_06419.lean` | Re-exports `Defs`, `Convexity`, `Tightness`, and `Example` |
+| Umbrella & re-exports | `Papers/arxiv_2306_06419/` | Re-exports `Defs`, `Convexity`, `Tightness`, and `Example` |
 
 ## Formalization Notes
 

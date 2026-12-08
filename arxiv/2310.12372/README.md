@@ -4,7 +4,7 @@
 
 - **Authors:** Georgiana Fasolă and Marius Tărnăuceanu
 - **Source:** `arXiv:2310.12372v1` (October 19, 2023); *Communications in Algebra* (2023), DOI `10.1080/00927872.2023.2274954`
-- **Umbrella module:** `Papers.arxiv_2310_12372` (`Papers/arxiv_2310_12372.lean`)
+- **Umbrella module:** `Papers.arxiv_2310_12372` (`Papers/arxiv_2310_12372/`)
 
 ## Formalization Notes
 

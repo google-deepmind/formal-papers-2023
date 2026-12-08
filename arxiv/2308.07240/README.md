@@ -4,7 +4,7 @@
 
 **Paper**: Son Nguyen, *"The Cactus Group Property for Ordinal Sums of Disjoint Unions of Chains"*, `arXiv:2308.07240v1` (`https://arxiv.org/abs/2308.07240`).
 
-**Umbrella module**: `Papers.arxiv_2308_07240` (`Papers/arxiv_2308_07240.lean`).
+**Umbrella module**: `Papers.arxiv_2308_07240` (`Papers/arxiv_2308_07240/`).
 
 ## Formalization Notes
 
@@ -48,7 +48,7 @@
 - **Copyright**: Copyright © 2023 Son Nguyen, retained under the license below.
 - **License**: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ (legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided without warranties of any kind, as set forth in Section 5 (Disclaimer of Warranties and Limitation of Liability) of CC BY 4.0.
-- **Adaptation / Modification Notice**: The Lean 4 modules under `Papers/arxiv_2308_07240/` together with `Papers/arxiv_2308_07240.lean`, and `README.md` constitute an AI-generated formalization adapted and translated into Lean 4 from the source preprint `arXiv:2308.07240v1`.
+- **Adaptation / Modification Notice**: The Lean 4 modules under `Papers/arxiv_2308_07240/` together with `Papers/arxiv_2308_07240/`, and `README.md` constitute an AI-generated formalization adapted and translated into Lean 4 from the source preprint `arXiv:2308.07240v1`.
 - **Non-Endorsement Notice**: Nothing in this formalization or accompanying documentation implies endorsement by the original author or licensor.
 
 ## Mathematical Scope

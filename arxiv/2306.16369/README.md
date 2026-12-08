@@ -25,7 +25,7 @@ All definitions, intermediate lemmas, main results, worked examples, sharp count
 
 ## Module Structure
 
-All declarations live under `namespace Papers.arxiv_2306_16369` and are re-exported by `Papers/arxiv_2306_16369.lean`.
+All declarations live under `namespace Papers.arxiv_2306_16369` under `Papers/arxiv_2306_16369/`.
 
 | Module | Contents |
 | --- | --- |

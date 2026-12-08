@@ -37,7 +37,7 @@ This formalization covers all compiled mathematical sections of `euler.tex` (`ar
 
 | Paper Section | Module |
 | :--- | :--- |
-| Umbrella export | `Papers/arxiv_2304_01353.lean` |
+| Umbrella export | `Papers/arxiv_2304_01353/` |
 | Sections 5.1–5.3 & Section 1.1 fraction monotonicity (Ordered-field infinitesimals, Archimedean axioms, Dedekind completeness) | `Papers/arxiv_2304_01353/OrderedFieldInfinitesimals.lean` |
 | Sections 6.3–6.6 (Euler's *Institutiones calculi differentialis* Ch. III calculus of zeros, grades of infinity, $\Omega\Psi$ products) | `Papers/arxiv_2304_01353/EulerCalculusOfZeros.lean` |
 | Sections 2–3, Figures 1–4 & Section 7 (Ptolemy, Newton, unit circle, de Moivre, complex trig) | `Papers/arxiv_2304_01353/GeometryAndSeries.lean` |

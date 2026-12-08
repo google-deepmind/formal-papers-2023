@@ -18,7 +18,7 @@ This formalization covers all definitions, propositions, lemmas, theorems, and c
 
 ## Module Structure
 
-- [`Papers/arxiv_2307_05053.lean`](Papers/arxiv_2307_05053/): umbrella module importing and re-exporting all formalization components.
+- [`Papers/arxiv_2307_05053/`](Papers/arxiv_2307_05053/): umbrella module importing and re-exporting all formalization components.
 - [`Papers/arxiv_2307_05053/BaseLogic.lean`](Papers/arxiv_2307_05053/BaseLogic.lean):
   - **Section 2**: propositional base epistemic logic formulas (`EpistemicFormula`), basic formulas (`EpistemicFormula.IsBasic`), base-logic epistemic models (`EpistemicModel`), recursive truth satisfaction (`EpistemicModel.Satisfies`), semantic entailment and validity (`EpistemicFormula.Entails`, `EpistemicFormula.Valid`), non-validity of $\mathrm{K}(p \vee \neg p)$ versus validity of $\mathrm{K}p \vee \neg \mathrm{K}p$, semantic compactness via finite implication chains (`EpistemicFormula.entails_iff_exists_impChain_valid`, `EpistemicFormula.entails_iff_exists_fin_impChain_valid`), consistency (`EpistemicFormula.IsConsistent`), closed theories (`EpistemicFormula.IsClosed`, `EpistemicFormula.knowClosure`), standard modal schemas $\mathbf{V}$, $\mathbf{K}$, $\mathbf{T}$, $\mathbf{KK}$ (`schemaV`, `schemaK`, `schemaT`, `schemaKK`), and schema $\mathbf{5}$ (`schema5`) from Section 6.
   - **Appendix A**: iterated knowledge operator $\mathrm{K}^n \varphi$ (`EpistemicFormula.iterKnow`) and proof of Simulated Necessitation (`EpistemicFormula.entails_know_of_isClosed`).

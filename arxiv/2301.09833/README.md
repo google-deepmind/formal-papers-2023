@@ -59,7 +59,7 @@ Both discrepancies below concern literal formulas or statements in Moshe Y. Vard
 
 | Module | Contents |
 |:--- |:--- |
-| [`../arxiv-2301.09833.lean`](Papers/arxiv_2301_09833/) | Top-level entry module re-exporting all 10 submodules |
+| [`Papers/arxiv_2301_09833/`](Papers/arxiv_2301_09833/) | Top-level entry module re-exporting all 10 submodules |
 | [`Defs.lean`](Papers/arxiv_2301_09833/Defs.lean) | `BicoloredGraph`, `colorCount`, `inheritedColor`, `inducedColorGraph`, `SatisfiesForallPMVC`, `GHZ`/`W`/`Dicke` legal sets, `enumBlossom`, `completeBicoloredGraph`, Figure 1 & 2 witnesses |
 | [`TutteBridge.lean`](Papers/arxiv_2301_09833/TutteBridge.lean) | Multigraph↔`SimpleGraph` perfect matching equivalence, Theorem 1 (Tutte's Theorem on `Graph V β`), partition odd-component counting, `exists_components_deleteVerts`, `K_{m,m+2}` example |
 | [`Encodings.lean`](Papers/arxiv_2301_09833/Encodings.lean) | Definition 1 (`HybridConstraint`, `HybridFormula`), variable reindexing, `pmEncoding`, legal-coloring formulas, Equation (1) counterexample & repaired `qbfHolds` |

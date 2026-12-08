@@ -66,7 +66,7 @@ formalization of Remark 3.6 are recorded below.
 - **Disclaimer of Warranties**: Consistent with Section 4(c) of CC0 1.0, the source work is
   provided "as-is", without warranties or representations of any kind.
 - **Adaptation Notice & Non-Endorsement**: These Lean 4 modules (`Papers/arxiv-2307.13171/*.lean`
-  and `Papers/arxiv-2307.13171.lean`) together with `README.md` constitute an
+  and `Papers/arxiv_2307_13171/`) together with `README.md` constitute an
   AI-generated formal mathematical adaptation of `arXiv:2307.13171v1`. Nothing in this
   formalization implies endorsement by the original authors.
 
@@ -100,7 +100,7 @@ Reusable general foundations developed alongside this formalization:
 | Section 3.1: Proposition 3.1, Theorem 3.2, Corollary 3.3, Example 3.4, Theorem 3.5, Remark 3.6 | `Papers.«arxiv_2307_13171».Existence` | `parametricArgmin`, `applyBerge`, `nonempty_psgnepSet_of_isCompact`, `nonempty_gnepSet_of_isCompact`, `example34_gnepSet_eq_empty`, `example34_psgnepSet_eq_singleton`, `nonempty_psgnepSet_of_unique_continuous_proj`, `nonempty_psgnepSet_euclidean_of_isClosed_isBounded`, `noncompactExample_psgnepSet_nonempty` |
 | Section 3.2: Rosen coupled constraints (Eq. (3)) & Proposition 3.7 | `Papers.«arxiv_2307_13171».Rosen` | `rosenGnepSet`, `rosenCoordProj`, `rosenSlice`, `rosenPsgnepSet`, `eq_of_mem_jointConstraint_rosenSlice_of_mem_projSet`, `not_exists_ne_mem_rosenSlice_projSet`, `rosenPsgnepSet_subset_rosenGnepSet`, `rosenPsgnepSet_eq_rosenGnepSet` |
 | Section 3.3: Augmented $(p + 1)$-player game, Proposition 3.8, & Theorem 3.9 | `Papers.«arxiv_2307_13171».Reformulation` | `augmentedSpace`, `augmentedStrategySet`, `augmentedConstraint`, `augmentedLoss`, `mem_psgnepSet_of_mem_gnepSet_augmented`, `exists_mem_gnepSet_augmented_of_mem_psgnepSet`, `image_augmentedLast_gnepSet_eq_psgnepSet`, `compactProjectedSolutionExistence_of_arrowDebreuPseudocontinuousGNEP` |
-| Paper Umbrella | `Papers.«arxiv_2307_13171»` (`Papers/arxiv_2307_13171.lean`) | Re-exports `Defs`, `Existence`, `Rosen`, and `Reformulation` |
+| Paper Umbrella | `Papers.«arxiv_2307_13171»` (`Papers/arxiv_2307_13171/`) | Re-exports `Defs`, `Existence`, `Rosen`, and `Reformulation` |
 
 ## Verification Commands
 

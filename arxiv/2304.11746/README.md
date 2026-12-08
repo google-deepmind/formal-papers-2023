@@ -78,7 +78,7 @@ Five statements in Section 2 exhibit discrepancies in full generality (the forwa
 
 ## Modules
 
-- [`Papers/arxiv_2304_11746.lean`](Papers/arxiv_2304_11746/) — Umbrella module re-exporting the entire formalization (`Papers.arxiv_2304_11746`).
+- [`Papers/arxiv_2304_11746/`](Papers/arxiv_2304_11746/) — Umbrella module re-exporting the entire formalization (`Papers.arxiv_2304_11746`).
 - [`Ideals.lean`](Papers/arxiv_2304_11746/Ideals.lean) — Section 1 ideal preliminaries (`SemigroupIdeal M`), ideal product and radical, prime/maximal/irreducible/strongly irreducible ideals, distributivity of the ideal lattice, Zorn decomposition into strongly irreducible ideals, Noetherian monoids, and the $m$-, $p$-, and $s$-radicals.
 - [`TerminalSpace.lean`](Papers/arxiv_2304_11746/TerminalSpace.lean) — Section 2 definition of `TerminalSpace M` ($\mathcal{S}(M)$), kernel $\mathcal{K}$, hulls $\mathcal{H}(I)$ and $\mathcal{H}(S)$, hull-kernel operator $\mathcal{HK}$, Kuratowski closure axioms, Zariski topology via `TopologicalSpace.cechClosureTopology`, and valid/repaired closure properties.
 - [`Topology.lean`](Papers/arxiv_2304_11746/Topology.lean) — Section 2 topological results: quasi-compactness, $T_0$, $T_1$ characterization, irreducibility, quasi-sobriety and unique generic points, bijection between irreducible components and minimal strongly irreducible ideals, unit characterization via principal hulls, Noetherian terminal spaces, arithmetic monoids, repaired subspace-density criteria for `Max(M)` and `Spec(M)`, and concrete non-vacuity/separation witnesses.

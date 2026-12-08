@@ -28,7 +28,7 @@ All formal definitions and theorems in `Papers.arxiv_2308_02676` are verified un
 
 ## Module Map
 
-- [`Papers/arxiv-2308.02676.lean`](Papers/arxiv_2308_02676/): Root umbrella importing all modules below.
+- [`Papers/arxiv_2308_02676/`](Papers/arxiv_2308_02676/): Root umbrella importing all modules below.
 - [`Papers/arxiv-2308.02676/ChannelAndSignal.lean`](Papers/arxiv_2308_02676/ChannelAndSignal.lean):
   - 1D and 2D UPA steering vectors (`steeringVec`, `irsSteerLrsInc`, `irsSteerLrsRef`, `irsSteerUrsInc`, `irsSteerUrsRef`, `lrsSteerTx`, `lrsSteerRx`, `ursSteerTx`, `ursSteerRx`) and mono-static reciprocity lemmas (`lrsSteerRx_eq_map_star`, `ursSteerRx_eq_map_star`).
   - Rank-one LoS channel matrices (`channelIrsToLrs`, `channelLrsToIrs`, `channelIrsToUrs`, `channelUrsToIrs`) and cascaded IRS channel vectors (`vecU`, `vecV`, `vecR`, `vecG`) with their Kronecker-product expansions (`vecU_eq_kronecker`, `vecV_eq_kronecker`, `vecR_eq_kronecker`, `vecG_eq_kronecker`).

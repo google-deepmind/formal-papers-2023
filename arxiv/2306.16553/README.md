@@ -16,7 +16,7 @@ Lean 4 formalization of the mathematical definitions, lemmas, propositions, theo
 
 ## Module Map
 
-Exported via [`Papers/arxiv-2306.16553.lean`](Papers/arxiv_2306_16553/) (all declarations reside in `namespace Papers.arxiv_2306_16553`):
+Exported via [`Papers/arxiv_2306_16553/`](Papers/arxiv_2306_16553/) (all declarations reside in `namespace Papers.arxiv_2306_16553`):
 
 | Module | Paper Coverage | Key Formalized Declarations |
 | :--- | :--- | :--- |

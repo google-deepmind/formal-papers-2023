@@ -197,7 +197,7 @@ amended theorems in `## Formalization Notes`.
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2302_07012.lean` | Umbrella module re-exporting all 10 leaf modules. |
+| `Papers/arxiv_2302_07012/` | Umbrella module re-exporting all 10 leaf modules. |
 | `AppendixMeasureTopology.lean` | Appendix B: pushforward topological support (Lemma B.1), local Lipschitz preservation of Lebesgue null sets (Lemma B.2), pushforward absolute continuity (Corollary B.3), compact sweeping homeomorphism (Lemma B.4 + Minkowski-sum counterexamples), and product invariance-of-domain helper. |
 | `RegularizedGaussian.lean` | Section 2.1: regularized Gaussian measure (`Definition 2.1`), full-rank least-squares and generalized Tikhonov closed forms, pushforward support (`Proposition 2.2`), smooth locally-Lipschitz-gradient absolute continuity (`Proposition 2.3`), and low-dimensional positive-mass theorem (`Theorem 2.4` + empty-interior counterexample). |
 | `GroupSparsity.lean` | Section 2.2: group-sparsity regularizer $\sum_{i=1}^k \|D_i \mathbf{x} - \mathbf{d}_i\|_p$, $\ell_p$ smoothness off the origin and subdifferential ball inclusion at zero, and positive regularized Gaussian mass on active group-sparse flats for all $p \ge 1$ (`Theorem 2.5` + singleton counterexample). |

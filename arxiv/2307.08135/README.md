@@ -41,7 +41,7 @@ Source analyzed: `main.tex` (`arXiv:2307.08135`, `2023-07-16` preprint).
 - **Copyright**: Copyright © 2023 the author(s), retained under the source license (`SOURCE_LICENSE.txt`).
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), canonical URL [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/), legal code [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode).
 - **Disclaimer of Warranties**: The source work and this adapted formalization are provided "as-is" without warranties of any kind (see Section 5 of `CC BY 4.0` at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2307_08135.lean`, `Papers/arxiv_2307_08135/*.lean`) and companion markdown documents (`README.md`) are an AI-generated formalization adapted from the source preprint `arXiv:2307.08135` (`2023-07-16`), translating and verifying the definitions, theorems, and repaired discrepancy statements into Lean 4. No endorsement by or affiliation with the original author or copyright holder is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2307_08135/`, `Papers/arxiv_2307_08135/*.lean`) and companion markdown documents (`README.md`) are an AI-generated formalization adapted from the source preprint `arXiv:2307.08135` (`2023-07-16`), translating and verifying the definitions, theorems, and repaired discrepancy statements into Lean 4. No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Scope
 

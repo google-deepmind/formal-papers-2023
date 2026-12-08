@@ -110,7 +110,7 @@ All sound results of the paper — Definitions 1–2, Problem 1 existence (`exis
 
 | Module | Coverage (`archive.tex`) | Key Declarations (`Papers.arxiv_2309_15573.*`) |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2309_15573.lean` | Root umbrella | Publicly re-exports all 10 modules |
+| `Papers/arxiv_2309_15573/` | Root umbrella | Publicly re-exports all 10 modules |
 | `Defs.lean` | §2 Definitions 1–2, `prob:Max_Inter_Prob`, §7 `lemma:Shoelace` | `openRay`, `closedRay`, `sectorFromRays`, `openSector`, `closedSector`, `interArea`, `sectorContainsPolygon`, `sectorFullyIntersectsPolygon`, `sectorPartiallyIntersectsPolygon`, `sectorNoBoundaryIntersection`, `IsMaxIntersectionDirection`, `shoelace_hull_volume_eq_coord_sum` |
 | `TwoSectorArea.lean` | §3 `theor:Analytical_Area`, `eq:Parallel`, `proposition:difcil_Ath`, §7 `lemma:General_Case2` | `repaired_quad_interArea_below`, `repaired_quad_interArea_above`, `repaired_analytical_area_below`, `repaired_analytical_area_above`, `repaired_parallel_strip_interArea`, `proposition_difcil_Ath`, `lemmaGeneralCase2_false`, `theorAnalyticalArea_false`, `eqParallel_literal_signs_false`, `exists_theta_cos_ne_sqrt_one_sub_sin_sq` |
 | `DerivativeAndApproximation.lean` | §3 `lemma:Der_Phi_Roots`, §3.1 `lemma:A_decomp_AL_AR` (`eq:A_L_N_A_R`), `Theor:Inter_Two_Sectors` | `twoSectorAreaFormula`, `hasDerivAt_twoSectorAreaFormula`, `phiRoot₁`, `phiRoot₂`, `atMostTwoLocalExtrema_phi`, `isLocalExtr_twoSectorAreaFormula_phi_ncard_le_two`, `interArea_decomp_AL_AR`, `lemmaA_decomp_AL_AR_refutation`, `theorInterTwoSectors_unbounded_without_restriction` |

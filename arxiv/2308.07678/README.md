@@ -65,7 +65,7 @@ Section 1 of the paper provides historical background on Chvátal's binomial con
 
 | Source Section | Lean Module | Key Declarations |
 |:--- |:--- |:--- |
-| Umbrella export | `Papers/arxiv_2308_07678.lean` | Exports all submodules under `Papers.arxiv_2308_07678` |
+| Umbrella export | `Papers/arxiv_2308_07678/` | Exports all submodules under `Papers.arxiv_2308_07678` |
 | Section 2 (Theorem 2.1, Remark 2.2(i)) | `Papers/arxiv_2308_07678/InverseGaussian.lean` | `invGaussProbFn`, `invGaussAuxFn`, `invGaussDerivFactor`, `inverseGaussian_prob_le_mul_expectation`, `hasLaw_inverseGaussian_prob_le_mul_expectation`, `hasDerivAt_invGaussProbFn`, `hasDerivAt_invGaussAuxFn`, `sInf_inverseGaussian_prob_of_le_one`, `invGaussMinPoint`, `sInf_inverseGaussian_prob_of_gt_one`, `invGaussProbFn_min_gt_half` |
 | Section 3.1 (Proposition 3.1) | `Papers/arxiv_2308_07678/LogNormal.lean` | `logNormalAuxFn`, `logNormalProbFn`, `logNormal_prob_le_mul_expectation`, `hasLaw_logNormal_prob_le_mul_expectation`, `sInf_logNormal_prob_of_le_one`, `isMinOn_logNormalProbFn`, `logNormalProbFn_min_gt_half`, `sInf_logNormal_prob_of_gt_one` |
 | Sections 3.2–3.3 (Propositions 3.2–3.3) | `Papers/arxiv_2308_07678/GumbelLogistic.lean` | `gumbelProbFn`, `gumbel_prob_le_mul_expectation`, `hasLaw_gumbel_prob_le_mul_expectation`, `sInf_gumbel_prob_of_lt_one`, `sInf_gumbel_prob_of_gt_one`, `sInf_gumbel_prob_one`, `gumbelProbFn_one_gt_half`, `gumbelProbFn_half_not_tendsto_atBot_zero`, `logisticProbFn`, `logistic_prob_le_mul_expectation`, `hasLaw_logistic_prob_le_mul_expectation`, `sInf_logistic_prob_of_lt_one`, `sInf_logistic_prob_of_gt_one`, `sInf_logistic_prob_one` |

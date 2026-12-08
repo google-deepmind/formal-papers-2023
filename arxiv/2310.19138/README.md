@@ -46,7 +46,7 @@ Formalization notes on statement discrepancies observed in Nouman Khan, Kangle M
 - **Source**: `arXiv:2310.19138v1`, <https://arxiv.org/abs/2310.19138> (arXiv `cs.SI`, 2023)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0), <https://creativecommons.org/licenses/by/4.0/> (legal code: <https://creativecommons.org/licenses/by/4.0/legalcode>)
 - **Disclaimer of Warranties**: The original work is provided without warranties under Section 5 of the CC BY 4.0 license; this adaptation is likewise provided without warranties.
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2310_19138.lean`, `Papers/arxiv_2310_19138/*.lean`, and the accompanying `README.md`) is an AI-generated adaptation translating and proving the mathematical definitions, constructions, and claims of the arXiv preprint in Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2310_19138/`, `Papers/arxiv_2310_19138/*.lean`, and the accompanying `README.md`) is an AI-generated adaptation translating and proving the mathematical definitions, constructions, and claims of the arXiv preprint in Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 
@@ -64,7 +64,7 @@ Formalization notes on statement discrepancies observed in Nouman Khan, Kangle M
 
 | Module | Source Sections | Contents |
 |:--- |:--- |:--- |
-| [Papers/arxiv_2310_19138.lean](Papers/arxiv_2310_19138/) | Umbrella | Re-exports all 12 formalization modules for `arXiv:2310.19138v1` |
+| [Papers/arxiv_2310_19138/](Papers/arxiv_2310_19138/) | Umbrella | Re-exports all 12 formalization modules for `arXiv:2310.19138v1` |
 | [Defs.lean](Papers/arxiv_2310_19138/Defs.lean) | `sec:problem`, `sec:map` | Graph assumptions, `icState`, `infectionTime`, `stateFromTimes`, `truncGeomPMF`, `diffusionPMF`, `diffusionMeasure` |
 | [FactorKernels.lean](Papers/arxiv_2310_19138/FactorKernels.lean) | `sec:map`, `sec:inference_1`, `sec:inference_2` | `sigmaCmp`, `zetaNode`, `psiIn`, `psiDir`, `psiUndirEdge`, `globalGamma`, `globalGammaPrime`, `resampledMeasure` |
 | [ExactMarginalization.lean](Papers/arxiv_2310_19138/ExactMarginalization.lean) | `sec:map`, `app:getridofd` | Longest-path bound, delay elimination (`claim:getridofd`), finite support reduction (`eq:px0_4`) |

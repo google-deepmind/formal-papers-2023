@@ -50,7 +50,7 @@ All mathematical models, dynamical reductions, spectral approximations, optimal 
 
 | Module | Paper Section | Formalized Content |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2309_08807.lean` | Overview | Root umbrella importing all six formalization modules. |
+| `Papers/arxiv_2309_08807/` | Overview | Root umbrella importing all six formalization modules. |
 | `Papers/arxiv_2309_08807/RamanNathEnsemble.lean` | Section II | 1D standing-wave Schrödinger PDE (Equation (1)), Bloch plane-wave Fourier equivalence with the coupled Raman-Nath ODEs (Equation (2)), decoupling of antisymmetric standing-wave modes at $k = 0$, finite-level truncation $A(\varepsilon, \Omega)$ (Equations (3)–(4)), quantum $L^2$ norm conservation, and interleaved realification (Equation (5)). |
 | `Papers/arxiv_2309_08807/SquarePulseDesign.lean` | Section III | Five-parameter double square-pulse sequence, piecewise-smooth propagator existence and uniqueness (Equation (6)), nominal and ensemble-sampled optimization problems (Equations (7) and (8)), and compact-domain minimizer existence. |
 | `Papers/arxiv_2309_08807/SquarePulsePerformance.lean` | Section III, Section V (Equation (15)) | Continuum ensemble error $I_e$ and fidelity $1 - I_e$ (Equation (15)), Riemann-sum convergence of uniform ensemble sample averages, and the analytical two-level ($N^+ = 1$) non-robustness witness. |

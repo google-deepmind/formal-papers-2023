@@ -32,7 +32,7 @@ All theorems in `Papers/arxiv_2310_09723/` live strictly inside `namespace Paper
 
 | Module | Role |
 | :--- | :--- |
-| [`Papers/arxiv_2310_09723.lean`](Papers/arxiv_2310_09723/) | Top-level export re-exporting all eight leaf modules |
+| [`Papers/arxiv_2310_09723/`](Papers/arxiv_2310_09723/) | Top-level export re-exporting all eight leaf modules |
 | [`NetworkModel.lean`](Papers/arxiv_2310_09723/NetworkModel.lean) | Power waves, passband symmetry, `(N+1)`-port MISO cascade, passivity, transmission bounds, SNR/rate inequalities |
 | [`OptimizationDefs.lean`](Papers/arxiv_2310_09723/OptimizationDefs.lean) | `BodeFanoProblem`, ENNReal log-barrier integrability, admissible/feasible/optimal predicates, `waterfillingCoeff` |
 | [`OptimizationConvexity.lean`](Papers/arxiv_2310_09723/OptimizationConvexity.lean) | Convexity of domain/objective/constraints, Slater condition, Lagrangian saddle-point existence (`PaperLib.Optimization.Convex.FenchelRockafellar`) |

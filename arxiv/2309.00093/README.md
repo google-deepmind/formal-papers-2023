@@ -89,7 +89,7 @@ All references below refer strictly to the compiled text of `autosam.tex` (`arXi
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2309_00093.lean` | Public umbrella importing all five section modules |
+| `Papers/arxiv_2309_00093/` | Public umbrella importing all five section modules |
 | `Papers/arxiv_2309_00093/WellPosedness.lean` | Section 2 umbrella re-exporting `WellPosedness.*` |
 | `Papers/arxiv_2309_00093/WellPosedness/Operators.lean` | Canonical `L2Unit`, `H1Unit`, `H2Unit`, `L2Time`, cosine Hilbert basis, Neumann Laplacian, `ellipticOp`, `ellipticOpInv`, `coupledOp` |
 | `Papers/arxiv_2309_00093/WellPosedness/Stability.lean` | `coupledSemigroup`, spectrum `coupledOp_spectrum_eq`, stability criterion & counterexamples |

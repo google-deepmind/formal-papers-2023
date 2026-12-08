@@ -63,7 +63,7 @@ scope of this formalization.
 
 ## Module Map
 
-- `Papers/arxiv_2302_10701.lean` — Top-level module exporting all paper declarations.
+- `Papers/arxiv_2302_10701/` — Top-level module exporting all paper declarations.
 - `Papers/arxiv_2302_10701/Defs.lean` — Core correlation definitions, polynomial slice features,
   learning objectives, and algorithm trajectories.
 - `Papers/arxiv_2302_10701/SlicedIndependence.lean` — Proof of Theorem 1 and post-processing

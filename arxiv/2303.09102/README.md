@@ -95,7 +95,7 @@ Where singular Lagrangians or coordinate expressions in Section 10 and Appendix 
 
 | Module | Paper Coverage | Main Contents |
 |:--- |:--- |:--- |
-| [`Papers/arxiv_2303_09102.lean`](Papers/arxiv_2303_09102/) | Root export | Re-exports all nine submodule files |
+| [`Papers/arxiv_2303_09102/`](Papers/arxiv_2303_09102/) | Root export | Re-exports all nine submodule files |
 | [`Defs.lean`](Papers/arxiv_2303_09102/Defs.lean) | Sec. 2, 3, 5–8 | Jet spaces (`PtJet1`–`PtJet3`, `LagJet`, `DiffIntJet`, `DiffceIntJet`, `DODEJet`), shifts and curve lifts, two-delay explicit and implicit DODEs and IVPs, point vector field prolongations on `Manifold.PointVectorField 1`, total derivatives and shift differences, `delayActionFunctional`, `elsgoltsDeriv`, `horizVarDeriv`, `locallyExtremalExpr`, differential/difference first integrals, `noetherDensityC`, `noetherFluxP` |
 | [`DelayUniformity.lean`](Papers/arxiv_2303_09102/DelayUniformity.lean) | Sec. 3, 4, 7 | Infinitesimal invariance criteria `IsDODESymmetryOn` / `IsDODESymmetry`, explicit DODE reduction, three-stage delay-preservation hierarchy (`PreservesLocalEqualDelay`, `PreservesUniformDelay`, `PreservesTimeRatio`) with affine+periodic characterizations and separating witnesses (`xiCos`, `xiSin`), Example 7.1 (`ü⁺ = ü⁻`) with repaired difference integral `ü + ü⁻` |
 | [`ActionInvariance.lean`](Papers/arxiv_2303_09102/ActionInvariance.lean) | Sec. 5 | One-parameter point symmetry flows (`IsPointSymmetryFlow`), prolonged 1-jet flows, Lie derivative identity along flows, characterization of elementary-action and delay-functional invariance by `X(L) + L D_t(ξ) = 0` (`delayAction_invariant_iff`), and global smooth flow witness |

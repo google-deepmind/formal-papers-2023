@@ -28,7 +28,7 @@ Numerical SGD experiments and empirical plots in Section 6 and Appendix C of `ar
 
 | Source item (`arXiv:2304.09576v2`) | Lean module | Key declarations |
 |:--- |:--- |:--- |
-| Umbrella export | `Papers/arxiv_2304_09576.lean` | Re-exports all 12 modules below |
+| Umbrella export | `Papers/arxiv_2304_09576/` | Re-exports all 12 modules below |
 | §2 Definition 1 (piecewise-constant target class $\mathcal{F}_{n, \Delta v, \Delta f, M}$), $\sigma_\eta$, $\sigma_0$ | `Papers/arxiv_2304_09576/TargetAndActivation.lean` | `IsPiecewiseConstantSpec`, `piecewiseConstantClass`, `IsAdmissibleActivation`, `quinticSigmoid`, `sigma0`, `sigmaEta` |
 | §2, §5.1 Definition 2 ($D$-good initialization), Appendix A setup | `Papers/arxiv_2304_09576/Defs.lean` | `WeightVec`, `PosVec`, `neuronGap`, `validPosSet`, `evalNet`, `loss`, `hessianMat`, `corrVec`, `aStar`, `IsGoodInit`, `slowMaxSol`, `gfMaxSol` |
 | Appendix A Lemmas 1 and 8 | `Papers/arxiv_2304_09576/GradientBounds.lean` | `gradient_loss_a`, `gradient_loss_u`, `locallyLipschitzOn_gfVectorField`, `norm_corrVec_sub_zero_le`, `norm_corrVec_le`, `norm_gradient_u_loss_le`, `norm_gradient_a_loss_le`, `abs_loss_sub_le` |

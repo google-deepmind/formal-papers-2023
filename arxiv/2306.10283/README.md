@@ -26,7 +26,7 @@ are both explicitly refuted and sharply repaired below, with zero downstream res
 - **Disclaimer of Warranties**: Consistent with Section 5 of CC BY 4.0, the original work is
   provided as-is and without warranties of any kind.
 - **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2306_10283/` (and
-  `Papers/arxiv_2306_10283.lean`) together with `README.md` are an AI-generated formalization
+  `Papers/arxiv_2306_10283/`) together with `README.md` are an AI-generated formalization
   adapted from the preprint above, translating its mathematical definitions, theorems, and proofs
   into machine-checked Lean 4 code. No endorsement by or affiliation with the original authors or
   copyright holders is implied.
@@ -146,4 +146,4 @@ and accompanied by its sharp repaired theorem so that no downstream results are 
 | `Papers/arxiv_2306_10283/AuxiliaryLemmas.lean` | Section 3 | Extremal analysis of $f_n(x)$ and $g_n(x)$ (Lemmas 3.1–3.2), Bernoulli sum bounds, Proposition 3.3 counterexamples and positive regimes ($n = 2$ and $k \le 4$), sieved-zeta strict U-shaped monotonicity of $|A_j|$, and unconditional unit-circle simplicity of $H(z)$ |
 | `Papers/arxiv_2306_10283/MainTheorem.lean` | Sections 1 & 3 | Main theorem (`ramanujanTypePoly_zeros`), exact non-real root count $2k - 2$, resolution of the Chourasiya–Jamal–Maji prime conjecture (`ramanujanTypePoly_zeros_prime`), Lalin–Rogers $n = 2$ corollary, and explicit benchmark witnesses at $(k, n) = (2, 3)$ and $(5, 7)$ |
 | `Papers/arxiv_2306_10283/GeneralizedPoly.lean` | Section 4 | Dixit–Gupta and Banerjee–Sahani sums, higher-power generalized Ramanujan polynomials $R_{2k+1}^{(\ell)}(z)$ and $R_{2k+1}^{(\ell)}(Z)$, $\ell = 1$ bridge, signed reversal law and self-inversiveness, `GeneralizedRamanujanRootsConjecture`, and unconditional $k = 1$ proof |
-| `Papers/arxiv_2306_10283.lean` | All | Top-level paper umbrella re-exporting all submodules |
+| `Papers/arxiv_2306_10283/` | All | Top-level paper umbrella re-exporting all submodules |

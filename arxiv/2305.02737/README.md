@@ -85,7 +85,7 @@ All citations below refer strictly to the compiled LaTeX source
   [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The source work and this formalization are provided without
   warranties (see Section 5 of CC BY 4.0).
-- **Modification / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2305_02737.lean`,
+- **Modification / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2305_02737/`,
   `Papers/arxiv_2305_02737/*.lean`, and `README.md`) is an AI-generated adaptation
   derived from the compiled LaTeX source in `root.tex`, with
   formalization modifications including explicit mathematical repairs recorded in
@@ -143,4 +143,4 @@ formalized in Lean.
 | [CirculationEstimation.lean](Papers/arxiv_2305_02737/CirculationEstimation.lean) | Section 4.1 (, lines 130–160) | `3 N_v` vs. `2 N_p` Jacobian kernel underdetermination, single-vortex circulation injectivity witness, multiplicative perturbation & mean/median error bounds |
 | [TimePartition.lean](Papers/arxiv_2305_02737/TimePartition.lean) | Section 4.2 (, , , lines 165–230) | Decorrelation cutoff (`max` vs. `min`), ceiling partition, Algorithm 2 loop counterexample, subproblem optimality & witness, commensurate and general objective domination |
 | [FourVortexBenchmark.lean](Papers/arxiv_2305_02737/FourVortexBenchmark.lean) | Section 5 (, lines 235–302) | `Fin 4` benchmark configuration & impulses, local existence, confinement & separation bounds, `twoVortexDipole` escape contrast, 26-interval partition checks, `gaussianReal 0 (0.01^2)` noise law |
-| [../arxiv-2305.02737.lean](Papers/arxiv_2305_02737/) | Umbrella | Re-exports all seven paper modules |
+| [Papers/arxiv_2305_02737/](Papers/arxiv_2305_02737/) | Umbrella | Re-exports all seven paper modules |

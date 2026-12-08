@@ -59,7 +59,7 @@ Statement discrepancies identified during formalization (sign direction in the r
 
 ## Module Map
 
-- `Papers/arxiv_2309_05075.lean`: Root re-export module for `Papers.arxiv_2309_05075`.
+- `Papers/arxiv_2309_05075/`: Root re-export module for `Papers.arxiv_2309_05075`.
 - `Papers/arxiv_2309_05075/Defs.lean`: LTI multi-sensor dynamics, attack sets, Assumption 1, and S3E set-based filtering operators.
 - `Papers/arxiv_2309_05075/InclusionAndDetection.lean`: Theorems 1–3, Propositions 1–2, Algorithm 2, Remarks 1–2, Section 4.6 error bound, and corresponding counterexamples.
 - `Papers/arxiv_2309_05075/StabilityAndExamples.lean`: Section 6.1 four-sensor LTI realizations, together with supplemental `arXiv:2309.05075v1` set-stability and point-based pruning results.

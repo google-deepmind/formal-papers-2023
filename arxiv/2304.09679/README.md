@@ -35,7 +35,7 @@ Historical background results cited in Section 1 of the paper (Nešetřil–Osso
 
 | Module | Contents |
 |:--- |:--- |
-| [Papers/arxiv_2304_09679.lean](Papers/arxiv_2304_09679/) | Top-level re-export of all 8 formalization modules |
+| [Papers/arxiv_2304_09679/](Papers/arxiv_2304_09679/) | Top-level re-export of all 8 formalization modules |
 | [`Intervals.lean`](Papers/arxiv_2304_09679/Intervals.lean) | Height function $h(\ell)$ (`eq:rec`, `eq:exp`), nested intervals $\mathcal{N}_\ell$ (`rem:nestint`), and complete binary tree `BinNode p` (`rem:bintree`) |
 | [`Construction.lean`](Papers/arxiv_2304_09679/Construction.lean) | Binary tree blow-up $F_p$, ribs, ribbed graphs $G_\ell$, projection $\pi$ (`rem:preimage-partition`), sources, $B_\ell(s)$, $G_\ell(s)$, and separators $X_s$ |
 | [`BasicProperties.lean`](Papers/arxiv_2304_09679/BasicProperties.lean) | Hamiltonian path in $F_p$ and $G_\ell$ (`lem:ham`), vertex count lower bound $|V(G_\ell)| \ge 2^{2^{\ell+1}}$ (`lem:taillede`), and exact $2$-degeneracy $\mathrm{d}(G_\ell) = 2$ (`lem:2deg`) |

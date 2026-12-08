@@ -42,7 +42,7 @@ The notes below record verified mathematical discrepancies found during Lean 4 f
 
 ## Module Overview
 
-- `Papers/arxiv-2311.16735.lean`: top-level public export module.
+- `Papers/arxiv_2311_16735/`: top-level public export module.
 - `Papers/arxiv-2311.16735/System.lean`: Eqs. (1.1)–(1.3), Rosenzweig–MacArthur rescaling, global positive-quadrant flow, Regions 1–4, Lyapunov function `W_λ`, and `s_max > 1 - a - λ`.
 - `Papers/arxiv-2311.16735/PhaseCrossings.lean`: phase-plane crossings across all four regions (`crossRegion1`–`crossRegion4`).
 - `Papers/arxiv-2311.16735/CycleDecomposition.lean`: Jordan-curve decomposition of any periodic positive solution into a four-phase cycle `(t₀, t₁, t₂, t₃, t₄)`.

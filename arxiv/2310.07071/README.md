@@ -70,7 +70,7 @@ Specifically:
 | [`CirculantDeterminant.lean`](Papers/arxiv_2310_07071/CirculantDeterminant.lean) | §1.5 & §3.3.2 (Props. 1.5.5, 3.3.7, Cor. 3.3.7.1, Thms. 1.5.6 and 3.3.9) | `abs_det_loopMatrixM_eq_abs_det_loopMatrixR`, `abs_det_loopMatrixM_eq_norm_prod_exp`, `prime_not_dvd_det_loopMatrixM_iff`, `not_two_pow_sub_three_pow_dvd_det_loopMatrixM`, `central_theorem_example_19_485` |
 | [`Perspectives.lean`](Papers/arxiv_2310_07071/Perspectives.lean) | §4.2–4.4 (§4.2 bound, Props. 4.2.1, 4.3.1, 4.3.2, 4.4.1, Lemma 4.4.2, Thm. 4.4.3, `stochasticGroup`) | `oddIntegralLoopStarts`, `ncard_oddIntegralLoopStarts_le_choose`, `errata_starsAndBars_strict_lt_counterexample`, `collatz_one_zeroCount_div_oneCount_bounds`, `det_loopMatrixD_sub_three`, `integralLoopVecReal_loopMatrixDReal_identities`, `slLoopTransform`, `ors_loop_transform`, `row_sum_loopMatrixMReal_mul_inv`, `stochasticGroup`, `transpose_ors_mem_stochasticGroup`, `orsGL_mem_matrix_stochasticGroup` |
 | [`PerspectivesAffine.lean`](Papers/arxiv_2310_07071/PerspectivesAffine.lean) | §4.5 (Prop. 4.5.1, Thm. 4.5.2) | `sl_and_ors_loop_equiv`, `homogeneousAffineGroup`, `homogeneousAffineGroup_succ_real_eq_realAffineSubgroup`, `homogeneousAffineGroupEquivAffineEquiv`, `loopEigenMatrixA`, `pap_part3_conj_mem_affine`, `pap_part5_fixedPt`, `pap_inhomogeneous_fixedPt`, `perspectives_distinct_loops_witness` |
-| [`../arxiv_2310_07071.lean`](Papers/arxiv_2310_07071/) | Umbrella export | Publicly re-exports all eight modules above |
+| [`Papers/arxiv_2310_07071/`](Papers/arxiv_2310_07071/) | Umbrella export | Publicly re-exports all eight modules above |
 
 ## Formalization Notes
 

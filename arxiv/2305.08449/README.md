@@ -8,7 +8,7 @@ All definitions and theorems are formalized inside `namespace Papers.arxiv_2305_
 
 ## Module Map
 
-- **`Papers/arxiv_2305_08449.lean`**: Root umbrella module re-exporting all eight formalization modules.
+- **`Papers/arxiv_2305_08449/`**: Root umbrella module re-exporting all eight formalization modules.
 - **`Papers/arxiv_2305_08449/DeformationAlgorithm.lean`** (Sections 1 & 2):
   - Formal jet polynomial ring `MvPolynomial (κ × ℕ) R` in variables $u^i_{xp} = \partial_x^p u^i$, order-zero embedding `embedOrderZero`, total spatial derivative `jetTotalDerivX` ($\partial_x$), total time derivative `jetTotalDerivT` ($\partial_t$), and conservation laws `IsJetConservationLaw` ($\partial_t \rho_\alpha = \partial_x J_\alpha$).
   - Deformed jet evaluation `deformJetPoly` ($\bar{f} = f(u, \hat{L} u, \dots, \hat{L}^n u)$), deformed spatial operator `deformedSpatialDeriv` ($\hat{L} = \partial_x + \sum_\alpha \rho_\alpha(u)\,\partial_{x^\alpha}$), and deformed time operator `deformedTimeDeriv` ($\hat{T} = \partial_t + \sum_\alpha \bar{J}_\alpha\,\partial_{x^\alpha}$).

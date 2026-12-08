@@ -26,7 +26,7 @@ Formalization in Lean 4 of the definitions, chessboard graphs, small-board tours
 
 | Module | Source Correspondence | Content |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2307_16868.lean` | All | Root export module re-exporting all formalization leaves |
+| `Papers/arxiv_2307_16868/` | All | Root export module re-exporting all formalization leaves |
 | `Papers/arxiv_2307_16868/TourDefs.lean` | Section 1 definitions, `1`P tours | `IsOpenTourSeq`/`IsClosedTourSeq`, Hamiltonian and `IsCycleFactorOn` bridges, `Bool`-list validators, obstructions, explicit `1`P tour on `2n × 2n` |
 | `Papers/arxiv_2307_16868/SmallBoards.lean` | `KN`, `PN`, `\label{prop:all2468}` | $4 \times 4$, $6 \times 6$, $8 \times 8$ explicit tours, table-matching checks, $4 \times 4$ knight impossibility, small-board classifications |
 | `Papers/arxiv_2307_16868/OddStripFactor.lean` | Asymptotic theorem strip blocks | Coordinate helpers `boardPt`, strip sets, inductive chain merger, `(2k - 1) × 2n` strip cycle factors |

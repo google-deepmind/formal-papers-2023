@@ -37,7 +37,7 @@ Three minor intermediate multiset-listing omissions occur in Example 2.32 (`A.te
   - Canonical URL: https://creativecommons.org/licenses/by/4.0/
   - Legal Code: https://creativecommons.org/licenses/by/4.0/legalcode
 - **Disclaimer of Warranties**: The original work is licensed as-is without warranties of any kind; see Section 5 of CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2311_04256.lean` and `Papers/arxiv_2311_04256/*.lean`) and companion documentation (`Papers/arxiv_2311_04256/README.md`) constitute an AI-generated formalization adapted from the source preprint `arXiv:2311.04256v4`. No endorsement by or affiliation with the original authors, copyright holders, or licensors is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2311_04256/` and `Papers/arxiv_2311_04256/*.lean`) and companion documentation (`Papers/arxiv_2311_04256/README.md`) constitute an AI-generated formalization adapted from the source preprint `arXiv:2311.04256v4`. No endorsement by or affiliation with the original authors, copyright holders, or licensors is implied.
 
 ## Mathematical Scope
 
@@ -77,4 +77,4 @@ This formalization covers all definitions, remarks, propositions, theorems, and 
 | Section 2.4 | `Papers/arxiv_2311_04256/TernaryOps.lean` | Propositions 2.22–2.24, 2.26 (`pro1nwa`, `pro2adnew`, `pro2`, `pro2_17`), Example 2.25 (`exam215`), and `pro2_17_3_converse_counterexample` |
 | Sections 2.5–2.6 | `Papers/arxiv_2311_04256/Equality.lean` | Propositions 2.27 and 2.29 (`pro2_21`, `pro2_7`), Theorems 2.30 and 2.31 (`thm1`, `thm6`), Examples 2.28 and 2.32 (`exam2_28`, `exam1`, `exam1_not_eq`), and Example 2.32 multiset-listing formalization notes theorems |
 | Section 3 | `Papers/arxiv_2311_04256/Families.lean` | Family union and intersection (`familyUnion`, `familyInter`), Theorems 3.1–3.3 (`thm2`, `thm2_26`, `thm3`), and non-vacuity witness (`family_theorems_nonvacuous`) |
-| Umbrella | `Papers/arxiv_2311_04256.lean` | Top-level entry point re-exporting all modules |
+| Umbrella | `Papers/arxiv_2311_04256/` | Top-level entry point re-exporting all modules |

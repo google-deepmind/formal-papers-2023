@@ -44,7 +44,7 @@ All items in Sections 2–3 (`\label{ising-hamiltonian}`, Definition 1, Proposit
 - **Source**: [https://arxiv.org/abs/2305.08536](https://arxiv.org/abs/2305.08536) — formalized version `arXiv:2305.08536v1` (submitted May 15, 2023; conference version in *Proceedings of the 5th Annual Conference on Learning for Dynamics and Control (L4DC 2023)*, Proceedings of Machine Learning Research, vol. 211, 2023; staged TeX source `l4dc2023-dsco.tex` and `appendix.tex`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — canonical summary [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/), full legal code [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The original paper is provided on an "as-is" and "as-available" basis without warranties or representations of any kind, as set forth in Section 5 (*Disclaimer of Warranties and Limitation of Liability*) of the [CC BY 4.0 Legal Code](https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: All Lean 4 files under `Papers/arxiv_2305_08536.lean` and `Papers/arxiv_2305_08536/`, together with this `README.md`, constitute an AI-generated formalization adapted from `arXiv:2305.08536v1` by translating its mathematical definitions, propositions, theorems, and proofs into machine-checked Lean 4 code (including formal counterexamples and repaired formulations for two statement discrepancies in Section 4, Theorem 6; see [Formalization Notes](#formalization-notes)). No endorsement by, or affiliation with, the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: All Lean 4 files under `Papers/arxiv_2305_08536/` and `Papers/arxiv_2305_08536/`, together with this `README.md`, constitute an AI-generated formalization adapted from `arXiv:2305.08536v1` by translating its mathematical definitions, propositions, theorems, and proofs into machine-checked Lean 4 code (including formal counterexamples and repaired formulations for two statement discrepancies in Section 4, Theorem 6; see [Formalization Notes](#formalization-notes)). No endorsement by, or affiliation with, the original authors or copyright holders is implied.
 
 ## Mathematical Scope & Verification Status
 
@@ -66,7 +66,7 @@ All items in Sections 2–3 (`\label{ising-hamiltonian}`, Definition 1, Proposit
 
 ## Module Structure
 
-- [`Papers/arxiv_2305_08536.lean`](Papers/arxiv_2305_08536/) — Root umbrella module (`Papers.arxiv_2305_08536`).
+- [`Papers/arxiv_2305_08536/`](Papers/arxiv_2305_08536/) — Root umbrella module (`Papers.arxiv_2305_08536`).
 - [`Papers/arxiv_2305_08536/IsingMaxCut.lean`](Papers/arxiv_2305_08536/IsingMaxCut.lean) — Zero-field graph Ising Hamiltonian and Max-Cut equivalence.
 - [`Papers/arxiv_2305_08536/RankTwoPolar.lean`](Papers/arxiv_2305_08536/RankTwoPolar.lean) — Rank-two Euclidean and polar angle-constrained Ising formulations.
 - [`Papers/arxiv_2305_08536/PenalizedObjective.lean`](Papers/arxiv_2305_08536/PenalizedObjective.lean) — Angle-penalized Ising objective on Euclidean space and the phase torus.

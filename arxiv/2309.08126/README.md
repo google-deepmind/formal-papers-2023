@@ -26,7 +26,7 @@ contain no analytical theorems), and Section 4 summarizes the conclusions of Sec
 
 ## Module Map
 
-- [`Papers/arxiv_2309_08126.lean`](Papers/arxiv_2309_08126/): root export module for
+- [`Papers/arxiv_2309_08126/`](Papers/arxiv_2309_08126/): root export module for
   `Papers.arxiv_2309_08126`.
 - [`Papers/arxiv_2309_08126/Model.lean`](Papers/arxiv_2309_08126/Model.lean): parameter structure `StochasticSIRParams`
   (`Λ, μ, β, γ, α, σ > 0`), state-space domains (`positiveOctant`, `gammaBox`, `invariantSimplex`,

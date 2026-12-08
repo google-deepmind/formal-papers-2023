@@ -30,7 +30,7 @@ Lean 4 formalization of the mathematical definitions, lemmas, propositions, and 
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2304_00459.lean` | Root export module re-exporting all seven paper modules |
+| `Papers/arxiv_2304_00459/` | Root export module re-exporting all seven paper modules |
 | `Papers/arxiv_2304_00459/Defs.lean` | Standing assumptions (`SmoothnessCondition`, `PolyakLojasiewiczCondition`, `InterpolationCondition`, `StrongGrowthCondition`, `WeakGrowthCondition`, `NoisyStrongGrowthCondition`, `NoisyWeakGrowthCondition`), component smoothness maximum $L_{\max}$, Algorithm 1 (`rrInnerStep`, `rrEpoch`), IG (`igIter`), RR (`rrRun`, `rrProductMeasure`), and SGD (`sgdStep`, `sgdRun`, `sgdProductMeasure`) |
 | `Papers/arxiv_2304_00459/ProbabilityMeasures.lean` | Finite-sum smoothness and Polyak–Łojasiewicz helpers (`hasLipschitzGrad_finiteSumObj_componentLipMax`, `mu_le_lip_of_isPolyakLojasiewicz`), epoch displacement telescoping (`rrInnerStep_sub_eq_neg_smul_sum`, `rrEpoch_sub_eq_neg_smul_sum`, `rrRun_const_eq_igIter`), Appendix C Lemma 1 (`prefixSampleMean_integral_eq`, `prefixSampleMean_norm_sub_sq_integral_eq`), and RR/SGD product measure tower lemmas |
 | `Papers/arxiv_2304_00459/DriftBounds.lean` | Appendix C Lemma 2 (`finiteSumObj_rrEpoch_sub_le`, `integral_finiteSumObj_rrEpoch_sub_le`, `integral_finiteSumObj_rrRun_succ_sub_le`), Lemma 3 (`sum_norm_rrInnerStep_sub_sq_le` and noisy SGC/WGC corollaries), and Lemma 5 (`recurrence_sample_complexity`, `recurrence_sample_complexity_exists_step`) |

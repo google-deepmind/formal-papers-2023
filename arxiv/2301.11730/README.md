@@ -80,7 +80,7 @@ axioms.
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2301_11730.lean` | Umbrella export for all modules |
+| `Papers/arxiv_2301_11730/` | Umbrella export for all modules |
 | `Papers/arxiv_2301_11730/Defs.lean` | PIR capacity, Vandermonde/Shamir algebra, Definitions 1–6 and 8 |
 | `Papers/arxiv_2301_11730/SchemePi0AndPi1.lean` | Baseline scheme $\Pi_0$ and IT-verifiable scheme $\Pi_1$ (Theorem 1) |
 | `Papers/arxiv_2301_11730/SchemePi2.lean` | Publicly verifiable scheme $\Pi_2$ and DLog reductions (Theorem 2) |

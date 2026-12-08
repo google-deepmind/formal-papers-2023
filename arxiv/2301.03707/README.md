@@ -6,7 +6,7 @@ Lean 4 formalization of Michael Kapovich and Bernhard Leeb,
 *Domains of discontinuity of Lorentzian affine group actions* (`arXiv:2301.03707v1`).
 
 All definitions, lemmas, propositions, corollaries, and theorems are formalized inside
-`namespace Papers.arxiv_2301_03707` and exported via `Papers/arxiv_2301_03707.lean` with zero
+`namespace Papers.arxiv_2301_03707` and exported via `Papers/arxiv_2301_03707/` with zero
 `sorry`s under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) and zero
 external megatheorems.
 
@@ -35,7 +35,7 @@ external megatheorems.
 | `Papers/arxiv_2301_03707/LorentzAffine.lean` | Intrinsic standard Lorentzian space $\mathbb{R}^{d-1, 1}$, orthogonal group $O(d-1, 1)$, affine group $\mathbb{R}^d \rtimes O(d-1, 1)$, intrinsic hyperboloid convex-cocompactness `StdIsConvexCocompact`, isometric equivalence with $V'$, and horoball embedding `stdHoroballEmbed`. |
 | `Papers/arxiv_2301_03707/MainTheorem.lean` | Direct proof of $\tau_{\mathrm{mod}}$-regularity and $L \notin \Lambda_{\tau_{\mathrm{mod}}}(\Gamma)$ for convex-cocompact affine actions via cocycle asymptotics, central-dilation scaling of limit sets (`tauModLimitSet_conj_centralDilation`), Corollary 14 (`cor_convexCocompact_discontinuity`), and Theorem 2 (`thm_main`) for all $d \ge 1$. |
 | `Papers/arxiv_2301_03707/NonVacuity.lean` | Unconditional non-degenerate infinite cyclic loxodromic affine witness in $\mathbb{R}^3 \rtimes O(2, 1)$ with nonzero translation cocycle jointly satisfying all hypotheses of `thm_main`, `cor_convexCocompact_discontinuity`, and `prop_pd`. |
-| `Papers/arxiv_2301_03707.lean` | Top-level public re-export umbrella. |
+| `Papers/arxiv_2301_03707/` | Top-level public re-export umbrella. |
 
 ## Paper-to-Lean Correspondence
 

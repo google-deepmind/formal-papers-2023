@@ -30,7 +30,7 @@ $$x_n^4 + y_n^4 - 8 = z_n^2.$$
 
 ## Module Map
 
-- [`Papers/arxiv_2302_02378.lean`](Papers/arxiv_2302_02378/): top-level entry point re-exporting all formalization modules.
+- [`Papers/arxiv_2302_02378/`](Papers/arxiv_2302_02378/): top-level entry point re-exporting all formalization modules.
 - [`Papers/arxiv_2302_02378/Sequences.lean`](Papers/arxiv_2302_02378/Sequences.lean):
   - `no_pos_solution_fourth_pow_add_eq_sq`, `fermat_last_theorem_four`: Fermat's impossibility theorem for $x^4 + y^4 = z^2$ and $x^4 + y^4 = z^4$ (`main.tex`, lines 62–63).
   - `seqX`, `seqY`, `seqZ`, `seqX_rec`, `seqY_rec`, `seqZ_rec`: recurrence sequences $x_n = 48 x_{n-1} + x_{n-2}$, $y_n = 48 y_{n-1} + y_{n-2}$, and $z_n = 2306 z_{n-1} - z_{n-2} + (-1)^n \cdot 192$.

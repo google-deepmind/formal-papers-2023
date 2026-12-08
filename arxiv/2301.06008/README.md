@@ -136,7 +136,7 @@ linear coefficient $s$ in Lemma 3.1:
 - **Disclaimer of Warranties**: The original paper is provided "as-is" and without warranties of
   any kind, as set forth in Section 5 (*Disclaimer of Warranties and Limitation of Liability*) of
   `CC BY 4.0` ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2301_06008.lean` and
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2301_06008/` and
   `Papers/arxiv_2301_06008/*.lean`) and companion documentation (`README.md`) are an
   AI-generated formalization adapted from the source preprint `arXiv:2301.06008`, translating its
   definitions, structural lemmas, claims, theorems, proofs, and open problem into machine-checked
@@ -191,7 +191,7 @@ omitted.)
 
 | Module | Paper Sections & Results | Contents |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2301_06008.lean` | Umbrella | Re-exports all eight submodules with full source correspondence. |
+| `Papers/arxiv_2301_06008/` | Umbrella | Re-exports all eight submodules with full source correspondence. |
 | `Papers/arxiv_2301_06008/Defs.lean` | Sections 1.2, 3, 5 (Lemmas 3.2 and 5.2) | Canonical definitions of $Q_t$ (`intersectingC4Graph`), $M_m$ (`maxMatchingGraph`), $K_s \vee I_m$ (`splitExtremalGraph`), $K_t \vee M_m$ (`joinMatchingGraph`), and pendant leaf attachment (`attachLeaves`); proofs that $K_s \vee I_m$ is $F_s$-minor-free, $K_t \vee M_m$ is $Q_t$-minor-free, $F_s \preceq K_{s+1,2s}$, $Q_t \preceq K_{t+1,2t}$, and $F_s \not\preceq K_{s+1,s}$; connectivity and $\sqrt{s(n-s)}$ / $\sqrt{t(n-t)}$ lower bounds for spectral maximizers. |
 | `Papers/arxiv_2301_06008/Preliminaries.lean` | Section 2 (Lemmas 2.1–2.3) | Mader's $H$-minor-free edge bound $e(G) \le 2^{\lvert V(H) \rvert} n$ and degeneracy ordering (Lemma 2.1); Kostochka–Thomason asymmetric $K_{s,t}$-minor-free bipartite bound $e(G) \le C a + (s - 1) n$ (Lemma 2.2); pendant reattachment (`reattachAsPendant`), Perron scaling, repaired Perron entry lower bounds $(\rho(G))^{-1} \le x_u$, and the $P_5$ counterexample to the unguarded statement of Lemma 2.3. |
 | `Papers/arxiv_2301_06008/FsStructure.lean` | Section 3 (Lemmas 3.1, 3.3, 3.4) | $F_s$-minor-free bipartite edge bound $e(G) \le C a + s n$ (Lemma 3.1); independence of $B$, at-most-one-neighbor property for connected components outside $A \cup B$, and isolated-in-$B$ counting near $K_{s,\lvert B \rvert}$ (Lemma 3.3); preservation of $F_s$-minor-freeness under clique completion `completeOn` on $A$ (Lemma 3.4, Claims 1–5). |

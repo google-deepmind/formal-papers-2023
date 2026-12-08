@@ -28,7 +28,7 @@ in `Papers/arxiv-2307.02423/AffineCompatibility.lean`.
 
 ## Module Structure & Paper Correspondence
 
-- **`Papers/arxiv-2307.02423.lean`**: Top-level entry module re-exporting all nine paper modules.
+- **`Papers/arxiv_2307_02423/`**: Top-level entry module re-exporting all nine paper modules.
 - **`Papers/arxiv-2307.02423/Defs.lean`** (Sections 1, 2, 4): Ambient geometries
   `projGeom K r = projGeomMatroid K (Fin r → K)` and
   `affGeom K r = affGeomMatroid K (Fin (r - 1) → K)`, `TwoColoring`, `IsMonochromatic`,

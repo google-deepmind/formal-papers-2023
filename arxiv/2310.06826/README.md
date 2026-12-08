@@ -61,7 +61,7 @@ All mathematical definitions, questions, lemmas, propositions, theorems, corolla
 
 ## Module Overview
 
-All Lean declarations reside inside `namespace Papers.arxiv_2310_06826` and are re-exported by `Papers/arxiv_2310_06826.lean`:
+All Lean declarations reside inside `namespace Papers.arxiv_2310_06826` under `Papers/arxiv_2310_06826/`:
 
 | Module | Paper Sections | Contents |
 |:--- |:--- |:--- |

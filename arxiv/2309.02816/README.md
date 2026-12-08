@@ -21,7 +21,7 @@ Kasperski, and Pawel Zielinski, *"Solving the recoverable robust shortest path p
 ## Module Structure
 
 All declarations live inside `namespace Papers.arxiv_2309_02816` and are exported via the
-top-level umbrella `Papers/arxiv_2309_02816.lean`:
+top-level umbrella `Papers/arxiv_2309_02816/`:
 
 | Module | Contents |
 | :--- | :--- |

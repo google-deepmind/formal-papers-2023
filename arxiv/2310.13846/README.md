@@ -26,7 +26,7 @@ Lean 4 formalization of Paul Carter, *A stabilizing effect of advection on plana
 
 | Module | Paper Section(s) | Key Contents |
 | :--- | :--- | :--- |
-| `Papers/arxiv_2310_13846.lean` | Umbrella | Re-exports all seven submodules of `Papers.arxiv_2310_13846` |
+| `Papers/arxiv_2310_13846/` | Umbrella | Re-exports all seven submodules of `Papers.arxiv_2310_13846` |
 | [`Setup.lean`](Papers/arxiv_2310_13846/Setup.lean) | §1, §2.1 | PDE (`IsReactionDiffusionAdvectionSol`), differential flow (`IsTwoAdvectionReactionDiffusionSol`), co-moving frame, traveling-wave ODE & 4D fast system, `IsBistableSteadyState`, `IsNullclineBranch`, `IsBistableNullclineBranches`, implicit branch slope `reducedSlowSlope`, `deriv_reducedSlowG_neg` |
 | [`LinearStability.lean`](Papers/arxiv_2310_13846/LinearStability.lean) | §2.2, §2.3, §3.1.1, §3.2.1, §4.2 | `linearizedOpU`/`V`, `linearizedOpUC`/`VC`, `IsOneDimSpectrallyStableFront`, formal adjoint `adjointOpU`/`V`, `lagrangeCurrent` & Lagrange–Green identity, `IsLambdaC2Solvability`, `lambdaC2`, `fastLayerRootMinus`/`Plus`, `IsFastHeteroclinicOrbit`, `fastAdjointKernel`, `fastIntegralFStar`, `fastJumpGStar`, `fastNormIntegral_pos`, `fast_adjoint_vBar_eq_zero` |
 | [`LinearStabilityWitness.lean`](Papers/arxiv_2310_13846/LinearStabilityWitness.lean) | §2.2 (non-vacuity) | Explicit Huxley front witnesses `isOneDimSpectrallyStableFront_huxley_witness` (via Pöschl–Teller Darboux factorization with spectral gap `γ = 1/4`) and `isLambdaC2Solvability_huxley_witness` |

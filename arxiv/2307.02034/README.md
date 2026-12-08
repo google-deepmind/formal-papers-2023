@@ -153,7 +153,7 @@ theorems in [`MainInequalities.lean`](Papers/arxiv_2307_02034/MainInequalities.l
 
 ### Paper Modules (`Papers/arxiv_2307_02034/`, namespace `Papers.arxiv_2307_02034`)
 
-- [`Papers/arxiv_2307_02034.lean`](Papers/arxiv_2307_02034/): Umbrella module re-exporting all six submodules.
+- [`Papers/arxiv_2307_02034/`](Papers/arxiv_2307_02034/): Umbrella module re-exporting all six submodules.
 - [`ClassicalBlockInequalities.lean`](Papers/arxiv_2307_02034/ClassicalBlockInequalities.lean): Section 1 classical AGM, Bhatia–Kittaneh, Bhatia–Davis, and determinantal Schwarz inequalities ((1.1)–(1.6)).
 - [`MainInequalities.lean`](Papers/arxiv_2307_02034/MainInequalities.lean): Abstract (0.1), Section 2 main theorem and corollaries (Theorem 2.1, Corollary 2.2, Corollary 2.3), sharpness witnesses, and joint `Fin 2` non-vacuity witnesses.
 - [`GeometricMeanCorollaries.lean`](Papers/arxiv_2307_02034/GeometricMeanCorollaries.lean): Section 3 geometric-mean corollaries, Introduction (1.7), `[BL2019, Cor. 3.2]`, `diagSorted₀` API, repaired Proposition 3.8, Audeh–Kittaneh extensions, and joint `Fin 2` non-vacuity witness.

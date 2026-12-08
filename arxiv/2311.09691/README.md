@@ -30,7 +30,7 @@ This formalization covers all mathematical definitions, derivations, feedback-co
 | [`BeamEquations.lean`](Papers/arxiv_2311_09691/BeamEquations.lean) | Sections 2–3 | `beamKineticEnergy`, `beamPotentialEnergy`, `beamPotentialVariation_eq_fourthDeriv`, `totalInertialForcePerMass`, `truncatedBeamAccRHS₁`, `truncatedBeamAccRHS₂`, `beamLyapunov`, `gamma1`, `gamma2`, `gamma3`, `feedbackControl`, `closedLoop_beamLyapunovDeriv_eq`, `closedLoop_beamLyapunovDeriv_nonpos` |
 | [`StateSpaceOperator.lean`](Papers/arxiv_2311_09691/StateSpaceOperator.lean) | Sections 4–5 | `SatelliteState`, `SatelliteState.inner_eq`, `SatelliteState.norm_sq_eq`, `DomainFElement`, `InDomainF`, `dense_inDomainF`, `closedLoopOp`, `equilibriumDomainF`, `equilibriumState`, `closedLoopOp_equilibrium`, `IsClosedLoopClassicalTrajectory`, `IsClosedLoopWellPosed` |
 | [`PartialStabilityTheorem.lean`](Papers/arxiv_2311_09691/PartialStabilityTheorem.lean) | Section 5 | `partialOutputFunctional`, `stateLyapunov`, `lyapunovLowerConst_mul_partialOutputFunctional_sq_le`, `stateLyapunov_le_lyapunovUpperConst_mul_norm_sq`, `hasFDerivAt_stateLyapunov`, `stateLyapunovFDeriv_closedLoopOp_nonpos`, `theorem_1_classical`, `theorem_1_closedLoopClassical`, `theorem_1_generalized`, `theorem_1_semiflow`, `theorem_1_of_wellPosed`, `joint_nonvacuity_witness` |
-| [`../arxiv-2311.09691.lean`](Papers/arxiv_2311_09691/) | All | Top-level module aggregator re-exporting all six submodules |
+| [`Papers/arxiv_2311_09691/`](Papers/arxiv_2311_09691/) | All | Top-level module aggregator re-exporting all six submodules |
 
 ## Source & Attribution
 

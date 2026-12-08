@@ -22,7 +22,7 @@ Every compiled theorem, corollary, lemma, definition, and remark of `manuscript.
 
 ## Module Structure
 
-All public declarations live in `namespace Papers.arxiv_2308_12684` and are re-exported by `Papers/arxiv_2308_12684.lean`:
+All public declarations live in `namespace Papers.arxiv_2308_12684` under `Papers/arxiv_2308_12684/`:
 
 | Module | Contents |
 | :--- | :--- |

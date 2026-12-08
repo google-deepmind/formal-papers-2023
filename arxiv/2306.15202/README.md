@@ -22,7 +22,7 @@ Lean 4 formalization of Mikhail Rybakov and Dmitry Shkatov,
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 4(b) of
   CC0 1.0; see
   [https://creativecommons.org/publicdomain/zero/1.0/legalcode](https://creativecommons.org/publicdomain/zero/1.0/legalcode)).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_15202.lean`,
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_15202/`,
   `Papers/arxiv_2306_15202/*.lean`) and companion `README.md` are an AI-generated
   mathematical formalization adapted from the source preprint `arXiv:2306.15202v1`. No endorsement
   by or affiliation with the original authors or copyright holders is implied.

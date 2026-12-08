@@ -61,7 +61,7 @@ and main theorems in Sections 2–5 of `arXiv:2306.08496v1`, proved under standa
 
 | Module | Paper Section | Key Declarations |
 | :--- | :--- | :--- |
-| [`Papers/arxiv_2306_08496.lean`](Papers/arxiv_2306_08496/) | Umbrella export | Re-exports all four paper modules |
+| [`Papers/arxiv_2306_08496/`](Papers/arxiv_2306_08496/) | Umbrella export | Re-exports all four paper modules |
 | [`Papers/arxiv_2306_08496/GibbsMeasures.lean`](Papers/arxiv_2306_08496/GibbsMeasures.lean) | Section 2 (Theorem 1, Proposition 2) | `treeBall`, `treeSphere`, `treeSuccessors`, `exists_cayleyTree_witness`, `configMetric`, `gibbsFiniteMeasure`, `kolmogorov_extension_theorem`, `IsCompatibleGibbsFamily`, `IsSplittingGibbsMeasure`, `compatible_gibbsFiniteMeasure_iff`, `existsUnique_translationInvariant_splittingGibbsMeasure_of_fixedPoint`, `splittingGibbsMeasure_ne_of_renormFixedPoint_ne` |
 | [`Papers/arxiv_2306_08496/Operators.lean`](Papers/arxiv_2306_08496/Operators.lean) | Sections 2 & 3 (Section 2, Lemmas 3–4; Section 3, Lemma 1) | `PositiveCone`, `NonzeroPositiveCone`, `renormOperator`, `hammersteinOperator`, `exists_renormFixedPoint_iff_exists_posEigenvalue`, `hammersteinOperator_posEigenvalue_of_posEigenvalue`, `renormFixedPointEquivHammersteinFixedPoint`, `degenerateKernel`, `degenerateCubicMap`, `hammerstein3FixedPointEquivCubicFixedPoint` |
 | [`Papers/arxiv_2306_08496/CubicOperator.lean`](Papers/arxiv_2306_08496/CubicOperator.lean) | Section 4 (Lemma 1, Proposition 2, Lemma 3) | `PosCone2`, `StrictPosCone2`, `CubicCoeffs`, `cubicOperator`, `quarticPoly`, `cubicFixedPointEquivPosRoot`, `one_le_ncard_cubicFixedPoint`, `ncard_cubicFixedPoint_le_three`, `one_le_ncard_strictPos_cubicFixedPoint`, `ncard_strictPos_cubicFixedPoint_le_three` |

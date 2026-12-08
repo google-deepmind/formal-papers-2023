@@ -60,7 +60,7 @@ Three minor mathematical discrepancies in `arXiv:2303.02619v1` (in Definition 1.
 
 ## Module Map
 
-- [`Papers/arxiv_2303_02619.lean`](Papers/arxiv_2303_02619/): Public umbrella importing all paper modules below.
+- [`Papers/arxiv_2303_02619/`](Papers/arxiv_2303_02619/): Public umbrella importing all paper modules below.
 - [`Papers/arxiv_2303_02619/Basic.lean`](Papers/arxiv_2303_02619/Basic.lean): Section 1 definitions, Examples 1.1(i)–(iii), topological and sequential notions, and the Definition 1.5 sequential-closure counterexample (`not_isClosedSet_Ioo_realLinearSbMetric`).
 - [`Papers/arxiv_2303_02619/Hausdorff.lean`](Papers/arxiv_2303_02619/Hausdorff.lean): Section 2 hyperspace carriers, Lemma 2.1 (`lemma2_1_four_mul`, `lemma2_1`), Remark 2.2 (`remark2_2_four_mul`, `remark2_2_three_mul`), and Lemma 2.3 (`lemma2_3`).
 - [`Papers/arxiv_2303_02619/FixedPoint.lean`](Papers/arxiv_2303_02619/FixedPoint.lean): Section 3 fixed-point results — Theorem 3.1 (`theorem3_1`, `theorem3_1_continuous`), Theorem 3.3 (`theorem3_2`), and the concluding remark (`remark3_5_theorem3_1_of_theorem3_2`).

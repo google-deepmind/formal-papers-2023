@@ -20,7 +20,7 @@ None.
 - **Source:** https://arxiv.org/abs/2311.14021 (`arXiv:2311.14021v1`, submitted November 23, 2023; published in *Journal of Integer Sequences* 27 (2024), Article 24.7.3, pp. 1–10)
 - **Source Paper License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`) — https://creativecommons.org/licenses/by/4.0/ (full legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties:** The original work is provided "as-is" and "as-available" without representations or warranties of any kind, as set forth in Section 5 of CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice:** The Lean 4 modules (`Papers/arxiv_2311_14021.lean` and `Papers/arxiv_2311_14021/*.lean`) together with `README.md` constitute an AI-generated formalization adapted from `arXiv:2311.14021v1`, translating the paper's mathematical definitions, lemmas, theorems, and proofs into machine-checked Lean 4 code. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice:** The Lean 4 modules (`Papers/arxiv_2311_14021/` and `Papers/arxiv_2311_14021/*.lean`) together with `README.md` constitute an AI-generated formalization adapted from `arXiv:2311.14021v1`, translating the paper's mathematical definitions, lemmas, theorems, and proofs into machine-checked Lean 4 code. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 

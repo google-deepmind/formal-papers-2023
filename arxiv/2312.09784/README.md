@@ -16,7 +16,7 @@ A Lean 4 formalization of the analytical and mathematical results from *"Quantum
 
 ## Formalization Scope
 
-All mathematical claims and analytical derivations in the source manuscript (`main.tex`, Sections I–V.A, Eqs. (1)–(25)) are formalized under `namespace Papers.arxiv_2312_09784` and re-exported by `Papers/arxiv_2312_09784.lean`. Numerical statevector simulation plots (Sections V.B–V.C and figures) are empirical experiments rather than mathematical theorems and are outside formal proof scope.
+All mathematical claims and analytical derivations in the source manuscript (`main.tex`, Sections I–V.A, Eqs. (1)–(25)) are formalized under `namespace Papers.arxiv_2312_09784` and re-exported by `Papers/arxiv_2312_09784/`. Numerical statevector simulation plots (Sections V.B–V.C and figures) are empirical experiments rather than mathematical theorems and are outside formal proof scope.
 
 ### Module Structure
 

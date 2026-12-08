@@ -146,7 +146,7 @@ Section 4 and the Appendix are documented with verified counterexamples and adju
 
 ## Module Layout
 
-- `Papers/arxiv_2301_13695.lean` — Top-level umbrella module exporting the entire formalization.
+- `Papers/arxiv_2301_13695/` — Top-level umbrella module exporting the entire formalization.
 - `Papers/arxiv_2301_13695/MinkowskiDefs.lean` — Minkowski gauge minimum characterization, `IsRegularColoring`, `IsSubregularColoring`, `IsSubregularBy`, and continuous linear / isometric invariance.
 - `Papers/arxiv_2301_13695/TrigBounds.lean` — Degree-7 through degree-10 Maclaurin polynomial upper and lower bounds for `Real.cos` and `Real.sin` with quadrant interval helpers.
 - `Papers/arxiv_2301_13695/RegularPolygonSetup.lean` — Regular `(2 * k)`-gon centroids, central symmetry, necessity of `2 ≤ k`, scaling/rotation reduction to circumradius `2` at angle `0`, and half-plane duality.

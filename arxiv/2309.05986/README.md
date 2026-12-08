@@ -54,5 +54,5 @@ This formalization covers all compiled mathematical definitions, hypotheses, int
 - **Copyright Notice**: Copyright © 2023 Ryo Ikehata, retained under the license below.
 - **License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), <https://creativecommons.org/licenses/by/4.0/> (legal code: <https://creativecommons.org/licenses/by/4.0/legalcode>).
 - **Disclaimer of Warranties**: Pursuant to Section 5 of the Creative Commons Attribution 4.0 International Public License, the source material and this adapted formalization are provided as-is without warranties of any kind.
-- **Modification / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2309_05986.lean`, `Papers/arxiv_2309_05986/*.lean`, and `PaperLib/Analysis/PDE/TimeVarWave/FourierODE.lean`) and accompanying documentation (`README.md`) are an AI-generated Lean 4 formalization adapted from `arXiv:2309.05986v1`.
+- **Modification / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2309_05986/`, `Papers/arxiv_2309_05986/*.lean`, and `PaperLib/Analysis/PDE/TimeVarWave/FourierODE.lean`) and accompanying documentation (`README.md`) are an AI-generated Lean 4 formalization adapted from `arXiv:2309.05986v1`.
 - **Non-Endorsement Notice**: No endorsement of this adaptation by the original author is implied.

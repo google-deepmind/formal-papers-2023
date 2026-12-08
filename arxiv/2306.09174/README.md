@@ -6,7 +6,7 @@
 on scattered points* (`NFMT.tex`, `arXiv:2306.09174v2`; published
 in *Linear Algebra and its Applications*, DOI `https://doi.org/10.1016/j.laa.2024.04.023`).
 
-**Umbrella module**: `Papers.arxiv_2306_09174` ([`Papers/arxiv_2306_09174.lean`](Papers/arxiv_2306_09174/)).
+**Umbrella module**: `Papers.arxiv_2306_09174` ([`Papers/arxiv_2306_09174/`](Papers/arxiv_2306_09174/)).
 All paper declarations live strictly in `namespace Papers.arxiv_2306_09174`.
 
 ## Source & Attribution

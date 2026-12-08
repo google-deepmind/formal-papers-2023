@@ -36,7 +36,7 @@ Every definition, proposition, theorem, corollary, remark, and concrete topologi
 
 ## Module Map
 
-- [`Papers/arxiv_2308_12799.lean`](Papers/arxiv_2308_12799/): Umbrella module exporting all paper modules under `namespace Papers.arxiv_2308_12799`.
+- [`Papers/arxiv_2308_12799/`](Papers/arxiv_2308_12799/): Umbrella module exporting all paper modules under `namespace Papers.arxiv_2308_12799`.
 - [`Papers/arxiv_2308_12799/BaireExamples.lean`](Papers/arxiv_2308_12799/BaireExamples.lean): Baire property characterizations in the trivial and discrete topologies (Section 1), countable spaces whose singletons are nowhere dense or open, $\mathbb{Q}$ with the Euclidean topology, $\mathbb{Z}$ with the Khalimsky topology, $\mathbb{N}_+$ with the odd-even topology, uncountable sets with the cofinite topology (Section 2), and $\mathbb{Q}$ with the Euclidean vs. cofinite topologies (Section 3).
 - [`Papers/arxiv_2308_12799/PiCompatibility.lean`](Papers/arxiv_2308_12799/PiCompatibility.lean): $\pi$-networks, $\pi$-compatibility as an equivalence relation, invariance of nowhere dense sets, meager sets, sets with the Baire property, Baire spaces, common nonempty $G_\delta$ $\pi$-networks, dense sets, topological density, and arbitrary as well as finite products (Section 3).
 - [`Papers/arxiv_2308_12799/AdmissibleExtensions.lean`](Papers/arxiv_2308_12799/AdmissibleExtensions.lean): Admissible extensions of topologies, semi-openness of nonempty open sets, counterexample for general $\pi$-compatible Sorgenfrey topologies, preservation of $T_0$, $T_1$, $T_2$, and functional Hausdorffness, the Alexandroff double arrow space and its twin topology, the non-regular Smirnov topology on $\mathbb{R}$, and order-theoretic permanence properties (Section 4).

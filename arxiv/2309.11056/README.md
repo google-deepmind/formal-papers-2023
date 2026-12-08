@@ -28,7 +28,7 @@ to prove both natural-number and real-logarithm formulations of the logarithmic 
 and cost bounds.
 
 All declarations live in `namespace Papers.arxiv_2309_11056` and are exported via
-`Papers/arxiv_2309_11056.lean`:
+`Papers/arxiv_2309_11056/`:
 
 | Module | Contents |
 | :--- | :--- |

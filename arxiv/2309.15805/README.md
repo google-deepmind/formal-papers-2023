@@ -30,7 +30,7 @@ The formalization follows the source paper faithfully and incorporates four mino
 ## Scope
 
 - Every theorem and lemma in `Papers/arxiv_2309_15805/` is proved in Lean 4 under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`s and zero additional axioms.
-- All declarations live inside `namespace Papers.arxiv_2309_15805`, re-exported via [`Papers/arxiv_2309_15805.lean`](Papers/arxiv_2309_15805/).
+- All declarations live inside `namespace Papers.arxiv_2309_15805`, re-exported via [`Papers/arxiv_2309_15805/`](Papers/arxiv_2309_15805/).
 
 ## Module Overview
 

@@ -54,7 +54,7 @@ This repository formalizes the mathematical definitions, algebraic reductions, a
 
 ### Paper Modules (`Papers/arxiv_2305_13900/`)
 
-All paper-specific declarations live inside `namespace Papers.arxiv_2305_13900` and are re-exported by `Papers/arxiv_2305_13900.lean`:
+All paper-specific declarations live inside `namespace Papers.arxiv_2305_13900` under `Papers/arxiv_2305_13900/`:
 
 - `Papers/arxiv_2305_13900/Orbit.lean`: Section 2 orbital records (`KeplerOrbit`, `ConicOrbit`), perifocal orthonormal frames (`perifocalP`, `perifocalQ`, `K`, `L`, `M`, `N`), eccentric and true anomaly parameterizations, squared distances (`eccDistSq`, `trueDistSq`), derivatives, and bilinear expansions.
 - `Papers/arxiv_2305_13900/EccentricOrdinary.lean`: Section 3, Subsection 3.1, and Appendix A coefficients `eccCoeffA1`–`eccCoeffA15`, Weierstrass substitution `(t, s)`, `6 × 6` Sylvester matrices `sylvesterS0`, `sylvesterShat`, `sylvesterT0`, `sylvesterThat`, `(1 + X²)²` determinant factorizations, degree bounds `≤ 16`, root soundness, and shifted back-substitution.

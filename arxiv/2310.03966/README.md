@@ -54,7 +54,7 @@ the second slot, whereas the source paper uses linearity in the first slot
 
 ## Module and Theorem Guide
 
-The top-level entry point [`Papers/arxiv_2310_03966.lean`](Papers/arxiv_2310_03966/) re-exports
+The top-level entry point [`Papers/arxiv_2310_03966/`](Papers/arxiv_2310_03966/) re-exports
 all six modules below:
 
 ### 1. `Papers/arxiv_2310_03966/GeneralizedCauchySchwarz.lean` (Section 2.1)

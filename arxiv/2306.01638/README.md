@@ -134,7 +134,7 @@ is formally verified in `Papers/arxiv_2306_01638/Examples.lean`).
   - `PaperLib.Probability.GraphicalModel.EssentialGraph`: pattern graphs, essential graphs
     (CPDAGs), and the Andersson–Madigan–Perlman / Meek characterization of CPDAGs.
 - **Paper formalization** (`namespace Papers.arxiv_2306_01638`):
-  - `Papers/arxiv_2306_01638.lean`: root umbrella module exporting all formalized paper modules.
+  - `Papers/arxiv_2306_01638/`: root umbrella module exporting all formalized paper modules.
   - `Papers/arxiv_2306_01638/Defs.lean`: background knowledge encoding and consistency
     (Definitions 1–2, Assumptions 1–2, Algorithm 1), tiered orderings and cross-tier edges
     (Definitions 3–4), operational and semantic MPDAGs, and informativeness/equivalence relations.

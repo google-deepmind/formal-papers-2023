@@ -27,7 +27,7 @@ All definitions, propositions, lemmas, theorems, corollaries, and separating exa
 
 ## Module Map
 
-- `Papers/arxiv_2302_06722.lean`: top-level umbrella module exporting the formalization under `Papers.arxiv_2302_06722`.
+- `Papers/arxiv_2302_06722/`: top-level umbrella module exporting the formalization under `Papers.arxiv_2302_06722`.
 - `Papers/arxiv_2302_06722/AsymptoticEquicontinuity.lean`: sequential and directed-net set lower limits (`liminfSeq`, `liminfNet`), sequential and net asymptotic equicontinuity (`IsAsymptoticallyEquicontinuousSeq`, `IsAsymptoticallyEquicontinuousNet`), equicontinuity and Banach-space equivalences, the addition lemma, the main Banach–Steinhaus convergence theorems on topological vector spaces, and an unconditional non-degenerate joint witness (`witness_asymptoticEquicontinuousSeq_and_net`).
 - `Papers/arxiv_2302_06722/NormAndWeakBanachSteinhaus.lean`: norm Banach–Steinhaus dense-convergence theorem (`tendsto_iff_tendsto_dense_and_bddAbove_norm`), weak-topology dense-convergence corollary (`tendsto_weakSpace_iff_tendsto_dense_and_bddAbove_norm`) via weak-vs-norm closure of linear spans (`dense_span_of_dense_weakSpace`), weak-$*$ equicontinuous dense convergence (`tendsto_weakDual_of_dense_of_isEquicontinuousAtZero`, `tendsto_weakDual_of_dense_of_equicontinuous`), and an unconditional non-degenerate joint witness (`witness_normAndWeakBanachSteinhaus`).
 - `Papers/arxiv_2302_06722/IncompleteCounterexample.lean`: separating example on the incomplete sup-norm space $c_{00}$ (`c00Submodule`, `c00Real`, `not_completeSpace_c00Real`, `incompleteOperators`, `incompleteOperators_counterexample`).

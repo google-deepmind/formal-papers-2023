@@ -18,7 +18,7 @@ All definitions, characterizations, upper-bound results, lower-bound results, ex
 
 ## Module Structure
 
-All declarations live inside `namespace Papers.arxiv_2302_11902` and are exported through `Papers/arxiv_2302_11902.lean`.
+All declarations live inside `namespace Papers.arxiv_2302_11902` under `Papers/arxiv_2302_11902/`.
 
 | Module | Contents |
 | :--- | :--- |

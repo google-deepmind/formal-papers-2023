@@ -26,7 +26,7 @@ All theorem and corollary statements in `arXiv:2303.08100v2` (Theorem 1.1, Theor
 - **Copyright**: Copyright © 2023 Anuj Jakhar and Srinivas Kotyada (retained under the Creative Commons Attribution 4.0 International license).
 - **Source Paper License**: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The original work is provided "as-is" and without warranties of any kind, as set forth in Section 5 of CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv-2303.08100.lean` and `Papers/arxiv-2303.08100/*.lean`) and companion documentation (`README.md`) are an AI-generated formalization adapted from the source preprint, translating its definitions, theorem statements, and proofs into Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2303_08100/` and `Papers/arxiv-2303.08100/*.lean`) and companion documentation (`README.md`) are an AI-generated formalization adapted from the source preprint, translating its definitions, theorem statements, and proofs into Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 
@@ -74,4 +74,4 @@ Following Coleman (1987, p. 184), Equation (2.2) records the root-difference dis
 - `Papers/arxiv-2303.08100/ModularFactorization.lean`: Least-index characterization $i = n \bmod p$ ($0 \le i \le n - 2$, with $p \nmid i \iff p \nmid n$), decomposition $F_n(X) = X^{n-i} A(X) + p M(X)$, modulo-$p$ derivative identity $\overline{A} - \overline{A}' = X^i$ and separability of $\overline{A}$, and equivalence $X \mid \overline{M}(X) \iff p^2 \mid n!$.
 - `Papers/arxiv-2303.08100/RootField.lean`: Integrality, minimal polynomials over $\mathbb{Z}$ and $\mathbb{Q}$, field degree $[K : \mathbb{Q}] = n$, power integral basis characterization of index $1$, and the canonical number-field construction `Papers.arxiv_2303_08100.ExpTaylorField n` for all $n \ge 1$.
 - `Papers/arxiv-2303.08100/PrimeIndexDivisors.lean`: Proof of the main prime index-divisor theorem (Theorem 1.2), evenness of $[\mathbb{Z}_K : \mathbb{Z}[\theta]]$ and failure of $\{1, \theta, \dots, \theta^{n-1}\}$ to form an integral basis for $n \ge 4$ (Corollary 1.3), monogenicity and exact field discriminant $(-1)^{n(n-1)/2} (n!)^n$ for $1 \le n \le 3$, and concrete degree-$3$, degree-$4$, and degree-$6$ non-vacuity witnesses.
-- `Papers/arxiv-2303.08100.lean`: Root umbrella re-exporting all four paper modules.
+- `Papers/arxiv_2303_08100/`: Root umbrella re-exporting all four paper modules.

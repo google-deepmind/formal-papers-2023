@@ -5,7 +5,7 @@
 **Title:** *Matrix representations of linear transformations on bicomplex space*
 **Authors:** Anjali, Fahed Zulfeqarr, Akhil Prakash, Prabhat Kumar (2023)
 **Source:** [arXiv:2312.00361](https://arxiv.org/abs/2312.00361) (`arXiv:2312.00361v1`, 2023-12-01)
-**Umbrella module:** `Papers.arxiv_2312_00361` (`Papers/arxiv_2312_00361.lean`)
+**Umbrella module:** `Papers.arxiv_2312_00361` (`Papers/arxiv_2312_00361/`)
 
 ## Formalization Notes
 
@@ -148,7 +148,7 @@ two-basis equivalence (`Bicomplex.isInvertibleLinearMap_iff_exists_matrix_mul_eq
 - **Copyright**: Copyright © 2023 Anjali, Fahed Zulfeqarr, Akhil Prakash, Prabhat Kumar (retained by the original author(s) / copyright holder(s) under CC BY 4.0).
 - **Source Paper License**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original preprint is provided under CC BY 4.0 subject to its disclaimer of warranties and limitation of liability (Section 5 of [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2312_00361.lean` and `Papers/arxiv_2312_00361/*.lean`) and accompanying `README.md` is a modified, adapted work generated autonomously by AI from the source preprint: informal definitions, remarks, examples, propositions, theorems, and corollaries were translated into Lean 4 declarations with machine-checked proofs (and formalization notes recorded in `## Formalization Notes`). Nothing in this formalization implies endorsement by, or affiliation with, the original authors or copyright holders.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2312_00361/` and `Papers/arxiv_2312_00361/*.lean`) and accompanying `README.md` is a modified, adapted work generated autonomously by AI from the source preprint: informal definitions, remarks, examples, propositions, theorems, and corollaries were translated into Lean 4 declarations with machine-checked proofs (and formalization notes recorded in `## Formalization Notes`). Nothing in this formalization implies endorsement by, or affiliation with, the original authors or copyright holders.
 
 ## Overview
 
@@ -177,7 +177,7 @@ lake exe axioms --module Papers.arxiv_2312_00361
 | `Papers/arxiv_2312_00361/LinearOperators.lean` | Section 2: Peirce submodules `peirceSubmodule₁`, `peirceSubmodule₂` and direct-sum splitting `peirceProdEquiv` on general `Bicomplex`-modules, bicomplex linear operators and transformations (`peirceMap₁`, `peirceMap₂`, `peirceHomEquiv`, `peirceEndAlgEquiv`), coordinate specialization to `Fin n → Bicomplex`, and projected repair / counterexample for Remark 2.4 Eq. (5). |
 | `Papers/arxiv_2312_00361/IdempotentProductMaps.lean` | Section 3 (and Section 1 Eq. (3)): `ComplexVecHom`, `BicomplexVecComplexHom`, dimension formulas and non-isomorphism with $\mathbb{C}_2^{m \times n}$, `idemLinMap`, `idemProdHom`, `idemLinSubspace`, choice-free projections `idemFst` and `idemSnd`, operations, uniqueness, composition, basis lift `idemLinSubspaceBasis` and dimension $2mn$, proper-subspace characterization and conjugation witness `conjVecMap`, and equivalence `idemLinSubspaceEquivBicomplexHom` with $\mathbb{C}_2$-linear maps. |
 | `Papers/arxiv_2312_00361/MatrixRepresentation.lean` | Section 4: `idemLinMapToMatrix`, `idemToMatrix`, `idemEndoToMatrix`, coordinate bridge `bicomplexCoord_idemToMatrix`, Example 4.3, linearity and isomorphism `idemToMatrixLinearEquiv`, kernel/range/rank/nullity splitting, `IsInvertibleLinearMap` and `IsNonsingularLinearMap`, inverse formula `linearMapInv_idemLinMap`, composition law `idemToMatrix_comp` and `idemEndoToMatrixAlgEquiv`, `IsInvertibleMatrix` and `IsNonsingularBicomplexMatrix`, determinant splitting, operator-matrix invertibility equivalence, and $2 \times 2$ benchmarks. |
-| `Papers/arxiv_2312_00361.lean` | Top-level umbrella module re-exporting all four section modules. |
+| `Papers/arxiv_2312_00361/` | Top-level umbrella module re-exporting all four section modules. |
 | `## Formalization Notes` | Formalization notes and counterexamples for the two minor discrepancies in Section 2 of `arXiv:2312.00361v1`. |
 
 ## Paper-to-Lean Correspondence

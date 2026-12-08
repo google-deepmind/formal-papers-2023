@@ -29,7 +29,7 @@ and eigenspace recurrences under standard Lean axioms.
 
 ## Module Map
 
-- [`Papers/arxiv_2308_00340.lean`](Papers/arxiv_2308_00340/): top-level umbrella module exporting
+- [`Papers/arxiv_2308_00340/`](Papers/arxiv_2308_00340/): top-level umbrella module exporting
   the formalization.
 - [`Defs.lean`](Papers/arxiv_2308_00340/Defs.lean): binary-string chain graphs `chainGraph s t`, canonical bridges to
   `SimpleGraph.IsChainGraph` and `completeBipartiteGraph`, Seidel cospectrality, Seidel switching

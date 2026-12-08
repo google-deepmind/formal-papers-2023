@@ -4,7 +4,7 @@
 
 - **Author**: Davide Pradovera
 - **Source**: `arXiv:2303.01015v3` (*Advances in Computational Mathematics* 49, Article 94, 2023; DOI: `10.1007/s10444-023-10091-7`)
-- **Umbrella module**: `Papers.arxiv_2303_01015` (`Papers/arxiv_2303_01015.lean`)
+- **Umbrella module**: `Papers.arxiv_2303_01015` (`Papers/arxiv_2303_01015/`)
 - **Namespace**: `Papers.arxiv_2303_01015`
 
 ## Formalization Notes

@@ -16,7 +16,7 @@ This directory contains a complete Lean 4 formalization of Bogdan Anghelina and 
 
 ## Scope and Results
 
-Every compiled definition, proposition, claim, theorem, remark, example dataset, and mathematical algorithm specification in `Surfaces.tex` is formalized in `namespace Papers.arxiv_2311_09512` and exported via `Papers/arxiv_2311_09512.lean`:
+Every compiled definition, proposition, claim, theorem, remark, example dataset, and mathematical algorithm specification in `Surfaces.tex` is formalized in `namespace Papers.arxiv_2311_09512` and exported via `Papers/arxiv_2311_09512/`:
 
 - **Section 2 (Preliminaries)**: Definition 2.1 (iterated function system and fractal/Hutchinson operator `fractalOperator`) and Proposition 2.1 (`contractingWith_fractalOperator`, `exists_contractingWith_fractalOperator`, `existsUnique_fixedPoint_fractalOperator`, `fractalOperator_attractor`, and `tendsto_iterate_fractalOperator`, establishing contractivity with respect to the Hausdorff–Pompeiu metric, existence and uniqueness of the attractor, and convergence of iterates).
 - **Section 3 (Closed-ball covers of IFS attractors)**: Fixed-point diameter $M$ (`maxFixedPointDist`), radius system $\mathfrak{S}$ (`IsRadiusSystemSolution`), Proposition 3.1 (`attractor_subset_iUnion_closedBall_of_solution`), the ordering Claim (`claim_twoMaxRadius_chain`), equations (1)–(2) (`maxOther_twoMaxRadius_first`, `maxOther_twoMaxRadius_of_ne`), Proposition 3.2 (`isRadiusSystemSolution_twoMaxRadius`), Theorem 3.1 (`attractor_subset_twoMaxBallCover`), and Remark 3.1 (iterated systems $\mathcal{S}_p$, $\mathcal{A}_{\mathcal{S}_p} = \mathcal{A}_{\mathcal{S}}$ via `attractor_iteratedBranch_eq`, product contraction bounds `dist_iteratedBranch_le`, and arbitrarily small ball radii via `exists_iteratedRadius_lt` and `exists_iteratedBallCover_radii_lt`).
@@ -25,7 +25,7 @@ Every compiled definition, proposition, claim, theorem, remark, example dataset,
 
 ## Module Map
 
-- `Papers/arxiv_2311_09512.lean`: Umbrella export module.
+- `Papers/arxiv_2311_09512/`: Umbrella export module.
 - `Papers/arxiv_2311_09512/AttractorCover.lean`: Sections 2 and 3 (Definition 2.1, Propositions 2.1, 3.1, 3.2, Claim, Theorem 3.1, Remark 3.1).
 - `Papers/arxiv_2311_09512/BilinearRho.lean`: Bilinear skew-product maps, Appendix Algorithm 3 (`comp2`), explicit fixed points (Algorithm 2 `fixPT`), the weighted metric space `RhoSpace`, and octahedron vertex geometry.
 - `Papers/arxiv_2311_09512/SurfaceDefs.lean`: Section 4 grid interpolation data `GridInterpolationData`, explicit coefficients (Algorithm 1), corner interpolation equations, weight $\theta$, and contraction constants $C_{k, l} < 1$ (Algorithm 2).

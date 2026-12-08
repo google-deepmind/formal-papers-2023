@@ -46,7 +46,7 @@ Two mathematical refinements from the source text are incorporated directly in t
 
 | Module | Contents |
 |:--- |:--- |
-| [`Papers/arxiv_2303_06325.lean`](Papers/arxiv_2303_06325/) | Umbrella module re-exporting all 12 paper modules |
+| [`Papers/arxiv_2303_06325/`](Papers/arxiv_2303_06325/) | Umbrella module re-exporting all 12 paper modules |
 | [`Defs.lean`](Papers/arxiv_2303_06325/Defs.lean) | Lattice norms, periodic box `Λ_L`, `truncPeriodic`/`embedPeriodic`, `dnlsRHS`, `dnlsSecondOrder`, `IsSolution`, `IsFiniteSolution`, `finiteParticleNumber`, `finiteHamiltonian`, `weightedSpace`, `expSpace` (`U_q`), `powerLawSpace` (`X_p`) |
 | [`FiniteSystem.lean`](Papers/arxiv_2303_06325/FiniteSystem.lean) | Conservation of `N_L` and `H_L`, global well-posedness and semigroup `finiteFlow`, 1st- and 2nd-order Duhamel identities and equivalence |
 | [`LocalParticleDensity.lean`](Papers/arxiv_2303_06325/LocalParticleDensity.lean) | Local particle density `Q_{ε,x}` (`Lemma 3.1`), uniform-in-`L` growth bounds in `U_q` and `X_p` |

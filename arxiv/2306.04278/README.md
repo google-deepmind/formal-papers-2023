@@ -26,7 +26,7 @@ All 31 numbered theorems, propositions, lemmas, and corollaries of `IncreasingSe
 
 | Module | Role |
 | :--- | :--- |
-| `Papers/arxiv-2306.04278.lean` | Top-level entry point re-exporting all 16 paper modules |
+| `Papers/arxiv_2306_04278/` | Top-level entry point re-exporting all 16 paper modules |
 | `Papers/arxiv-2306.04278/Defs.lean` | Probability spaces `ΩSeq`, `ΩMarkov`, order statistics, `goodEvent`, `recRel`, `recPhi`, `recPermuton`, `recSepPerm`, `recCograph`, `recGraphon`, `betaGlueLaw`, corner sets |
 | `Papers/arxiv-2306.04278/GlivenkoCantelli.lean` | Equation (1), Proposition 2.1 (`prop characterization pushforward convergence`), and Proposition 3.2 (Glivenko–Cantelli consequences) |
 | `Papers/arxiv-2306.04278/RandomOrder.lean` | Lemma 3.3, Corollary 3.4, Proposition 3.5, Corollary 3.6, Proposition 3.7, and joint Borel measurability |

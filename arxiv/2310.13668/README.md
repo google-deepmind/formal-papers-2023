@@ -28,7 +28,7 @@ Formalized results are stated directly on canonical upstream types:
 
 ## Directory & Module Structure
 
-- Umbrella module: `Papers/arxiv_2310_13668.lean` (`Papers.arxiv_2310_13668`, re-exporting all 38 leaf modules below).
+- Package modules: `Papers/arxiv_2310_13668/` (`Papers.arxiv_2310_13668`, re-exporting all 38 leaf modules below).
 
 ### Core Definitions & Transformation Classes (Sections 1–2, Appendices A.3 & B)
 - `Defs.lean`: one-sided derivatives (`rightDeriv`, `leftDeriv`, `HasRightDerivAt`, `HasLeftDerivAt`), interval trims (`leftTrim`, `rightTrim`, `interiorInterval`, `semiDerivs`), transformation classes (`IsClassS`, `IsClassS0Plus`), Huber / pseudo-Huber / $\log\cosh$ losses, variance functional (`varFunctional`), Fréchet mean/median sets (`IsTransformedFrechetMean`, `transformedFrechetMeans`, `frechetMeans`, `frechetMedians`), and equivalence with `TauCeti.IsFrechetBarycenter`.

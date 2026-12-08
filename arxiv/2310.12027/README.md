@@ -18,7 +18,7 @@ axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
 ## Module Structure
 
-- `Papers/arxiv-2310.12027.lean`: Root module exporting `SphereSpectrum` and `Determinants`.
+- `Papers/arxiv_2310_12027/`: Root module exporting `SphereSpectrum` and `Determinants`.
 - `Papers/arxiv-2310.12027/SphereSpectrum.lean`: Hemisphere boundary conditions (`HemisphereBC`),
   equator reflection, harmonic Cauchy extensions and exact `q.multichoose ℓ` mode counts (including
   `S⁰` two-point modes), the mixed-signature conformal Laplacian `mixedConformalLaplacian` (`P₂`),

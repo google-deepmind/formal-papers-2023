@@ -28,7 +28,7 @@ Lean 4 formalization of Todd Eisworth, *Galvin’s conjecture and weakly precipi
 
 | Paper Section / Result | Lean Module | Key Declarations |
 |:--- |:--- |:--- |
-| Root export | `Papers/arxiv_2307_07369.lean` | Exports all paper submodules |
+| Root export | `Papers/arxiv_2307_07369/` | Exports all paper submodules |
 | Section 2 (`Definition 2.1`, `Proposition 2.2`), Section 4.2 (`Lemma 4.7`, `Corollary 4.8`, `Definition 4.9`, `Corollary 4.10`), Section 4.3 (`Theorem 4`) | `Papers/arxiv_2307_07369/GenericSaturation.lean` | `notMem_hopelessIdeal_iff_exists_le_forcesMem`, `preNice_iff_vNormal`, `niceTo_iff_forcesExtWellOrdered`, `isDense_forcesExtOrderType`, `exists_denseBelow_isColorSaturatedOver_hopelessIdeal`, `exists_denseSubposet_isColorSaturatedFamily`, `exists_isEverywhereWeaklyPrecipitous_isColorSaturatedFamily`, `exists_isWinningColorPair_of_isNiceTo` |
 | Section 3.1 (`Definition 3.1`, `Definition 3.2`, `Theorem 2`) | `PaperLib/SetTheory/Forcing/WeaklyPrecipitousGame.lean` & `PaperLib/SetTheory/Forcing/GenericUltrafilter.lean` | `Order.Ideal.IsSuitableParam`, `Order.Ideal.IsWeaklyPrecipitous`, `Order.Ideal.IsEverywhereWeaklyPrecipitous`, `Forcing.GenericUltrafilter.IsNiceTo.isEverywhereWeaklyPrecipitous_idealFamily_aleph_one` |
 | Section 3.2 (`Theorem 3`, Burke's stationary set) | `Papers/arxiv_2307_07369/BurkeStationary.lean` | `IsBurkeModel`, `burkeStationary`, `isStationary_burkeStationary_inter_preimage`, `isStationary_burkeStationary`, `not_isStationary_burkeStationary_inter_preimage` |

@@ -19,7 +19,7 @@ Synchronization* (`arXiv:2302.01225`).
 
 | Module | Contents |
 | --- | --- |
-| `Papers/arxiv_2302_01225.lean` | Root re-export module (`Papers.arxiv_2302_01225`). |
+| `Papers/arxiv_2302_01225/` | Root re-export module (`Papers.arxiv_2302_01225`). |
 | `Papers/arxiv_2302_01225/Defs.lean` | PFAs, careful synchronization, power automaton, Fact 1, `a`-clusters (center, depth, branches, destination), Figure 1 verification, automaton sums. |
 | `Papers/arxiv_2302_01225/PSPACEMembership.lean` | Binary PFA encoding and `PSPACE` membership (`binaryCarefulSync_mem_PSPACE`) via Savitch's theorem. |
 | `Papers/arxiv_2302_01225/PSPACEHardness.lean` | Two-stage reduction `SelfClosingDoor → multi-letter PFA → BinaryPFA` (`reduceSCD_correct`). |

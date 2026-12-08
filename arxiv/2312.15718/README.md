@@ -90,4 +90,4 @@ This directory formalizes the mathematical definitions, constructions, lemmas, p
 | `GlobalConvergence.lean` | §2.3 (Def. 2.3 KL), §5 (Assum. 5.3, Thm. 5.1) & §6.1.2 | `subproblemPhi`, `AngleRatioAssm`, `angleRatioAssm_of_n_eq_one`, `gconverge`, `gconverge_hessApprox{1,2,3}`, `IsRelaxedPGiPNSeq`, `exists_k0_isPGiPNSeq_of_isRelaxedPGiPNSeq`, `gconverge_relaxedSwitch` |
 | `SuperlinearConvergence.lean` | §5 (Assum. 5.4, Hölderian error bound, Eq. (51), Thm. 5.2) | `secondOrderStatSet`, `naturalResidual`, `IsHolderErrorBoundAt`, `kktResidual_le_of_muBar_mem`, `eventually_infDist_secondOrderStatSet_le_kktResidual`, `hessErrorTerm`, `hessApprox3_error_eq_O_dist`, `hessApprox{1,2}_error_eq_O_dist`, `slconverge_of_hessErrorBound`, `slconverge_hessApprox{1,2,3}` |
 | `SuperlinearCounterexample.lean` | §5 (Eq. (51) & Thm. 5.2 counterexamples) | `hessApprox2_regterm_and_slconverge_counterexample`, `hessApprox1_regterm_and_slconverge_counterexample` |
-| `Papers/arxiv_2312_15718.lean` | Root umbrella | Imports and re-exports all 12 submodules above |
+| `Papers/arxiv_2312_15718/` | Root umbrella | Imports and re-exports all 12 submodules above |

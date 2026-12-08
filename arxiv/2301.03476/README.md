@@ -132,7 +132,7 @@ remarks, and main result (Section 4, Theorem 1) of Pierre and Vallet
 
 | Module | Contents |
 |:--- |:--- |
-| [`../arxiv_2301_03476.lean`](Papers/arxiv_2301_03476/) | Umbrella module re-exporting all paper modules |
+| [`Papers/arxiv_2301_03476/`](Papers/arxiv_2301_03476/) | Umbrella module re-exporting all paper modules |
 | [`Defs.lean`](Papers/arxiv_2301_03476/Defs.lean) | State indices, `IsNonnegState`, `MucilageParameters`, `HasBounds`, `paramBox`, `closedParamBox`, `auxA` (Lemma 1) |
 | [`Rates.lean`](Papers/arxiv_2301_03476/Rates.lean) | Biological rates, `mucilageField`, `mucilageFieldPosPart`, solution predicates (Definition 1), Table 2 & steady witnesses |
 | [`WellPosedness.lean`](Papers/arxiv_2301_03476/WellPosedness.lean) | Lemmas 2–4, Gronwall estimate Eq. (11), `mucilageSol`, Theorem 1(1)–(2) |

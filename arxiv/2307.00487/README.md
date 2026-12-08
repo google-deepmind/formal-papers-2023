@@ -74,7 +74,7 @@ Corollary 2.14) are formally analyzed with verified counterexamples and sharp re
   (`Cardinal.ContinuumHypothesis`), proving that finite productivity of
   $U_{\mathrm{fin}}(\theta\text{-}\Omega, \theta\text{-}\Omega)$ on extremally disconnected
   spaces is unprovable in ZFC.
-- `Papers/arxiv_2307_00487.lean`: Top-level umbrella re-exporting all eight modules.
+- `Papers/arxiv_2307_00487/`: Top-level umbrella re-exporting all eight modules.
 
 ## Formalization Notes
 

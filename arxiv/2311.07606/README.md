@@ -149,7 +149,7 @@ the Dirac probability measure $\mu = \delta_{\mathrm{false}}$:
 - **Source**: https://arxiv.org/abs/2311.07606 (`arXiv:2311.07606v1`, `arXiv:2311.07606v1`, submitted 2023-11-11); DOI: https://doi.org/10.7153/mia-2025-28-20; *Mathematical Inequalities and Applications*, Volume 28, Number 2 (2025), 299–306
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2311_07606.lean` and `Papers/arxiv_2311_07606/*.lean`) and companion `README.md` is an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2311_07606/` and `Papers/arxiv_2311_07606/*.lean`) and companion `README.md` is an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope & Foundations
 
@@ -174,7 +174,7 @@ See `## Formalization Notes` for two statement discrepancies in `arXiv:2311.0760
 |:--- |:--- |:--- |
 | §1 Introduction (Theorem 1.1 `\label{RB}`, Eqs. `\label{RB1}`) & §2 Continuous Rankin bound (Definition 2.1, Theorem 2.2 `\label{CRB}`, Eqs. `\label{CD0}`, Corollary 2.3, Question 2.4 `\label{CRP}`) | Classical finite Rankin bound, continuous frames & Bessel families, Pettis synthesis & frame operators, finite-dimensional measure finiteness, continuous Hilbert Rankin bounds, discrete reduction, coherence/separation Grassmannian duality & $\ell^2$ witnesses | [`HilbertRankinBound.lean`](Papers/arxiv_2311_07606/HilbertRankinBound.lean) |
 | §3 Continuous Rankin bound for Banach spaces (Definition 3.1, Theorem 3.2, Corollary 3.3) | Continuous $p$-Bessel families on Banach spaces, Pettis synthesis & closed-graph automatic continuity, functional continuous Rankin bounds, finite Banach Rankin bound & $\ell^1(\mathbb{N})$ witnesses | [`BanachRankinBound.lean`](Papers/arxiv_2311_07606/BanachRankinBound.lean) |
-| Umbrella re-export | Re-exports both modules under `namespace Papers.arxiv_2311_07606` | [`Papers/arxiv_2311_07606.lean`](Papers/arxiv_2311_07606/) |
+| Umbrella re-export | Re-exports both modules under `namespace Papers.arxiv_2311_07606` | [`Papers/arxiv_2311_07606/`](Papers/arxiv_2311_07606/) |
 
 ## Verification
 

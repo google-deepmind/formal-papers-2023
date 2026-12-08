@@ -187,7 +187,7 @@ and a Lean-verified counterexample on a concrete finite digraph.
 
 ## Module Layout & Shared Infrastructure
 
-- `Papers/arxiv_2302_03245.lean`: Root re-export module importing `Defs`, `Algorithms`, and
+- `Papers/arxiv_2302_03245/`: Root re-export module importing `Defs`, `Algorithms`, and
   `Convergence`.
 - `Papers/arxiv_2302_03245/Defs.lean`: Graph matrices, vertex peeling, PageRank equations, and
   dangling-free reduction.

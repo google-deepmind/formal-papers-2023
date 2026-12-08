@@ -66,7 +66,7 @@ Note: Equation `(1.8)` in Section 1 introduces the general three-variable tree B
 
 ## Module Map
 
-- [`Papers/arxiv-2312.05498.lean`](Papers/arxiv_2312_05498/): Root umbrella importing all five paper modules.
+- [`Papers/arxiv_2312_05498/`](Papers/arxiv_2312_05498/): Root umbrella importing all five paper modules.
 - [`Papers/arxiv-2312.05498/Preliminaries.lean`](Papers/arxiv_2312_05498/Preliminaries.lean): Section 2 — `bellmanG`, `delis_nikolidakis_treeMaximal_ineq`, `hardyAvg_prelim_ineq`, `prelimPowerExtremizer`, and equality attainment at $\beta = \varepsilon_0 - 1$.
 - [`Papers/arxiv-2312.05498/FirstApproach.lean`](Papers/arxiv_2312_05498/FirstApproach.lean): Section 3 — `coeffAbeta`, `auxHbeta`, `melasOmega_firstApproach_ineq` (Lemma 3.1), `firstApproachRoot`, and `integral_rpow_hardyAvg_le_melasOmega_firstApproach`.
 - [`Papers/arxiv-2312.05498/SecondApproachCurve.lean`](Papers/arxiv_2312_05498/SecondApproachCurve.lean): Section 4, Part 1 — `secondApproachT1`, `secondApproach_claim2`, `secondApproach_claim3`, `secondApproachRoot`, `hasDerivAt_secondApproachRoot`, `hasDerivWithinAt_secondApproachRoot_Icc`, and `secondApproachRootSlope_conj_pos`.

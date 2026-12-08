@@ -2,7 +2,7 @@
 
 > This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
 
-This directory contains a complete Lean 4 (`v4.36.0`, `module` system) formalization of Michał P. Karpowicz's preprint *The secret life of matrix factorizations: how matrix decompositions reveal and keep secrets of linear equations and what we can do about it* (`arXiv:2304.12451v1`), proved under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) and exported via [`Papers/arxiv-2304.12451.lean`](Papers/arxiv_2304_12451/).
+This directory contains a complete Lean 4 (`v4.36.0`, `module` system) formalization of Michał P. Karpowicz's preprint *The secret life of matrix factorizations: how matrix decompositions reveal and keep secrets of linear equations and what we can do about it* (`arXiv:2304.12451v1`), proved under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) and exported via [`Papers/arxiv_2304_12451/`](Papers/arxiv_2304_12451/).
 
 ## Formalization Notes
 

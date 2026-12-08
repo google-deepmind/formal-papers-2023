@@ -34,7 +34,7 @@ Complete Lean 4 formalization of Guillaume Aubrun and Jing Bai, *Maximal exponen
 | `Papers/arxiv_2311_18634/UpperBound.lean` | Lemma 3 (`lemma_nonconstant`), explicit Lorentz boosts in $PO(1, n)$ and Lemma 4 (`lemma_subsphere`), contact-set descent (`contactSet_iterate_antitone`, `subsphere_strict_chain_empty`), and upper bound (`affinePrimitivityIndex_unitBall_le`, `affineMaximalExponent_unitBall_le`) | §2 (`main.tex:196-271`) |
 | `Papers/arxiv_2311_18634/LowerBound.lean` | Lemma 5 (`lemma_parallels`), Lemma 6 $n = 1$ counterexample (`lemma_gram_matrix1_counterexample_one`) and $n \ge 2$ sharp repair (`lemma_gram_matrix1`), Lemma 7 (`lemma_gram_matrix2`), Gram matrix construction (`gramMatrix_posDef`), Lemma 8 (`lemma_yn_add_one`), Theorem 2 (`theorem_affine`), and Theorem 1 (`theorem_main`, `maximalExponent_lorentzCone`) | §3 (`main.tex:272-382`), Theorems 1–2 |
 | `Papers/arxiv_2311_18634/QubitChannels.lean` | Bloch isomorphism $\mathsf{M}_2^+ \simeq \mathcal{L}_4$ (`hermitianToBloch`, `maximalExponent_psdCone_two_eq_lorentz`), CP-to-CPTP reduction (`exists_quantumChannel_of_cp_primitive`), 4-term Choi–Kraus representation (`exists_kraus_of_isCompletelyPositiveMap_two`), qubit no-pancake theorem (`card_contactSet_le_two_of_primitive_qubit_channel`) and bound `cpMaximalExponent_two_le`, Lemma 10 (`lemma_generic_unitary`), extremal qubit channel (`exists_qubit_channel_index_three`), and Theorem 9 (`theorem_qubits`) | §4 (`main.tex:383-428`) |
-| `Papers/arxiv_2311_18634.lean` | Root export module importing all submodules | — |
+| `Papers/arxiv_2311_18634/` | Root export module importing all submodules | — |
 
 ## Formalization Notes
 

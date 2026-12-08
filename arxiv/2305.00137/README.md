@@ -20,7 +20,7 @@ All definitions, constructions, lemmas, theorems, examples, remarks, algorithms,
 
 ## Module Overview
 
-- `Papers/arxiv_2305_00137.lean` — Umbrella module re-exporting all 32 formalization modules.
+- `Papers/arxiv_2305_00137/` — Umbrella module re-exporting all 32 formalization modules.
 - `Papers/arxiv_2305_00137/PauliStabilizer.lean` — Single- and $N$-qubit Pauli groups, symplectic inner product, stabilizer groups/codes, CSS codes, and bivariate Laurent Pauli matrices (`Section II.C–D`, `Section IV.B`).
 - `Papers/arxiv_2305_00137/ClassicalSC.lean` — Classical 1D/2D NTB and TB spatially-coupled parity-check matrices, Tanner graphs, cycle candidates, `Examples 1–2`, and `Example 9` (formalized as `example10*`) (`Section II.A–B`, `Section V.A`).
 - `Papers/arxiv_2305_00137/ToricCode.lean` — $3 \times 3$ and $d \times d$ toric codes as 2D-SC codes (`graph/toric.tex`, `graph/toric_eqn.tex`), `Examples 3–4` (and `Appendix A` proof `example4_toric_conditions`), `Theorem 1`, and `Remarks 1–4` (`Section III`, `Section IV`, `Appendix A`).

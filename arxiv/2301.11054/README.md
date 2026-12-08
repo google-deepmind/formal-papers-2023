@@ -23,7 +23,7 @@ Paper-independent definitions and theorems are organized in `PaperLib/Analysis/O
 
 ### Paper Formalization (`Papers/arxiv_2301_11054/`)
 
-All paper-specific declarations live inside `namespace Papers.arxiv_2301_11054` and are re-exported by `Papers/arxiv_2301_11054.lean`:
+All paper-specific declarations live inside `namespace Papers.arxiv_2301_11054` under `Papers/arxiv_2301_11054/`:
 
 - `Papers.arxiv_2301_11054.OperatorSystems`: Section 2 preliminaries, Choi–Effros realization, Effros–Winkler separation, extremal systems, free duality, Helton–Klep–McCullough containment, and free spectrahedral shadows (including the non-salient shadow counterexample and salience-repaired shadow duality).
 - `Papers.arxiv_2301_11054.GeneralCones`: Section 3.1 LMI classification and Section 3.2 general-cone interior coverage (Theorem 3.1) and spectrahedral containment (Proposition 3.2), with `d = 3` non-vacuity witnesses (`nonvacuity_generalCones_classification`, `nonvacuity_generalCones_gencon`).

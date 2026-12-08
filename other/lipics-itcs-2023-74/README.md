@@ -22,7 +22,7 @@ communication-complexity foundations.
 
 ## Module Structure & Formalized Results
 
-Umbrella module: [`Papers/lipics_itcs_2023_74.lean`](Papers/lipics_itcs_2023_74/) (namespace
+Package modules: [`Papers/lipics_itcs_2023_74/`](Papers/lipics_itcs_2023_74/) (namespace
 `Papers.lipics_itcs_2023_74`).
 
 1. [`Basic.lean`](Papers/lipics_itcs_2023_74/Basic.lean) — Kleene three-valued logic (`TernaryString`, `kleeneInterpretation`),

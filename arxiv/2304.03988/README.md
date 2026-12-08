@@ -10,7 +10,7 @@
 * **Source**: [arXiv:2304.03988](https://arxiv.org/abs/2304.03988) (`arXiv:2304.03988v1`, 2023-04-08 preprint, `math.CO`, `main.tex`)
 * **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), canonical URL `https://creativecommons.org/licenses/by/4.0/` ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode))
 * **Disclaimer of Warranties**: The source work and this formalization are provided on an "AS IS" basis without warranties or conditions of any kind (see Section 5 of `https://creativecommons.org/licenses/by/4.0/legalcode`).
-* **Modifications & Adaptation Notice**: These Lean 4 modules, umbrella module `Papers/arxiv_2304_03988.lean`, and `README.md` are an AI-generated adapted work translating and formalizing the mathematical definitions, statements, and proofs of the source preprint into Lean 4.
+* **Modifications & Adaptation Notice**: These Lean 4 modules, umbrella module `Papers/arxiv_2304_03988/`, and `README.md` are an AI-generated adapted work translating and formalizing the mathematical definitions, statements, and proofs of the source preprint into Lean 4.
 * **Non-Endorsement Notice**: No endorsement by, sponsorship by, or affiliation with Igor S. Sergeev or any copyright holder is implied.
 
 ## Formalization Notes
@@ -44,4 +44,4 @@ All declarations below are in `namespace Papers.arxiv_2304_03988`.
 | **Explicitness (Equivalence & Binary Size)** | [`Explicitness.lean`](Papers/arxiv_2304_03988/Explicitness.lean) | Equivalence `sergeevRawList_eq_sergeevList`, bit-width bounds `sergeevBitLen_sub_two_ge_k` / `sergeevBitLen_sub_two_le`, encoded length bound `length_encodeBinaryNatList_sergeevList_le`, and end-to-end explicitness `sergeevList_explicit_construction`. |
 | **Notes (Odd Prime-Power Moduli)** | [`PrimePowerNotes.lean`](Papers/arxiv_2304_03988/PrimePowerNotes.lean) | Cyclic unit groups `(ZMod (p ^ r))ˣ` of order `(p - 1) * p ^ (r - 1)`, discrete-log transfer `isAddSidonOfOrder_unitDLog`, and explicit generator `2` for `(ZMod (3 ^ r))ˣ` (`orderOf_unitTwoThreePow`, `zpowers_unitTwoThreePow_eq_top`). |
 | **Notes (Pairwise Coprime Factor Bases)** | [`CoprimeBaseNotes.lean`](Papers/arxiv_2304_03988/CoprimeBaseNotes.lean) | Pairwise coprime multiplicative $B_k$-sets (`isMulSidonOfOrder_of_pairwise_coprime`), `twoPowUnitLog5` transfer, and density non-improvement bounds (`nth_prime_le_max'_of_pairwise_coprime_odd`, `clog_nth_prime_pow_le_clog_max'_pow_of_pairwise_coprime_odd`). |
-| **Umbrella Export** | [`../arxiv_2304_03988.lean`](Papers/arxiv_2304_03988/) | Re-exports all fourteen modules for `Papers.arxiv_2304_03988`. |
+| **Umbrella Export** | [`Papers/arxiv_2304_03988/`](Papers/arxiv_2304_03988/) | Re-exports all fourteen modules for `Papers.arxiv_2304_03988`. |

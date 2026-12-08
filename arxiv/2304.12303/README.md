@@ -20,7 +20,7 @@ definition, theorem, lemma, corollary, and remark in `main.tex`
 
 ## Modules
 
-- [`Papers/arxiv_2304_12303.lean`](Papers/arxiv_2304_12303/) — Umbrella module exporting all
+- [`Papers/arxiv_2304_12303/`](Papers/arxiv_2304_12303/) — Umbrella module exporting all
   formalized components.
 - [`Papers/arxiv_2304_12303/Defs.lean`](Papers/arxiv_2304_12303/Defs.lean) — Boolean `CostGame` PoA framework (built on
   `Cslib.GameTheory.CostGame`), inoculation game, attack graph, pure social cost (`th:costPure`),

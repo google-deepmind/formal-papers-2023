@@ -96,7 +96,7 @@ upper domain $\mathcal{D}$ are formalized from the explicit analytic definitions
 
 | Module | Source Section (`supersonic.tex`) | Contents |
 | :--- | :--- | :--- |
-| [`Papers/arxiv_2312_17408.lean`](Papers/arxiv_2312_17408/) | Sections 1–8 | Root module re-exporting all 13 submodules |
+| [`Papers/arxiv_2312_17408/`](Papers/arxiv_2312_17408/) | Sections 1–8 | Root module re-exporting all 13 submodules |
 | [`Defs.lean`](Papers/arxiv_2312_17408/Defs.lean) | Sections 2–3 | Planar partial derivatives, `BernoulliEOS`, `polytropicBernoulliEOS`, `airBernoulliEOS`, `AirfoilProfile`, `parabolicAirfoil`, `SatisfiesAirfoilSlipBC` |
 | [`SteadyPotentialAndHodograph.lean`](Papers/arxiv_2312_17408/SteadyPotentialAndHodograph.lean) | Sections 2–3, Remark 2.1 | Steady 2D Euler residuals, (2.2), discriminant classification, Chaplygin hodograph equation (2.3), uniform-flow airfoil benchmarks |
 | [`AcousticMetricAndNullFrame.lean`](Papers/arxiv_2312_17408/AcousticMetricAndNullFrame.lean) | Section 4 | Acoustic metrics $g^{-1}(\Phi), g(\Phi)$, Lorentzian signature, eikonal & null frame $(L, \underline{L})$, dynamical Jacobian (4.5), frame change (4.6), $C^2$ wave factorization (4.9), tensor (4.7)–(4.8), `omega1True`, `omega2True`, (4.10), (4.11) |

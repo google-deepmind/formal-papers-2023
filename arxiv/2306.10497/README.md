@@ -78,7 +78,7 @@ The following minor notational typos appear only inside proof prose of `main.tex
 
 All paper declarations reside in `namespace Papers.arxiv_2306_10497`:
 
-- [`Papers/arxiv_2306_10497.lean`](Papers/arxiv_2306_10497/): umbrella module re-exporting all nine submodules.
+- [`Papers/arxiv_2306_10497/`](Papers/arxiv_2306_10497/): umbrella module re-exporting all nine submodules.
 - [`Sequences.lean`](Papers/arxiv_2306_10497/Sequences.lean): Section 2 `(4, 1)`-recurrences `seqA` (`a_n`) and `seqS` (`s_n`), all six identities of Lemma `\label{sequences}`, positivity/nonvanishing bounds, real hyperbolic Binet formulas (`lambdaSeq`, `seqA_binet_real`, `seqS_binet_real`), and odd/even ratio identities.
 - [`Graphs.lean`](Papers/arxiv_2306_10497/Graphs.lean): oriented incidence sign convention `Q = directedIncidenceMatrix tgt src`, directed walk resistance (`orientedWalkResistance_forward` / `_backward`), Klein–Randić trace bridge, edge-cut pseudoinverse identities, and canonical multigraph/simple-graph models + isomorphisms for `L_n`, `CL_n`, and `M_n`.
 - [`LadderSpanningTrees.lean`](Papers/arxiv_2306_10497/LadderSpanningTrees.lean): rank-one Matrix-Tree shift, Boolean sum-difference congruence, tridiagonal determinants, and exact spanning-tree counts `s(L_n) = s_n` and `s(L_n / f_i) = a_i a_{n - i + 1}`.

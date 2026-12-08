@@ -62,7 +62,7 @@ This file documents literal statement discrepancies encountered while formalizin
 
 ## Module Map
 
-- [`Papers/arxiv_2302_07263.lean`](Papers/arxiv_2302_07263/) — Root export module re-exporting all 12 submodules.
+- [`Papers/arxiv_2302_07263/`](Papers/arxiv_2302_07263/) — Root export module re-exporting all 12 submodules.
 - [`InfoTheoryBounds.lean`](Papers/arxiv_2302_07263/InfoTheoryBounds.lean) — Base-2 binary entropy `binEntropyBits`, error curves `ellAg` and `ellSamp`, curve ordering (`lt_ellSamp_lt_ellAg_lt_half`), `ag_uc_bound`, `strong_pinsker`, repaired `removing_duplicates_entropy_le`, `mutual_info_chain`, `kl_conditional_bound`, `mutual_info_add`, `sum_mutualInfoRV_coord_le`, and Shannon source coding (`shannonEntropy_div_log_two_le_expected_length`).
 - [`OracleLanguage.lean`](Papers/arxiv_2302_07263/OracleLanguage.lean) — Prefix-free universal oracle language `ValidOracleProg` built on `Nat.Partrec.Code` and `List Bool`, prefix-bounded evaluation `evalOracleProg` / `evalProgBool`, cylinder-set measurability, `xorProg`, `ComputableIn` / `TauCeti.Oracle.Single.Code` simulation bridges, and measurable shortest interpolating selector `mdlProgram` / `mdlLength`.
 - [`LearningSetup.lean`](Papers/arxiv_2302_07263/LearningSetup.lean) — `iidSampleMeasure`, `trainError`, `Interpolates`, `IsInterpolatingRule`, `popError`, `ruleError`, `LabelConsistent`, `NonAtomicMarginal`, `SampleConsistent`, `disambigPrefixLen`, `quenchedPrefixLen`, `HasRandomLabelNoise`, and `IsBayesPredictor`.

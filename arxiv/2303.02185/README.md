@@ -92,7 +92,7 @@ Every mathematical definition, proposition, proof construction, and worked examp
 
 ## Module Map
 
-- `Papers/arxiv-2303.02185.lean`: Root export module importing all formalization modules below.
+- `Papers/arxiv_2303_02185/`: Root export module importing all formalization modules below.
 - `Papers/arxiv-2303.02185/HomogeneousSystem.lean`: Homogeneous vector fields, trajectory dilation
   symmetry, linear dynamical systems, and the Hurwitz–quadratic-Lyapunov equivalence.
 - `Papers/arxiv-2303.02185/InvariantPolySet.lean`: Polynomial sublevel sets, strict boundary

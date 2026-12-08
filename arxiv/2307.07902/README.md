@@ -158,7 +158,7 @@ during formalization are documented with explicit counterexamples and adjusted f
 
 | Module | Sections / Source Items | Main Contents |
 | --- | --- | --- |
-| [`Papers/arxiv_2307_07902.lean`](Papers/arxiv_2307_07902/) | Root export | Re-exports all 13 leaf modules of the formalization |
+| [`Papers/arxiv_2307_07902/`](Papers/arxiv_2307_07902/) | Root export | Re-exports all 13 leaf modules of the formalization |
 | [`Defs.lean`](Papers/arxiv_2307_07902/Defs.lean) | Sec. 2–5 definitions | Core weight predicates (`IsPosSeq`, `InLCClass`, `WeightSeqEquiv`), Komatsu `associatedFun`, `youngConjugate`, `convexMinorant`, `traceFun`, `IsRegularizingFun`, `principalSlope`, `regularizedSeq`, `regularizingCount`, `regularizingTrace`, and `EReal`-extended variants |
 | [`WeightSequences.lean`](Papers/arxiv_2307_07902/WeightSequences.lean) | Sec. 2.2–2.3, Lemma 2.1 | Quotient telescoping, `𝓛𝒞` characterization, sequence equivalence/normalization, quotient & root limit equivalences, parity counterexample (`parityWeightSeq`), pointwise `logConvexMinorant` |
 | [`AssociatedFunctions.lean`](Papers/arxiv_2307_07902/AssociatedFunctions.lean) | Sec. 2.4–2.5, Lemma 2.2, Remark 2.3 | `associatedFun` basics, convexity of `youngConjugate`, Komatsu slope `weightRootLiminf` (`M_ι`), finiteness equivalence, extreme examples (`d^p`, `log (1 + t)`) |

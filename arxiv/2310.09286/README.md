@@ -40,7 +40,7 @@ All formalizable definitions, claims, lemmas, propositions, and theorems from `3
 | Section 3.2.1: recurrence prep | `Papers/arxiv_2310_09286/BallRecurrence.lean` | `drivingBall`, `drivingBallIn`, `φStar`, `φVal`, `φStar_eq_any_vertex`, `φVal_eq_any_line_vertex`, `φStar_eq_lintegral_φVal`, `φVal_eq_prob_of_lt_inv`, `pointwise_lineTail_bound` |
 | Section 3.2.1 (Proposition 3), Theorem 2, Section 3.3 ($\beta = 2$) | `Papers/arxiv_2310_09286/NonExplosion.lean` | `φVal_succ_le_recurrence`, `prop_3_no_explosion`, `ae_finite_drivingBall_of_two_lt`, `ae_not_exists_explosive_ray_of_two_lt`, `theorem_2_explosion`, `lintegral_drivingBall_eq_top_at_two` |
 | Section 3.2.2 (Proposition 4) | `Papers/arxiv_2310_09286/BoundedDistance.lean` | `canonicalVertex3`, `obvious_lower_bound_exact`, `obvious_lower_bound_asymptotic`, `prop_4_bounded_driving_distance`, `remark_bounded_driving_distance_bigO` |
-| Umbrella module | `Papers/arxiv_2310_09286.lean` | Re-exports all concrete leaf modules |
+| Umbrella module | `Papers/arxiv_2310_09286/` | Re-exports all concrete leaf modules |
 
 ## Formalization Notes
 

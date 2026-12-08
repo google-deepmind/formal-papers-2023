@@ -132,7 +132,7 @@ All theorems, lemmas, definitions, counterexamples, and parameter table checks i
 | `Papers/arxiv_2304_08251/OptimalControl.lean` | Sections 6 and 8 (control-affine decomposition, invariant strip, Hamiltonian, adjoint ODE, and pointwise projection optimality) |
 | `Papers/arxiv_2304_08251/OptimalControlExistence.lean` | Section 7 (controlled Carathéodory trajectory existence/uniqueness, Fleming–Rishel conditions (C1)–(C4), and Lemma 2) |
 | `Papers/arxiv_2304_08251/OptimalControlPMP.lean` | Section 8 (Theorem 6 full nonlinear Pontryagin Maximum Principle necessary conditions and combined Lemma 2 + Theorem 6) |
-| `Papers/arxiv_2304_08251.lean` | Top-level umbrella re-exporting all modules |
+| `Papers/arxiv_2304_08251/` | Top-level umbrella re-exporting all modules |
 
 ## Source-to-Lean Fidelity Table
 

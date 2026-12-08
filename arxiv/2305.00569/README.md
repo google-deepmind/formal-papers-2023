@@ -45,7 +45,7 @@ Both Theorem 3 and Theorem 5 are mathematically true as stated in `arXiv:2305.00
 - **Source**: https://arxiv.org/abs/2305.00569 (`arXiv:2305.00569v2`, submitted 2023-04-30; local copy: `main.tex`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), https://creativecommons.org/licenses/by/4.0/ (legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The original paper is licensed under CC BY 4.0 and provided without warranties of any kind, as set forth in Section 5 of the Creative Commons Attribution 4.0 International Public License (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2305_00569.lean` and `Papers/arxiv_2305_00569/*.lean`) together with `README.md` constitute an AI-generated Lean 4 formalization adapted from `arXiv:2305.00569v2`, translating its mathematical definitions, theorem statements, and proofs into machine-checked Lean 4 code. No endorsement by or affiliation with the original author or copyright holder is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2305_00569/` and `Papers/arxiv_2305_00569/*.lean`) together with `README.md` constitute an AI-generated Lean 4 formalization adapted from `arXiv:2305.00569v2`, translating its mathematical definitions, theorem statements, and proofs into machine-checked Lean 4 code. No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Mathematical Scope
 

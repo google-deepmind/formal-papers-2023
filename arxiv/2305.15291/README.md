@@ -51,7 +51,7 @@ counterexamples and amended formulations in `## Formalization Notes` and
 ## Module Map
 
 All declarations live strictly in `namespace Papers.arxiv_2305_15291` and are re-exported by
-`Papers/arxiv_2305_15291.lean`:
+`Papers/arxiv_2305_15291/`:
 
 | Module | Contents |
 | --- | --- |

@@ -12,7 +12,7 @@ The closed-loop Monte Carlo trajectories, gridded value-iteration approximations
 
 ## Module Map
 
-All declarations live inside `namespace Papers.arxiv_2303_00873` and are re-exported by [`Papers/arxiv-2303.00873.lean`](Papers/arxiv_2303_00873/):
+All declarations live inside `namespace Papers.arxiv_2303_00873` under [`Papers/arxiv_2303_00873/`](Papers/arxiv_2303_00873/):
 
 - [`Papers/arxiv-2303.00873/CandidateState.lean`](Papers/arxiv_2303_00873/CandidateState.lean) — **Sections 2–3**: discrete-time closed-loop (`x'_k`) and open-loop-controlled (`x''_k`) state rollouts, finite-horizon trajectory cost `J`, empirical constraint satisfaction rates (`\hat{\beta}_k`, `\hat{\lambda}_k`) and empirical cost `J_c^M`, expected candidacy cost `J_c(x'_0)` with its Fubini product factorization, feasible particle set `\mathbb{X}_0^\epsilon`, optimal candidate state `x_0^\star`, full-state causal design cost `J_{\mathrm{des}}` over integrable causal policies, Compiled Proposition 1 (sample-mean comparison), Compiled Proposition 2 (`J_{\mathrm{des}}(z) \le J_c^\star` for a point-mass initial distribution), and Compiled Proposition 3 (`J_{\mathrm{des}}(z) = J_c^\star` in the deterministic zero-disturbance regime).
 - [`Papers/arxiv-2303.00873/SampleComplexity.lean`](Papers/arxiv_2303_00873/SampleComplexity.lean) — **Section 4**: finite-sample feasible set `\mathbb{X}_0^{\alpha,M}`, unified event-family formulation `G_k(x'_0, \Lambda)`, Compiled Lemma 1 (Hoeffding's concentration inequality), Compiled Theorem 1 (showing `M \ge \frac{1}{2(\epsilon-\alpha)^2}\log(L/\delta)` guarantees `\mathbb{P}(\mathbb{X}_0^{\alpha,M} \subseteq \mathbb{X}_0^\epsilon) \ge 1 - \delta`), and verification of `M = 135`.

@@ -33,7 +33,7 @@ under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`).
 
 ## Module Map
 
-- `Papers/arxiv_2302_06535.lean`: Root aggregator exporting all eight paper modules.
+- `Papers/arxiv_2302_06535/`: Root aggregator exporting all eight paper modules.
 - `Papers/arxiv_2302_06535/Basic.lean`: Coarse-graining projections (`HasOrthonormalRows`,
   `cgNormalize`, `IsOrthogonalComplementRows`), block submatrices (`cgDirectDrift`, `cgOrthDrift`,
   `cgCoupling`), effective drift `B` (`cgEffectiveDrift`) and rescaling `C` (`cgRescaling`), Schur

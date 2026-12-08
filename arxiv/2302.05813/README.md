@@ -23,7 +23,7 @@ axioms.
 ## Module Structure & Upstream Reuse
 
 Every declaration lives in `namespace Papers.arxiv_2302_05813` and is re-exported from
-`Papers/arxiv_2302_05813.lean`:
+`Papers/arxiv_2302_05813/`:
 
 | Module | Contents |
 | :--- | :--- |

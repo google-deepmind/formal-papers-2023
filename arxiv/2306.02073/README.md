@@ -21,7 +21,7 @@ for two statement-level clarifications in the source preprint are formalized ins
 
 ## Module Overview
 
-Entrypoint: `Papers/arxiv_2306_02073.lean` (re-exporting all 12 submodules below).
+Entrypoint: `Papers/arxiv_2306_02073/` (re-exporting all 12 submodules below).
 
 - `Papers/arxiv_2306_02073/Syntax.lean` — Abstract syntax (`ObjPtr`, `Val`, `AVal`, `Expr`,
   `Cmd`, `AExpr`, `Asn`, `Program`), resources and multiset heaps (`Resource`,

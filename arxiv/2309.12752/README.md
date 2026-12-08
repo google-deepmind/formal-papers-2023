@@ -48,7 +48,7 @@ numerical curves in `Fig. 6`) are not theorems and are outside the scope of form
 
 ## Module Map
 
-- `Papers/arxiv_2309_12752.lean`: Public umbrella re-exporting all six modules.
+- `Papers/arxiv_2309_12752/`: Public umbrella re-exporting all six modules.
 - `Papers/arxiv_2309_12752/Model.lean`: Complete simplicial complex, transition rates, Kolmogorov
   forward equations, conservation of probability, and matrix-exponential solution.
 - `Papers/arxiv_2309_12752/Hydrodynamic.lean`: Moment drift identities, uniform convergence of
@@ -123,7 +123,7 @@ statements in Lean 4:
   <https://creativecommons.org/licenses/by/4.0/legalcode>).
 - **Warranty Disclaimer**: The original material is provided without warranties of any kind
   (Section 5 of `CC BY 4.0`).
-- **Adaptation Notice**: This directory and `Papers/arxiv_2309_12752.lean` constitute an
+- **Adaptation Notice**: This directory and `Papers/arxiv_2309_12752/` constitute an
   AI-generated Lean 4 formalization adapted from the original preprint, translating the informal
   definitions, statements, and proofs into machine-checked Lean 4 code.
 - **Non-Endorsement**: No endorsement of this adapted formalization by the original authors or

@@ -62,4 +62,4 @@ Wallis product (`Mathlib.Analysis.Real.Pi.Wallis`):
 | Lemma 2 & proof (lines 67–84) | `Papers/arxiv_2310_04872/WallisLimit.lean` | `wallis_doubleFactorial_eq_pow_four_div`, `tendsto_wallis_doubleFactorial`, `tendsto_two_pow_four_mul_factorial_pow_four_div`, `tendsto_four_pow_mul_sq_factorial_div_sqrt_two_mul_add_one`, `tendsto_four_pow_mul_sq_factorial_div` |
 | Theorem 3 & proof (lines 86–100) | `Papers/arxiv_2310_04872/StirlingFormula.lean` | `four_pow_mul_sq_factorial_div_eq_stirlingRatio`, `tendsto_stirlingRatio_sq_div_sqrt_two_mul`, `stirlingLimit_div_sqrt_two_eq_sqrt_pi`, `stirlingLimit_eq_sqrt_two_pi`, `tendsto_stirlingRatio_sqrt_two_pi`, `tendsto_factorial_div_sqrt_mul_pow_mul_exp_neg` |
 | Corollary (lines 102–103) | `Papers/arxiv_2310_04872/StirlingFormula.lean` | `tendsto_factorial_div_stirling_one`, `factorial_isEquivalent_stirling`, `sqrt_two_pi_lt_stirlingRatio`, `sqrt_two_pi_mul_le_factorial` |
-| Umbrella export | `Papers/arxiv_2310_04872.lean` | Re-exports `Convergence`, `WallisLimit`, and `StirlingFormula` |
+| Umbrella export | `Papers/arxiv_2310_04872/` | Re-exports `Convergence`, `WallisLimit`, and `StirlingFormula` |

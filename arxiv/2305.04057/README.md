@@ -27,7 +27,7 @@ Specifically, the formalization establishes:
 | Module | Contents |
 |:--- |:--- |
 | `PaperLib/Dynamics/ThermodynamicFormalism/MetricPressure.lean` | Compact metric Bowen partition sums, uniform-continuity step chains, and Bowen–Walters metric pressure equivalence |
-| `Papers/arxiv_2305_04057.lean` | Top-level module exporting all formalization files for `arXiv:2305.04057` |
+| `Papers/arxiv_2305_04057/` | Top-level module exporting all formalization files for `arXiv:2305.04057` |
 | `Papers/arxiv_2305_04057/Common.lean` | Weighted sequence metric $\tilde{d}$ on $X^{\mathbb{N}}$, compact ball partitions, binomial entropy bounds, and Fekete submultiplicative growth bounds |
 | `Papers/arxiv_2305_04057/PseudoOrbits.lean` | Section 2.1: $PO_\alpha$, $FK$-$\alpha$-pseudo-chains (Def. 2.1), $FKPO_{\alpha,\delta}$ (Def. 2.3), Remarks 2.2 & 2.4, and Proposition 2.5 |
 | `Papers/arxiv_2305_04057/SequencePressure.lean` | Section 2.2: sequence $(n, \varepsilon)$-spanning/separated sets, `fkpoSpanSum`, `fkpoSepSum`, `pfkpo`, Lemma 2.6, and covering sums |

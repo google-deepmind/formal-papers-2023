@@ -28,7 +28,7 @@ Complete Lean 4 formalization of Tattwamasi Amrutam, Yair Hartman, and Hanna Opp
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv-2309.10494.lean` | Root umbrella re-exporting all six submodules |
+| `Papers/arxiv_2309_10494/` | Root umbrella re-exporting all six submodules |
 | `Papers/arxiv-2309.10494/Defs.lean` | Definition 1.1 (`IsIRA`), Borel/conjugation action plumbing, Section 2 preliminaries (Eq. `(1)`, Props. 2.4–2.5), Definition 3.1 (`mTauInvariantStates`), and `mulEmbed` |
 | `Papers/arxiv-2309.10494/MaximalAmenable.lean` | Lemma 3.2 (`singularity`), Proposition 3.3, Theorem A (`thm_maximalAmenableSubalgebra`), Corollary 3.4, and non-equivariant counterexample |
 | `Papers/arxiv-2309.10494/ChabautySubalgebra.lean` | Proposition 4.1 (`continuous_subgroupToSubVNA`), Example 4.2 (`ira_of_irs`), Example 4.3 (`bernoulliIRA`), and empty/non-invariant counterexamples |

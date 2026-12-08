@@ -108,7 +108,7 @@ with the corresponding Lean 4 counterexamples and amended statements in
 - **Disclaimer of Warranties**: The original paper and this adaptation are provided on an "as-is"
   basis without warranties of any kind (see Section 5 of CC BY 4.0,
   [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications & Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2312_05042.lean`,
+- **Modifications & Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2312_05042/`,
   `Papers/arxiv_2312_05042/*.lean`) and the accompanying documentation
   (`Papers/arxiv_2312_05042/README.md`) constitute an
   AI-generated work adapted from `arXiv:2312.05042v1`, translating and formally verifying the
@@ -164,7 +164,7 @@ with the corresponding Lean 4 counterexamples and amended statements in
 | Section 3 (lines 229–347) & Section 5 (line 558) | [SpatialDiscretization.lean](Papers/arxiv_2312_05042/SpatialDiscretization.lean) | Uniform mesh & `collocPoint`, `shcmLegendreNodes` + $5 \times 10^{-7}$ decimal proof, `shcmChebyshevNodes`, $H_m/A_m/B_m$ correspondence, Eq. `(5)` pullback scaling, global $C^1$ spline regularity |
 | Section 4 (–, lines 348–535) & Section 5 | [TemporalDiscretization.lean](Papers/arxiv_2312_05042/TemporalDiscretization.lean) | Crank–Nicolson Eq. `(6)` & $O(\Delta t^2)$ truncation bound, Eq. `(7)` system, Dirichlet reduction to Eq. `(8)`, Eq. `(9)` matrix blocks & invertibility (`SHCM-L`, `SHCM-C`), `SHCM-L` $L^2$ contraction, control trajectory |
 | Section 3 (`lines 300–301`, ) & Section 4 (`lines 417–426`) | [Errata.lean](Papers/arxiv_2312_05042/Errata.lean) | Counterexamples & repairs for $B_2$ sign, interior-node vs. endpoint Dirichlet elimination, and Eq. `(4)` upper sum limit $N + 4$ vs. $8$ |
-| Umbrella export (`Papers.arxiv_2312_05042`) | [../arxiv-2312.05042.lean](Papers/arxiv_2312_05042/) | Re-exports all four paper modules cleanly |
+| Umbrella export (`Papers.arxiv_2312_05042`) | [Papers/arxiv_2312_05042/](Papers/arxiv_2312_05042/) | Re-exports all four paper modules cleanly |
 
 The underlying reusable theory of degree-$7$ two-point Hermite basis polynomials, global $C^1$
 piecewise septic splines on uniform partitions, $13$-banded collocation matrices, universal

@@ -127,7 +127,7 @@ formalized in Lean 4 under standard Lean axioms (`propext`, `Classical.choice`, 
 
 ## Module Map
 
-- [`Papers/arxiv_2305_01781.lean`](Papers/arxiv_2305_01781/): root umbrella re-exporting all 17 leaf
+- [`Papers/arxiv_2305_01781/`](Papers/arxiv_2305_01781/): root umbrella re-exporting all 17 leaf
   modules.
 - [`Defs.lean`](Papers/arxiv_2305_01781/Defs.lean): Euclidean phase spaces `PhaseVec`, `PhasePair`, coordinate $\ell^1$
   norm `phaseL1Norm`, matrix row pairings, right-hand directional derivatives `HasRightDirDerivAt`,

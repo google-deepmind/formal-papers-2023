@@ -156,7 +156,7 @@ all standing hypotheses and the repaired formalizations in `Papers/arxiv_2310_10
 
 | Module | Contents |
 |:--- |:--- |
-| [`../arxiv_2310_10117.lean`](Papers/arxiv_2310_10117/) | Root umbrella re-exporting all submodules |
+| [`Papers/arxiv_2310_10117/`](Papers/arxiv_2310_10117/) | Root umbrella re-exporting all submodules |
 | [`Defs.lean`](Papers/arxiv_2310_10117/Defs.lean) | Euclidean `L²` spaces, $\ell_\infty$ norms, orthant cones, `ConstrainedFLProblem`, `FiniteSumComposite`, KKT operator, resolvent, outer/centralized Prox-AL and inner ADMM orbits |
 | [`ConvexDual.lean`](Papers/arxiv_2310_10117/ConvexDual.lean) | Extended Lagrangian calculus, KKT/strong-duality equivalence, merit gradients, strong convexity of `proxALSub`, maximal monotonicity of `kktOperator`, resolvent identities |
 | [`LocalLipschitz.lean`](Papers/arxiv_2310_10117/LocalLipschitz.lean) | Local Lipschitz continuity of merit gradients (Lemma 7), quadratic-constraint global-Lipschitz counterexample (Remark 8), composite regularity (Eq. (17)) |

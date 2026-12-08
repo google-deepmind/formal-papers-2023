@@ -16,7 +16,7 @@ Lean 4 formalization of Qingguo Li and Hualin Miao, *"The core compactly generat
 
 ## Scope & Theorem Correspondence
 
-Every formalizable compiled result in `main.tex` is formalized inside `namespace Papers.arxiv_2305_00372` on canonical `Mathlib` and `PaperLib` carriers (`Topology.WithScott`, `TopologicalSpace.coreCompactlyGenerated`, `Topology.CoreCompactlyGeneratedSpace`, `TopologicalSpace.SubsetSelection.Completion`, `TopologicalSpace.SmythPowerSpace`, `TopologicalSpace.IsWellFilteredSpace`, `TopologicalSpace.IsOmegaWellFilteredSpace`, `TopologicalSpace.IsDSpace`, `Topology.CoreCompactSpace`) and exported via `Papers/arxiv_2305_00372.lean`:
+Every formalizable compiled result in `main.tex` is formalized inside `namespace Papers.arxiv_2305_00372` on canonical `Mathlib` and `PaperLib` carriers (`Topology.WithScott`, `TopologicalSpace.coreCompactlyGenerated`, `Topology.CoreCompactlyGeneratedSpace`, `TopologicalSpace.SubsetSelection.Completion`, `TopologicalSpace.SmythPowerSpace`, `TopologicalSpace.IsWellFilteredSpace`, `TopologicalSpace.IsOmegaWellFilteredSpace`, `TopologicalSpace.IsDSpace`, `Topology.CoreCompactSpace`) and exported via `Papers/arxiv_2305_00372/`:
 
 | Source item (`main.tex`) | Lean module | Lean declaration(s) |
 |:--- |:--- |:--- |

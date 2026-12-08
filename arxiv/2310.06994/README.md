@@ -54,7 +54,7 @@ The source paper analyzes systems of linear and nonlinear polynomial equations i
 
 ## Module Map
 
-- `Papers/arxiv_2310_06994.lean`: Root export module importing all formalization components.
+- `Papers/arxiv_2310_06994/`: Root export module importing all formalization components.
 - `Papers/arxiv_2310_06994/Defs.lean`: Sexagesimal positional evaluation (`sexagesimalNat`, `sexagesimalFrac`), general system and polynomial zero-set definitions, and predicates for every equation system in `§2`–`§5`.
 - `Papers/arxiv_2310_06994/GeneralMethods.lean`: Theorems for `§2`–`§4` (zero-set intersections, Conchoid of de Sluze bounds and parametrization, matrix row-operation invariance, Gaussian elimination, variable elimination, and symmetric change of variables).
 - `Papers/arxiv_2310_06994/SusaTablets.lean`: Theorems for `§5`–`§6` (sexagesimal constant evaluations, SMT No. 8, SMT No. 11, SMT No. 17, SMT No. 19, prime-power square root, and Pythagorean triple verification).

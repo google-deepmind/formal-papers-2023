@@ -57,7 +57,7 @@ The following minor notation typos in `main.tex` (`arXiv:2307.13329`, 2023-07-25
 - **Copyright**: Copyright © 2023 Ryo Ikehata and Xiaoyan Li (retained under the Creative Commons Attribution 4.0 International license).
 - **License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
 - **Disclaimer of Warranties**: Distributed without warranties (Section 5 of `CC BY 4.0`).
-- **Modification / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv-2307.13329/` (together with `Papers/arxiv-2307.13329.lean`, this `README.md`, and the supporting Sobolev Fourier–Plancherel module `PaperLib/Analysis/Sobolev/FourierPlancherel.lean`) are an AI-generated formalization adapted from the source preprint.
+- **Modification / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv-2307.13329/` (together with `Papers/arxiv_2307_13329/`, this `README.md`, and the supporting Sobolev Fourier–Plancherel module `PaperLib/Analysis/Sobolev/FourierPlancherel.lean`) are an AI-generated formalization adapted from the source preprint.
 - **Non-Endorsement Notice**: No endorsement of this adaptation or formalization by the original authors is implied.
 
 ## Mathematical Scope

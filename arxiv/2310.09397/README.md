@@ -180,7 +180,7 @@ paper's standing assumptions, together with the amended theorem proved under sta
 
 ## Module Map
 
-- `Papers/arxiv-2310.09397.lean` — Top-level module exporting all nine leaves below.
+- `Papers/arxiv_2310_09397/` — Top-level module exporting all nine leaves below.
 - [`Model.lean`](Papers/arxiv_2310_09397/Model.lean) — PoE conditional/prior/joint PMFs, moment sums and factorizations,
   Hankel Hadamard products (`singleHankel_rank_le_two`), hyperoctahedral and gauge symmetries, and
   gauge normalization (`exists_uniform_gauge_normalization`, `exists_general_gauge_normalization`).

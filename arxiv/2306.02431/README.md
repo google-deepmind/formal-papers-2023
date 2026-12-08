@@ -18,7 +18,7 @@ All declarations live in `namespace Papers.arxiv_2306_02431` and every theorem i
 
 ## Module Inventory
 
-- [`Papers/arxiv-2306.02431.lean`](Papers/arxiv_2306_02431/): root export module re-exporting the entire formalization.
+- [`Papers/arxiv_2306_02431/`](Papers/arxiv_2306_02431/): root export module re-exporting the entire formalization.
 - [`GregoryKernel.lean`](Papers/arxiv_2306_02431/GregoryKernel.lean): Gregory generating function $\Psi(z) = z / \ln(1+z)$, `IsNormalizedCaratheodory` proof, convergent power series `hasSum_gregoryKernel`, Gregory coefficients $G_0, \dots, G_6$, the class $\mathcal{S}_G^*$ (`IsGregoryStarlike`), and extremal functions `gregoryExtremal k` ($f_k$).
 - [`CaratheodoryLemmas.lean`](Papers/arxiv_2306_02431/CaratheodoryLemmas.lean): Libera–Złotkiewicz parameterization (`libera_zlotkiewicz_repr`), Carathéodory bound (`caratheodory_coeff_norm_le_two`), generalized Pommerenke inequality (`caratheodory_coeff_add_sub_mul_le`, `caratheodory_coeff_add_sub_mul_real_le`), third-order Libera–Złotkiewicz inequality (`caratheodory_third_sub_two_mul_add_le_two`), Ravichandran–Verma fourth-order inequality (`ravichandran_verma_ineq`), and Choi–Kim–Sugawa / Ohno–Sugawa quadratic disc maximum bridges (`ohno_sugawa_disc_max_le`, `ohno_sugawa_disc_max_isGreatest`).
 - [`GregoryCoeffs.lean`](Papers/arxiv_2306_02431/GregoryCoeffs.lean): Schwarz–Carathéodory bridge for $\mathcal{S}_G^*$, Taylor expansions of $w$, $\Psi \circ w$, and $z f'(z) / f(z)$, explicit formulas for $a_2, \dots, a_6$, $\beta_1, \dots, \beta_4$, and $A_2, A_3, A_4$, plus disproofs and repairs for the intermediate expansion typos in (3.3) and (3.28).

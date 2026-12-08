@@ -45,6 +45,6 @@ All cited external prerequisites — Mosić (2018, Theorems 1.1.3, 1.2.1, 1.5.1,
 | `Papers/arxiv_2309_13642/Projections.lean` | `theorem_2_1`, `theorem_2_2`, `theorem_2_3`, `corollary_2_4`, `theorem_2_5`, `corollary_2_6`, `corollary_2_7`, `lemma_2_8`, `corollary_2_9`, `corollary_2_10` | Section 2: Theorems 2.1–2.3, Corollary 2.4, Theorem 2.5, Corollaries 2.6–2.7, Lemma 2.8, Corollaries 2.9–2.10 (lines 236–404) |
 | `Papers/arxiv_2309_13642/OneSidedIdempotents.lean` | `lemma_3_1`, `theorem_3_2`, `theorem_3_3`, `theorem_3_4`, `theorem_3_5`, `theorem_3_6` | Section 3: Lemma 3.1, Theorems 3.2–3.6 (lines 412–492) |
 | `Papers/arxiv_2309_13642/PowersAndEquivalence.lean` | `theorem_4_1`, `theorem_4_2`, `theorem_4_3`, `theorem_5_1`, `theorem_5_2`, `theorem_5_3`, `theorem_5_4`, plus concrete $2 \times 2$ matrix witnesses over $\mathbb{Q}$ | Sections 4–5: Theorems 4.1–4.3, Theorems 5.1–5.4 (lines 493–669) |
-| `Papers/arxiv_2309_13642.lean` | Top-level paper entry point re-exporting all submodules | Full paper |
+| `Papers/arxiv_2309_13642/` | Top-level paper entry point re-exporting all submodules | Full paper |
 
 See `## Formalization Notes` for a minor typographical note on item (5) of Theorem 3.4.

@@ -68,7 +68,7 @@ The formalization silently incorporates standard corrections for minor clerical 
 
 ## Module Organization
 
-- `Papers/arxiv_2306_05005.lean`: Umbrella re-export module for the entire formalization.
+- `Papers/arxiv_2306_05005/`: Umbrella re-export module for the entire formalization.
 - `Papers/arxiv_2306_05005/Defs.lean`: Core definitions (`nonDenseOrbitSet`, `strictBowenSepMaxcard`, `strictScaleEntropySep`, `strictUpperMetricMeanDim`, `strictLowerMetricMeanDim`, `MoranSchedule`, `blockShadowSet`, `cylinderShadowSet`, `moranLevel`, `moranFractal`) and unfolding/membership API.
 - `Papers/arxiv_2306_05005/Basic.lean`: Non-dense orbit sets $E(z_0)$, openness of Bowen balls, orbit-separation bounds for non-transitive points, unconditional nonemptiness of $E(z_0)$ under specification, equivalence of strict (`> ε`) and non-strict (`≥ ε`) metric mean dimensions, Bowen-versus-classical coincidence on compact invariant sets, and unified scale extraction for upper and lower metric mean dimension lower bounds.
 - `Papers/arxiv_2306_05005/MoranSchedule.lean`: Combinatorial `MoranSchedule` indexing bounds (`levelTime_mono`, `card_prefix_eq`, `chunk_decompose`, `chunk_end_lt_hatLen`, `marker_lt_hatLen`, `levelTime_ge`) and closedness/compactness/nestedness of `moranLevel` and `moranFractal`.

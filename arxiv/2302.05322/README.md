@@ -101,7 +101,7 @@ without an orientability assumption) and the proper open Dirichlet domain settin
 ## Module Map
 
 All declarations for this paper live inside `namespace Papers.arxiv_2302_05322` and are exported
-by `Papers/arxiv_2302_05322.lean`:
+by `Papers/arxiv_2302_05322/`:
 
 | Module | Paper Sections | Key Declarations |
 | --- | --- | --- |

@@ -42,7 +42,7 @@ Both counterexamples in [`Papers/arxiv_2309_04813/BlowUp.lean`](Papers/arxiv_230
 - **Source**: [arXiv:2309.04813v4](https://arxiv.org/abs/2309.04813v4) (`journal_version.tex`), published in *Advances in Combinatorics* 2025:6, 18 pp., DOI: [`10.19086/aic.2025.6`](https://doi.org/10.19086/aic.2025.6)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) — [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: Both the source work and this formalization are provided without warranties of any kind (see Section 5 of CC BY 4.0 at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2309_04813.lean`, `Papers/arxiv_2309_04813/**/*.lean`, and `README.md`) is an AI-generated adaptation derived from the source paper above, translating and formalizing its mathematical definitions, constructions, statements, and proofs into Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2309_04813/`, `Papers/arxiv_2309_04813/**/*.lean`, and `README.md`) is an AI-generated adaptation derived from the source paper above, translating and formalizing its mathematical definitions, constructions, statements, and proofs into Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 
@@ -66,7 +66,7 @@ This formalization covers all definitions, constructions, lemmas, propositions, 
 | [`Papers/arxiv_2309_04813/BlowUp.lean`](Papers/arxiv_2309_04813/BlowUp.lean) | `IsRPartite`, lexicographic blow-up (`blowUp`), clique bound `maxCliqueSize_blowUp_le`, repaired integer-shift realization (`intBlowUp`), and Definition 4.2 local-bound counterexamples. |
 | [`Papers/arxiv_2309_04813/LowerBound.lean`](Papers/arxiv_2309_04813/LowerBound.lean) | $r$-partite construction (`exists_rPartite_matching_maxCliqueSize_le`), chain-indexed construction (`exists_matching_chain_lower_bound`), maximizing construction (`exists_matching_max_chain_prod`), upper–lower comparison, and `ramseyMatchingNumber_sandwich`. |
 | [`Papers/arxiv_2309_04813/Examples.lean`](Papers/arxiv_2309_04813/Examples.lean) | Concrete matching realizations from Figures 3.1, 4.1, and 4.2 and joint intended-domain witnesses (`exists_nonvacuity_witness_r2`, `exists_nonvacuity_witness_r3`). |
-| [`Papers/arxiv_2309_04813.lean`](Papers/arxiv_2309_04813/) | Umbrella module re-exporting the entire formalization. |
+| [`Papers/arxiv_2309_04813/`](Papers/arxiv_2309_04813/) | Umbrella module re-exporting the entire formalization. |
 
 ## Source-to-Lean Correspondence
 

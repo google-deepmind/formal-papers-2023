@@ -41,7 +41,7 @@ Supporting reusable foundations reside in `PaperLib`:
 - `PaperLib.MeasureTheory.Measure.HaarBrunnMinkowski`: additive Haar Brunn–Minkowski inequality and open-ball enlargement bounds in finite-dimensional real normed spaces.
 - `PaperLib.Topology.FixedPoint.CubicalKKM`: the unit cube `[0, 1]^d ⊆ (Fin d → ℝ)`, faces, `smallestFace`, opposite faces, `IsLebesgueCover`, `IsKKMCover`, `lebesgue_covering_theorem`, and `cubical_kkm_lemma`.
 
-All paper-specific declarations live inside `namespace Papers.arxiv_2306_12593` and are exported via `Papers/arxiv-2306.12593.lean`.
+All paper-specific declarations live inside `namespace Papers.arxiv_2306_12593` under `Papers/arxiv_2306_12593/`.
 
 ## Module & Theorem Map
 

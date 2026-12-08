@@ -40,7 +40,7 @@ All declarations live strictly inside `namespace Papers.arxiv_2302_11945`.
 
 | Module | Section | Summary of Contents |
 | :--- | :--- | :--- |
-| `Papers.arxiv_2302_11945` (`Papers/arxiv_2302_11945.lean`) | All | Root module re-exporting all 20 submodules |
+| `Papers.arxiv_2302_11945` (`Papers/arxiv_2302_11945/`) | All | Root module re-exporting all 20 submodules |
 | `Commutator` | Sec. 2 | Commutator/binomial expansions, eigenspace preservation, `polyDerive`, Lemma 2.1 counterexample |
 | `DiffOps` | Sec. 2 | Smooth 2D differential operator algebra `SmoothSection U` and ODE derivative reduction `P_n, Q_n` |
 | `Whittaker` | Secs. 3.3, 4 | Whittaker $M_{\kappa,\mu}, W_{\kappa,\mu}$ ODEs (`2 μ ∉ ℤ`), non-vanishing, exponential/affine radial reductions |

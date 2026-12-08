@@ -89,7 +89,7 @@ Each note below records the exact compiled source location, a concrete counterex
 
 ## Module Structure & Source Coverage
 
-Umbrella target: `'Papers.arxiv_2303_05316'` (`Papers/arxiv_2303_05316.lean`).
+Umbrella target: `'Papers.arxiv_2303_05316'` (`Papers/arxiv_2303_05316/`).
 
 | Module | Sections | Key Formalized Results (inside `Papers.arxiv_2303_05316`) |
 |:--- |:--- |:--- |

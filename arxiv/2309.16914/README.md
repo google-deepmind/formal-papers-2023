@@ -22,7 +22,7 @@ statements) are formalized and proved under standard Lean axioms (`propext`, `Cl
 ## Overview & Module Structure
 
 Every declaration lives inside `namespace Papers.arxiv_2309_16914`, exported via
-`Papers/arxiv_2309_16914.lean`. Cooperative cost-sharing games, core feasibility, approximate
+`Papers/arxiv_2309_16914/`. Cooperative cost-sharing games, core feasibility, approximate
 cores, cross-monotonic cost-sharing schemes, and Moulin's group-strategyproof mechanism reuse
 `CslibFrontier.GameTheory.Cooperative.Basic` (`Cslib.GameTheory.CostSharingGame`, `IsCoreFeasible`,
 `InApproxCore`) and `CslibFrontier.GameTheory.Cooperative.MoulinCostSharing`

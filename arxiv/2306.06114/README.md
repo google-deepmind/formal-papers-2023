@@ -25,7 +25,7 @@ Lean 4 formalization of *Representation and Embedding of Pseudo MV-algebras with
 
 | Module | Coverage (`main.tex`) |
 | :--- | :--- |
-| `Papers.arxiv_2306_06114` (`../arxiv_2306_06114.lean`) | Root export importing all eleven paper submodules |
+| `Papers.arxiv_2306_06114` (`Papers/arxiv_2306_06114/`) | Root export importing all eleven paper submodules |
 | `RDGEmbedding.lean` | §5.1–§5.2 (`IsTwoDivisible`, `IsRDG`), Thm. 5.1, Lem. 5.2, Thm. 5.3, Thm. 5.6, Cor. 5.7 |
 | `RDGExamples.lean` | Exm. 5.4 (`TauCeti.HeisenbergGroup`, `HeisenbergLex4`/`4Q`, Mal'cev $\mathcal{RDG}$), Rmk. 5.5, Exm. 5.12 |
 | `StrictClosure.lean` | Def. 5.8, Lem. 5.9, Thm. 5.10, Cor. 5.11, finite products, Thm. 5.17 (repaired) |

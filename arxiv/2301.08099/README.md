@@ -59,5 +59,5 @@ over $\mathbb{Q}$. Its rational $2$-torsion points map onto a $4$-element subgro
 - **Copyright**: Copyright © 2023 Debopam Chakraborty and Vinodkumar Ghale (retained by the authors under the source license).
 - **License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`, <https://creativecommons.org/licenses/by/4.0/>; full legal code at <https://creativecommons.org/licenses/by/4.0/legalcode>).
 - **Disclaimer of Warranties**: Pursuant to Section 5 of CC BY 4.0 (<https://creativecommons.org/licenses/by/4.0/legalcode>), the original work and this adapted formalization are provided "as-is" without representations or warranties of any kind.
-- **Modification Notice**: The Lean 4 files in `Papers/arxiv_2301_08099/` and `Papers/arxiv_2301_08099.lean`, as well as `Papers/arxiv_2301_08099/README.md`, are an AI-generated Lean 4 formalization adapted from `arXiv:2301.08099v1`.
+- **Modification Notice**: The Lean 4 files in `Papers/arxiv_2301_08099/` and `Papers/arxiv_2301_08099/`, as well as `Papers/arxiv_2301_08099/README.md`, are an AI-generated Lean 4 formalization adapted from `arXiv:2301.08099v1`.
 - **Non-Endorsement**: Neither the original authors nor arXiv endorse this formalization or its modifications.

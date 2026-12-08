@@ -73,7 +73,7 @@ All declarations for the paper live strictly inside `namespace Papers.arxiv_2310
 
 ## Module Map
 
-- [Papers/arxiv_2310_12283.lean](Papers/arxiv_2310_12283/) — root export importing all 16 paper modules.
+- [Papers/arxiv_2310_12283/](Papers/arxiv_2310_12283/) — root export importing all 16 paper modules.
 - [Defs.lean](Papers/arxiv_2310_12283/Defs.lean) — `k33PlusVAt`, `k33PlusVSet`, uniqueness up to isomorphism (`nonempty_iso_k33PlusV_of_four_cycle`), minor-witness helpers, `isVertexConnected_four_of_radius_two`, graph families (`InDoubleWheelClass`, `InEvenCycleSquareClass`, `InOddCycleSquareClass`, `InCycleSquareClass`, `InCubicCycFourLineGraphClass`), and `IsEdgeAddition`.
 - [ExceptionalGraphs.lean](Papers/arxiv_2310_12283/ExceptionalGraphs.lean) — `k6MinusEdge`, `gamma1`, `gamma2`, `gamma3`, $4$-connectivity, non-planarity, and $(K_{3,3}+v)$-minor-freeness of $K_6 \setminus e$ and $\Gamma_1$.
 - [MinorFreeness.lean](Papers/arxiv_2310_12283/MinorFreeness.lean) — $(K_{3,3}+v)$-minor-freeness of $\Gamma_2$ (`not_isMinor_k33PlusV_gamma2`) and all double wheels $DW_n$ (`not_isMinor_k33PlusV_doubleWheel`).

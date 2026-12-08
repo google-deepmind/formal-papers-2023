@@ -107,7 +107,7 @@ counterexamples in `Papers.arxiv_2305_05013` (`Errata.lean`) and proved in full 
 
 ## Module Map
 
-- [Papers/arxiv_2305_05013.lean](Papers/arxiv_2305_05013/): Root umbrella module exporting the
+- [Papers/arxiv_2305_05013/](Papers/arxiv_2305_05013/): Root umbrella module exporting the
   formalization.
 - [Papers/arxiv_2305_05013/Cayley.lean](Papers/arxiv_2305_05013/Cayley.lean): Section II admittance synthesis and recovery
   (`admittanceOfComponents`, `interPortAdmittance`, `shuntAdmittance`), Cayley scattering

@@ -54,7 +54,7 @@ The notes below record mathematical statements or proof steps in Zhengyi Jiang, 
 
 This directory contains a complete Lean 4 formalization of every mathematical definition, construction, theorem, proposition, corollary, and proof in `GSRC.tex` (`arXiv:2309.01963v1`), built on canonical array-code, linear-code, MDS, Reed–Solomon, puncturing, and locally repairable code carriers from `Mathlib`, `TauCeti`, and `PaperLib` under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`).
 
-All declarations live in `namespace Papers.arxiv_2309_01963` and are re-exported by [`Papers/arxiv_2309_01963.lean`](Papers/arxiv_2309_01963/).
+All declarations live in `namespace Papers.arxiv_2309_01963` under [`Papers/arxiv_2309_01963/`](Papers/arxiv_2309_01963/).
 
 ## Module Map
 

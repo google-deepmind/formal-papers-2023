@@ -75,7 +75,7 @@ Every compiled mathematical definition, construction, assumption, lemma, and the
 
 ## Module Map
 
-All declarations live in `namespace Papers.arxiv_2305_15157`, re-exported by [`Papers/arxiv_2305_15157.lean`](Papers/arxiv_2305_15157/):
+All declarations live in `namespace Papers.arxiv_2305_15157`, re-exported by [`Papers/arxiv_2305_15157/`](Papers/arxiv_2305_15157/):
 
 | Module | Paper Target | Key Declarations |
 | --- | --- | --- |

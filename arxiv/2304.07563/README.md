@@ -33,7 +33,7 @@ Four minor formula/superscript/step-elimination discrepancies identified in the 
 
 | File | Description |
 | :--- | :--- |
-| [`Papers/arxiv_2304_07563.lean`](Papers/arxiv_2304_07563/) | Top-level umbrella module exporting all seven submodules |
+| [`Papers/arxiv_2304_07563/`](Papers/arxiv_2304_07563/) | Top-level umbrella module exporting all seven submodules |
 | [`Papers/arxiv_2304_07563/Defs.lean`](Papers/arxiv_2304_07563/Defs.lean) | Continuous R2CH problem, mixed smoothness, grid operators, scheme, constants, and linearized iteration |
 | [`Papers/arxiv_2304_07563/GridLemmas.lean`](Papers/arxiv_2304_07563/GridLemmas.lean) | Section 2 discrete/continuous lemmas, bilinear error identities, commutator bounds, and discrete Gronwall |
 | [`Papers/arxiv_2304_07563/Conservation.lean`](Papers/arxiv_2304_07563/Conservation.lean) | Continuous and discrete conservation laws (Theorem 3.1, Remarks 3.2–3.3), `cMaxVal ≤ c10Val`, and Remark 3.3 counterexample |

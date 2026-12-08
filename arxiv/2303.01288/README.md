@@ -82,7 +82,7 @@ All declarations in `Papers/arxiv-2303.01288/` live inside `namespace Papers.arx
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv-2303.01288.lean` | Top-level umbrella re-exporting all ten modules of `Papers.arxiv_2303_01288`. |
+| `Papers/arxiv_2303_01288/` | Top-level umbrella re-exporting all ten modules of `Papers.arxiv_2303_01288`. |
 | `Papers/arxiv-2303.01288/Formulation.lean` | Section 2: admissible $L^2$ open-loop controls, spatial Jacobian `spatialJacobian`, Euclidean mean `meanVec` and covariance `covMat`, PSD spectral-norm vs. trace bounds, deterministic motion planning (Problem 1), and multi-Brownian Itô stochastic open-loop optimal control (Problem 2). |
 | `Papers/arxiv-2303.01288/StatLin.lean` | Section 2 (Problem 3): statistical linearization ODEs `IsStatLinTrajectory`, mean decoupling and Remark 1 (`IsStatLinTrajectory.eqOn_detTrajectory`), quadratic state-cost Assumption `(H)`, exact expectation decompositions, Problem 3 (`statLinCost`, `IsStatLinFeasible`, `IsStatLinOptimal`), and exactness for affine-linear stochastic systems (`stochRobustCost_eq_statLinCost_of_affine`, `exists_affine_statLin_exact_fin_two`). |
 | `Papers/arxiv-2303.01288/ErrorEstimates.lean` | Section 3.1 (Assumption 1): uniform-in-state derivative bound and state-independent dispersion `IsUniformDerivativeBounded` (Assumption 1), Bochner integrability, and exact Itô mean and covariance difference integral equations (`trueMean_sub_eq`, `trueCov_sub_eq_of_stateIndependent_dispersion`). |

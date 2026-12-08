@@ -151,7 +151,7 @@ carriers:
 ## Module Map
 
 All declarations reside in `namespace Papers.arxiv_2310_12368` and are re-exported by
-`Papers/arxiv_2310_12368.lean`:
+`Papers/arxiv_2310_12368/`:
 
 | Module | Paper Section | Highlights |
 |:--- |:--- |:--- |

@@ -35,7 +35,7 @@ below for the exact counterexample and repaired characterization.
 ## Module Structure
 
 All declarations live under `namespace Papers.arxiv_2312_11840` and are exported by
-`Papers/arxiv_2312_11840.lean`:
+`Papers/arxiv_2312_11840/`:
 
 | Module | Contents |
 | :--- | :--- |

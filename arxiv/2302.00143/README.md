@@ -112,7 +112,7 @@ conjecture hypotheses:
 ## Module Architecture
 
 All declarations reside in `namespace Papers.arxiv_2302_00143` and are re-exported by
-[`Papers/arxiv_2302_00143.lean`](Papers/arxiv_2302_00143/):
+[`Papers/arxiv_2302_00143/`](Papers/arxiv_2302_00143/):
 
 | Module | Contents |
 |:--- |:--- |

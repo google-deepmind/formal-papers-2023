@@ -137,7 +137,7 @@ formalizing Ionuț-Gabriel Farcaș, Rayomand P. Gundevia, Ramakanth Munipalli, a
 
 ## Scope
 
-All declarations in `Papers/arxiv_2311_00883/` and `Papers/arxiv_2311_00883.lean` are verified in
+All declarations in `Papers/arxiv_2311_00883/` and `Papers/arxiv_2311_00883/` are verified in
 standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s, zero
 imported external megatheorems, and zero conditional open-conjecture hypotheses.
 
@@ -187,7 +187,7 @@ formalized as PDE or floating-point computations.
 | Sections 3.1 & 3.2.1–3.2.2 (`\label{sec:novelty}`, Eqs. (5)–(8), Fig. 1) | `Papers/arxiv_2311_00883/DomainDecomp.lean` | `rectChainAdj`, `annular3Adj`, `periodicRingAdj`, `lt_sum_card_iff_exists_inter_nonempty`, `isFomTrajectory_iff_isDdFomTrajectory`, `ddSymQuadRomField_eq_forall_iff`, `ddSymQuadCplRomField`, `minimizer_ddTotalSymObjective_iff_forall_subdomain`, `ddSubdomainSymObjective_eq_sum_rows`, `existsUnique_minimizer_ddSubdomainSymObjective`, `card_hyperparamGrid`, `dd3Benchmark_summary` |
 | Section 3.2.3 (`\label{subsubsec:DD_recon}`, Eqs. (9)–(10), Fig. 2) | `Papers/arxiv_2311_00883/Reconstruction.lean` | `projectSubdomainInit`, `liftSubdomainSol`, `reconstructFullDomain`, `reconstructFullDomain_eq_of_partitionOfUnity`, `dd3WeightLiteral`, `reconstruct_dampedWave_literal_ne`, `dd3Weight`, `dd3Weight_continuousOn`, `dd3Weight_sum_eq_one`, `ddChainWeight_sum_eq_one`, `ddPeriodicWeightCircle_sum_eq_one` |
 | Section 4 (`\label{sec:results}`, Eq. (11), Fig. 4) | `Papers/arxiv_2311_00883/RdreScaling.lean` | `scaleByMaxAbs_mem_Icc`, `unscaleSnapshots_scaleByMaxAbs`, `mean_sq_scaleByStdDev_eq_one`, `exists_two_injectorPairAngles_mem_overlap`, `isGreatest_ddRingRowCoeffCount_374`, `isGreatest_sdRowCoeffCount_374`, `not_isGreatest_sdRowCoeffCount_374_24`, `isGreatest_even_sdRowCoeffCount_374`, `isGreatest_joint_sd_dd4_rowCoeffCount_374`, `two_mul_ddRingRowCoeffCount_le_three_mul_sdRowCoeffCount`, `IsThinSVD.frobenius_podEnergyRatio_eq`, `sum_card_errBins`, `errBins_small_gain_eq_large_drop` |
-| Paper umbrella | `Papers/arxiv_2311_00883.lean` | Public re-export of all four modules |
+| Paper umbrella | `Papers/arxiv_2311_00883/` | Public re-export of all four modules |
 
 ## Notation & Formalization Notes
 

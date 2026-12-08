@@ -55,7 +55,7 @@ This document records statement, formula, and numerical-table discrepancies iden
 
 This directory contains a complete Lean 4 formalization of the General and Symmetric Locks, Bombs, and Testing (G-LBT and S-LBT) models $A(n, k, m)$, Bayesian posterior update formulas (Propositions 1–3, Lemmas 1–3), generating-polynomial ultra-log-concavity and monotonicity properties of the key ratio $r_{n,k}(x)$ and posterior probabilities $p^-(x), p^+(x)$ (Lemma 2 and Remark 3), Model $B(n, \lambda, m)$ comparison (Remark 1 and Section 3.2), Uniform Allocation with Advantage $d$ ($d$-UAP) water-filling characterization and Stage 2–3 optimal value formulas (Lemmas 4–6, Theorem 1, and Remark 4), Stage 3 zero-sum game Nash equilibrium, and worked examples $A(2, 1)$, $A(3, 2)$, $A(3, 1)$, and $A(7, 3)$ (Tables 1–5) from `main.tex` (`arXiv:2307.01810v1`).
 
-All declarations live inside `namespace Papers.arxiv_2307_01810` and are re-exported by [`Papers/arxiv_2307_01810.lean`](Papers/arxiv_2307_01810/).
+All declarations live inside `namespace Papers.arxiv_2307_01810` under [`Papers/arxiv_2307_01810/`](Papers/arxiv_2307_01810/).
 
 ## Module Map
 

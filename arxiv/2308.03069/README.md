@@ -64,7 +64,7 @@ Every definition, construction, lemma, proposition, theorem, corollary, and conc
 
 ## Module Map
 
-- [Papers/arxiv-2308.03069.lean](Papers/arxiv_2308_03069/): umbrella module re-exporting the full paper formalization.
+- [Papers/arxiv_2308_03069/](Papers/arxiv_2308_03069/): umbrella module re-exporting the full paper formalization.
 - [Basic.lean](Papers/arxiv_2308_03069/Basic.lean): `IsIntegralQuantale`, basic quantale arithmetic and join binomial theorem (`sup_pow_eq`), ideal operations (`idealMul`, `idealColon`, `idealSpan`, `annihilator`, `idealRadical`, `nilradical`, `jacobsonRadical`), ideal and element predicates, `QuantaleHom`, contraction/extension, concrete examples, and counterexamples.
 - [IdealsAndHoms.lean](Papers/arxiv_2308_03069/IdealsAndHoms.lean): ideal arithmetic (`bpi` items 1–20), the quantale structure on `Order.Ideal Q`, annihilator identities, maximal ideals (`emi`, `eicm`), local quantale criterion, and contraction/extension properties (`cep` items 1–6).
 - [PrimeAndRadical.lean](Papers/arxiv_2308_03069/PrimeAndRadical.lean): prime and semiprime ideals (`lpsp`), prime avoidance lemma, radical characterizations (`edr`, `radpr`), nilradical and Jacobson radical inclusions, quantale domains, and multiplicatively closed subsets (`rpms`, `mxkp`, `rkt`, `mms`, `spkr`).

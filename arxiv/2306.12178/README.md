@@ -18,7 +18,7 @@ Formalization in Lean 4 (`v4.36.0`, `module` system) of Jakub Kwaśny and Marcin
   https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The original paper is provided under CC BY 4.0 without warranties
   of any kind (see Section 5 of https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2306_12178.lean`
+- **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2306_12178/`
   and `Papers/arxiv_2306_12178/`, together with `README.md`, constitute an AI-generated
   formalization adapted from `arXiv:2306.12178v1` by translating its definitions, lemmas,
   theorems, and proofs into machine-checked Lean 4. No endorsement by or affiliation with the
@@ -26,7 +26,7 @@ Formalization in Lean 4 (`v4.36.0`, `module` system) of Jakub Kwaśny and Marcin
 
 ## Mathematical Scope & Verification Status
 
-- **Umbrella module**: [`Papers/arxiv_2306_12178.lean`](Papers/arxiv_2306_12178/)
+- **Package modules**: [`Papers/arxiv_2306_12178/`](Papers/arxiv_2306_12178/)
   (`module Papers.arxiv_2306_12178`, namespace `Papers.arxiv_2306_12178`)
 - **Foundations**: Proved unconditionally under standard Lean axioms
   (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s, zero custom axioms, zero

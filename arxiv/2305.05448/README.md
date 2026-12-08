@@ -30,7 +30,7 @@ Section 4 (`Experiments`, `main.tex:956-1088`, discrete-time gradient descent si
 
 ## Module Map
 
-- [`Papers/arxiv_2305_05448.lean`](Papers/arxiv_2305_05448/) — Root module re-exporting all 12 concrete submodules.
+- [`Papers/arxiv_2305_05448/`](Papers/arxiv_2305_05448/) — Root module re-exporting all 12 concrete submodules.
 - [`Papers/arxiv_2305_05448/Defs.lean`](Papers/arxiv_2305_05448/Defs.lean) — Entrywise Hadamard operations, polar parameterization $\mathbf{x} = (r / \|\mathbf{u}\|_2)\mathbf{u}$, projections $\mathcal{P}_{\mathbf{A}}$ (via `LinearMap.moorePenroseInverse`) and $\mathcal{P}_{\mathbf{u}}$, factorized loss $\mathcal{L}$, weight-normalized loss $\widetilde{\mathcal{L}}$, gradient flows `IsUnnormGradientFlow` and `IsWnGradientFlow`, weighted $\ell_1$-norm, thresholds $c_L, \epsilon, \gamma, \rho$, and Bregman divergence (Definition 3.16, Lemma 3.17).
 - [`Papers/arxiv_2305_05448/BasicDynamics.lean`](Papers/arxiv_2305_05448/BasicDynamics.lean) — Norm conservation (Lemma 3.2), learning-rate rescaling (Lemma 3.1), strict positivity preservation (Lemma 3.3), non-increasing loss (Lemma 3.5), and repaired exponential convergence rates (Lemma 3.6).
 - [`Papers/arxiv_2305_05448/Invariants.lean`](Papers/arxiv_2305_05448/Invariants.lean) — Unnormalized and weight-normalized flow invariants (Lemma 3.7, Lemma 3.8), repaired invariant comparison for all $L \ge 1$ (Lemma 3.9), coordinate lower bounds for $L \ge 2$ (Lemma 3.10), and asymptotic trajectory uniqueness for all $L \ge 1$ (Lemma 3.11).

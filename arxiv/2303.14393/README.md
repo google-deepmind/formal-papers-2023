@@ -115,7 +115,7 @@ This Lean 4 development formalizes the mathematical definitions, constructions, 
 
 ## Module Map
 
-- [`../arxiv-2303.14393.lean`](Papers/arxiv_2303_14393/): Root export module importing all ten submodules.
+- [`Papers/arxiv_2303_14393/`](Papers/arxiv_2303_14393/): Root export module importing all ten submodules.
 - [`Defs.lean`](Papers/arxiv_2303_14393/Defs.lean): `mat3`, `secondCharCoeff`, `charPolyPair`, `HasNoEigenvalue`, `classSet` (`[i, j]`), `traceNoEigenSet`, `noEigenSet`, central scalars `scalarTwo`/`scalarFour` and center order `3`, the `18` irreducible pairs (`validPairs` partitioned into `order19Pairs` and `order57Pairs`), scalar extension `extMatrix`, and Section 1–2 representatives (`matM1`, `matM2`, `matM3`, `mat10`, `mat13`, `mat15`, `mat62`).
 - [`GroupSizes.lean`](Papers/arxiv_2303_14393/GroupSizes.lean): Column-counting and orbit-stabilizer formulas for `|GL(2, ZMod 7)|`, `|GL(3, ZMod 7)|`, `|SL(n, ZMod 7)| = |GL(n, ZMod 7)| / 6`, `|SL(2, ZMod 7)|`, `|SL(3, ZMod 7)| = 2^5 * 3^3 * 7^3 * 19`, `|PSL(3, ZMod 7)| = 2^5 * 3^2 * 7^3 * 19`, and `IsSimpleGroup PSL(3, ZMod 7)`.
 - [`CharPolyAndScaling.lean`](Papers/arxiv_2303_14393/CharPolyAndScaling.lean): Six linear non-vanishing inequalities characterizing `HasNoEigenvalue`, zero-entry upper bound (`≤ 6`), determinant/order/eigenvalue properties of `2M` and `4M`, scaling and inversion bijections on `[i, j]`, trace partitions, and exhaustion by the `18` valid pairs.

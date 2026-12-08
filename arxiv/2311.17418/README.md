@@ -320,7 +320,7 @@ All statement discrepancies and formalization notes are cataloged in `## Formali
 
 | Source Section (`sn-article.tex`) | Lean Module | Mathematical Content |
 |:--- |:--- |:--- |
-| Umbrella | `Papers/arxiv-2311.17418.lean` | Re-exports all six modules of the formalization |
+| Umbrella | `Papers/arxiv_2311_17418/` | Re-exports all six modules of the formalization |
 | §2 & §2.1, Eqs. (1)–(9) | `Papers/arxiv-2311.17418/HyperbolicSpinor.lean` | Minkowski 3-space $\mathbb{R}_1^3$, $\mathbb{S}_1^2$, $\mathbb{H}_0^2$, $\Delta_1$, $\Delta_2$, hyperbolic numbers $\mathbb{H}$, Euler formula, spinor mate, $\mathrm{SU}(2, \mathbb{H})$, `printedPauli` vs. `minkowski3Pauli`, bilinear identities, two-to-one triad correspondence, and spinor reconstruction on $\Delta_1$ |
 | §2.2 & §2.3, Defs. 1–2, Eqs. (10)–(13) | `Papers/arxiv-2311.17418/FramedCurves.lean` | Spacelike and timelike framed curves on `Set ℝ`, singular points ($\alpha(s_0) = 0$), Frenet-type equations, curvature extraction formulas, and classical Lorentzian curvature $\kappa$ and torsion $\tau$ |
 | §3.1 & §3.2, Props. 1–2, Eqs. (14)–(23) | `Papers/arxiv-2311.17418/AdaptedFrames.lean` | Hyperbolic adapted frames for spacelike framed curves and elliptic adapted frames for timelike framed curves (Bishop-type and Frenet-Serret-type), jet expansions, and sharp formulas relating $(\kappa, \tau)$ to $(p, q, \alpha)$ |

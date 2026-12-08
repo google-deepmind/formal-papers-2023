@@ -135,7 +135,7 @@ and Ilya Spitkovsky, *Random Generator of Orthogonal Matrices in Finite Fields*
 
 | Module | Contents | Source correspondence |
 |:--- |:--- |:--- |
-| [`Papers/arxiv-2305.08167.lean`](Papers/arxiv_2305_08167/) | Umbrella re-export module | Sections 1–5 |
+| [`Papers/arxiv_2305_08167/`](Papers/arxiv_2305_08167/) | Umbrella re-export module | Sections 1–5 |
 | [`LaurentPrelims.lean`](Papers/arxiv_2305_08167/LaurentPrelims.lean) | Orthogonal matrices and Laurent subsets `P⁺`, `P⁻`, `P⁺_N`, `P⁻_N` | Section 2 (Eqs. (7)–(9)) |
 | [`ParaunitaryCirculant.lean`](Papers/arxiv_2305_08167/ParaunitaryCirculant.lean) | Para-conjugation, `evalMatrixOne`, `evalMatrixNegOne`, `IsParaunitary`, `W₀`, block circulant `W` | Sections 1–2 (Eqs. (5), (6), (10), (12), (13)) |
 | [`SystemReduction.lean`](Papers/arxiv_2305_08167/SystemReduction.lean) | System equivalences (`S1`–`S2`–`DtX`), paraunitarity, uniqueness, amended Theorem 1 | Sections 1 & 3 (Theorem 1, Eq. (1), Eqs. (14)–(20)) |

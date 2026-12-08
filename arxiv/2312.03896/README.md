@@ -4,7 +4,7 @@
 
 - **Authors**: Sunny Atalig, Marek Chrobak
 - **Reference**: *Theoretical Computer Science*, 2025 (DOI: `10.1016/j.tcs.2025.115589`); `arXiv:2312.03896v1`
-- **Lean Entrypoint**: `Papers.arxiv_2312_03896` ([`Papers/arxiv_2312_03896.lean`](Papers/arxiv_2312_03896/))
+- **Lean Entrypoint**: `Papers.arxiv_2312_03896` ([`Papers/arxiv_2312_03896/`](Papers/arxiv_2312_03896/))
 
 ## Formalization Notes
 

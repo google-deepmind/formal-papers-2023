@@ -28,7 +28,7 @@ on $\mathbb{C}^{\mathbb{N}}$) remain open problems in the source paper; the Sect
 inclusion and Bergman iterate-norm proposition stated inside Question 1 are proved in full.
 
 Every paper declaration resides inside `namespace Papers.arxiv_2303_03203` and is exported from
-`Papers/arxiv_2303_03203.lean`. For disk-analytic weights `ω`, `WeightedBergmanSpace ω` and its
+`Papers/arxiv_2303_03203/`. For disk-analytic weights `ω`, `WeightedBergmanSpace ω` and its
 quotient `WeightedBergmanQuotient ω hω` are identified with `Complex.WeightedHardySpace` and its
 quotient modulo `weightedHardyLowDegreeSubspace`. For the classical Bergman weight
 $\omega_0(n) = (n + 1)/\pi$, `WeightedBergmanSpace bergmanWeight` and $\mathcal{X} =

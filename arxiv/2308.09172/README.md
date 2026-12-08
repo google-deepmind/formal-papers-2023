@@ -16,7 +16,7 @@ Lean 4 formalization of Łukasz T. Stępień and Krzysztof Pomorski, *Bogomolny 
 
 ## Scope
 
-All results across all nine leaf modules and the root export [Papers/arxiv_2308_09172.lean](Papers/arxiv_2308_09172/) are proved unconditionally under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s and zero extra `axiom` or `megatheorem` declarations.
+All results across all nine leaf modules and the root export [Papers/arxiv_2308_09172/](Papers/arxiv_2308_09172/) are proved unconditionally under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero `sorry`s and zero extra `axiom` or `megatheorem` declarations.
 
 Mathematical statements follow `main11Q3Done41.tex` across Sections 2–6:
 
@@ -31,7 +31,7 @@ Discrepancies in printed signs, factors, and index conventions in the source pre
 
 | Module | Coverage | Key Declarations |
 | --- | --- | --- |
-| [`Papers/arxiv_2308_09172.lean`](Papers/arxiv_2308_09172/) | Root export | Public re-export of all nine leaf modules |
+| [`Papers/arxiv_2308_09172/`](Papers/arxiv_2308_09172/) | Root export | Public re-export of all nine leaf modules |
 | [`ScalarPhi4.lean`](Papers/arxiv_2308_09172/ScalarPhi4.lean) | Section 2 | `phi4TotalEnergy`, `phi4Superpotential`, `phi4TotalEnergy_ge_bogomolny_bound`, `IsPhi4Bogomolny`, `phi4EulerLagrange_of_isPhi4Bogomolny`, `phi4Kink`, `phi4TotalEnergy_phi4Kink_eq_bogomolny_bound` |
 | [`AbelianHiggs2D.lean`](Papers/arxiv_2308_09172/AbelianHiggs2D.lean) | Section 3 (core) | `glHamiltonian2D`, `IsBogomolny2DPos`, `IsBogomolny2DNeg`, `bogomolnyEnergyBound2D`, `bogomolnyQuantizedEnergyBound2D`, `IsAbrikosovRadialBogomolny`, `abrikosovBogomolny2DPos_iff`, `abrikosovMagFieldZ_alphaLead` |
 | [`AbelianHiggsAsymptotics.lean`](Papers/arxiv_2308_09172/AbelianHiggsAsymptotics.lean) | Section 3 (2+1D, flux, asymptotics, errata) | `abelianHiggsLagrangian2Plus1_static`, `isAbelianHiggsStaticEL_of_isBogomolny2DPos`, `abrikosov_annular_flux`, `bogomolnyQuantizedEnergyBound2D_vortexWitness`, `fAsymp_ode_residual_isBigO`, `alphaAsymp_ode_residual_isBigO`, `abrikosovMagFieldZ_alphaAsymp`, Section 3 errata counterexamples |

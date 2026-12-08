@@ -63,7 +63,7 @@ display inside Section 5.3 (Example 3):
 - **Copyright**: Copyright © 2023 Dmitrii A. Serkov (retained under the source license)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`, https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The original work is licensed "as-is" and provided without warranties of any kind, as set forth in Section 5 of CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications & Non-Endorsement**: These Lean 4 modules (`Papers/arxiv_2305_00306.lean` and `Papers/arxiv_2305_00306/*.lean`) and companion documentation (`README.md`) are an AI-generated formalization adapted from the source preprint `arXiv:2305.00306v2`; no endorsement by the original author or licensor is implied.
+- **Modifications & Non-Endorsement**: These Lean 4 modules (`Papers/arxiv_2305_00306/` and `Papers/arxiv_2305_00306/*.lean`) and companion documentation (`README.md`) are an AI-generated formalization adapted from the source preprint `arXiv:2305.00306v2`; no endorsement by the original author or licensor is implied.
 
 ## Mathematical Scope
 
@@ -130,4 +130,4 @@ All declarations live inside `namespace Papers.arxiv_2305_00306`.
 | Sections 5.1 & 5.2 (Examples 1–2) | `Papers/arxiv_2305_00306/FiniteExamples.lean` | `Papers.arxiv_2305_00306.ex1_not_monotoneOn_singleProj`, `Papers.arxiv_2305_00306.ex2_singleProj_one_two_ne_two_one`, `Papers.arxiv_2305_00306.ex2_singleProj_one_two_eq_familyProj`, `Papers.arxiv_2305_00306.ex2_isStepByStepFeasible` |
 | Section 5.3 (Example 3) | `Papers/arxiv_2305_00306/ApproachingGameExample.lean` | `Papers.arxiv_2305_00306.approachingTrajectory_two`, `Papers.arxiv_2305_00306.approaching_familyProj_filtration_eq`, `Papers.arxiv_2305_00306.approaching_isStepByStepFeasible`, `Papers.arxiv_2305_00306.approaching_nonemptyMultiselectors_intervalFiltration_eq_empty` |
 | Section 5.4 (Example 4) | `Papers/arxiv_2305_00306/GuaranteeOptimizationExample.lean` | `Papers.arxiv_2305_00306.guaranteeControlSet`, `Papers.arxiv_2305_00306.guarantee_sSup_multiselectors_eq_singleProj`, `Papers.arxiv_2305_00306.guarantee_isLeast_optimal_rho`, `Papers.arxiv_2305_00306.guarantee_optimal_mem_nonemptyMultiselectors` |
-| Umbrella export | `Papers/arxiv_2305_00306.lean` | Re-exports all six modules above |
+| Umbrella export | `Papers/arxiv_2305_00306/` | Re-exports all six modules above |

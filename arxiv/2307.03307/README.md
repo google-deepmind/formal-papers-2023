@@ -68,4 +68,4 @@ All declarations live in `namespace Papers.arxiv_2307_03307` inside `Papers/arxi
 | `Counterexamples.lean` | Compiling genuine-carrier counterexamples (`literalMwu_false_infeasible_counterexample`, `literalMwu_init_potential_gt_eps_counterexample`, `literalBinSearch_earlyReturn_overshoots_counterexample`) for literal pseudocode parameters in Algorithms 1–3. |
 | `ConvergenceBound.lean` | $(6/5)$-potential-phase monotonicity argument proving `mwuTrace_iter_bound` and `mwuTrace_iter_bound_exists_le` in $O(\log^2(m_P+m_C)\log(n/\epsilon)/\epsilon^3)$ iterations for both standard-step and line-search MWU. |
 | `AlgorithmReductions.lean` | Optimization-to-feasibility reductions for pure packing (`purePacking_binarySearch_approx`) and pure covering (`pureCovering_binarySearch_approx`), `densestSubgraph_binarySearch_approx`, graph-LP solver corollaries (`matching_*`, `domSet_*`, `vertexCover_*`), and `fig1DiamondGraphEquiv`. |
-| `Papers/arxiv_2307_03307.lean` | Public umbrella importing all nine submodules above. |
+| `Papers/arxiv_2307_03307/` | Public umbrella importing all nine submodules above. |

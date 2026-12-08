@@ -46,7 +46,7 @@ All formalized definitions, propositions, lemmas, and theorems are proved under 
 
 ## Module Map
 
-- `Papers/arxiv_2310_17584.lean`: Top-level umbrella importing all paper modules.
+- `Papers/arxiv_2310_17584/`: Top-level umbrella importing all paper modules.
 - `Papers/arxiv_2310_17584/Model.lean`: Carriers, assumptions `(A1)`–`(A2)`, Carathéodory trajectories, minimax objective, strong local minimizers, and PMP predicates.
 - `Papers/arxiv_2310_17584/Propagator.lean`: Linearized fundamental propagators and backward adjoint duality.
 - `Papers/arxiv_2310_17584/NeedleVariations.lean`: Ensemble Lebesgue points, multi-needle variations, and $O(\|c\|)$ stability.

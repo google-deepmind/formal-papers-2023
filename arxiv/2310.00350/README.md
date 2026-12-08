@@ -2,7 +2,7 @@
 
 > This formalization is of v1 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
 
-Lean 4 formalization of **Omer Bobrowski** and **Primoz Skraba**, *Cluster-Persistence for Weighted Graphs* (`arXiv:2310.00350v1`), exported via `Papers/arxiv_2310_00350.lean` inside `namespace Papers.arxiv_2310_00350`.
+Lean 4 formalization of **Omer Bobrowski** and **Primoz Skraba**, *Cluster-Persistence for Weighted Graphs* (`arXiv:2310.00350v1`), exported via `Papers/arxiv_2310_00350/` inside `namespace Papers.arxiv_2310_00350`.
 
 ## Scope
 
@@ -15,7 +15,7 @@ Lean 4 formalization of **Omer Bobrowski** and **Primoz Skraba**, *Cluster-Persi
 
 | Module | Paper Section | Key Declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2310_00350.lean` | Umbrella | Public re-export of all paper modules |
+| `Papers/arxiv_2310_00350/` | Umbrella | Public re-export of all paper modules |
 | `Papers/arxiv_2310_00350/Basic.lean` | Sec. 2, 3, 4, 5.1 | `IsGraphFiltration`, `kClusterVertexTime`, `kClusterFiltration`, `kClusterFiltration_mono_k` (Lemma 3.1), `canonicalComponentRep` (Remark 4.1), `isSpanningTree_kCluster_of_isSpanningTree_standard` (Lemma 4.2), `kClusterVertexTime_le_kDegreeVertexTime` (Sec. 5.1 Obs. 1–2) |
 | `Papers/arxiv_2310_00350/Persistence.lean` (+ `Persistence/{Betti,Diagram,Stability}.lean`) | Sec. 2, 3, App. C | `persistentBettiZero`, `kClusterPersistentBetti`, `kClusterDiagram`, Appendix C add-one edge stability (`abs_kClusterPersistentBetti_addEdge_sub_le_one`), vertex-boundary stability, `kClusterMaxPi` |
 | `Papers/arxiv_2310_00350/Algorithm.lean` (+ `Algorithm/{Core,Invariants,Diagram,Counterexample}.lean`) | Sec. 4 (Algorithm 1) | `onePassRun`, `onePassRun_tau_eq_kClusterVertexTime`, `onePassRun_mst_min_cost_kCluster`, `onePassRun_dgm_filter_eq_kClusterDiagram`, `onePassRun_tauUpdates_le_card`, `onePassRunLiteral_counterexample_tau_ne`, `onePassRunLiteral_counterexample_dgm_ne` |

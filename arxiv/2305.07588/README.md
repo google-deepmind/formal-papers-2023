@@ -16,7 +16,7 @@ counterexamples and sharp amended statements in `## Formalization Notes`.
 
 ## Module Map
 
-Root umbrella: [`Papers/arxiv_2305_07588.lean`](Papers/arxiv_2305_07588/).
+Package modules: [`Papers/arxiv_2305_07588/`](Papers/arxiv_2305_07588/).
 
 | Module | Paper section(s) | Main contents |
 |:--- |:--- |:--- |

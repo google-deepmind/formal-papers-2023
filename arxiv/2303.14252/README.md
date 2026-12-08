@@ -21,7 +21,7 @@ for uncountable cardinals*, proved under standard Lean axioms (`propext`, `Class
 - **Disclaimer of Warranties**: The source work and this formalization are provided as-is without
   warranties of any kind (see Section 5 of CC BY 4.0).
 - **Modifications / Adaptation Notice**: The Lean 4 formalization modules
-  (`Papers/arxiv_2303_14252.lean`, `Papers/arxiv_2303_14252/*.lean`, and the supporting modules
+  (`Papers/arxiv_2303_14252/`, `Papers/arxiv_2303_14252/*.lean`, and the supporting modules
   `PaperLib/SetTheory/Cardinal/IndependentMatrix.lean`,
   `PaperLib/Order/Filter/RudinFrolik.lean`, and
   `PaperLib/Order/Filter/StratifiedMatrix.lean`), together with this `README.md`, are an
@@ -104,7 +104,7 @@ formal claims in the source.
   `exists_rudinFrolik_chain_stoneCech_uncountable`), quotient-order descent
   (`exists_rudinFrolik_chain_on_types`, `exists_rudinFrolik_chain_on_types_of_aleph0_le`,
   `exists_rudinFrolik_chain_on_types_uncountable`), and concrete instantiations on `ℵ₁` and `ℕ`.
-- `Papers/arxiv_2303_14252.lean` — Umbrella module exporting all paper submodules.
+- `Papers/arxiv_2303_14252/` — Umbrella module exporting all paper submodules.
 
 ## Formalization Notes
 

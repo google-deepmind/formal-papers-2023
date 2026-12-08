@@ -10,7 +10,7 @@ Every theorem, lemma, corollary, remark, and supporting concentration result (in
 Golden–Thompson inequality and Matrix Bernstein expectation bound behind Theorem 2) is proved in
 full under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with zero
 `sorry`s and zero megatheorem axioms. All declarations live strictly in
-`namespace Papers.arxiv_2311_04686` and are exported by `Papers/arxiv_2311_04686.lean`.
+`namespace Papers.arxiv_2311_04686` under `Papers/arxiv_2311_04686/`.
 
 Where five literal statements in `arXiv:2311.04686` omit a necessary side condition or conditioning
 factor (Lemma 1, Theorem 4, Remark 3, Corollary 1, and Theorem 1), this formalization proves both
@@ -29,7 +29,7 @@ downstream conclusions; see [`## Formalization Notes`](#formalization-notes) bel
 
 ## Module Structure
 
-- `Papers/arxiv_2311_04686.lean` — Top-level umbrella module exporting all 13 submodules.
+- `Papers/arxiv_2311_04686/` — Top-level umbrella module exporting all 13 submodules.
 - `Papers/arxiv_2311_04686/Defs.lean` — Centering matrix $\mathbf{H}$, label vector $\boldsymbol{\ell}$, vanilla TCA / R-TCA / RF-TCA losses and feasibility constraints, Schur-complement kernel $f_\gamma(\mathbf{K})$, R-TCA/RF-TCA operators $\mathbf{A}_{\mathrm{R}}, \mathbf{A}_{\mathrm{RF}}$, Gaussian kernel matrix $\mathbf{K}_{\mathrm{Gauss}}$, intrinsic dimension $\dim(\mathbf{K})$, RFF matrix $\boldsymbol{\Sigma}$ and product Gaussian measure `rffMeasure`, and UFDA/FedRF-TCA messaging structures.
 - `Papers/arxiv_2311_04686/LinearAlgebra.lean` — Sherman–Morrison (Lemma 3), Weyl's inequalities (Theorem 3), Davis–Kahan (Theorem 4 + counterexample), equivalent vanilla TCA form (Lemma 1 + counterexample), TCA vs. R-TCA loss bracketing (Lemma 2), R-TCA/RF-TCA Sherman–Morrison operator identities, vanilla TCA regularization scaling (Remark 3 + counterexample), and Schur-complement perturbation Lipschitz bound (plus counterexample to the unguarded Corollary 1 proof step).
 - `Papers/arxiv_2311_04686/GoldenThompson.lean` — Lie–Trotter product convergence and self-contained proof of the Golden–Thompson inequality $\operatorname{tr}(\exp(\mathbf{A} + \mathbf{B})) \le \operatorname{tr}(\exp(\mathbf{A})\exp(\mathbf{B}))$ for real Hermitian matrices.

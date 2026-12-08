@@ -46,7 +46,7 @@ The notes below record statement discrepancies and minor typographical notes enc
 
 ## Mathematical Scope & Module Structure
 
-All declarations reside in `namespace Papers.arxiv_2306_08358` and are exported by [`Papers/arxiv_2306_08358.lean`](Papers/arxiv_2306_08358/):
+All declarations reside in `namespace Papers.arxiv_2306_08358` under [`Papers/arxiv_2306_08358/`](Papers/arxiv_2306_08358/):
 
 1. **[`MinimizerLocation.lean`](Papers/arxiv_2306_08358/MinimizerLocation.lean)** — *Section 1: Convex functions, one-sided derivatives, and minimizer location*
    - Bundled real convex functions `ConvexFun` (`ConvexOn ℝ Set.univ`), continuity, coordinate evaluations `ConvexFun.eval`, time reversal `ConvexFun.timeRev`, quadratic benchmarks `ConvexFun.sqSub`, and flat-bottom piecewise-linear tubes `ConvexFun.flatTube`.

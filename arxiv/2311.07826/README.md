@@ -8,7 +8,7 @@ Lean 4 formalization of Hakikat Singh, *Adaptive Search Optimization: Dynamic Al
 
 This package formalizes all algorithms, correctness properties, theoretical time and space complexity guarantees, and worked examples from Sections 2, 3, and 4 of `arXiv:2311.07826v1`, proved solely under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry` and zero megatheorem axioms. Section 5 of the paper reports empirical Java execution timings on external Kaggle datasets; those experimental measurements lie outside formal mathematical proof scope.
 
-All project declarations live in `namespace Papers.arxiv_2311_07826` and are re-exported by [Papers/arxiv_2311_07826.lean](Papers/arxiv_2311_07826/).
+All project declarations live in `namespace Papers.arxiv_2311_07826` under [Papers/arxiv_2311_07826/](Papers/arxiv_2311_07826/).
 
 ## Modules
 

@@ -40,7 +40,7 @@ complete record.
 
 | Module | Contents |
 | :--- | :--- |
-| [`Papers/arxiv_2302_00760.lean`](Papers/arxiv_2302_00760/) | Root export importing all 20 paper modules |
+| [`Papers/arxiv_2302_00760/`](Papers/arxiv_2302_00760/) | Root export importing all 20 paper modules |
 | [`Defs.lean`](Papers/arxiv_2302_00760/Defs.lean) | Neighborhoods $N, N'$, multiplicity sets $K_i, K'_i$, $\iso, \conn, \kappa_1, \kappa_2$, balls, half-balls, BFS orderings, quasi-balls, `topMass`, `Majorizes`, greedy/half-greedy arrangements |
 | [`WalkMeasures.lean`](Papers/arxiv_2302_00760/WalkMeasures.lean) | `lazyStep`, `gammaLazyStep`, `simpleStep`, Ionescu–Tulcea walk measures, `IsProcessCoupling` |
 | [`Isoperimetry.lean`](Papers/arxiv_2302_00760/Isoperimetry.lean) | Exact closed-neighborhood isoperimetry (`prop_iso_exact`, `prop_iso`) and multiplicity majorization (`kSet_majorizedBy_quasiBall`, `isQuasiBall_kSet`) |

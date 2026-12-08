@@ -42,7 +42,7 @@ Upstream canonical carriers reused from `Mathlib`, `TauCeti`, and `PaperLib`:
 
 ## Module Map
 
-- [`Papers/arxiv_2308_09269.lean`](Papers/arxiv_2308_09269/): umbrella module re-exporting all eight
+- [`Papers/arxiv_2308_09269/`](Papers/arxiv_2308_09269/): umbrella module re-exporting all eight
   formalization leaves.
 - [`Basic.lean`](Papers/arxiv_2308_09269/Basic.lean): component maps `expandingBranch`, `contractingBranch`, `genStep`,
   `genOrbit`, `pelikanExpand`, `pelikanContract`, random step/word orbits, deterministic limits

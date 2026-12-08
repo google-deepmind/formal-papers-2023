@@ -20,7 +20,7 @@ Lean 4 formalization of Zachary Hamaker, *Dual Schubert polynomials via a Cauchy
 
 ## Module Overview
 
-- [`Papers/arxiv_2311_18099.lean`](Papers/arxiv_2311_18099/): top-level umbrella module re-exporting all 12 formalization modules.
+- [`Papers/arxiv_2311_18099/`](Papers/arxiv_2311_18099/): top-level umbrella module re-exporting all 12 formalization modules.
 - [`SchubertBasics.lean`](Papers/arxiv_2311_18099/SchubertBasics.lean): constant terms, divided-difference uniqueness, homogeneity of $\mathfrak{S}_w$, Littlewood–Richardson coefficients `lrCoeff`, and finite dual support of monomials.
 - [`BruhatMonk.lean`](Papers/arxiv_2311_18099/BruhatMonk.lean): Bruhat covers, Bruhat order, $k$-Bruhat covers, edge weights `muEdge`, Monk's formula (`monk_formula`), and iterated Monk expansions (`iterated_monk_formula`).
 - [`CauchyKernel.lean`](Papers/arxiv_2311_18099/CauchyKernel.lean): bivariate embeddings `inX`/`inY`, formal Cauchy kernel $\exp(\sum x_i y_i)$, and locally finite bivariate power series sums `cauchyProdSeries`.

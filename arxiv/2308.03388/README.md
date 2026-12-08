@@ -236,7 +236,7 @@ modules outside the paper folder:
 | [`PricingAndBLP.lean`](Papers/arxiv_2308_03388/PricingAndBLP.lean) | Sec. 3.2 (`1059–1128`, pricing formulations), Sec. 4 (`1139–1195`, BNLP and BLP formulations), Sec. 5.1 (`1221`) | Column-generation optimality iff `∃ r` with `0 ≤ pricingReducedCost`, McCormick pricing equivalence (`pricingLinObj = pricingReducedCost`), `LRU Design ↔ BNLP ↔ BLP` feasibility and optimality equivalence under additive `lam`, and `edgeIndexDigraph` acyclicity. |
 | [`CycleExample.lean`](Papers/arxiv_2308_03388/CycleExample.lean) | Sec. 3.1 Ex. 1 (`775–887`, Fig. 3) | 13-vertex graph `ex1Graph`, 6-edge chain precedence `ex1Prec`, 5-LRU cycle `ex1Cycle`, exact disassembly sets, corrected `F(Q_i ∩ Q_{i+1}, Q_{i+1}) = {{2, 13}}`, and strictly improving split witnesses. |
 | [`ErrataCounterexamples.lean`](Papers/arxiv_2308_03388/ErrataCounterexamples.lean) | Compiled-TeX discrepancies (`411`, `417`, `690–739`, `880`, `1022`, `1667`, `1691`, `1774`) | Genuine-carrier counterexamples for empty-set failure rate positivity, diamond non-tree `H(e)`, `K_{1,3}` (`n = 3`) and minimal `K_{1,4}` (`n = 4`) Lemma 5 / Lemma D.1 failures, global `LPM`-optimal 3-LRU cycle counterexample `k13_optimal_has_lruCycle` refuting Theorem 2 / Theorem 3.1 and `Z*` total balancedness in Theorem 4 / Theorem 3.3, additive split-increase witnesses, Example 1 relative disassembly typo, and literal `C-LRU` partition loopholes. |
-| [`../arxiv_2308_03388.lean`](Papers/arxiv_2308_03388/) | Umbrella module | Re-exports all seven paper modules inside `Papers.arxiv_2308_03388`. |
+| [`Papers/arxiv_2308_03388/`](Papers/arxiv_2308_03388/) | Umbrella module | Re-exports all seven paper modules inside `Papers.arxiv_2308_03388`. |
 
 ## Verification
 

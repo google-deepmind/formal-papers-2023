@@ -15,7 +15,7 @@ This folder contains a complete Lean 4 formalization of every compiled assumptio
 
 ## Module Overview
 
-- `Papers/arxiv_2304_08241.lean`: umbrella module re-exporting all 10 submodules in `Papers.arxiv_2304_08241`.
+- `Papers/arxiv_2304_08241/`: umbrella module re-exporting all 10 submodules in `Papers.arxiv_2304_08241`.
 - `Papers/arxiv_2304_08241/Network.lean`: doubly stochastic communication network, spectral bounds in `(-1, 1]`, Kronecker and total-variation estimates, and logarithmic mixing round conversions.
 - `Papers/arxiv_2304_08241/Defs.lean`: `CompactSubmanifoldContext`, nearest-point and tangent projections, induced arithmetic mean, consensus neighborhood, `SmoothDecentralizedProblem`, `IsEpsStationary`, `consensusPGSeq`, `dprgdSeq`, and `dprgtSeq` / `dprgtX` / `dprgtS` / `dprgtV`.
 - `Papers/arxiv_2304_08241/Consensus.lean`: proximal-smoothness projection inequalities, neighborhood invariance, pure projected consensus linear convergence, and scalar linear-recurrence telescoping inequalities.

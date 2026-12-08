@@ -22,7 +22,7 @@ standard Lean axioms.
 All declarations live in `namespace Papers.arxiv_2310_15754`, built directly on Mathlib's
 `SimpleGraph` API (`Mathlib.Combinatorics.SimpleGraph.*` for simple graphs, walks, paths, trees,
 acyclicity, extended graph distance, induced subgraphs, connected components, and graph
-embeddings/isomorphisms) and re-exported by `Papers/arxiv_2310_15754.lean`.
+embeddings/isomorphisms) and re-exported by `Papers/arxiv_2310_15754/`.
 
 - `Papers/arxiv_2310_15754/Defs.lean`: Neighborhoods, bipartite cut graphs, graph powers and
   squares, induced matchings, maximum induced matching size (`mim`), linear layouts, layout

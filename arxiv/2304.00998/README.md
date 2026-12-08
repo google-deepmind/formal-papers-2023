@@ -25,7 +25,7 @@ All main definitions, analytical estimates needed for the existence and uniquene
 
 ## Module Structure
 
-- `Papers/arxiv-2304.00998.lean`: top-level module re-exporting all paper formalization files.
+- `Papers/arxiv_2304_00998/`: top-level module re-exporting all paper formalization files.
 - `Papers/arxiv-2304.00998/Basic.lean`: fractional power scales $D(A^\tau)$ and $A^\tau$ (Section 2), solution definitions (Definitions 1.1 and 1.3), Fourier-mode ODE projections, scalar Kilbas–Saigo mode solutions, and the equation `(1.8)` statement discrepancy check.
 - `Papers/arxiv-2304.00998/ForwardConvergence.lean`: Fourier partial-sum decay bounds and strong continuity of $u$ and $A u$ on $(0, \infty)$ (Section 3, lines 367–470).
 - `Papers/arxiv-2304.00998/ForwardProblem.lean`: term-by-term fractional calculus, initial boundary trace, PDE verification, existence, and uniqueness for the forward problem (Section 3 and Theorem 1.2 `\label{th1}`, eq. `(1.5)`).

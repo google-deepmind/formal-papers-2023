@@ -30,7 +30,7 @@ Lean 4 formalization of Francesco Casini, Rouven Frassek, and Cristian Giardinà
 
 ## Module Map
 
-All declarations are exported by `Papers/arxiv_2312_15532.lean` inside
+All modules live under `Papers/arxiv_2312_15532/` inside
 `namespace Papers.arxiv_2312_15532`:
 
 - `ProcessGenerator.lean` — §2.1–2.2: `SiteOccupation`, `StirringConfig`, edge/site/full Markov

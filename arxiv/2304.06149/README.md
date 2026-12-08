@@ -12,7 +12,7 @@ All minor typographical discrepancies in `main.tex` (`arXiv:2304.06149v4`) are d
 
 ## Modules
 
-- `Papers/arxiv_2304_06149.lean`: package umbrella re-exporting all 13 modules below.
+- `Papers/arxiv_2304_06149/`: package umbrella re-exporting all 13 modules below.
 - `Papers/arxiv_2304_06149/EquationsAndAnnihilators.lean`: Section 1 equations `(1)`–`(9)`, `(1^k)`, `(^k 1)` (`1 ≤ k`), Section 2.1 basic ideal/annihilator chains (including `IsDrazinInvertible.ideal_annihilator_eqs`), and Section 2.2 set annihilators (`Ring.leftAnnihilator`, `Ring.rightAnnihilator`), multiplication maps, invertibility, idempotent comparison, and star orthogonality.
 - `Papers/arxiv_2304_06149/Projectors.lean`: Section 2.3 internal direct sums, oblique and orthogonal projectors (`projector`, `EqProjector`, `IsRightOrthoProjector`, `IsLeftOrthoProjector`), characterization of idempotent group endomorphisms, and `Corollary \ref{C a idempotent varphia proy}(2)` (`a ∈ R^•` when `a = ρ_{S,T}(1)`).
 - `Papers/arxiv_2304_06149/BasicProjectorRelations.lean`: Section 3 projector characterizations of `{1}`-, `{2}`-, `{1,2}`-, `{1,5}`-, and Drazin inverses (`posDrazinIndex a ≤ l` for `1 ≤ l`, plus `ℕ`-index form), `2 × 2` real matrix examples, and counterexample to the literal item `(5)` of `Theorem \ref{T DI oblique projector}`.

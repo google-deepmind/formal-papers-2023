@@ -75,4 +75,4 @@ This formalization covers all definitions, propositions, lemmas, theorems, corol
 | Section 3, Theorem 3.1, Corollary 3.1, Example 3.1, Tables 1–2 | `Papers/arxiv_2301_09433/WienerIndex.lean` | `wienerIndex_nonzeroCleanGraph_zmod`, `wienerIndex_nonzeroCleanGraph_zmod_mul_two_primes`, `wienerIndex_nonzeroCleanGraph_zmod_fifteen`, `wienerIndex_nonzeroCleanGraph_table1_values`, `wienerIndex_nonzeroCleanGraph_table2_values` |
 | Section 3, Theorem 3.2, Figures 4–5 | `Papers/arxiv_2301_09433/PerfectMatching.lean` | `exists_isPerfectMatching_nonzeroCleanGraph_zmod`, `matchingNumber_nonzeroCleanGraph_zmod` |
 | Boundary counterexamples | `Papers/arxiv_2301_09433/ErrataCounterexamples.lean` | `counterexample_prop3_2_and_thm3_1_at_two`, `counterexample_thm3_1_at_thirty`, `counterexample_table2_at_twelve_twenty_twentyfour_thirtysix`, `counterexample_thm3_2_at_three` |
-| Umbrella re-export | `Papers/arxiv_2301_09433.lean` | Re-exports all modules in `Papers.arxiv_2301_09433` |
+| Umbrella re-export | `Papers/arxiv_2301_09433/` | Re-exports all modules in `Papers.arxiv_2301_09433` |

@@ -16,7 +16,7 @@ Complete Lean 4 formalization (under standard Lean axioms) of:
 * **Source:** <https://arxiv.org/abs/2309.06072> (`arXiv:2309.06072v2`); published in *Discrete & Computational Geometry* (2025), DOI: <https://doi.org/10.1007/s00454-025-00737-2>
 * **Source Paper License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`), <https://creativecommons.org/licenses/by/4.0/> (legal code: <https://creativecommons.org/licenses/by/4.0/legalcode>)
 * **Disclaimer of Warranties:** The source work is provided "as-is" without representations or warranties of any kind, as set forth in Section 5 of CC BY 4.0 (<https://creativecommons.org/licenses/by/4.0/legalcode>).
-* **Modifications / Adaptation Notice:** The Lean 4 modules under `Papers/arxiv_2309_06072/`, the umbrella module `Papers/arxiv_2309_06072.lean`, and the accompanying `README.md` files are an AI-generated formalization adapted from `arXiv:2309.06072v2`, translating the paper's definitions, geometric constructions, lemmas, and theorems into machine-checked Lean 4 code. No endorsement by, or affiliation with, the original authors or copyright holders is implied.
+* **Modifications / Adaptation Notice:** The Lean 4 modules under `Papers/arxiv_2309_06072/`, the umbrella module `Papers/arxiv_2309_06072/`, and the accompanying `README.md` files are an AI-generated formalization adapted from `arXiv:2309.06072v2`, translating the paper's definitions, geometric constructions, lemmas, and theorems into machine-checked Lean 4 code. No endorsement by, or affiliation with, the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 
@@ -44,4 +44,4 @@ Section 6 (*Concluding remarks*) discusses open questions regarding the Hall rat
 | `Papers/arxiv_2309_06072/LayerStep.lean` | Section 3 (Theorem 3) | One-step layered configuration extension `layerStepConfig` ($\mathcal{H}_{i-1} \mapsto \mathcal{H}_i$), preserving triangle-freeness, slope bounds, probe nonemptiness, and roots. |
 | `Papers/arxiv_2309_06072/EvenLowerBound.lean` | Section 3 (Theorem 3, Corollary 4) | Prefix/suffix pigeonhole lemma `exists_index_subset_left_and_right`, recurrence `layerStepConfig_coloring_step`, `exists_triangleFree_config_tFold_lower_bound`, and `exists_even_cliqueNum_dir_segment_graph`. |
 | `Papers/arxiv_2309_06072/OddLowerBound.lean` | Sections 1, 4 (Theorems 1, 5) | `exists_odd_cliqueNum_dir_segment_graph`, `exists_dir_segment_graph_attaining_chiBindingDir`, `isOptimalChiBindingDir`, `sSup_chromaticNumber_dir_eq_chiBindingDir`, and `sSup_chromaticNumber_dir_le_eq_chiBindingDir`. |
-| `Papers/arxiv_2309_06072.lean` | All sections | Umbrella re-exporting all modules of the formalization. |
+| `Papers/arxiv_2309_06072/` | All sections | Umbrella re-exporting all modules of the formalization. |

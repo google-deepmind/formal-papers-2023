@@ -36,7 +36,7 @@ All analytical and combinatorial statements of `arXiv:2310.14537` are formalized
 
 ## Module Structure
 
-- [`Papers/arxiv-2310.14537.lean`](Papers/arxiv_2310_14537/): Top-level entry point re-exporting all paper modules.
+- [`Papers/arxiv_2310_14537/`](Papers/arxiv_2310_14537/): Top-level entry point re-exporting all paper modules.
 - [`Papers/arxiv-2310.14537/Defs.lean`](Papers/arxiv_2310_14537/Defs.lean): Scaling parameter $\kappa$, moment abbreviations, threshold means, empirical polynomial fits, base-median offsets, and cited large-rate conjectures.
 - [`Papers/arxiv-2310.14537/Foundations.lean`](Papers/arxiv_2310_14537/Foundations.lean): Sections 1–2 background identities (Adelson pgf, Philippou moments, zero-median criterion, unit-step median progression, modal behavior, and Kostadinova–Minkova pmf).
 - [`Papers/arxiv-2310.14537/MedianEquation.lean`](Papers/arxiv_2310_14537/MedianEquation.lean): Section 3 threshold-rate equation for $\nu \in [0, k]$, $\nu = k + 1$ subtraction correction, Lambert $W_{-1}$ solution and iterative bounds for $\nu = 1$, and large-$k$ asymptotics.

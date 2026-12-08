@@ -45,7 +45,7 @@ Every formalized theorem is proved inside `namespace Papers.arxiv_2306_06860` un
 | [MaxSpectralPowerSmall.lean](Papers/arxiv_2306_06860/MaxSpectralPowerSmall.lean) | `m ≤ 6` energy characterization and `m = 7` complement edge-count reduction `3 ≤ e(Gᶜ) ≤ 8` | L232–233, 607 |
 | [SmallGraphEnergyCert.lean](Papers/arxiv_2306_06860/SmallGraphEnergyCert.lean) | Exact `K_a ∨ (K_2 ⊔ K_2)` energy and degree-8 sum-of-squares trace certificate on `Fin 7` | L232–233, 582, 607 |
 | [MaxSpectralPower.lean](Papers/arxiv_2306_06860/MaxSpectralPower.lean) | General-vertex Proposition 2(b) (`|V| ≤ 7` and `m ≥ 8`), `K_3 ∨ 2K_2` spectrum, Figure 5 graphs (`m = 8, 9, 10`) | L232–233, 577–609 |
-| [arxiv_2306_06860.lean](Papers/arxiv_2306_06860/) | Root module re-exporting all submodules | — |
+| [Papers/arxiv_2306_06860/](Papers/arxiv_2306_06860/) | Root module re-exporting all submodules | — |
 
 ## Verification
 

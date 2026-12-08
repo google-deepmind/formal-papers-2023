@@ -156,7 +156,7 @@ and sharp repairs proved in `Papers/arxiv_2309_07366/` under standard Lean axiom
 
 ## Module Structure
 
-- [`Papers/arxiv_2309_07366.lean`](Papers/arxiv_2309_07366/): umbrella module re-exporting all six
+- [`Papers/arxiv_2309_07366/`](Papers/arxiv_2309_07366/): umbrella module re-exporting all six
   submodules.
 - [`Papers/arxiv_2309_07366/Defs.lean`](Papers/arxiv_2309_07366/Defs.lean): canonical probability spaces
   (`dieSpaceMeasure`, `dieMeasure`, `dieCdf`, `noniidCoinSpaceMeasure`, `noniidCoinMeasure`,

@@ -19,11 +19,11 @@ axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`s and zero
 ## Module Structure
 
 All declarations reside in `namespace Papers.arxiv_2309_10887` and are re-exported by
-`Papers/arxiv_2309_10887.lean`.
+`Papers/arxiv_2309_10887/`.
 
 | Module | Role |
 | :--- | :--- |
-| `Papers/arxiv_2309_10887.lean` | Root export module for the entire formalization |
+| `Papers/arxiv_2309_10887/` | Root export module for the entire formalization |
 | `Papers/arxiv_2309_10887/Defs.lean` | Section 2: classifier distance, quantum samples, `IsStatePrepOracle`, `QuantumOracleCircuit`, `IsQuantumPACLearner`, reflections, and Grover operator `groverOp` |
 | `Papers/arxiv_2309_10887/GroverSubroutine.lean` | Section 3: Lemma 3.1, eq. `(12)` rotation dynamics, Algorithm 1 (`groverCircuit`), and Theorem 3.2(i)–(iii) |
 | `Papers/arxiv_2309_10887/ImperfectEquivalence.lean` | Section 4: Definitions 4.1–4.4, Algorithm 2 (`runImperfectEqAlg`), Lemma 4.5, Lemma 4.6, and Theorem 4.7 |

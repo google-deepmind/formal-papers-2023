@@ -72,7 +72,7 @@ Every formal mathematical definition, lemma, proposition, theorem, and example i
 
 | File | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2308_08422.lean` | Root export importing all modules of `Papers.arxiv_2308_08422` |
+| `Papers/arxiv_2308_08422/` | Root export importing all modules of `Papers.arxiv_2308_08422` |
 | `Papers/arxiv_2308_08422/Penalty.lean` | Section 2 exact penalty reductions (`F₁`, `F₂`, `F₃`, Lemmas 1–3, Remark) |
 | `Papers/arxiv_2308_08422/Smoothing.lean` | Section 3 Steklov–Schwartz, ball, and Gaussian smoothing and gradient bounds |
 | `Papers/arxiv_2308_08422/EpiConvergence.lean` | Definitions 1–2, Theorem 1 epi-convergence, and coercive minimizer convergence |

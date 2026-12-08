@@ -98,7 +98,7 @@ discrepancies affect the validity of the surrounding examples or any theorem in 
 - **Copyright / Public-Domain Dedication**: Dedicated to the public domain by Lavinia Corina Ciungu under the CC0 1.0 Universal Public Domain Dedication (as recorded in `SOURCE_LICENSE.txt`).
 - **Source Paper License**: CC0 1.0 Universal (`CC0 1.0`) — [https://creativecommons.org/publicdomain/zero/1.0/](https://creativecommons.org/publicdomain/zero/1.0/) ([legal code](https://creativecommons.org/publicdomain/zero/1.0/legalcode)).
 - **Disclaimer of Warranties**: The original preprint is provided "as-is", without warranties of any kind, as set forth in Section 4(b) of the CC0 1.0 Universal legal code ([https://creativecommons.org/publicdomain/zero/1.0/legalcode](https://creativecommons.org/publicdomain/zero/1.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2303_16481/` (re-exported via `Papers/arxiv_2303_16481.lean`), together with `README.md`, constitute an AI-generated formalization adapted from the source preprint. No endorsement by or affiliation with the original author is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2303_16481/` (re-exported via `Papers/arxiv_2303_16481/`), together with `README.md`, constitute an AI-generated formalization adapted from the source preprint. No endorsement by or affiliation with the original author is implied.
 
 ## Scope
 

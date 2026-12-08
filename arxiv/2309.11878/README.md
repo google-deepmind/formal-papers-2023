@@ -30,7 +30,7 @@ None.
 
 | File | Contents | Key declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2309_11878.lean` | Root re-export module | Public imports of all four paper modules |
+| `Papers/arxiv_2309_11878/` | Root re-export module | Public imports of all four paper modules |
 | `Papers/arxiv_2309_11878/CatalecticantMatrix.lean` | Lexicographic monomial ordering, $\nu_d$, matrices $L$ and $M$, example $(n, d) = (2, 3)$ | `veroneseAmbientDim_eq_choose`, `veroneseCatalecticantCols_eq_choose`, `veroneseDescExponent_strictAnti`, `veroneseMap`, `veroneseMonomialMatrix`, `veroneseCoordMatrix`, `veroneseDescMonomials_two_three`, `veroneseMonomialMatrix_two_three`, `veroneseCoordMatrix_two_three` |
 | `Papers/arxiv_2309_11878/DeterminantalVariety.lean` | Determinantal ideal $I_2(M)$, variety $W = \mathbb{V}(I_2(M))$, Steps 1–3, $W = \mathrm{Im}(\nu_d)$ | `veroneseTwoMinor`, `veroneseDeterminantalIdeal_eq_map_determinantalIdeal`, `veroneseDeterminantalVariety`, `iUnion_veroneseChartOpen_eq`, `veroneseLocalInverseProj_eq_on_inter`, `veroneseInverseMap`, `veroneseInverseMap_comp_veroneseMap`, `prod_col_pow_eq_purePower_mul`, `veroneseMap_comp_veroneseInverseMap`, `range_veroneseMap_eq_veroneseDeterminantalVariety`, `bijOn_veroneseMap` |
 | `Papers/arxiv_2309_11878/ProjectiveEmbedding.lean` | Projective Zariski topology, closedness of $W$, Zariski homeomorphism $\mathbb{P}^n \simeq_t W$ | `projZariskiTopology`, `isClosed_projZariski_veroneseDeterminantalVariety`, `affineChartHomeomorphZariski`, `continuous_veroneseMap_projZariski`, `continuous_veroneseInverseRestrict_projZariski`, `veroneseHomeomorphZariski`, `isClosedMap_veroneseMap_projZariski`, `isClosed_projZariski_range_veroneseMap` |

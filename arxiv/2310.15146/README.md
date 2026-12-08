@@ -140,7 +140,7 @@ open-conjecture assumptions:
 | Section 4, Appendix B, Appendix C | `Papers/arxiv-2310.15146/ConditionalPlans.lean` | `baseSSMScore`, `lemma_timeinc_forward`, `lemma_timeinc_backward`, `theorem_nii`, `corollary_nii`, `corollary_structure_horizon`, `InSensitivityPolytope`, `inSensitivityPolytope_iff_optimal` |
 | Section 5, Appendix B | `Papers/arxiv-2310.15146/InspectionOutcomes.lean` | `OutcomeState`, `IsInspectionClosureProb`, `horizonOutcomeValue`, `outcomeValueClosed`, `theorem_equivAlt`, `counterexample_lemma_timeincAlt_literal`, `lemma_timeincAlt`, `theorem_niiAlt`, `corollary_niiAlt` |
 | Section 6 | `Papers/arxiv-2310.15146/Benchmarks.lean` | `IsHittingTimeVector`, `expectedDisruptionTime`, `etdInspectionTime`, `hasSum_survivalProb_benchmarkMatrixP1`, `benchmarkP1_repaired_rate_cond`, `table_inspect_p1` |
-| Umbrella export | `Papers/arxiv-2310.15146.lean` | Re-exports all four paper modules |
+| Umbrella export | `Papers/arxiv_2310_15146/` | Re-exports all four paper modules |
 
 See `## Formalization Notes` for details on statement discrepancies and formalization
 notes.

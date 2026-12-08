@@ -67,7 +67,7 @@ This directory formalizes the mathematical theory, algorithms, radial kernels, a
 
 | Module | Paper Section(s) | Key Formalized Contents |
 |:--- |:--- |:--- |
-| [`Papers/arxiv_2311_04311.lean`](Papers/arxiv_2311_04311/) | Umbrella | Re-exports all six paper modules under `Papers.arxiv_2311_04311` |
+| [`Papers/arxiv_2311_04311/`](Papers/arxiv_2311_04311/) | Umbrella | Re-exports all six paper modules under `Papers.arxiv_2311_04311` |
 | [`RBFTheory.lean`](Papers/arxiv_2311_04311/RBFTheory.lean) | Section 2 | `radialKernel`, isometric transfer, `rbfCollocationMatrix`, `rbfInterpolant`, RKHS power-function bound, `rbfRectCollocationMatrix`, `rbfApproximant`, full-rank least-squares theorem |
 | [`LOOCV.lean`](Papers/arxiv_2311_04311/LOOCV.lean) | Section 3.1 | `loocvSubmatrix`, `partialInterpolant`, `loocvError`, `rippa_loocvError_eq`, `loocvCost_eq_rippaCost`, `equallySpacedShapeGrid`, `exists_equallySpacedShapeGrid_rippa_minimizer` |
 | [`GaussianProcessBO.lean`](Papers/arxiv_2311_04311/GaussianProcessBO.lean) | Section 3.2 (`\label{bo}`, `\eqref{EI_eq}`–`\eqref{EI_closed_trade-off}`) | `gpPosteriorMean`, `gpPosteriorVar`, `gpPosteriorVar_append_le`, `expectedImprovementMax`, `expectedImprovementTradeOff`, integral equivalence, `erratum_gp_posterior_mean_missing_plus` |

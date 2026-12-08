@@ -19,7 +19,7 @@ All definitions, intermediate steps, propositions, theorems, and remarks in the 
 | [`DualMeasures.lean`](Papers/arxiv_2306_14506/DualMeasures.lean) | Section 1 (`𝒫_α`), Proposition 2 Steps 1 & 2 | `withDensity_isDualProbMeasure`, `integrable_of_isDualProbMeasure`, `integral_abs_le_of_isDualProbMeasure`, `es_discrete_eq`, `key_inequality_discrete_nonpos`, `key_inequality_discrete_pos`, `exists_discrete_approx_above` |
 | [`Properties.lean`](Papers/arxiv_2306_14506/Properties.lean) | Section 2, Proposition 1(a)–(e) | `integrableOn_vaR`, `es_mono_ae`, `es_add_const`, `monotone_es_of_antitone`, `tendsto_es_of_tendsto_ae`, `exists_nat_es_min_eq` |
 | [`DualRepresentation.lean`](Papers/arxiv_2306_14506/DualRepresentation.lean) | Section 2, Proposition 2 Steps 2–3, Theorem 3, Remark 4 | `key_inequality_bounded_nonpos`, `key_inequality_bounded_pos`, `key_inequality_nonpos`, `key_inequality_pos`, `key_inequality`, `dual_representation`, `es_subadditive`, `dual_representation_bounded`, `dual_representation_bernoulli_example` |
-| [`../arxiv-2306.14506.lean`](Papers/arxiv_2306_14506/) | Root export umbrella | Re-exports all five modules |
+| [`Papers/arxiv_2306_14506/`](Papers/arxiv_2306_14506/) | Root export umbrella | Re-exports all five modules |
 
 ## Source & Attribution
 

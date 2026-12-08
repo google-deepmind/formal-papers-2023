@@ -95,7 +95,7 @@ formalization.
 - **Disclaimer of Warranties**: The source preprint and adapted material are provided without
   warranties as described in Section 5 of the CC BY 4.0 license
   (`https://creativecommons.org/licenses/by/4.0/legalcode`).
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2304_00888.lean`,
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2304_00888/`,
   `Papers/arxiv_2304_00888/*.lean`, and `README.md`) is an AI-generated adapted work
   translating and formalizing the mathematical definitions, theorems, and proofs of `arXiv:2304.00888v1`
   into Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
@@ -141,4 +141,4 @@ formalization.
 | §1–§2 (Theorems 1.1 & 1.4, `D_{\{1,2,3,5\}}`) | [`Thm1.lean`](Papers/arxiv_2304_00888/Thm1.lean) | `IsAddConvex.card_add_two_le_card_localDiffUpTo_three`, `thm1Finset`, `minLocalDiff_three`, `minLocalDiffTwoConvex_three`, `minLocalDiffSet_1235` |
 | §1–§2 (Theorems 1.2 & 1.5, `D_{\{1,2,4\}}`, `D_4(n) ≤ 2n - 2`) | [`Thm2And3.lean`](Papers/arxiv_2304_00888/Thm2And3.lean) | `IsAddConvex.card_localDiffSet_124_ge`, `IsAddConvex.card_localDiffUpTo_four_ge`, `minLocalDiff_four_bounds`, `IsKAddConvex.card_localDiffUpTo_four_ge`, `minLocalDiffTwoConvex_four_ge` |
 | §1–§3 ((11), Theorem 1.6, `[RNW]`, §3.1 `E_i`, §3.2 `D_{\{2,3,4\}}`) | [`IncidenceAndRemarks.lean`](Papers/arxiv_2304_00888/IncidenceAndRemarks.lean) | `IsAddConvex.exists_const_le_card_indexPairDiffSet`, `exists_const_rpow_le_minLocalDiff`, `exists_isAddConvex_card_indexPairDiffSet_eq_one`, `IsAddConvex.exists_const_mul_rpow_half_le_card_localSumUpTo`, `card_localDiffSet_234_sec32Finset_le` |
-| Root module | [`../arxiv_2304_00888.lean`](Papers/arxiv_2304_00888/) | Re-exports all paper modules |
+| Root module | [`Papers/arxiv_2304_00888/`](Papers/arxiv_2304_00888/) | Re-exports all paper modules |

@@ -55,7 +55,7 @@ The following localized typographical and algebraic discrepancies in the compile
 
 ## Module Structure
 
-All paper-specific declarations live inside `namespace Papers.arxiv_2305_10157` and are re-exported by [`Papers/arxiv_2305_10157.lean`](Papers/arxiv_2305_10157/):
+All paper-specific declarations live inside `namespace Papers.arxiv_2305_10157` under [`Papers/arxiv_2305_10157/`](Papers/arxiv_2305_10157/):
 
 | Module | Contents |
 | --- | --- |

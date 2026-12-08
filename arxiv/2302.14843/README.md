@@ -32,7 +32,7 @@ Four local statement discrepancies in the AdaGrad-Norm and coordinate-wise AdaGr
 
 | Module | Key Declarations | Source Correspondence |
 | :--- | :--- | :--- |
-| [`../arxiv_2302_14843.lean`](Papers/arxiv_2302_14843/) | Umbrella `public import` of all 11 modules | `main.tex` |
+| [`Papers/arxiv_2302_14843/`](Papers/arxiv_2302_14843/) | Umbrella `public import` of all 11 modules | `main.tex` |
 | [`SubgaussianHelpers.lean`](Papers/arxiv_2302_14843/SubgaussianHelpers.lean) | `IsSubgaussian`, `measureReal_max_norm_le_of_isSubgaussian`, `helper_taylor*`, `helper_taylor_vector_*` | Definition 2.1, Lemma A.1, Lemma 2.2 |
 | [`CondSubgaussianMartingale.lean`](Papers/arxiv_2302_14843/CondSubgaussianMartingale.lean) | `IsCondSubgaussian`, `ae_const_condExpKernel`, `condExp_exp_*_le`, `condExp_exp_sum_Icc_le`, `measureReal_forall_prefix_sum_le`, `rademacherProdMeasure`, `rademacherFiltration`, `rademacherNoise` | Conditional sub-Gaussian & martingale concentration tools, Lemma D.4 |
 | [`MirrorDescent.lean`](Papers/arxiv_2302_14843/MirrorDescent.lean) | `backwardWeightSeq`, `IsSMDSequence`, `smd_basic_analysis`, `smd_concentration_subgaussian`, `smd_convergence_of_weights` | Algorithm 1, Lemma 3.2, Theorem 3.3, Corollary 3.4 |

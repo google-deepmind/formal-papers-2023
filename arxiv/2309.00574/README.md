@@ -28,7 +28,7 @@ All results are proved under standard Lean axioms (`propext`, `Classical.choice`
 
 | Module | Role |
 |:--- |:--- |
-| [Papers/arxiv_2309_00574.lean](Papers/arxiv_2309_00574/) | Umbrella module re-exporting all 13 paper modules |
+| [Papers/arxiv_2309_00574/](Papers/arxiv_2309_00574/) | Umbrella module re-exporting all 13 paper modules |
 | [Defs.lean](Papers/arxiv_2309_00574/Defs.lean) | Half-space domains, scaled cylinders, `MemLocLpSpace`, `MemLocLpHalfSpace`, spatial/temporal partial derivatives |
 | [WeakSolutions.lean](Papers/arxiv_2309_00574/WeakSolutions.lean) | Carathéodory operators, admissible nonlinearities, weak solutions, `kiguradzeTail`, `cylinderEnergy`, wave and log specializations |
 | [Cutoff.lean](Papers/arxiv_2309_00574/Cutoff.lean) | Smooth radial-temporal cutoffs, Fubini ball-integral identity, Lemma 1 and its concentric open-ball initial-trace variants |

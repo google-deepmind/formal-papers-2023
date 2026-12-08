@@ -92,7 +92,7 @@ Supplementary representability results for `(1.6)` (polar degeneracy of the Four
 
 | Module | Lines | Scope (`main.tex`, `v2`) |
 |:--- | ---: |:--- |
-| `Papers/arxiv_2311_18308.lean` | 132 | Top-level re-export and overview of `namespace Papers.arxiv_2311_18308` |
+| `Papers/arxiv_2311_18308/` | 132 | Top-level re-export and overview of `namespace Papers.arxiv_2311_18308` |
 | `Papers/arxiv_2311_18308/SymplecticRep.lean` | 1,488 | Section 1 (`(1.1)`–`(1.11)`): Fourier divergence-free symbol, $n$th-order symplectic symmetries, real moving-frame basis + pole witness, $(1,2)$-symplectic operators, vorticity equation, and reduced scalar PDEs |
 | `Papers/arxiv_2311_18308/FourierSymplectic.lean` | 1,206 | Section 1 (`(1.2)`, `(1.5)`–`(1.6)`): $L^1$–Fourier divergence-free equivalence, complex moving-frame decomposition on $T_\xi \mathbb{S}^2 \otimes \mathbb{C}$, Fourier-symbol identities, and single-axis $L^1$-Fourier Gaussian obstruction |
 | `Papers/arxiv_2311_18308/SymplecticExistence.lean` | 619 | Section 1 (`(1.6)`): physical-space existence of smooth $(1,2)$-symplectic potentials on $C^\infty_c(\mathbb{R}^3; \mathbb{R}^3)$ via horizontal planar Newtonian potentials |

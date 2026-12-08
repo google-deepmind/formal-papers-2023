@@ -5,7 +5,7 @@
 **Title**: *A geometric characterization of range-kernel complementarity*  
 **Authors**: Dimosthenis Drivaliaris and Nikos Yannakakis  
 **Source**: `main.tex`  
-**Umbrella module**: [`Papers/arxiv_2301_08471.lean`](Papers/arxiv_2301_08471/) (`Papers.arxiv_2301_08471`)
+**Package modules**: [`Papers/arxiv_2301_08471/`](Papers/arxiv_2301_08471/) (`Papers.arxiv_2301_08471`)
 
 ---
 
@@ -33,7 +33,7 @@
 
 | File | Contents |
 | :--- | :--- |
-| [`Papers/arxiv_2301_08471.lean`](Papers/arxiv_2301_08471/) | Public umbrella exporting all seven paper modules. |
+| [`Papers/arxiv_2301_08471/`](Papers/arxiv_2301_08471/) | Public umbrella exporting all seven paper modules. |
 | [`Papers/arxiv_2301_08471/Defs.lean`](Papers/arxiv_2301_08471/Defs.lean) | Pencil class `pencilClass`, `cosineRatioSet`, `operatorCosine`, `operatorAngle`, `kreinRayAngle`, `kreinAmplitude`, `generalizedAmplitude`, `prodMapL2`, and `IsPrimitiveContraction`. |
 | [`Papers/arxiv_2301_08471/AmplitudeCalculus.lean`](Papers/arxiv_2301_08471/AmplitudeCalculus.lean) | Pencil-class calculus, operator cosine/angle properties, continuity and attainment of `kreinAmplitude`, comparison `generalizedAmplitude A s ≤ kreinAmplitude A s`, `prodMap`/`prodMapL2` bounds, and Remark 2(a)--(c) `ContinuousLinearMap.bilateralShift` witnesses. |
 | [`Papers/arxiv_2301_08471/PreparatoryLemmas.lean`](Papers/arxiv_2301_08471/PreparatoryLemmas.lean) | Section 2 preparatory lemmas (`estimate`, `uniform`, `closed`, `descent`, `projection`) and compiling counterexamples/disproofs for Notes 1 & 2. |

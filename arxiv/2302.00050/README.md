@@ -70,7 +70,7 @@ All theorems are proved in Lean 4 under **standard Lean axioms** (`propext`, `Cl
 
 ## Module Map
 
-All paper declarations live inside `namespace Papers.arxiv_2302_00050` and are re-exported by [`Papers/arxiv_2302_00050.lean`](Papers/arxiv_2302_00050/).
+All paper declarations live inside `namespace Papers.arxiv_2302_00050` under [`Papers/arxiv_2302_00050/`](Papers/arxiv_2302_00050/).
 
 | Module | Paper Coverage | Key Results |
 |:--- |:--- |:--- |

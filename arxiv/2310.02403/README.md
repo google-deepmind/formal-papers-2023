@@ -38,7 +38,7 @@ Empirical runtime plots, exploratory neural-network/Monte Carlo search experimen
 
 ## Module Structure
 
-- `Papers/arxiv_2310_02403.lean` — Root export module for `Papers.arxiv_2310_02403`.
+- `Papers/arxiv_2310_02403/` — Root export module for `Papers.arxiv_2310_02403`.
 - `Papers/arxiv_2310_02403/BurauProjlen.lean` — Reduced Burau representation $\pi_n$, $\pi_n(\Delta_n^d)$, $\mathsf{projlen}$, $\Delta_n$-invariance, and kernel $\Delta$-cancellation (Sections 2–3).
 - `Papers/arxiv_2310_02403/ThreeStrandFaithful.lean` — Column degree/valuation trichotomy, Proposition 3.4 ($\mathsf{projlen}(\pi_3(\sigma)) = 2\ell_G(\sigma)$ and injectivity of $\pi_3$), and the $4$-strand counterexample $\widetilde{s_1 s_2 s_1 s_3}$ (Section 3).
 - `Papers/arxiv_2310_02403/ReservoirSampling.lean` — Uniformity of reservoir sampling ($k = 1$ and $k \ge 1$), bucket invariants, trajectory inclusion probabilities, and the Section 4 pseudocode indexing note (Sections 4 and 6.2).

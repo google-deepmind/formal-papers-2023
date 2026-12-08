@@ -18,7 +18,7 @@ All declarations live inside `namespace Papers.arxiv_2305_05121` and are proved 
 
 ## Module Structure
 
-- `Papers/arxiv_2305_05121.lean` — Top-level umbrella re-exporting all submodules.
+- `Papers/arxiv_2305_05121/` — Top-level umbrella re-exporting all submodules.
 - `Papers/arxiv_2305_05121/Defs.lean` — Definition 1.1 (`IsMinimumSpanningTree`, reusing `SimpleGraph.IsMST` and `SimpleGraph.IsSpanningTree` from `CslibFrontier`), bit-array `BloomFilter` with no-false-negative, monotonicity, and idempotency laws, and executable Algorithm 1 (`bloomMST` and `bloomMSTLiteral`).
 - `Papers/arxiv_2305_05121/Algorithm.lean` — Loop invariants, acyclicity (`bloomMST_isAcyclic`), edge-count bound `|T'| ≤ |T|` (`bloomMST_card_selectedEdges_le`), exact PQ and Bloom operation bounds (`bloomMST_pqPushes_le`, `bloomMST_pqPops_le`, `bloomMST_bloomQueries_le`, `bloomMST_bloomAdds_le`), induced-subgraph MST optimality (`bloomMST_isMST_induce`), exact Prim correctness without false positives (`bloomMST_isMST_of_no_falsePositives`), sufficient cost bound (`bloomMST_cost_le_of_mst_induce_connected`), error-metric definitions and bounds (`edgeDensityError`, `mstErrorRate`), and weight-scale invariance (`bloomMST_scale_invariant`).
 - `Papers/arxiv_2305_05121/Counterexamples.lean` — Standard-Lean-axioms disproofs of the claimed universal cost upper bound (`bloomMST_cost_gt_mst_counterexample`, `bloomMST_cost_gap_unbounded`) and of the uninitialized literal pseudocode (`bloomMSTLiteral_revisits_start_counterexample`), plus the intended-domain non-vacuity witness `bloomMST_nonvacuity_witness`.

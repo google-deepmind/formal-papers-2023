@@ -100,7 +100,7 @@ Each item below is a formalization note documenting a minor statement discrepanc
 
 - `PaperLib/Combinatorics/Young/Interlacing.lean`: Column-difference characterization `YoungDiagram.interlacedBy_iff_colLen` of `YoungDiagram.InterlacedBy` (`TauCeti.Combinatorics.Young.Interlacing`), column-prefix energy `YoungDiagram.colPrefixSum` with row-min sum `YoungDiagram.colPrefixSum_eq_sum_min_rowLen` and discrete second-difference concavity `YoungDiagram.colPrefixSum_secondDiff_eq_rowMult`, alternating indices `YoungDiagram.interlacedUpIndex` and `YoungDiagram.interlacedDownIndex`, and single-box column increment `YoungDiagram.incrementCol` preserving interlacing (Lemma 4.1).
 
-### Paper Modules (`Papers/arxiv_2301_00132/`, exported via `Papers/arxiv_2301_00132.lean`)
+### Paper Modules (`Papers/arxiv_2301_00132/`)
 
 1. `Defs.lean`: Half-line configurations `BBSConfig`, $\Omega_{<\infty}$ (`HasFiniteBalls`), `rightShift`, polarity `SeatPolarity`, unified capacity-$\ell$ carrier loads `carrierLoad` ($W_\ell$), evolution `bbsStep` ($T_\ell$) for $\ell \in \mathbb{N} \cup \{\infty\}$, and local conservation.
 2. `Seats.lean`: Seat loads `seatLoad` ($\mathcal{W}_k$), $(k,\sigma)$-seats `isSeat` ($\eta_k^\sigma$), records `isRecord` ($r$), and infinite-record configuration space `HasInfinitelyManyRecords` ($\Omega_r$).

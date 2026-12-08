@@ -42,7 +42,7 @@ None.
 
 ## Module Map
 
-- `Papers/arxiv_2301_02957.lean` — Top-level umbrella importing all modules of the formalization.
+- `Papers/arxiv_2301_02957/` — Top-level umbrella importing all modules of the formalization.
 - `Papers/arxiv_2301_02957/Defs.lean` — Classical partial differentiability (`HasSWEDerivsAt`), governing PDE definitions, idealised bottom topography, Adomian polynomials and ADM recursion, time-domain ADM series decomposition (`IsADMDecompositionOn`), relative integral squared error functionals, and 2D smooth polynomial characterization helpers.
 - `Papers/arxiv_2301_02957/AnsatzConnection.lean` — ADM polynomial preservation (Lemma 2.1), time-domain series ansatz theorem (Theorem 2.2), non-degenerate parabolic-bottom witness, and Section 4 residual identities.
 - `Papers/arxiv_2301_02957/InertialOscillations.lean` — Geostrophic inertial oscillations over flat bottom topographies (Lemma 3.1, Theorem 3.2, Theorem 3.3 with reduced-ODE uniqueness, Corollary 4).

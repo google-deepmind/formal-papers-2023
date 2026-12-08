@@ -36,7 +36,7 @@ General triangle-transversal theory reused from `PaperLib/` and `TauCeti/`:
 - `TauCeti.Combinatorics.Digraph.Menger`: `Digraph`, `TauCeti.ArrowWalk`, `Digraph.exists_paths_vertexSeparator_card_eq`.
 
 Paper modules in [`Papers/arxiv_2307_08824/`](.):
-- [`Papers/arxiv_2307_08824.lean`](Papers/arxiv_2307_08824/): Umbrella import module re-exporting all seven paper modules.
+- [`Papers/arxiv_2307_08824/`](Papers/arxiv_2307_08824/): Umbrella import module re-exporting all seven paper modules.
 - [`ClassicalTheorems.lean`](Papers/arxiv_2307_08824/ClassicalTheorems.lean): Digraph vertex separators, internally disjoint path families, Menger's theorem min-max equality, matching partitions, Kőnig's line colouring theorem, and non-vacuity/sharpness witnesses.
 - [`BilaterallyComplete.lean`](Papers/arxiv_2307_08824/BilaterallyComplete.lean): Cross-edge sets $E_{MW}$, bilaterally-complete tripartite graphs, residual bipartite graph $G[E_{BC} \setminus E'_{BC}]$, uniform transversals, minimum formula for $\tau_\triangle(G)$, and small witnesses (`K_3`, `bilateralFinFour`, `¬ K_4`).
 - [`NetworkGraph.lean`](Papers/arxiv_2307_08824/NetworkGraph.lean): Auxiliary directed network graph $H(G)$, canonical 4-arc $s$–$t$ paths, and exact separator–transversal cardinality correspondence.

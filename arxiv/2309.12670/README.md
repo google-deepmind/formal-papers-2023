@@ -5,7 +5,7 @@
 - **Author**: Yuxuan Yang
 - **Title**: *Weak degeneracy of regular graphs*
 - **Source**: `arXiv:2309.12670v2` (`main.tex`), published in *Discrete Mathematics* **347** (2024), 114023 (`https://doi.org/10.1016/j.disc.2024.114023`)
-- **Umbrella module**: `Papers.arxiv_2309_12670` (`Papers/arxiv_2309_12670.lean`)
+- **Umbrella module**: `Papers.arxiv_2309_12670` (`Papers/arxiv_2309_12670/`)
 
 ## Formalization Notes
 

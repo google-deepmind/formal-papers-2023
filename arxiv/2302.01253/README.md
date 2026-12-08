@@ -29,7 +29,7 @@ In Section 8 ("Inequalities and open problems"), the authors propose several ope
 - **Shared mathematical infrastructure**:
   - [`PaperLib/Combinatorics/Partition/TruncatedRegularConjectures.lean`](https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Combinatorics/Partition/TruncatedRegularConjectures.lean) — canonical `Nat.Partition` counts (`regularCount`, `distinctAvoidingTwoModSixCount`), periodic and polygonal indicator sequences (`triangularRho`, `sixPentagonalIndicator`, `octagonalSignedIndicator`, `oblongRhoIndicator`), truncated sums/differences, open-conjecture `Prop` predicates, unconditional `k = 0` bounds, conditional consequences, and raw strictness-threshold refutations.
 - **Root umbrella**:
-  - [`Papers/arxiv-2302.01253.lean`](Papers/arxiv_2302_01253/) — exports all 15 submodules under `Papers.arxiv_2302_01253`.
+  - [`Papers/arxiv_2302_01253/`](Papers/arxiv_2302_01253/) — exports all 15 submodules under `Papers.arxiv_2302_01253`.
 - **Paper submodules (`Papers/arxiv-2302.01253/`)**:
   - [`Defs.lean`](Papers/arxiv_2302_01253/Defs.lean) — partition counts (`partitionCount`, `bRegular`, `b6`, `b3`, `b6e`, `b6o`, `b6ee`, `b6eo`, `q2`, `cCount`, `dCount`), zero/rational extensions (`pInt`, `pDivThree`, `b6Int`, `q2Int`, `dInt`, `mInt`, `pTildeInt`), auxiliary statistics (`alphaPrime`, `mCount`, `pTildeCount`, `rho`, `alphaSeq`, `betaSeq`, `gammaSeq`, `mexEven`, `pmEven`, `pmEvenGt`), generating series, and concrete enumerations ($n = 7, 14, 17, 18$).
   - [`Congruences.lean`](Papers/arxiv_2302_01253/Congruences.lean) — modulo-$3$ theta factorizations, sum-of-squares Diophantine obstructions, infinite congruence families for $b_6(n)$ (Theorem 1.1, Corollary 1.2, Hou–Sun–Zhang identities (2)/(3)), and generalized modulo-$3$ congruences for $b_3(n)$.
@@ -49,7 +49,7 @@ In Section 8 ("Inequalities and open problems"), the authors propose several ope
 
 ## Verification
 
-All declarations across `PaperLib/Combinatorics/Partition/TruncatedRegularConjectures.lean`, `Papers/arxiv-2302.01253.lean`, and the 15 submodules under `Papers/arxiv-2302.01253/` build with zero warnings and zero `sorry`s under Lean `v4.36.0` (`warningAsError = true`), pass `lake exe runLinter --no-build`, pass scoped `lake exe module-system`, and depend exclusively on the standard Lean axioms `propext`, `Classical.choice`, and `Quot.sound`.
+All declarations across `PaperLib/Combinatorics/Partition/TruncatedRegularConjectures.lean`, `Papers/arxiv_2302_01253/`, and the 15 submodules under `Papers/arxiv-2302.01253/` build with zero warnings and zero `sorry`s under Lean `v4.36.0` (`warningAsError = true`), pass `lake exe runLinter --no-build`, pass scoped `lake exe module-system`, and depend exclusively on the standard Lean axioms `propext`, `Classical.choice`, and `Quot.sound`.
 
 ## Formalization Notes
 

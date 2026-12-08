@@ -35,7 +35,7 @@ This formalization covers all definitions, constructions, remarks, propositions,
 
 ## Module Map
 
-- `Papers/arxiv_2311_08998.lean`: Root module importing all formalization components.
+- `Papers/arxiv_2311_08998/`: Root module importing all formalization components.
 - `Papers/arxiv_2311_08998/Defs.lean`: LTV plant dynamics, safety constraints, encoder-decoder controllers, block-lower-triangular controllers, causal factorizations, and `Example 1`.
 - `Papers/arxiv_2311_08998/CausalFactorization.lean`: Zero-order hold property (`Remark 2`), greedy row-rank pivot factorization (`Algorithm 1`, `Theorem 1`), diagonal scaling, `Example 1` algorithmic match, and `Corollary 1`.
 - `Papers/arxiv_2311_08998/SystemLevelSynthesis.lean`: Lifted dynamics, SLS parameterization (`Proposition 1`), Youla rank equality (`Theorem 2`), quadratic invariance (`Remark 4`), polyhedral safety containment, `Corollary 2`, `Sections 3.3–3.4`, and non-vacuity witness.

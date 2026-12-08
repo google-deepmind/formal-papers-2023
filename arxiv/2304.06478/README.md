@@ -5,7 +5,7 @@
 - **Authors**: Iddo Ben-Ari and Rinaldo B. Schinazi
 - **Publication**: *Advances in Applied Mathematics* **154** (2024), 102651 (DOI: `10.1016/j.aam.2023.102651`)
 - **e-Print**: `arXiv:2304.06478v1`
-- **Umbrella module**: `Papers.arxiv_2304_06478` (`Papers/arxiv-2304.06478.lean`)
+- **Umbrella module**: `Papers.arxiv_2304_06478` (`Papers/arxiv_2304_06478/`)
 
 ## Source & Attribution
 

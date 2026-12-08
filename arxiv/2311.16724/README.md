@@ -16,7 +16,7 @@ Formalization in Lean 4 (`v4.36.0`) of Roman Drnovšek, *On commutators of idemp
 
 ## Mathematical Scope & Structure
 
-All definitions, lemmas, and theorems reside in namespace `Papers.arxiv_2311_16724` and are exported by `Papers/arxiv_2311_16724.lean`:
+All definitions, lemmas, and theorems reside in namespace `Papers.arxiv_2311_16724` under `Papers/arxiv_2311_16724/`:
 
 - **`Papers/arxiv_2311_16724/RingCommutator.lean`** — Section 2 (Theorem 2.1):
   - `commutator_idempotent_tfae` and `commutator_idempotent_tfae_algebra`: in a unital ring `R` where `2` is invertible (and in any algebra over a field of characteristic not `2`), `t` is a commutator of two idempotents if and only if `4 * t` is a commutator of two involutions, if and only if there exist an involution `u` with `u * t + t * u = 0` and an element `s` commuting with `u` and `t` such that `s ^ 2 = t ^ 2 + (2⁻¹) ^ 2` (including the explicit converse `(ii) ⇒ (i)` omitted in the preprint).

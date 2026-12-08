@@ -25,7 +25,7 @@ inside `namespace Papers.arxiv_2302_04255`, using canonical `Mathlib`, `TauCeti`
 
 ## Module Map
 
-- `Papers/arxiv_2302_04255.lean`: root umbrella importing all five modules.
+- `Papers/arxiv_2302_04255/`: root umbrella importing all five modules.
 - `Papers/arxiv_2302_04255/DoubleCounting.lean`: Lemma 2 via double counting on
   $S = \{(g, y) \in G \times V \mid y \in B \cap g \cdot C\}$ and the Orbit–Stabilizer Theorem,
   automorphism-group action on `SimpleGraph V`, longest-cycle hitting sets, and the bound

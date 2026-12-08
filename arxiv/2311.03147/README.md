@@ -80,7 +80,7 @@ Every formalizable definition, lemma, theorem, and worked graph example in Secti
 
 ## Module Structure
 
-- [`Papers/arxiv_2311_03147.lean`](Papers/arxiv_2311_03147/): Top-level public export module.
+- [`Papers/arxiv_2311_03147/`](Papers/arxiv_2311_03147/): Top-level public export module.
 - [`Papers/arxiv_2311_03147/Basic.lean`](Papers/arxiv_2311_03147/Basic.lean): Graph definitions, geodesic & lower-bound helpers, Lemma 1, amended Theorem 1, `T_{16}⟨1, 4, 8⟩`, and `G(ℤ_{12}^*)`.
 - [`Papers/arxiv_2311_03147/ToeplitzBasic.lean`](Papers/arxiv_2311_03147/ToeplitzBasic.lean): Theorems 2, 5, and 6.
 - [`Papers/arxiv_2311_03147/ToeplitzOneTwo.lean`](Papers/arxiv_2311_03147/ToeplitzOneTwo.lean): Exact `T_w⟨1, 2, w - 1⟩` distance and Theorem 3 (Cases 1–5, amended Case 5).

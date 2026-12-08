@@ -24,7 +24,7 @@ All definitions, intermediate lemmas, base situations, case reductions, and Theo
 
 ## Module Map
 
-Root re-export umbrella: [`Papers/arxiv_2303_02611.lean`](Papers/arxiv_2303_02611/) (`Papers.arxiv_2303_02611`).
+Root re-export umbrella: [`Papers/arxiv_2303_02611/`](Papers/arxiv_2303_02611/) (`Papers.arxiv_2303_02611`).
 
 ### Paper Modules (`Papers/arxiv_2303_02611/`)
 

@@ -5,7 +5,7 @@
 - **Paper**: Claudio A. DiMarco, *Zygmund graphs are thin for doubling measures*
   ([arXiv:2306.12852v1](https://arxiv.org/abs/2306.12852))
 - **Source**: `main.tex`
-- **Root umbrella**: `Papers/arxiv-2306.12852.lean` (`Papers.arxiv_2306_12852`)
+- **Package modules**: `Papers/arxiv_2306_12852/` (`Papers.arxiv_2306_12852`)
 - **Reused `PaperLib` and `TauCeti` foundations**:
   - `PaperLib.Analysis.FunctionalSpaces.NormedZygmund`,
     `PaperLib.Analysis.FunctionalSpaces.ZygmundClass`,
@@ -226,5 +226,5 @@ altering their statements; we note two internal proof slips in Lemma 2.4 repaire
 | `Papers/arxiv-2306.12852/OffsetBalls.lean` | 650 |
 | `Papers/arxiv-2306.12852/MainResult.lean` | 594 |
 | `Papers/arxiv-2306.12852/QuasisymmetricNull.lean` | 439 |
-| `Papers/arxiv-2306.12852.lean` | 132 |
+| `Papers/arxiv_2306_12852/` | 132 |
 | **Total (`Papers/arxiv-2306.12852*`)** | **2,326** |

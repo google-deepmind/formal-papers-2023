@@ -29,7 +29,7 @@ computation) and a sharp repaired theorem.
 
 ## Module Map
 
-Entrypoint: [`Papers/arxiv_2310_07474.lean`](Papers/arxiv_2310_07474/).
+Entrypoint: [`Papers/arxiv_2310_07474/`](Papers/arxiv_2310_07474/).
 
 | Module | Paper Section | Key Formalized Results |
 | :--- | :--- | :--- |

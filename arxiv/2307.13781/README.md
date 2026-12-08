@@ -55,7 +55,7 @@ or sorry placeholders:
 ## Section-to-Module Map
 
 All declarations live in `namespace Papers.arxiv_2307_13781`, exported via
-`Papers/arxiv_2307_13781.lean`:
+`Papers/arxiv_2307_13781/`:
 
 | Paper Section / Appendix | Lean Module | Key Declarations |
 | :--- | :--- | :--- |

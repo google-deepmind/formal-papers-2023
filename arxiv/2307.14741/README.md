@@ -71,7 +71,7 @@ All entries below reference the compiled source `cros_optimality_2023.tex` (`arX
 | [`MinimalVolume.lean`](Papers/arxiv_2307_14741/MinimalVolume.lean) | Three-case characterization of `minQuadForm` (`expression_of_minQuadForm`), supremum formula, intersection characterization `V^* = ⋂ E(B_SCI(ω))` (Theorem 8), and Case 3 printed-formula witness |
 | [`TightnessAndOptimality.lean`](Papers/arxiv_2307_14741/TightnessAndOptimality.lean) | Tightly circumscribing ellipsoids, directional second-order tightness criteria (Lemma 10), classification of all tight ellipsoids as SCI bounds via the implicit function theorem (Theorem 9), pointwise contact tightness criterion (Theorem 11), and universal SCI optimality (Theorem 2, Corollary 3) |
 | [`DiscussionAndWitnesses.lean`](Papers/arxiv_2307_14741/DiscussionAndWitnesses.lean) | 1D scalarization reduction (Problem 12), convexity and strict convexity of `trace(B_SCI(ω))` (Lemma 13, Appendix A.5), unit-covariance uniqueness, CI and IF limits, Wu bounded-correlation family and monotonicity (Fig. 5), `Fin 2` numerical examples for Figs. 1–4, joint Problem 1 witnesses, and Case 1 Woodbury sign witnesses |
-| [`../arxiv-2307.14741.lean`](Papers/arxiv_2307_14741/) | Umbrella module re-exporting all seven submodules |
+| [`Papers/arxiv_2307_14741/`](Papers/arxiv_2307_14741/) | Umbrella module re-exporting all seven submodules |
 
 ## Source-to-Module Mapping
 

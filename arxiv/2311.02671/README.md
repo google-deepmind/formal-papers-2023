@@ -36,7 +36,7 @@ All notes below refer to the compiled LaTeX source of John M. Ball and Christoph
   - Journal: *Calculus of Variations and Partial Differential Equations* (2024), <https://doi.org/10.1007/s00526-024-02719-3>
 - **License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), <https://creativecommons.org/licenses/by/4.0/> (legal code: <https://creativecommons.org/licenses/by/4.0/legalcode>)
 - **Disclaimer of Warranties**: Provided without warranties (Section 5 of CC BY 4.0).
-- **Modification / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2311_02671/` and `Papers/arxiv_2311_02671.lean`, together with `README.md`, are an AI-generated formalization adapted from the source preprint.
+- **Modification / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2311_02671/` and `Papers/arxiv_2311_02671/`, together with `README.md`, are an AI-generated formalization adapted from the source preprint.
 - **Non-Endorsement Notice**: No endorsement by the original authors is implied.
 
 ## Mathematical Scope
@@ -64,7 +64,7 @@ All formalizable definitions, propositions, lemmas, theorems, corollaries, remar
 
 | Module | Contents |
 |:--- |:--- |
-| [`Papers/arxiv_2311_02671.lean`](Papers/arxiv_2311_02671/) | Umbrella module re-exporting all formalization modules |
+| [`Papers/arxiv_2311_02671/`](Papers/arxiv_2311_02671/) | Umbrella module re-exporting all formalization modules |
 | [`Papers/arxiv_2311_02671/FiniteExtension.lean`](Papers/arxiv_2311_02671/FiniteExtension.lean) | Section 2: `benamouBrenierQuad`, Proposition 1 (both proofs), Lemma 1, Corollary 2 |
 | [`Papers/arxiv_2311_02671/SmoothExtension.lean`](Papers/arxiv_2311_02671/SmoothExtension.lean) | Sections 1–2: $x$-dependent mollification, Theorem 1, Corollary 1 |
 | [`Papers/arxiv_2311_02671/RemarksExamples.lean`](Papers/arxiv_2311_02671/RemarksExamples.lean) | Section 2: Remarks 1, 3, 4 and Examples 1, 2 |

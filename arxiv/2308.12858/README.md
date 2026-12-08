@@ -25,7 +25,7 @@ reports empirical C++ timing experiments and is outside the scope of formalizati
 
 ## Modules
 
-- `Papers/arxiv_2308_12858.lean`: root module exporting all formalization submodules.
+- `Papers/arxiv_2308_12858/`: root module exporting all formalization submodules.
 - `Papers/arxiv_2308_12858/Defs.lean`: unit-demand combinatorial auction valuations and
   perfect-matching allocations bridged to `Cslib.GameTheory.CombinatorialAuction`, envy-free
   perfect matchings and revenue optimality, maximum-weight perfect matchings, permuted valuation

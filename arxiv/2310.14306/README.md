@@ -127,7 +127,7 @@ preprint, and points to the amended theorem proved in `Papers/arxiv-2310.14306/`
 - **Copyright**: Copyright © 2023 Sheng Yang and Zhengtao Gui, retained under the license below.
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (full legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: Pursuant to Section 5 (*Disclaimer of Warranties and Limitation of Liability*) of `CC BY 4.0`, the original work is licensed "as-is" and "as-available", without warranties or conditions of any kind.
-- **Modifications & Adaptation**: These Lean 4 modules (`Papers/arxiv-2310.14306.lean` and `Papers/arxiv-2310.14306/*.lean`) together with `README.md` constitute an AI-generated mathematical formalization adapted from the `arXiv:2310.14306` LaTeX preprint (`main.tex`).
+- **Modifications & Adaptation**: These Lean 4 modules (`Papers/arxiv_2310_14306/` and `Papers/arxiv-2310.14306/*.lean`) together with `README.md` constitute an AI-generated mathematical formalization adapted from the `arXiv:2310.14306` LaTeX preprint (`main.tex`).
 - **Non-Endorsement**: Nothing in this formalization or documentation implies endorsement, approval, or sponsorship by the original authors or licensors.
 
 ---

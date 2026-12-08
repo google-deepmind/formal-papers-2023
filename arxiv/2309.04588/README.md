@@ -67,7 +67,7 @@ All items below refer to `arXiv:2309.04588v1`. Every discrepancy is accompanied 
 
 | File | Role |
 |:--- |:--- |
-| [`Papers/arxiv-2309.04588.lean`](Papers/arxiv_2309_04588/) | Top-level barrel module importing the paper formalization |
+| [`Papers/arxiv_2309_04588/`](Papers/arxiv_2309_04588/) | Top-level barrel module importing the paper formalization |
 | [`Defs.lean`](Papers/arxiv_2309_04588/Defs.lean) | Digraph assumptions, FiTQuAC transition weights and asymmetric quantizer, Problem P1, Algorithm 1 (`GraDeZoQuC`) and Algorithm 2 (`FiTQuAC`) state transitions, and Theorem 1 parameter definitions |
 | [`Assumptions.lean`](Papers/arxiv_2309_04588/Assumptions.lean) | Consequences of Assumptions 1–3, FiTQuAC consensus and `< 2 √p Δ` accuracy, GraDeZoQuC synchronization invariants and trajectory existence, unique Problem P1 minimizer, and step-size interval algebra |
 | [`Convergence.lean`](Papers/arxiv_2309_04588/Convergence.lean) | Amended Theorem 1, normalized step-size variant recovering `theta`, full-range convergence (`α ∈ (0, 2 / (μ + L))`), `k = 0` non-consensus bound, geometric phase unrolling, and Remark 2 (`ε_s = 0`) asymptotic convergence |

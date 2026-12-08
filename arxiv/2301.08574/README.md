@@ -113,7 +113,7 @@ compiling formal counterexample on canonical carriers in [`ErrataExamples.lean`]
 
 ## Scope & Mathematical Content
 
-- **Root module**: [`Papers/arxiv_2301_08574.lean`](Papers/arxiv_2301_08574/) (exporting all modules in
+- **Package modules**: [`Papers/arxiv_2301_08574/`](Papers/arxiv_2301_08574/) (exporting all modules in
   `namespace Papers.arxiv_2301_08574`).
 - **What is proved**:
   - Sections 1–2 (`Basic.lean`, `RootSystem.lean`): complex powers `q^ν`, symmetric `q`-numbers

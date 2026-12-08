@@ -25,7 +25,7 @@ standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `so
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2310_05940.lean` | Umbrella re-export module (`Papers.arxiv_2310_05940`) |
+| `Papers/arxiv_2310_05940/` | Umbrella re-export module (`Papers.arxiv_2310_05940`) |
 | `Papers/arxiv_2310_05940/ChaoticMaps.lean` | Section III.A (Equations 1–5): AHYB, logistic, and sine maps; branchwise derivatives; jump-discontinuity proofs; finite-time and asymptotic Lyapunov exponent theory |
 | `Papers/arxiv_2310_05940/SBoxMetrics.lean` | Section IV general theory on `Cslib.BitString` / `Cslib.BooleanFunction`: Walsh-Hadamard spectrum, Nonlinearity (Eq. 6), Parseval bounds, Fixed Points, SAC, BIC-NL, Differential Uniformity / DP (Eq. 8), LP, and coordinate-permutation invariance |
 | `Papers/arxiv_2310_05940/FastVerify.lean` | Pure-GMP SWAR kernel-verified engines (`allPow2`, `countPow2`, `sumPow2`, `packGrid8`, `getByte`, `packGrid12`, `swarFWHTMax`, `ddtRowMaxNat`) with soundness proofs under standard Lean axioms |

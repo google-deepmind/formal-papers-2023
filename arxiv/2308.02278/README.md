@@ -70,7 +70,7 @@ Sensor Network Localization"*, `arXiv:2308.02278v1` (2023-08-04, `main.tex`).
 * **Disclaimer of Warranties**: The original work is licensed without warranties of any kind,
   pursuant to Section 5 (Disclaimer of Warranties and Limitation of Liability) of CC BY 4.0
   (https://creativecommons.org/licenses/by/4.0/legalcode).
-* **Modifications / Adaptation Notice**: The Lean 4 formalization modules (`Papers/arxiv_2308_02278.lean`
+* **Modifications / Adaptation Notice**: The Lean 4 formalization modules (`Papers/arxiv_2308_02278/`
   and `Papers/arxiv_2308_02278/*.lean`) together with this `README.md` are an
   AI-generated formalization adapted from `arXiv:2308.02278v1`, translating the paper's mathematical
   definitions, optimization formulations, statements, and proofs into machine-checked Lean 4. No
@@ -116,4 +116,4 @@ axioms and zero open-conjecture assumptions:
 | §4.2 Properties of the Solution Matrix & Universal-Rigidity Exact Recovery | `Papers/arxiv_2308_02278/SemidefiniteRelaxation.lean` | `rank_sdrBlockMatrix`, `rank_sdrBlockMatrix_eq_iff`, `isSnlSolution_of_sdrFeasible_of_rank_eq`, `exists_highDim_lift_of_mem_sdrFeasibleSet`, `SnlFramework.isUniversallyRigid_iff_unique_sdr_min`, `SnlFramework.eq_sensorPos_of_isUniversallyRigid_of_isMinOn_sdrZObj`, `isUniversallyRigid_threeAnchorOneSensor` |
 | §5 Explanation for the Success of SDR+GD (Smooth High-Dimensional Paths) | `Papers/arxiv_2308_02278/HighDimPath.lean` | `snlSolutionPath`, `contDiff_snlSolutionPath`, `injOn_snlSolutionPath`, `snlSolutionPath_joins_in_snlSolutionSet`, `exists_smooth_path_joining_highDim_and_true_solution` |
 | §6.1–6.2 Max-Cut Second-Order SDP Relaxation & Hyperplane Rounding | `Papers/arxiv_2308_02278/HighDimPath.lean` | `IsMaxCutSign`, `maxCutObj`, `IsMaxCutSdpFeasible`, `maxCutSdpObj`, `convex_maxCutSdpFeasibleSet`, `maxCutObj_le_sSup_maxCutSdpObj`, `gwHyperplaneRound`, `exists_factorization_and_gwHyperplaneRound_feasible` |
-| Paper Umbrella | `Papers/arxiv_2308_02278.lean` | Re-exports all five modules above |
+| Paper Umbrella | `Papers/arxiv_2308_02278/` | Re-exports all five modules above |

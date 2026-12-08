@@ -41,7 +41,7 @@ Formalization notes and statement discrepancies identified in the compiled LaTeX
 
 ## Module Map
 
-- [`Papers/arxiv_2311_01082.lean`](Papers/arxiv_2311_01082/): Root umbrella re-exporting all six formalization modules.
+- [`Papers/arxiv_2311_01082/`](Papers/arxiv_2311_01082/): Root umbrella re-exporting all six formalization modules.
 - [`Papers/arxiv_2311_01082/Basic.lean`](Papers/arxiv_2311_01082/Basic.lean): Feasibility invariants (`IsFeasiblePair`, `IsFeasible`, `feasiblePairs`, `infeasiblePairs`, `infeasibleEdgeSet`, `minInfeasibleEdges`, `maxInfeasibleEdges`, `feasibleDensity`, `infeasibleDensity`), containment and complementation properties (`IsFeasible.mono`, `isFeasible_complClass_iff`, `IsFeasible.inducedFreeClass_of_isIndContained`), connected-graph and Turán examples, the trivial non-feasible family `InTNF`, and the graph families `hGraph` ($H(p, q, r)$) and `splitGraph` ($S(p, r)$).
 - [`Papers/arxiv_2311_01082/UEP.lean`](Papers/arxiv_2311_01082/UEP.lean): The Universal Elimination Process (`uepGraph`), exact edge count, structural isomorphism to `hGraph`, feasibility of induced-$K_{1,r}$-free ($r \ge 3$), induced-$P_r$-free ($r \ge 3$), and induced-$r K_2$-free ($r \ge 2$) graph classes, and feasibility dichotomies for `splitGraph` and `hGraph p 0 r`.
 - [`Papers/arxiv_2311_01082/K3K2Elimination.lean`](Papers/arxiv_2311_01082/K3K2Elimination.lean): The $\{K_3, K_2\}$-packing lemma, the elimination family `qGraph`, exact edge-count coverage of $[0, \binom{n}{2}]$, induced-$H(p, q, r)$-freeness, and feasibility of $\mathcal{F}(H(p, q, r))$ for $p \ge 4$ and $2 \le q \le p - 2$.

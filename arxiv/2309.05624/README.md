@@ -57,7 +57,7 @@ The following discrepancies in `paper.tex` (`arXiv:2309.05624v1`) were identifie
 
 ## Module Map
 
-- [`Papers/arxiv_2309_05624.lean`](Papers/arxiv_2309_05624/): Root umbrella re-exporting all submodules.
+- [`Papers/arxiv_2309_05624/`](Papers/arxiv_2309_05624/): Root umbrella re-exporting all submodules.
 - [`Papers/arxiv_2309_05624/CrispModel.lean`](Papers/arxiv_2309_05624/CrispModel.lean): Definitions and theorems for Section 2 (`IsFuzzyMatrix`, `IsFuzzyVec`, `maxProdRow`, `crispFeasibleSet`, `dominatingRows`, `maxSol`, `crispFeasibleSet_eq_Icc`, `crispOptSol`, `crispOptSol_isMinOn`, `firstSimplifiedMatrix`, `crispFeasibleSet_firstSimplifiedMatrix`).
 - [`Papers/arxiv_2309_05624/FuzzyDefs.lean`](Papers/arxiv_2309_05624/FuzzyDefs.lean): Definitions and basic APIs for Sections 3–4 (`rampMembership`, `constraintMembership`, `bestTargetObj`, `objMembership`, `crispViolation`, `fuzzyViolation`, `feasibilityMembership`, `totalMembership`, `IsSuperOptimum`, `lambda0`, `lambdaRow`, `lambdaEntry`, `bigLambda`, `IsNonlinearAuxFeasible`, `IsLinearizedFeasible`, `negCostCols`, `projectNegCost`, `extendFromNegCost`, `activeNegCols`, `reducedBigLambda`, `thirdSimplifiedMatrix`).
 - [`Papers/arxiv_2309_05624/Linearization.lean`](Papers/arxiv_2309_05624/Linearization.lean): Violation characterizations, benchmark identities at $x^*$, `bigLambda_lt_one`, `totalMembership_eq_max_zero_bigLambda`, `isMaxOn_totalMembership_iff_isMaxOn_bigLambda`, super-optimum properties, `isLinearizedOptimal_iff_isMaxOn_totalMembership`, and `exists_isLinearizedOptimal`.

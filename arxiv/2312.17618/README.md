@@ -51,7 +51,7 @@ The notes below record two mathematical discrepancies encountered while formaliz
 - **Source**: https://arxiv.org/abs/2312.17618 — formalized from `arXiv:2312.17618v1` (`main.tex`, submitted 29 December 2023)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), https://creativecommons.org/licenses/by/4.0/ (full legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The original work is licensed as-is and provided without warranties of any kind, as set forth in Section 5 (*Disclaimer of Warranties and Limitation of Liability*) of `CC BY 4.0` (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: This directory (`Papers/arxiv_2312_17618.lean`, `Papers/arxiv_2312_17618/*.lean`, and `README.md`) is an AI-generated Lean 4 formalization adapted from `arXiv:2312.17618v1`. Mathematical definitions, statements, proofs, and statement-discrepancy repairs have been translated into Lean 4. No endorsement by, sponsorship by, or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: This directory (`Papers/arxiv_2312_17618/`, `Papers/arxiv_2312_17618/*.lean`, and `README.md`) is an AI-generated Lean 4 formalization adapted from `arXiv:2312.17618v1`. Mathematical definitions, statements, proofs, and statement-discrepancy repairs have been translated into Lean 4. No endorsement by, sponsorship by, or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 

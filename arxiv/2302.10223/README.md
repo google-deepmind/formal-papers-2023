@@ -18,7 +18,7 @@ All statements, support matrices, matrix inverses, finite-field arithmetic table
 - **Source**: <https://arxiv.org/abs/2302.10223> (`arXiv:2302.10223v3`, submitted 2023-02-20; staged LaTeX source `main.tex`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0), <https://creativecommons.org/licenses/by/4.0/> (legal code: <https://creativecommons.org/licenses/by/4.0/legalcode>)
 - **Disclaimer of Warranties**: The source work is provided as-is without warranties of any kind (see Section 5 of CC BY 4.0 at <https://creativecommons.org/licenses/by/4.0/legalcode>).
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2302_10223.lean`, all submodules under `Papers/arxiv_2302_10223/`, and `README.md`) is an AI-generated formalization adapted from the source preprint, translating and formalizing its mathematical definitions, general theorems, and worked examples in Lean 4. No endorsement by or affiliation with the original author or copyright holder is implied.
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2302_10223/`, all submodules under `Papers/arxiv_2302_10223/`, and `README.md`) is an AI-generated formalization adapted from the source preprint, translating and formalizing its mathematical definitions, general theorems, and worked examples in Lean 4. No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Scope & Verification Summary
 
@@ -41,4 +41,4 @@ This formalization covers all compiled mathematical material in `main.tex` (Sect
 | Section 4.2 (`lines 134–183`) | `Papers/arxiv_2302_10223/Examples/LowercaseStringComplex.lean` | Explicit restriction of the Section 4.2 `String → ℂ²` construction to lowercase `'a'..'z'` strings `LowercaseString` |
 | Section 4.3 (`lines 185–243`) | `Papers/arxiv_2302_10223/Examples/FiniteFieldFunc.lean` | Univariate $\mathbb{F}_4 \to (\mathbb{F}_4 \to \mathbb{F}_4)$ example over order-4 fields (`GaloisField 2 2`), complete addition/multiplication tables, constraint checks |
 | Section 4.4 (`lines 245–286`) | `Papers/arxiv_2302_10223/Examples/MultivariateReal.lean` | Multivariate $(\mathbb{R}, \mathbb{R}) \to (\mathbb{R} \to \mathbb{R})$ example, coordinate steps, recursive composition, expanded formula, all three constraints |
-| Paper export module | `Papers/arxiv_2302_10223.lean` | Publicly re-exports all paper modules |
+| Paper export module | `Papers/arxiv_2302_10223/` | Publicly re-exports all paper modules |

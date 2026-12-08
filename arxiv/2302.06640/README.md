@@ -81,7 +81,7 @@ In Section 3 (Theorems 3.1–3.4) and Examples 25–27, the alternating harmonic
 
 ## Module Map
 
-- `Papers/arxiv_2302_06640.lean`: Top-level umbrella re-exporting all ten leaf modules.
+- `Papers/arxiv_2302_06640/`: Top-level umbrella re-exporting all ten leaf modules.
 - `Papers/arxiv_2302_06640/CyclotomicBeta.lean`: Section 1 cyclotomic cosine nodes (`batirCosNode`), Lemma 1.1 logarithmic factorization, Gamma/digamma functional equations, and Beta–logarithm integrals.
 - `Papers/arxiv_2302_06640/BinomialGeneratingSeries.lean`: Central-binomial, quartic-binomial, cubic-Raney, and harmonic central-binomial power-series identities.
 - `Papers/arxiv_2302_06640/ParametricLogIntegrals.lean`: Section 2 general parametric logarithmic integral evaluations on $[0, 1]$ and $(0, \infty)$ (Theorem 2.1 and Corollaries 2.2–2.4).

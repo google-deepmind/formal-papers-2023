@@ -16,7 +16,7 @@ This directory contains a complete, `sorry`-free Lean 4 formalization (under sta
 
 ## Scope
 
-- **Namespace**: `Papers.arxiv_2305_01254` (re-exported via [`Papers/arxiv-2305.01254.lean`](Papers/arxiv_2305_01254/)).
+- **Namespace**: `Papers.arxiv_2305_01254` (re-exported via [`Papers/arxiv_2305_01254/`](Papers/arxiv_2305_01254/)).
 - **Completeness**: Every numbered definition, lemma, proposition, theorem, corollary, remark, and the $n = 200$ mass-spring-damper benchmark model of `arXiv:2305.01254v3` (`main_V05arXiv_ExtendedVersion.tex`) is formalized inside `namespace Papers.arxiv_2305_01254`.
 - **Statement clarifications and counterexamples**: Where the manuscript omits a hypothesis needed for validity or contains a strengthened uniqueness/equality over-claim (notably non-uniqueness in Theorem 2, pole-set equality in Remark 3, $(S, L^\top)$ controllability and resolvent terms in Theorem 5, and pole-set disjointness in Theorem 6), we prove both sharp amended theorems and explicit genuine-carrier counterexamples; all clarifications and typographical notes are documented in [Formalization Notes](#formalization-notes).
 - **Numerical simulations and plots**: Section III-C mentions LMI solvers (`YALMIP`, `CVX`), and Section VI compares simulated relative $H_\infty$ errors, timings (Table I), and Bode plots (Fig. 4, `fig/bode_compare.pdf`) for $n = 200$ reduced models of order $r = 10$. The algebraic LMI feasibility theorems, the positive-definite tridiagonal structure of the $n = 200$ mass-spring-damper benchmark (`benchmarkMSD200`), and its asymptotic stability (`isAsymptoticallyStable_benchmarkMSD200`) are proved in Lean, while external numeric solver invocations and plot generation are outside deductive formal proof.

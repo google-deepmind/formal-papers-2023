@@ -16,7 +16,7 @@ Lean 4 formalization of *Computing matching statistics on Wheeler DFAs* (`arXiv:
 
 ## Overview & Module Layout
 
-All definitions, lemmas, and theorems live in `namespace Papers.arxiv_2301_05338` and are exported by `Papers/arxiv_2301_05338.lean`.
+All definitions, lemmas, and theorems live in `namespace Papers.arxiv_2301_05338` under `Papers/arxiv_2301_05338/`.
 
 | Module | Contents |
 | :--- | :--- |

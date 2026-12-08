@@ -48,7 +48,7 @@ Because $\mathrm{char}(K) = 0$, $2 \lambda_{i,j} \neq 0 \iff \lambda_{i,j} \neq 
 - **Copyright**: Copyright © 2023 D. Efimov, M. Sydorov, and K. Sysak (retained under the source license)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (full legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original paper is provided without warranties of any kind, as set forth in Section 5 of CC BY 4.0 ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2310_05243.lean` and `Papers/arxiv_2310_05243/*.lean`) together with `README.md` constitute an AI-generated Lean 4 formalization adapted from `arXiv:2310.05243v1` by translating its mathematical definitions, lemmas, and theorems into machine-checked proofs. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2310_05243/` and `Papers/arxiv_2310_05243/*.lean`) together with `README.md` constitute an AI-generated Lean 4 formalization adapted from `arXiv:2310.05243v1` by translating its mathematical definitions, lemmas, and theorems into machine-checked proofs. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 
@@ -79,7 +79,7 @@ Let $P_n = K[x_1, \dots, x_n]$ (`MvPolynomial (Fin n) K`) denote the multivariat
 | `Papers/arxiv_2310_05243/TriangularProperties.lean` | Local nilpotency and non-nilpotency ($n \ge 2$) of $u_n$ as a Lie algebra, and Lemma 3 (`exists_upperLinear_mem_diff_triangularSubalgebra`). |
 | `Papers/arxiv_2310_05243/TriangularMaximality.lean` | Repaired commutator identity and $\mathbb{C}[x_1, x_2]$ counterexamples for Equation `(1)`, Theorem 1, and $\mathbb{C}$ witnesses. |
 | `Papers/arxiv_2310_05243/SolvableMaximality.lean` | Section 3: Lemma 4 ($\mathfrak{sl}_2$-triple non-solvability), Theorem 2 (maximality of $s_n(K)$ among solvable subalgebras), and $\mathbb{C}$ witnesses. |
-| `Papers/arxiv_2310_05243.lean` | Top-level umbrella re-exporting all five paper modules. |
+| `Papers/arxiv_2310_05243/` | Top-level umbrella re-exporting all five paper modules. |
 
 ## Paper-to-Lean Correspondence
 

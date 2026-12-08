@@ -52,7 +52,7 @@ All references below are to the compiled LaTeX source `RIFS-april28-ArXiv.tex` (
 
 ## Module Structure
 
-All paper declarations live under `Papers.arxiv_2305_00246` and are re-exported by [`Papers/arxiv_2305_00246.lean`](Papers/arxiv_2305_00246/):
+All paper declarations live under `Papers.arxiv_2305_00246` under [`Papers/arxiv_2305_00246/`](Papers/arxiv_2305_00246/):
 
 | Module | Source Section / Results | Main Formalized Content |
 |:--- |:--- |:--- |

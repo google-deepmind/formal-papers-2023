@@ -19,7 +19,7 @@ constructions, lemmas, theorems, corollaries, and appendices in Benjamin Doyon, 
 and Takato Yoshimura, *Generalised $T\bar{T}$-deformations of classical free particles*
 (`main.tex`,
 `arXiv:2312.14855v1`), inside `namespace Papers.arxiv_2312_14855` and re-exported by
-[`Papers/arxiv_2312_14855.lean`](Papers/arxiv_2312_14855/).
+[`Papers/arxiv_2312_14855/`](Papers/arxiv_2312_14855/).
 
 All theorems, repaired statements, and counterexamples to uncalibrated compiled formulas are
 proved with zero `sorry`s under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
@@ -40,7 +40,7 @@ forest-expansion structure illustrated in `timeofflight.pdf`, `1particle.pdf`, `
 
 | File | Contents & Paper Correspondence |
 | :--- | :--- |
-| [`../arxiv_2312_14855.lean`](Papers/arxiv_2312_14855/) | Root export umbrella for all 15 modules |
+| [`Papers/arxiv_2312_14855/`](Papers/arxiv_2312_14855/) | Root export umbrella for all 15 modules |
 | [`Basic.lean`](Papers/arxiv_2312_14855/Basic.lean) | `BethePotential`, Eq. (1), Eq. (7), `cbaY`, `cbaP`, `generatingPhi`, `gaudinMatrix`, `gaudinEquiv` |
 | [`Dynamics.lean`](Papers/arxiv_2312_14855/Dynamics.lean) | Global $C^1$ scattering diffeomorphism `scatteringMap`, symplecticity, canonical Poisson brackets, `hamiltonian`, Theorem 4.1 |
 | [`DirectedMatrixTree.lean`](Papers/arxiv_2312_14855/DirectedMatrixTree.lean) | Appendix A multi-root directed matrix-tree theorem (`Theorem A.1`, in-arborescence orientation) + out-arborescence counterexample |

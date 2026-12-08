@@ -12,7 +12,7 @@ Lean 4 formalization of C. Bender, S. E. Ferrando, K. Gajewski, and A. L. Gonzal
 
 ### Paper Modules (`Papers/arxiv_2312_14445/`)
 
-- `Papers/arxiv_2312_14445.lean`: top-level umbrella re-exporting all seven paper modules.
+- `Papers/arxiv_2312_14445/`: top-level umbrella re-exporting all seven paper modules.
 - `Papers/arxiv_2312_14445/Conditions.lean`: structural trajectory-space hypotheses `(H.1)`–`(H.5)` and good/bad node predicates (`ConditionH1`–`ConditionH5`, `IsGoodNode`, `IsBadNode`).
 - `Papers/arxiv_2312_14445/Foundations.lean`: Sections 2–4 and Appendices A–B (elementary spaces, basic properties of `Ī_j` and `σ̄_j`, continuity from below `(L)`-a.e., supermartingale examples, stopping-time portfolios, tower inequality, martingale criteria, supermartingale decomposition Theorem 4.1, Finite Maturity Lemma 4.3, Aggregation Lemma 4.4, partition portfolios, and sharpness counterexamples `prop_required_properties_d_counterexample` and `cor_martingale_b_counterexample`).
 - `Papers/arxiv_2312_14445/Convergence.lean`: Section 5 — nonnegativity of the decomposition portfolio (`lemma_positive_martingale`) and Doob's pointwise supermartingale convergence theorem (`theorem_doob_convergence`).

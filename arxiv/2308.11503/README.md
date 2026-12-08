@@ -66,7 +66,7 @@ theorems and are outside the scope of formal proof.
 
 ## Module Map
 
-- [`Papers/arxiv_2308_11503.lean`](Papers/arxiv_2308_11503/): Root umbrella importing all five
+- [`Papers/arxiv_2308_11503/`](Papers/arxiv_2308_11503/): Root umbrella importing all five
   formalization modules.
 - [`Papers/arxiv_2308_11503/FourierNetworks.lean`](Papers/arxiv_2308_11503/FourierNetworks.lean): Feedforward network
   templates, parameter counts, Fourier and sine feature maps, boundary vanishing on boxes, and

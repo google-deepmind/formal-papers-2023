@@ -112,7 +112,7 @@ and nonzero diagonal weights `a_i ≠ 0`) and is proved under standard Lean axio
 
 | Module | Paper Coverage | Main Declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2304_00398.lean` | Umbrella export | Public re-export of all 7 modules |
+| `Papers/arxiv_2304_00398/` | Umbrella export | Public re-export of all 7 modules |
 | `MonomialMatrices.lean` | Section 2 (Def 1, Remark, Lemma 2, Eq. (1), Prop 1, charpoly, Prop 3) | `permMat`, `IsMonomialMatrix`, `monomialMatrixSubgroup`, `simpleMonomialMatrix`, `companionSimpleMonomial`, `similarityDiagMatrix`, `similarityShiftMatrix`, `signedMatrixCharpoly`, `eigenvectorVec`, `isCyclicVector_simpleMonomialLin_zero`, `minpoly_simpleMonomialLin` |
 | `MonomialCodes.lean` | Section 1 shifts; Section 2 (Def 2, Prop 2, Prop 4, Thm 1, Prop 5, Thm 2, repaired Ex 1) | `IsMonomialCode`, `isMonomialCode_one_iff_isCyclicCode`, `isMonomialCode_update_last_iff_isConstacyclicCode`, `isMonomialCode_iff_mem_invtSubmodule`, `minimalInvariantSubspace`, `monomialIrreducibleFactors_spec`, `codeAnnihilatorPoly`, `isMonomialCode_biSup_codeIrreducibleFactors`, `monomialCode_eq_ker_aeval`, `rank_aeval_monomialCode_poly`, `example1_charpoly`, `example1_code_eq` |
 | `CharacteristicSubspaces.lean` | Section 3 (Defs, Remark, Centralizer Prop, Cors 1–2, Eigenspace/Kernel Prop, Thm 3) | `IsCharacteristicSubspace`, `IsHyperinvariantSubspace`, `mem_invtSubmodule_map_of_commute`, `map_inv_mem_invtSubmodule_conj_iff`, `mem_centralizer_companionSimpleMonomial_iff`, `companionCentralizerSum_apply`, `mem_centralizer_conj_iff`, `isHyperinvariantSubspace_krylovSubmodule_simpleMonomialLin`, `isMonomialCode_iff_isCharacteristicSubspace`, `isMonomialCode_iff_isHyperinvariantSubspace` |

@@ -20,7 +20,7 @@ updates* (`arXiv:2302.01003v2`).
   stated in Section 5 of the CC BY 4.0 license
   ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
 - **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2302_01003/` and
-  `Papers/arxiv_2302_01003.lean`, together with this `README.md`, are an
+  `Papers/arxiv_2302_01003/`, together with this `README.md`, are an
   AI-generated formalization adapted from the source preprint: mathematical definitions, lemmas,
   propositions, theorems, and proofs have been translated and formalized in Lean 4 and augmented
   with concrete intended-domain benchmarks. No endorsement by or affiliation with the original
@@ -53,7 +53,7 @@ None.
 
 ## Section-to-Module Map
 
-Top-level umbrella: [`Papers/arxiv_2302_01003.lean`](Papers/arxiv_2302_01003/)
+Top-level umbrella: [`Papers/arxiv_2302_01003/`](Papers/arxiv_2302_01003/)
 (`namespace Papers.arxiv_2302_01003`).
 
 | Module | Source section (`main.tex`) | Main declarations |

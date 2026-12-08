@@ -92,7 +92,7 @@ compiling witnesses in `## Formalization Notes`.
 
 ## Module Map
 
-- `Papers/arxiv_2306_12351.lean`: Top-level umbrella module exporting all sections of the
+- `Papers/arxiv_2306_12351/`: Top-level umbrella module exporting all sections of the
   formalization.
 - `Papers/arxiv_2306_12351/UnionClosed.lean`:
   - Section 1 & Section 2 combinatorial foundations: pairwise union families

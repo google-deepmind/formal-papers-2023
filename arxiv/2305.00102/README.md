@@ -47,7 +47,7 @@ at $W = U D$ and  at $m = 0$).
 
 All paper-specific declarations reside inside `namespace Papers.arxiv_2305_00102`:
 
-- `Papers/arxiv_2305_00102.lean` — Umbrella module re-exporting all formalization modules.
+- `Papers/arxiv_2305_00102/` — Umbrella module re-exporting all formalization modules.
 - `Papers/arxiv_2305_00102/SubconstituentBridge.lean` — Section 2 general graph-theoretic
   motivation and algebra homomorphism from `BalancedAlgebra` to `G.subconstituentAlgebra α`.
 - `Papers/arxiv_2305_00102/CubeExample.lean` — Section 2 $3$-cube ($Q_3$) running example,

@@ -20,7 +20,7 @@ Lean 4 formalization of Pham Duy Khanh, Boris S. Mordukhovich, and Dat Ba Tran,
 
 | Module | Source Section | Summary |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2303_08785.lean` | Umbrella | Public umbrella re-exporting all four paper modules |
+| `Papers/arxiv_2303_08785/` | Umbrella | Public umbrella re-exporting all four paper modules |
 | `Papers/arxiv_2303_08785/KLDescent.lean` | Section 2 | Euclidean matrix/$\ell_1$ norms, $\mathcal{C}^{1,1}$ descent lemma, integral KL property, semialgebraic KL verification, global iterate convergence & KL rate dichotomy |
 | `Papers/arxiv_2303_08785/InexactGradient.lean` | Section 3 | Inexact Gradient Descent (`IGD`), backtracking step-index complexity, forward/centered finite differences, Moreau envelope gradient approximations, global stationarity & KL rates |
 | `Papers/arxiv_2303_08785/ProximalPoint.lean` | Section 4 (intro & §4.1) | Moreau envelope & proximal map regularity, Gradient-Based Inexact Proximal Point Method (`GIPPM`), finite termination, global convergence & KL rates via `IGD` reduction, semialgebraic convex KL, relative-error & Rockafellar-type extensions |

@@ -108,7 +108,7 @@ The source also contains minor typographical slips that do not affect the intend
 
 ## Module Map
 
-- [Papers/arxiv_2310_06610.lean](Papers/arxiv_2310_06610/) — root export importing all paper modules.
+- [Papers/arxiv_2310_06610/](Papers/arxiv_2310_06610/) — root export importing all paper modules.
 - [Preliminaries.lean](Papers/arxiv_2310_06610/Preliminaries.lean) — Section 1 (`Preliminary`): `prop_grundy`, `remark_misere1`, `not_remark_misere2_literal`, `remark_misere2_repaired`, `prop_misereP`, and `exists_fin_five_literalUniversal_not_universal`.
 - [YamaNim.lean](Papers/arxiv_2310_06610/YamaNim.lean) — Section 2 (Yama Nim): `yamaNim`, `yamaGrundy`, `thm_yama1`, `not_cor_yama2_literal`, `cor_yama2_step_repaired`, `cor_yama2_universallyMisereAdmissible`, `cor_yama2_miserePPosition`.
 - [TriangularNim.lean](Papers/arxiv_2310_06610/TriangularNim.lean) — Section 2 (Triangular Nim): `triangularNim`, `triGrundy1`, `triGrundy2`, `thm_tri1`, `thm_tri2`, `tri_grundy_table_16`, `triangularNim_isFinalPhase_iff`, `cor_tri_miserePPosition`, `cor_tri_universallyMisereAdmissible`, `not_cor_tri_not_universallyAdmissible`.

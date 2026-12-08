@@ -142,7 +142,7 @@ All line references below refer to `paper.md` (`arXiv:2305.05904`):
 
 ## Modules
 
-- `Papers/arxiv_2305_05904.lean` — root umbrella re-exporting all package modules.
+- `Papers/arxiv_2305_05904/` — root umbrella re-exporting all package modules.
 - `Papers/arxiv_2305_05904/Homomorphic.lean` — §2.1 & §2.3.2 algebraic homomorphic encryption
   and RSA multiplicative homomorphism.
 - `Papers/arxiv_2305_05904/IntegerFHE.lean` — §3.2 DGHV symmetric SWHE over integers.

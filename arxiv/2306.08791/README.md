@@ -139,7 +139,7 @@ The formalization states its definitions and theorems directly on shared library
 
 ## Module Architecture
 
-All declarations live in `namespace Papers.arxiv_2306_08791` and are re-exported by `Papers/arxiv-2306.08791.lean`:
+All declarations live in `namespace Papers.arxiv_2306_08791` under `Papers/arxiv_2306_08791/`:
 
 | Module | Source Coverage (`main_v3.tex`) | Key Contents |
 |:--- |:--- |:--- |

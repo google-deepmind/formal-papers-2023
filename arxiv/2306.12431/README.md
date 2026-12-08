@@ -4,7 +4,7 @@
 
 - **Authors**: Jörg Brüdern and Olivier Robert
 - **Source**: `arXiv:2306.12431v1` (*Acta Arithmetica*, 2024, DOI `10.4064/aa230609-26-9`)
-- **Umbrella module**: `Papers.arxiv_2306_12431` (`Papers/arxiv_2306_12431.lean`)
+- **Umbrella module**: `Papers.arxiv_2306_12431` (`Papers/arxiv_2306_12431/`)
 
 ## Source & Attribution
 

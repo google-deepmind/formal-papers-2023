@@ -21,7 +21,7 @@ standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) on top of `Ma
 ## Scope & Module Overview
 
 All declarations live in `namespace Papers.arxiv_2304_04292` and are exported via the root module
-`Papers/arxiv_2304_04292.lean`:
+`Papers/arxiv_2304_04292/`:
 
 | Module | Paper sections (`main.tex`) | Main contents |
 | :--- | :--- | :--- |

@@ -105,7 +105,7 @@ The notes below record mathematical statement discrepancies identified while for
 
 | Module | Contents & Source Correspondence (`main_arxiv.tex`) |
 |:--- |:--- |
-| `Papers/arxiv-2307.10888.lean` | Root umbrella exporting all submodules in `namespace Papers.arxiv_2307_10888`. |
+| `Papers/arxiv_2307_10888/` | Root umbrella exporting all submodules in `namespace Papers.arxiv_2307_10888`. |
 | `Papers/arxiv-2307.10888/Defs.lean` | Uniform observation grids (`uniformGrid`), 1D time-drift and state-drift SDE models (`IsTimeDriftSDE1D`, `IsStateDriftSDE1D`, `ApproxDriftErrorBound`), 2D SDE model (`IsTimeDriftSDE2D`), quadratic/determinant test statistics, OLS drift estimators, critical thresholds, and rejection rules (Sections 1–3). |
 | `Papers/arxiv-2307.10888/OneDimNoncentered.lean` | Section 2.1: normalized-increment Gaussian law and independence (`hasLaw_normIncr1D`, `iIndepFun_normIncr1D`), noncentral chi-squared law (`hasLaw_statNoncentered1D`), even-`n` Marcum Q-function series (`one_sub_cdf_noncentralChiSquaredMeasure_even_eq_marcumQ`, `measureReal_statNoncentered1D_le_marcumQ`), `u = 0` and odd-`n` counterexamples, and exact Type I / Type II separability (`prop_separability_typeI`, `prop_separability_typeII`). |
 | `Papers/arxiv-2307.10888/OneDimCentered.lean` | Sections 2.2.1–2.2.2: exact Type I and Type II characterizations for known time-dependent drift (`prop_centeredstat_driftknown_typeI`, `prop_centeredstat_driftknown_typeII`), and non-asymptotic Type I / Type II bounds for autonomous state-dependent drift `dX_t = b(X_t) dt + σ dW_t` under approximation bound `(A1)` (`statApprox1D_ae_bounds`, `prop_process_dependent_drift_typeI`, `prop_process_dependent_drift_typeII`). |

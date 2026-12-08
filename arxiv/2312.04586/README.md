@@ -33,7 +33,7 @@ All logical and mathematical components of `arXiv:2312.04586` (`main.tex`) are f
 
 | Module | Contents |
 | :--- | :--- |
-| [Papers/arxiv_2312_04586.lean](Papers/arxiv_2312_04586/) | Root re-export module for `Papers.arxiv_2312_04586`. |
+| [Papers/arxiv_2312_04586/](Papers/arxiv_2312_04586/) | Root re-export module for `Papers.arxiv_2312_04586`. |
 | [Defs.lean](Papers/arxiv_2312_04586/Defs.lean) | `RBACPolicy`, `derivedRoleHasType`, `derivedAvAllow`, `ConflictFree`, `RBACInterpretation`, `OverrideInterpretation`, Herbrand minimality, and canonical minimal models. |
 | [FirstOrder.lean](Papers/arxiv_2312_04586/FirstOrder.lean) | `selinuxLang` (`FirstOrder.Language`), Appendix A sentences built with `Cslib.Logic.FO`, `literalPolicyTheory`, `repairedPolicyTheory`, `overridePolicyTheory`, realization equivalences, and `ModelCarrier` / `OverrideModelCarrier` bridges to `Theory.IsSatisfiable`. |
 | [Soundness.lean](Papers/arxiv_2312_04586/Soundness.lean) | Literal UID refutations, repaired UID collision detection, Section 4.2 `allow`/`neverallow` refutation and exact repairs (`ConflictFree` equivalence and override semantics), incremental monotonicity, finite unsat cores, ground-denial and least-privilege soundness/completeness, and Section 3 non-vacuity witnesses. |

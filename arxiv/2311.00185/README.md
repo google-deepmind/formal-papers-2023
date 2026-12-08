@@ -225,7 +225,7 @@ formalization are documented with compiling counterexamples in `## Formalization
 
 | Paper section | Module | Key Lean declarations |
 |:--- |:--- |:--- |
-| Umbrella | `Papers/arxiv_2311_00185.lean` | Re-exports all five modules below |
+| Umbrella | `Papers/arxiv_2311_00185/` | Re-exports all five modules below |
 | §1 (Example 1, BB) & §2.1 | `Papers/arxiv_2311_00185/BranchAndBound.lean` | `unitCube`, `cubePolytope`, `IsExtendedFormulation`, `BBTree`, `BBTree.hull`, `BBTree.exists_extendedFormulation_cubePolytope`, `completeGraphSpineTree`, `exists_completeGraph_bb_extendedFormulation` |
 | §1 (Example 1, SA) & §2.2 | `Papers/arxiv_2311_00185/LiftAndProject.lean` | `liftAndProject`, `iteratedLiftAndProject`, `iteratedLiftAndProject_inter_coord_eq`, `height_lemma`, `claim_smaller_J`, `iteratedLiftAndProject_ne_integerHull`, `bccOp`, `sheraliAdams`, `sheraliAdams_exists_extendedFormulation`, `completeGraph_sheraliAdams_ne_integerHull` |
 | §3, §3.1, §3.2 | `Papers/arxiv_2311_00185/SkewedTrees.lean` | `skewedKTree`, `skewedKTree_size_le`, `skewedKTree_existsUnique_leaf_oneVars`, `skewedKTree_leaf_card_oneVars_or_univ`, `skewedKTree_hull_eq_integerHull_of_sum_le`, `exists_knapsack_sheraliAdams_ne_integerHull`, `cliqueNum_le_degeneracy_add_one`, `skewedKTree_hull_fractionalCliquePolytope`, `fractionalClique_sheraliAdams_ne_integerHull` |

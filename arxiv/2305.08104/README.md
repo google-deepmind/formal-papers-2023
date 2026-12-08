@@ -52,7 +52,7 @@ Section 5 of `arXiv:2305.08104v1` consists solely of numerical plots on a synthe
 
 | Module | Paper Reference | Key Declarations |
 |---|---|---|
-| `Papers/arxiv_2305_08104.lean` | Top-level export | Re-exports all 11 submodules |
+| `Papers/arxiv_2305_08104/` | Top-level export | Re-exports all 11 submodules |
 | `Papers/arxiv_2305_08104/MDPFoundations.lean` | Sec. 2–4, , ,  | `weightedCov`, `covMinEig`, `tdDir`, `steadyTDDir`, `tdOptimalParam`, `inner_sub_steadyTDDir_ge`, `norm_tdDir_sub_le`, `norm_tdDir_le` |
 | `Papers/arxiv_2305_08104/ChannelAndProbability.lean` | Sec. 2,  | `IsUnbiasedQuantizer`, `erasureIndicator`, `agentQuantMeasure`, `agentErasureMeasure`, `affine_recurrence_bound` |
 | `Papers/arxiv_2305_08104/MixingAndProcess.lean` | Sec. 2–3, , , ,  | `IsTDMixingTime`, `tdMixingTime`, `exists_tdMixingTime_le_mul_log`, `policyValue_eq_integral_tsum`, `QFedTDProbSpace`, `qfedTDMeasure`, `qfedTDIterate` |

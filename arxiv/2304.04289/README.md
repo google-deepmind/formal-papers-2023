@@ -16,7 +16,7 @@ See `## Formalization Notes`.
 - **Source**: [https://arxiv.org/abs/2304.04289](https://arxiv.org/abs/2304.04289) (`arXiv:2304.04289v2`; published in *Journal of Graph Theory*, 2024, DOI: [https://doi.org/10.1002/jgt.23119](https://doi.org/10.1002/jgt.23119); compiled LaTeX source `main.tex`).
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — canonical deed [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/), full legal code [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode).
 - **Disclaimer of Warranties**: The original work is provided "as-is" without representations or warranties of any kind, as set forth in Section 5 of `CC BY 4.0` ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2304_04289.lean` and `Papers/arxiv_2304_04289/*.lean`) together with `README.md` constitute an AI-generated mathematical formalization adapted from the source preprint by translating its definitions, statements, and proofs into machine-checked Lean 4 code. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2304_04289/` and `Papers/arxiv_2304_04289/*.lean`) together with `README.md` constitute an AI-generated mathematical formalization adapted from the source preprint by translating its definitions, statements, and proofs into machine-checked Lean 4 code. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 
@@ -28,7 +28,7 @@ Every formalizable theorem, proposition, lemma, corollary, and displayed asympto
 
 ## Section-to-Module Mapping
 
-All paper-specific declarations reside in `namespace Papers.arxiv_2304_04289` and are exported via [`Papers/arxiv_2304_04289.lean`](Papers/arxiv_2304_04289/) (reusable codegree concentration and diameter-two results in [`CodegreeConcentration.lean`](https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Probability/Combinatorics/BinomialRandomGraph/CodegreeConcentration.lean) extend `namespace SimpleGraph`):
+All paper-specific declarations reside in `namespace Papers.arxiv_2304_04289` under [`Papers/arxiv_2304_04289/`](Papers/arxiv_2304_04289/) (reusable codegree concentration and diameter-two results in [`CodegreeConcentration.lean`](https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Probability/Combinatorics/BinomialRandomGraph/CodegreeConcentration.lean) extend `namespace SimpleGraph`):
 
 | Manuscript Section | Module | Key Declarations (`Papers.arxiv_2304_04289.*` unless noted) |
 |:--- |:--- |:--- |

@@ -89,7 +89,7 @@ statement clarifications in Section 2 examples of `main.tex`
 ## Module Layout
 
 All paper-specific declarations live inside `namespace Papers.arxiv_2309_11598` and are exported
-from [`Papers/arxiv_2309_11598.lean`](Papers/arxiv_2309_11598/):
+from [`Papers/arxiv_2309_11598/`](Papers/arxiv_2309_11598/):
 
 - [`PrelimExamples.lean`](Papers/arxiv_2309_11598/PrelimExamples.lean): Section 2 definitions and theorems recalled from
   `PaperLib` (`IsDefinitionalExtension`, `AreDefinitionallyEquivalent`,

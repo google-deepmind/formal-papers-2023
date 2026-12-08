@@ -25,7 +25,7 @@ Because the figure graphic `RATtraceAUTOMATON` referenced at `main.tex:564` is n
 
 ## Module Layout
 
-- `Papers/arxiv_2309_02759.lean` — Root entry module re-exporting all submodules.
+- `Papers/arxiv_2309_02759/` — Root entry module re-exporting all submodules.
 - `Papers/arxiv_2309_02759/Defs.lean` — `FAwntl`, structural predicates (`IsNFAwtl`, `IsDFAwtl`, `IsSFAwtl`, `IsDFAwntl`), configuration steps, accepted languages, `DFA` embedding, inclusions, `LetterEquiv`, `IsSemilinear`, `IsLinearContextFree`, `IsDetLinear`, and `IsTwoDetLin`.
 - `Papers/arxiv_2309_02759/RegularSublanguage.lean` — Letter-equivalent regular and NFAwtl/DFAwtl sublanguages, semi-linearity, and union closure for NFAwntl and NFAwtl.
 - `Papers/arxiv_2309_02759/ContextFreeTools.lean` — Intersection of context-free and regular languages (`isContextFree_inf_regular`) and Bar-Hillel pumping lemma (`cfg_pumping_lemma`).

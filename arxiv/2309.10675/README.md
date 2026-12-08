@@ -196,7 +196,7 @@ theorems) are documented in `## Formalization Notes`.
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2309_10675.lean` | Top-level umbrella re-exporting all paper modules |
+| `Papers/arxiv_2309_10675/` | Top-level umbrella re-exporting all paper modules |
 | `Papers/arxiv_2309_10675/Preliminaries.lean` | Section 2: $\mathcal{Q}$ (via `ProperCone.rotatedSecondOrderCone`), Bernstein basis, Lemma 1, `bernsteinW`, De Casteljau subdivision |
 | `Papers/arxiv_2309_10675/MatrixProjection.lean` | Appendix A: spectral/Frobenius characterizations of PSD projection $X_+$ and matrix square root $X^{1/2}$ |
 | `Papers/arxiv_2309_10675/MatrixGeometricMean.lean` | Section 5 (Def. 13, Fact 1): PSD matrix geometric mean $A \# B$ and Lawson–Lim extremal characterization |

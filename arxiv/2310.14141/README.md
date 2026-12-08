@@ -68,7 +68,7 @@ Instead of informal $O(\cdot)$ / $o(1)$ remainders, all runtime, spectral-pertur
 
 ## Module Overview
 
-- **[`Papers/arxiv_2310_14141.lean`](Papers/arxiv_2310_14141/)**: Umbrella module exporting the full development.
+- **[`Papers/arxiv_2310_14141/`](Papers/arxiv_2310_14141/)**: Umbrella module exporting the full development.
 - **[`SpectralDecomposition.lean`](Papers/arxiv_2310_14141/SpectralDecomposition.lean)** *(Section 2)*: Combinatorial $t$-design parameter identities ($\lambda_i$, $b = \lambda_0$, $r = \lambda_1$, $\lambda_2$, $s$-design reduction), Levi incidence graph adjacency block matrix, block identities (1)–(7), Theorem 1 eigenvalues $\{\pm k, \pm\sqrt{r-\lambda_2}\}$ and orthogonal spectral idempotents, and bridges to `SimpleGraph.spectralProj`, `SimpleGraph.spectrumMultiset`, `SimpleGraph.eigenvalueMultiplicity`, and `SimpleGraph.quantumWalk`.
 - **[`HadamardDesignWitness.lean`](Papers/arxiv_2310_14141/HadamardDesignWitness.lean)**: Explicit Sylvester Hadamard symmetric $2$-$(4\cdot 2^n - 1, 2\cdot 2^n - 1, 2^n - 1)$-design family (`sylvesterSymmetricDesign`), Fano $2$-$(7,3,1)$ design (`fanoSymmetricDesign`), and Hadamard $2$-$(15,7,3)$ design (`hadamardFifteenDesign`) with Levi graph spectra.
 - **[`QuantumSearchSetup.lean`](Papers/arxiv_2310_14141/QuantumSearchSetup.lean)** *(Section 3)*: Search Hamiltonian $H = -\gamma A - \sum_{w \in W} \ket{w}\bra{w}$, unitary evolution, probability conservation (`searchSuccessProb_le_one`), Weinstein–Aronszajn secular matrix $\Lambda_\lambda$, determinant factorization, eigenvector overlap/norm identities, and second-order expansion $\Lambda_\epsilon$ with explicit error bounds.

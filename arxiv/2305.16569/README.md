@@ -40,7 +40,7 @@ axioms** (`propext`, `Classical.choice`, `Quot.sound`).
 
 | File | Content |
 | :--- | :--- |
-| [`../arxiv-2305.16569.lean`](Papers/arxiv_2305_16569/) | Root entrypoint re-exporting all eight modules |
+| [`Papers/arxiv_2305_16569/`](Papers/arxiv_2305_16569/) | Root entrypoint re-exporting all eight modules |
 | [`Defs.lean`](Papers/arxiv_2305_16569/Defs.lean) | Anchor sequence $\beta_k$, products, rate/error coefficients, Taylor expansions, rate comparisons, `ancVI`/`apxAncVI`/`apxVI`, distance bound, `revCompLM` |
 | [`BellmanConsistency.lean`](Papers/arxiv_2305_16569/BellmanConsistency.lean) | Monotonicity/nonexpansiveness, monotone chains, `lem::Anc-VIE-{1,2-1,2-2}`, `thm::Anc-VIE` ($V$ and $Q$) |
 | [`BellmanOptimalityBounds.lean`](Papers/arxiv_2305_16569/BellmanOptimalityBounds.lean) | `lem::anti-fixed-point`, `lem::Anc-VIC-1-1-H1`, literal disproof & sharp repair of `lem::Anc-VIC-1-1-H2`, finite-action greedy witnesses |

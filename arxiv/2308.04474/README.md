@@ -15,7 +15,7 @@
 - **Source**: https://arxiv.org/abs/2308.04474 (`arXiv:2308.04474v1`, submitted 2023-08-08; arXiv `math.LO`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2308_04474.lean` and `Papers/arxiv_2308_04474/*.lean`) and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2308_04474/` and `Papers/arxiv_2308_04474/*.lean`) and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope & Foundations
 
@@ -39,7 +39,7 @@ This directory formalizes the mathematical definitions, constructions, propositi
 | §3 (lines 220–419, Definition 3.1, Definition 3.2, Proposition 3.3, Theorem 3.4) | Congruence, `IsOrderedFieldCongruent`, `PowerRing`, `HMCReal`, closeness $\sim$, strict/weak orders, weak inverses, Theorem 3.4, $\mathbb{Q}_C$ (`ℚ ≃+*o RationalHMCReals`), `CantoreanReal ≃+*o ℝ` | [`WeakOrderedField.lean`](Papers/arxiv_2308_04474/WeakOrderedField.lean) |
 | §1 (lines 112–118), §3 (lines 292–306, 420–486, Theorem 3.5) | Archimedeanness of `HMCReal`, four-command inductive LUB procedure, Theorem 3.5 (`hmcReal_weak_lubp`), irrational `hmcSqrtTwo`, HMC `ZFSet` membership of `HMCReal` vs uncountability of `HMCReal` and Cantorean blocks | [`WeakLUBP.lean`](Papers/arxiv_2308_04474/WeakLUBP.lean) |
 | §1 (lines 73–111, Theorem 1.1, Theorem 1.2) | Rational interval `[a, b]_ℚ` counterexamples, `IsCloseToRatSet`, Theorem 1.1 (`uniformContinuous_rat_extend`, `closeExtend`), Theorem 1.2 (`hmc_min_max_principle`, `hmc_min_max_countable_extension`), direct `HMCReal` counterparts | [`UniformExtensionsMinMax.lean`](Papers/arxiv_2308_04474/UniformExtensionsMinMax.lean) |
-| Umbrella re-export | Re-exports all four modules and documents complete source correspondence | [`Papers/arxiv_2308_04474.lean`](Papers/arxiv_2308_04474/) |
+| Umbrella re-export | Re-exports all four modules and documents complete source correspondence | [`Papers/arxiv_2308_04474/`](Papers/arxiv_2308_04474/) |
 
 ## Verification
 

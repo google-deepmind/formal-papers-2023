@@ -19,7 +19,7 @@ time-varying optimal control* (`arXiv:2305.06010v2`).
 ## Scope
 
 - **Namespace**: All declarations live inside `namespace Papers.arxiv_2305_06010` and are
-  re-exported by [Papers/arxiv_2305_06010.lean](Papers/arxiv_2305_06010/).
+  re-exported by [Papers/arxiv_2305_06010/](Papers/arxiv_2305_06010/).
 - **Source Discrepancies**: Two minor, repairable discrepancies in the source preprint (Lemma 9
   and part 3 of Remark 1) are documented in [Formalization Notes](#formalization-notes) with formal
   counterexamples and sharp repairs in `Papers/arxiv_2305_06010/Errata.lean`. Every downstream

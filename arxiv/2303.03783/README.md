@@ -58,7 +58,7 @@ Three statement discrepancies encountered while formalizing `arXiv:2303.03783v1`
 
 ## Module Overview
 
-All declarations reside in `namespace Papers.arxiv_2303_03783` and are re-exported by `Papers/arxiv_2303_03783.lean`:
+All declarations reside in `namespace Papers.arxiv_2303_03783` under `Papers/arxiv_2303_03783/`:
 
 | Module | Paper Section | Key Contents |
 | :--- | :--- | :--- |

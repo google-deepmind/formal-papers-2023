@@ -97,7 +97,7 @@ explicitly open problems in the source paper and are not asserted as theorems.
 
 ## Module Overview
 
-- **[../arxiv-2311.14923.lean](Papers/arxiv_2311_14923/)**: Top-level umbrella re-exporting all
+- **[Papers/arxiv_2311_14923/](Papers/arxiv_2311_14923/)**: Top-level umbrella re-exporting all
   paper modules.
 - **[Defs.lean](Papers/arxiv_2311_14923/Defs.lean)**: Extended-natural strength `paperStrength` (`ℕ∞`, assigning `⊤` to
   edgeless graphs $nK_1$) and the introductory bounds $3 \le \mathrm{str}(G) \le 2n - 1$ for

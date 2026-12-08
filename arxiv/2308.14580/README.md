@@ -88,7 +88,7 @@ Formalizes all definitions, lemmas, propositions, theorems, corollaries, and for
 
 ## Module Structure
 
-Umbrella entrypoint: `Papers/arxiv_2308_14580.lean` (`Papers.arxiv_2308_14580`). All declarations reside strictly inside `namespace Papers.arxiv_2308_14580`.
+Umbrella entrypoint: `Papers/arxiv_2308_14580/` (`Papers.arxiv_2308_14580`). All declarations reside strictly inside `namespace Papers.arxiv_2308_14580`.
 
 1. **`Papers/arxiv_2308_14580/Samples.lean`**:
    - Scoped discrete measurable-space and finiteness instances (`FiniteFieldPolyZeros`) for `MvPolynomial.restrictDegree`, `MvPolynomial.restrictTotalDegree`, `MvPolynomial.homogeneousSubmodule`, `Polynomial.degreeLT`, `Polynomial.degreeLE`, and `Projectivization`.

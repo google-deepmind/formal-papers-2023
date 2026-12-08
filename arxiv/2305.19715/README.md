@@ -74,7 +74,7 @@ The notes below record statement discrepancies encountered while formalizing Pet
 | [GreenIntegral.lean](Papers/arxiv_2305_19715/GreenIntegral.lean) | Contour-rotated representation `satz_Psi_Fresnel`, $\alpha$-independence of $c_{n_1,n_2}$, and `Eq_c_estimate` |
 | [DiffOp.lean](Papers/arxiv_2305_19715/DiffOp.lean) | Repaired `satz_U_continuity`, `cor_Continuous_dependency` (i)–(ii), and Note #1 counterexample at $\mathbf{e}_2 = (0, 1)$ |
 | [Supershift.lean](Papers/arxiv_2305_19715/Supershift.lean) | Entireness in $\mathbf{k}$, time persistence (`Eq_Fn_time_persistence` / `Eq_Psi_convergence`), discrete corollary (`Eq_Psin_example`), and `stdSuperosc` witness |
-| [../arxiv-2305.19715.lean](Papers/arxiv_2305_19715/) | Root export module importing all submodules |
+| [Papers/arxiv_2305_19715/](Papers/arxiv_2305_19715/) | Root export module importing all submodules |
 
 ## Source-to-Lean Inventory
 

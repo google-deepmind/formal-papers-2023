@@ -24,7 +24,7 @@ The formalization builds directly on upstream propositional logic carriers from 
 
 ## Module Structure
 
-All declarations live in `namespace Papers.arxiv_2306_17765` (modules under `Papers/arxiv_2306_17765/`) and are re-exported by `Papers/arxiv_2306_17765.lean`:
+All declarations live in `namespace Papers.arxiv_2306_17765` (modules under `Papers/arxiv_2306_17765/`) under `Papers/arxiv_2306_17765/`:
 
 | Module | Contents |
 | --- | --- |

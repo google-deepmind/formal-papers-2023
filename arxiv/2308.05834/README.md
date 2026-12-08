@@ -83,7 +83,7 @@ or any result in Section 5, where $\det B > 0$ (and hence $\det(\mathrm{adj}\, B
 ## Scope
 
 This directory formalizes the mathematical results of `arXiv:2308.05834` in Lean 4 inside
-`namespace Papers.arxiv_2308_05834` (exported via `Papers/arxiv_2308_05834.lean`), proved under
+`namespace Papers.arxiv_2308_05834` (exported via `Papers/arxiv_2308_05834/`), proved under
 standard Lean axioms.
 
 Every theorem is stated on shared upstream carriers from `Mathlib` and `PaperLib`, including

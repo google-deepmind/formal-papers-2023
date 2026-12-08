@@ -62,7 +62,7 @@ extending the canonical `SubtractiveBCKAlgebra` framework in
 | Tables 1–2, Theorem 1 (`main.tex:145-221`) | `Papers/arxiv_2306_12426/Prolongation.lean` | `Table1Carrier.not_canProlongStep4_four_five`, `Table2Carrier.not_canProlongStep4_three_five`, `not_bckEquiv_iterate_table1_table2`, `exists_two_nonisomorphic_not_canProlong` |
 | Lemma 1, Lemma 2, Tables 3–4, Hasse diagram (`main.tex:224-372`) | `Papers/arxiv_2306_12426/ExtAlgebra.lean` | `LinearBCK.instSubtractiveBCKAlgebra`, `literalExtMul_fails_axiom1`, `ExtBCK.instSubtractiveBCKAlgebra`, `ExtBCK.le_iff`, `ExtBCK.isMax_pred_last`, `ExtBCK.isMax_last`, `extBCK_five_eq_table1`, `extBCK_six_table4` |
 | Theorem 2 (`main.tex:378-387`) | `Papers/arxiv_2306_12426/Varieties.lean` | `ExtBCK.isNCommutative`, `ExtBCK.isStrictlyNCommutative`, `ExtBCK.bckSeqX_ne_bckSeqY`, `variety_not_determined_by_bckSeq_eq` |
-| Root re-export umbrella | `Papers/arxiv_2306_12426.lean` | Re-exports `Defs`, `Prolongation`, `ExtAlgebra`, and `Varieties` |
+| Root re-export umbrella | `Papers/arxiv_2306_12426/` | Re-exports `Defs`, `Prolongation`, `ExtAlgebra`, and `Varieties` |
 
 ## Formalization Notes
 

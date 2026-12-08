@@ -59,7 +59,7 @@ All mathematical definitions, propositions, theorems, analytical remarks, and ap
 | [`Papers/arxiv_2302_03549/SoftQuantizationBounds.lean`](Papers/arxiv_2302_03549/SoftQuantizationBounds.lean) | 778 | Analytical $\ln\cosh$ bounds, gains $\alpha_{\mathrm{lb}_1}$ and $\alpha_{\mathrm{lb}_2}$, Proposition 3, and Remark 3 / Appendix G asymptotics |
 | [`Papers/arxiv_2302_03549/VectorGaussianIB.lean`](Papers/arxiv_2302_03549/VectorGaussianIB.lean) | 750 | Parallel QPSK extension, multivariate Gaussian mixture IB, and Appendix C mutual-information subadditivity |
 | [`Papers/arxiv_2302_03549/UnifiedScheme.lean`](Papers/arxiv_2302_03549/UnifiedScheme.lean) | 502 | Unified achievable bound (Theorem 1), realizing Markov kernel, QPSK/vector schemes, and intended-domain positivity witnesses |
-| [`Papers/arxiv_2302_03549.lean`](Papers/arxiv_2302_03549/) | 75 | Top-level umbrella exporting `Papers.arxiv_2302_03549` |
+| [`Papers/arxiv_2302_03549/`](Papers/arxiv_2302_03549/) | 75 | Top-level umbrella exporting `Papers.arxiv_2302_03549` |
 
 ## Paper-to-Lean Correspondence
 

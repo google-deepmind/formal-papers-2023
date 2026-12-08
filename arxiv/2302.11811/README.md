@@ -56,7 +56,7 @@ The notes below record three statement discrepancies encountered while formalizi
 
 ## Scope & Foundations
 
-Every formalizable definition, lemma, proposition, theorem, and corollary in Sections 2–4 of `arXiv:2302.11811v1` is formalized under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`). No custom axioms, external megatheorems, or unproven conjecture hypotheses are used. All declarations specific to this paper reside in `namespace Papers.arxiv_2302_11811` and are exported via `Papers/arxiv_2302_11811.lean`.
+Every formalizable definition, lemma, proposition, theorem, and corollary in Sections 2–4 of `arXiv:2302.11811v1` is formalized under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`). No custom axioms, external megatheorems, or unproven conjecture hypotheses are used. All declarations specific to this paper reside in `namespace Papers.arxiv_2302_11811` under `Papers/arxiv_2302_11811/`.
 
 Three minor statement discrepancies in `arXiv:2302.11811v1` (in Theorem 3.7 on non-linearly ordered domains, in the Banach-completeness clause of Theorem 4.5(4) under the supremum norm, and a sign reversal $h - g \in \mathcal{BV}_0^+$ vs $g - h \in \mathcal{BV}_0^+$ between the statement and proof of Theorem 4.6(5)) are documented in `## Formalization Notes` together with machine-checked counterexamples and sharp amended theorems.
 

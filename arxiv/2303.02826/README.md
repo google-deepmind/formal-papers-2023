@@ -115,7 +115,7 @@ with a concrete probability counterexample proved under standard Lean axioms in
 ## Scope & Formalization Overview
 
 All declarations live inside `namespace Papers.arxiv_2303_02826` and are exported via
-`Papers/arxiv_2303_02826.lean`. Every mathematical definition, intermediate lemma, theorem, and
+`Papers/arxiv_2303_02826/`. Every mathematical definition, intermediate lemma, theorem, and
 remark in Sections 2–4 of `arXiv:2303.02826v1`, together with the parametric statistical models in
 Sections 5.1–5.4, is formalized and proved under standard Lean axioms:
 
@@ -210,7 +210,7 @@ documented in `## Formalization Notes` alongside concrete probability counterexa
 
 | File | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2303_02826.lean` | Top-level umbrella re-exporting all modules for `arXiv:2303.02826v1` |
+| `Papers/arxiv_2303_02826/` | Top-level umbrella re-exporting all modules for `arXiv:2303.02826v1` |
 | `Papers/arxiv_2303_02826/Defs.lean` | I.p.i.d. carriers, periodic KL divergence, filtration, change-point laws, Bayesian metrics |
 | `Papers/arxiv_2303_02826/PeriodicShiryaev.lean` | Posterior belief recursion, POMDP equivalence, Theorem 2.2, Lemmas 2.4–2.5 |
 | `Papers/arxiv_2303_02826/RobustDetection.lean` | Stochastic dominance, Definition 2.6, Theorem 2.7, Section 5.3 Gaussian LFL model |

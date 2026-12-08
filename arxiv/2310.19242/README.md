@@ -23,7 +23,7 @@ Every theorem, proposition, definition, enumerative formula, and concrete multig
 
 ## Module Map
 
-All declarations in `Papers/arxiv_2310_19242/` reside inside `namespace Papers.arxiv_2310_19242` and are exported by `Papers/arxiv_2310_19242.lean`:
+All declarations in `Papers/arxiv_2310_19242/` reside inside `namespace Papers.arxiv_2310_19242` under `Papers/arxiv_2310_19242/`:
 
 | Module | Paper Section(s) | Main Formalized Content |
 | :--- | :--- | :--- |

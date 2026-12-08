@@ -72,7 +72,7 @@ In [`PolynomialParameters.lean`](Papers/arxiv_2308_05056/PolynomialParameters.le
 - **Source**: https://arxiv.org/abs/2308.05056 (`arXiv:2308.05056v1`, 2023-08-09, `math.OC`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), https://creativecommons.org/licenses/by/4.0/ (legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided without warranties of any kind; see Section 5 of the CC BY 4.0 license (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2308_05056.lean` and `Papers/arxiv_2308_05056/*.lean`) and companion documentation (`README.md`) are an AI-generated formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2308_05056/` and `Papers/arxiv_2308_05056/*.lean`) and companion documentation (`README.md`) are an AI-generated formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope & Foundations
 
@@ -84,7 +84,7 @@ All declarations are proved in **standard Lean axioms** (`propext`, `Classical.c
 
 ## Module Overview & Source Correspondence
 
-The formalization is exported by `Papers/arxiv_2308_05056.lean` and organized into four modules in namespace `Papers.arxiv_2308_05056` (building on reusable smooth Tikhonov regularization and Stolz–Cesàro infrastructure in `PaperLib.Optimization.FirstOrder.TikhonovSmooth` and `PaperLib.Analysis.SpecificLimits.StolzCesaro`):
+The formalization is exported by `Papers/arxiv_2308_05056/` and organized into four modules in namespace `Papers.arxiv_2308_05056` (building on reusable smooth Tikhonov regularization and Stolz–Cesàro infrastructure in `PaperLib.Optimization.FirstOrder.TikhonovSmooth` and `PaperLib.Analysis.SpecificLimits.StolzCesaro`):
 
 | Source section & item (`mksl-final.tex`) | Module | Main Lean declarations |
 |:--- |:--- |:--- |

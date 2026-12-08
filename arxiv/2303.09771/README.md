@@ -34,7 +34,7 @@ All statements live inside `namespace Papers.arxiv_2303_09771` and are built on 
 
 | Module | Source section / labels | Key declarations |
 | :--- | :--- | :--- |
-| [`../arxiv-2303.09771.lean`](Papers/arxiv_2303_09771/) | Full paper export | Root export of all 13 submodules |
+| [`Papers/arxiv_2303_09771/`](Papers/arxiv_2303_09771/) | Full paper export | Root export of all 13 submodules |
 | [`Schedule.lean`](Papers/arxiv_2303_09771/Schedule.lean) | §2 (`\label{rem_3}`, $t_i$, $N_1$) | `infiniteSchedules`, `measurableSet_infiniteSchedules`, `firstMoveTime`, `priorAgents` |
 | [`Model.lean`](Papers/arxiv_2303_09771/Model.lean) | §2, App. A | `EpidemicState`, `viralExposure`, `agentUtility`, `bestResponseSet_eq_singleton`, `dvsp`, `dvspMidAt`, `dvsp_perm` |
 | [`Dynamics.lean`](Papers/arxiv_2303_09771/Dynamics.lean) | §2, App. A–B (`\label{rem_0.25}`–`\label{obs_4}`, `\label{lem_1}`–`\label{lem_4}`) | `dvspMidAt_eq_dvsp_of_bestResponse_eq`, `dvsp_succ_eq_dvsp_of_bestResponse_eq`, `counterexample_obs_two_and_lemma_b1`, `tendsto_dvsp_infected`, `tendsto_dvsp_action`, `IsInfectedAbsorbing`, `infected_eq_singleton_zero_of_lt_move`, `dvspLimInfected_eq_of_action_one_and_le_tau` |

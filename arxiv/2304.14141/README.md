@@ -44,7 +44,7 @@ Theorem 2.4, Remark 2, Section 3.1 (Cases 1*, 2*, and Remark 3), Lemma 3.1, and 
 
 | File | Contents & Paper Correspondence |
 | --- | --- |
-| [`Papers/arxiv_2304_14141.lean`](Papers/arxiv_2304_14141/) | Umbrella re-exporting all nine submodules |
+| [`Papers/arxiv_2304_14141/`](Papers/arxiv_2304_14141/) | Umbrella re-exporting all nine submodules |
 | [`Defs.lean`](Papers/arxiv_2304_14141/Defs.lean) | Subset sums $\sum(A)$, $\sum(A)^{(s)}$, equidistribution modulo $n$, $\mathbb{Z}_n^{\times}$, `orderOfTwoMod`, primitive roots, Definition 2.1 (`IsGeomProgMod`, `signedPowTwoBlock`), and folded residues $\langle x \rangle$ (`main.tex:67-127`) |
 | [`Preliminary.lean`](Papers/arxiv_2304_14141/Preliminary.lean) | Theorem 1.1 (`nonemptySubsetSums_units_equidistributed`, `zmodSubsetSumCount_units_eq`) and Theorem 2.1 (Parts 1–3, `theorem_2_1`) (`main.tex:72-96`) |
 | [`ChatterjeeDhillon.lean`](Papers/arxiv_2304_14141/ChatterjeeDhillon.lean) | Baker reduction to $\mathbb{Q}$-linear independence and Theorem 2.2, Part 1 (`theorem_2_2_part1`) (`main.tex:98-101`) |

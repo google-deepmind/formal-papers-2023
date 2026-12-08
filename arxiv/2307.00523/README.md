@@ -26,7 +26,7 @@ circuit and query complexity formalizations in `CslibFrontier`.
 ## Scope & Modules
 
 The package exports all declarations inside `namespace Papers.arxiv_2307_00523` through
-`Papers/arxiv_2307_00523.lean`:
+`Papers/arxiv_2307_00523/`:
 
 - `Papers/arxiv_2307_00523/CrossoverModel.lean` — General polynomial `N ^ k` speedup runtime
   model (`T_c = N ^ k · M · t_c`, `T_q = N · M · t_q`, `main.tex:443`), exact crossover query

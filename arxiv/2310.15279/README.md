@@ -4,7 +4,7 @@
 
 Lean 4 formalization of Peter J. Dukes and Kate I. Nimegeers, *The linear system for Sudoku and a fractional completion threshold* (`arXiv:2310.15279` / `arXiv:2310.15279v3`, DOI `10.5802/alco.375`, *Algebraic Combinatorics*).
 
-All 20 submodules (exported via `Papers/arxiv_2310_15279.lean`) compile with zero `sorry` under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with no external axiomatized theorems or conjectured hypotheses. Sections 1–6 and Figure 8 of Section 7 are formalized faithfully to the source paper; three Section 7 claims—the norm-difference bounds Eq. (7.1) and Eq. (7.2) (distinct from Proposition 7.1), and unmodified Proposition 7.1—do not hold as written on genuine carriers and are formally disproved alongside a sharp spectral-stability repair, as documented in [Formalization Notes](#formalization-notes).
+All 20 submodules (exported via `Papers/arxiv_2310_15279/`) compile with zero `sorry` under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with no external axiomatized theorems or conjectured hypotheses. Sections 1–6 and Figure 8 of Section 7 are formalized faithfully to the source paper; three Section 7 claims—the norm-difference bounds Eq. (7.1) and Eq. (7.2) (distinct from Proposition 7.1), and unmodified Proposition 7.1—do not hold as written on genuine carriers and are formally disproved alongside a sharp spectral-stability repair, as documented in [Formalization Notes](#formalization-notes).
 
 ## Source & Attribution
 
@@ -18,7 +18,7 @@ All 20 submodules (exported via `Papers/arxiv_2310_15279.lean`) compile with zer
 
 ## Module Map
 
-Root umbrella module: `Papers/arxiv_2310_15279.lean` (`Papers.arxiv_2310_15279`).
+Root umbrella module: `Papers/arxiv_2310_15279/` (`Papers.arxiv_2310_15279`).
 
 | Module | Paper Section(s) / Labels | Summary & Key Declarations |
 | :--- | :--- | :--- |

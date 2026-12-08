@@ -54,7 +54,7 @@ Even if one restricts attention to a coordinate `j` satisfying `ℙ(X_j < c) > 0
 
 | Section / `.tex` reference | Lean module | Key declarations |
 |:--- |:--- |:--- |
-| Umbrella export | [../arxiv-2306.01502.lean](Papers/arxiv_2306_01502/) | Re-exports all seven modules |
+| Umbrella export | [Papers/arxiv_2306_01502/](Papers/arxiv_2306_01502/) | Re-exports all seven modules |
 | Sec. 1 (Eqs. (1), (2)), Sec. 3 (Eqs. (4)–(8)) | [Defs.lean](Papers/arxiv_2306_01502/Defs.lean) | `arrivalTime`, `andersenCounting`, `andersenSurplus`, `ruinTime`, `ruinProb`, `survivalProb`, `supWalkGain`, `ruinProb_eq_prob_supWalkGain_gt`, `discreteSurplus`, `discreteRuinTime`, `supDiscreteGain`, `discreteRuinProb`, `discreteSurvivalProb`, `discreteStrictSurvivalProb`, `discreteSurvivalProb_eq_discreteStrictSurvivalProb_succ` |
 | Sec. 2 (Lemma 4) | [Concentration.lean](Papers/arxiv_2306_01502/Concentration.lean) | `integral_exp_neg_le_of_tail_ge`, `measureReal_convolutionPower_Iic_le_of_tail_ge`, `tsum_convolutionPower_Iic_le_of_tail_ge`, `lem_concentration`, `lem_concentration_of_nonneg` |
 | Sec. 3 (Eqs. (11), (12), lines 277–308) | [DiscreteRecurrence.lean](Papers/arxiv_2306_01502/DiscreteRecurrence.lean) | `discretePMF`, `pgfNat`, `survGenFun`, `discreteSurvivalCoeff`, `hasFPowerSeriesOnBall_pgfNat`, `splitNat`, `infinitePi_eq_map_splitNat`, `discreteSurvivalProb_unit_convolution`, `discreteSurvivalProb_unit_rec`, `survGenFun_eq_div_pgfNat_sub` |

@@ -75,7 +75,7 @@ All Lean 4 theorems and counterexamples compile with zero `sorry`s under standar
 
 | File | Mathematical Contents |
 |:--- |:--- |
-| [../arxiv_2305_09661.lean](Papers/arxiv_2305_09661/) | Umbrella module exporting all five paper modules |
+| [Papers/arxiv_2305_09661/](Papers/arxiv_2305_09661/) | Umbrella module exporting all five paper modules |
 | [PowerFlow.lean](Papers/arxiv_2305_09661/PowerFlow.lean) | Polar AC power balance (`activePower`, `reactivePower`, `complexPower`), Jacobian blocks (`dpdv`, `dqdv`, `dpdth`, `dqdth`, principal submatrices, `powerFlowJacobian`), partial derivatives (`HasDerivAt`), and complex sensitivities (`dsdv`, `dsdth`) |
 | [PhaseCut.lean](Papers/arxiv_2305_09661/PhaseCut.lean) | Least-squares phase retrieval (`phaseRetrievalLeastSquares`), unit-circle lifting, PhaseCut Hermitian PSD matrix (`phaseCutMatrix`), quadratic form identity, and rank-one SDP relaxation bound (`sInf_phaseCut_sdr_le_sInf_phaseRetrieval`) |
 | [SymmetryAndPhaseRetrieval.lean](Papers/arxiv_2305_09661/SymmetryAndPhaseRetrieval.lean) | Multivariable Fréchet derivative (`hasFDerivAt_powerInjectionVec`) and Taylor remainder, Lemma 1 (`dpdth_eq_phaseless`, `dqdth_eq_phaseless`), repaired phaseless matrices (`phaselessDpdth`, `phaselessDqdth`, `phaselessJacobian`), NR iteration equivalence (`nrSeqPhaseless_eq_nrSeqStandard`, two-bus circuit `twoBus_nrStep_one`), unit-circle/`atan2` phase recovery (`paperAtan2_unitPhaseVec`), unique linear phase recovery (`deltaThetaFromActive`, `deltaThetaFromReactive`), and current recovery (`recoveredCurrent_eq_currentPhasor`) |

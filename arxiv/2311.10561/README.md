@@ -36,7 +36,7 @@ introduces additional mathematical theorems.
 
 ## Module Map
 
-- **`Papers/arxiv_2311_10561.lean`**: Root module re-exporting the seven submodules below.
+- **`Papers/arxiv_2311_10561/`**: Root module re-exporting the seven submodules below.
 - **`Papers/arxiv_2311_10561/Defs.lean`**: Section II multiport network definitions
   (`SatisfiesImpedanceModel`, `SatisfiesAdmittanceModel`, `SatisfiesScatteringModel`), $3 \times 3$
   block-matrix utilities (`PortIdx`, `block3Mat`, `blkTT`–`blkRR`, `blockDiag3`), reciprocal

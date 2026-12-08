@@ -18,7 +18,7 @@ Every definition, lemma, and theorem in the paper — including a self-contained
 
 ## Module Structure
 
-All declarations live inside `namespace Papers.arxiv_2302_12628` and are exported by `Papers/arxiv_2302_12628.lean`.
+All declarations live inside `namespace Papers.arxiv_2302_12628` under `Papers/arxiv_2302_12628/`.
 
 | Module | Contents |
 | :--- | :--- |

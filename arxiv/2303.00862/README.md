@@ -20,7 +20,7 @@ Several minor discrepancies in the compiled preprint (missing characteristic res
 
 ## Module Map
 
-Root re-export umbrella: `Papers/arxiv_2303_00862.lean`.
+Root re-export umbrella: `Papers/arxiv_2303_00862/`.
 
 ### Section 1: Foundations, $\delta$-Index, Rank-One Models, and $\Delta$-Trace
 - `Papers/arxiv_2303_00862/Basic.lean`: Column-convention structure matrices (`colStructureMatrix`, `colOfMatrix`, `colStdBasis`, `equivColOfMatrix`), canonical models `O_n`, `E_n`, `I_n`, natural vectors/sets, extending evolution subspaces, Hadamard-square basis-change law, and existence/uniqueness of the standard extending evolution subspace decomposition.

@@ -82,7 +82,7 @@ counterexamples below compile in Lean 4 under standard Lean axioms.
 
 ## Overview & Module Map
 
-The umbrella module `Papers.arxiv_2308_04629` (`Papers/arxiv_2308_04629.lean`) exports four modules
+The umbrella module `Papers.arxiv_2308_04629` (`Papers/arxiv_2308_04629/`) exports four modules
 covering Sections 1–3 of `explicit_ghost.tex`:
 
 - **`Papers.arxiv_2308_04629.BlackScholesModel`** (`Papers/arxiv_2308_04629/BlackScholesModel.lean`):

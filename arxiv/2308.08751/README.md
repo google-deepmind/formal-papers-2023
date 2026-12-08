@@ -22,7 +22,7 @@ This formalization covers all definitions, algorithms, auxiliary lemmas, main mu
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers.arxiv_2308_08751` (`Papers/arxiv-2308.08751.lean`) | Root module re-exporting all 11 components |
+| `Papers.arxiv_2308_08751` (`Papers/arxiv_2308_08751/`) | Root module re-exporting all 11 components |
 | `Papers.arxiv_2308_08751.KalmanOperators` | Effective dimension $r_2(Q)$, Kalman gain/mean/covariance operators, operator continuity (Lemma B.1), trace bounds (Lemma B.6), Kalman covariance norm bounds (Lemma 5.1) |
 | `Papers.arxiv_2308_08751.EnsembleUpdates` | Sample statistics, $\mathsf{EnKF}$ / $\mathsf{REnKF}$ updates (Algorithms 1–2, Table 1, Remark 1), offset trace/norm bounds (Lemma 5.2), Section 4 / Appendix A evaluation metrics |
 | `Papers.arxiv_2308_08751.LpConcentration` | $L^q$ Kalman operator continuity (Lemma B.2, Lemma B.3), sub-Gaussian norm tail (Theorem B.4), Gaussian mean & trace $L^q$ bounds (Lemma B.9, Lemma B.8) |

@@ -76,7 +76,7 @@ This document records mathematical statement discrepancies identified while form
 
 ## Scope
 
-All Lean 4 declarations in `Papers/arxiv_2302_09114.lean`, `Papers/arxiv_2302_09114/`, and the shared prerequisite module `PaperLib/Statistics/Classification/AlphaLoss.lean` are proved under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with no external megatheorems and no unproved conjecture hypotheses.
+All Lean 4 declarations in `Papers/arxiv_2302_09114/`, `Papers/arxiv_2302_09114/`, and the shared prerequisite module `PaperLib/Statistics/Classification/AlphaLoss.lean` are proved under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with no external megatheorems and no unproved conjecture hypotheses.
 
 - **Formalized mathematical content**:
   - **Margin-based $\alpha$-loss & calibration** (Section 2.1, Appendix A): Definition 1, Proposition 1, Lemma 1, continuous interpolation at $\alpha \in \{1/2, 1, \infty\}$, strict convexity for $0 < \alpha \le 1$, global quasiconvexity and non-convexity for $\alpha > 1$, and classification-calibration for $\alpha \in (0, \infty]$.
@@ -98,4 +98,4 @@ All Lean 4 declarations in `Papers/arxiv_2302_09114.lean`, `Papers/arxiv_2302_09
 | `Papers/arxiv_2302_09114/LinearModelUpper.lean` | Euclidean parameter ball $\mathbb{B}_d(r)$, Rademacher label-flip measure, clean and noisy $\alpha$-risk Fréchet gradients, Lemmas 3 and 4, counterexamples for Theorem 2, repaired gradient-difference and ratio upper bounds, and 1D/2D non-vacuity witnesses. |
 | `Papers/arxiv_2302_09114/LinearModelLower.lean` | Skew-symmetric class-conditional distribution bridge, strict monotonicity of $\chi = C_{p, r\sqrt{d}, \alpha}$ on $[1, \infty]$, counterexamples for Theorem 3, repaired conditional and joint-measure uniform gradient lower bounds, and non-vacuity witnesses. |
 | `Papers/arxiv_2302_09114/ExperimentsGMM.lean` | Isotropic Gaussian density, exact log-likelihood ratio, linear Bayes decision boundary for symmetric means (including the 2D $86:14$ GMM benchmark), parameter MSE, and binary sensitivity. |
-| `Papers/arxiv_2302_09114.lean` | Top-level umbrella module re-exporting all submodules of `Papers.arxiv_2302_09114`. |
+| `Papers/arxiv_2302_09114/` | Top-level umbrella module re-exporting all submodules of `Papers.arxiv_2302_09114`. |

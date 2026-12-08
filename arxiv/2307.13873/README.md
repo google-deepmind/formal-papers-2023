@@ -62,7 +62,7 @@ Every note below records a statement discrepancy in compiled LaTeX (`main.tex`, 
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2307_13873.lean` | Top-level umbrella re-exporting all six formalization modules |
+| `Papers/arxiv_2307_13873/` | Top-level umbrella re-exporting all six formalization modules |
 | `Papers/arxiv_2307_13873/Defs.lean` | Definition of `ESL_n(R)`, normal subgroup `SL_n(R)`, `ESL_n(ℤ) = GL_n(ℤ)`, `ESL_2(R) ≃* SL_2(R) ⋊ C_2`, `[ESL_2(R) : SL_2(R)] = 2`, `IsSimpleMatrix`, `IsScalarMatrix`, `Matrix.upperJordanBlock 2` specialization lemmas, and eigenvalue squaring (Lemma 3, label `eigenval`) |
 | `Papers/arxiv_2307_13873/ExtendedSLStructure.lean` | TI-subgroup, centralizer/normalizer, and trivial normal core of `C_2 < ESL_2(R)`; `O_2(R) < ESL_2(R)` and `O_2(R) ≃* SO_2(R) ⋊ C_2`; automorphisms, generators, and relations of `ESL_2(ℤ)`; torus foliation subgroup `𝒢 ≃* ℤ ⋊ (C_2 × C_2)`; and `ESp_2(R) ≃* Sp_2(R) ⋊ C_2` |
 | `Papers/arxiv_2307_13873/SquareRootCriterion.lean` | Trace criteria in `SL_2`, `ESL_2`, and `GL_2` (Theorem 4, label `CriterionPSL`; Corollary 10, label `CriterionSL(2,p)`); coset distribution across `SL_2` and `ESL_2 \ SL_2`; specializations to `ℚ`, `ℝ`, `𝔽_2`, and `𝔽_{2^n}`; explicit square-root and fourth-root formulas (Proposition 1, label `formula`; Corollary 15, label `formulaGL`; Corollary 16); and the `GL_2(𝔽_2)` semisimplicity criterion (Proposition 2) |

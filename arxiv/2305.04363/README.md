@@ -24,7 +24,7 @@ Every compiled definition, conjecture statement, lemma, proposition, theorem, an
 
 | Module | Contents |
 |---|---|
-| `Papers/arxiv_2305_04363.lean` | Public umbrella re-exporting all submodules |
+| `Papers/arxiv_2305_04363/` | Public umbrella re-exporting all submodules |
 | `Papers/arxiv_2305_04363/Defs.lean` | Uniform slices, weight unions, locality, decision depth, DNF representations, product/Bernoulli distributions, robust sunflowers, matchings, switching networks, and Conjecture 1.1 (`MainConjecture`) |
 | `Papers/arxiv_2305_04363/SpreadLemma.lean` | Harris–FKG inequality (Theorem 2.1), monotonicity of Bernoulli subset probabilities, spread distributions, and the multi-round peeling Spread Lemma |
 | `Papers/arxiv_2305_04363/RobustSunflower.lean` | Improved Robust Sunflower Lemma (Theorem 2.3 & Corollary 2.4), petal-removal and $k$-petal lemmas (Lemmas 2.5–2.6), and Sub-DNF Sparsification |

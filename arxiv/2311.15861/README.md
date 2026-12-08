@@ -27,7 +27,7 @@ Complete Lean 4 formalization of Emmanuel Rauzy, *Multi-representation associate
 
 ## Module Map
 
-Root aggregator: [Papers/arxiv_2311_15861.lean](Papers/arxiv_2311_15861/) (imports all 12 submodules below).
+Root aggregator: [Papers/arxiv_2311_15861/](Papers/arxiv_2311_15861/) (imports all 12 submodules below).
 
 | Module | Source Coverage (`NoteRPZ.tex`) | Key Declarations |
 | --- | --- | --- |

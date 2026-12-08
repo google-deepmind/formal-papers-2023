@@ -115,7 +115,7 @@ repairs in `namespace Papers.arxiv_2306_13722`. Both main theorems of the paper 
 
 ## Scope
 
-All declarations in `Papers/arxiv_2306_13722.lean` and `Papers/arxiv_2306_13722/*.lean` live inside
+All declarations in `Papers/arxiv_2306_13722/` and `Papers/arxiv_2306_13722/*.lean` live inside
 `namespace Papers.arxiv_2306_13722` and are proved **under standard Lean axioms** (`propext`,
 `Classical.choice`, `Quot.sound`), with no external megatheorem axioms and no open-conjecture
 hypotheses:
@@ -167,7 +167,7 @@ intermediate steps in Sections 2, 3, and 4.
 
 ### Paper Modules (`Papers/arxiv_2306_13722/`)
 
-- `Papers/arxiv_2306_13722.lean` — Top-level umbrella re-exporting all paper modules.
+- `Papers/arxiv_2306_13722/` — Top-level umbrella re-exporting all paper modules.
 - `Papers/arxiv_2306_13722/PoissonExample.lean` — Normalized free kernel ratio (`freeReproKernelRatio`),
   Section 4 (Example 1) Poisson-kernel reproducing-kernel formulas, and sharp
   $1/n$ remainder asymptotics in exponential coordinates.

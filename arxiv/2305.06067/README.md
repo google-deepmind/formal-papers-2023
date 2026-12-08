@@ -25,7 +25,7 @@ separation, and `Lemma NotBox-sector` / `Theorem 3` at `k = 9` vs. `k ≥ 10`).
 ## Module Structure
 
 All declarations live inside `namespace Papers.arxiv_2305_06067` and are re-exported by
-`Papers/arxiv_2305_06067.lean`:
+`Papers/arxiv_2305_06067/`:
 
 | Module | Contents |
 | :--- | :--- |

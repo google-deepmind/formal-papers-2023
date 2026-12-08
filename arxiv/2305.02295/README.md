@@ -20,7 +20,7 @@ Lean 4 (`v4.36.0`) formalization of Eli Gafni and Giuliano Losa,
 All compiled definitions, lemmas, simulation theorems, and impossibility proofs in
 `main.tex` are formalized unconditionally under standard Lean axioms (`propext`,
 `Classical.choice`, `Quot.sound`) in `namespace Papers.arxiv_2305_02295` (exported via
-`Papers/arxiv_2305_02295.lean`):
+`Papers/arxiv_2305_02295/`):
 
 - **Section 2 (Models, Colorless Tasks, and Simulation)**: Formalizes the four 1-resilient
   distributed models (FLP asynchronous message-passing, asynchronous MWMR shared memory via
@@ -61,7 +61,7 @@ All compiled definitions, lemmas, simulation theorems, and impossibility proofs 
 
 | Module | Contents |
 | :--- | :--- |
-| [Papers/arxiv_2305_02295.lean](Papers/arxiv_2305_02295/) | Root export umbrella for `Papers.arxiv_2305_02295`. |
+| [Papers/arxiv_2305_02295/](Papers/arxiv_2305_02295/) | Root export umbrella for `Papers.arxiv_2305_02295`. |
 | [Models.lean](Papers/arxiv_2305_02295/Models.lean) | Four 1-resilient models, colorless tasks, binary consensus, `Simulates`, `ModelEquiv`, Lemma 1. |
 | [GetCore.lean](Papers/arxiv_2305_02295/GetCore.lean) | `ftr_simulates_by_fts`, 3-phase get-core `getCore_emulation` (Lemma 2), `fts_simulates_by_ftr`, `fts_equiv_ftr`, and `literalGetCore_emulation_false`. |
 | [SyncSim.lean](Papers/arxiv_2305_02295/SyncSim.lean) | Folklore synchronizer `syncCompile`, `ftr_simulates_by_flp`, and `abd_oneResilient_atomicRegister`. |

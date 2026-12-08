@@ -79,4 +79,4 @@ All declarations are proved under **standard Lean axioms** (`propext`, `Classica
 | `Papers/arxiv_2302_09859/Defs.lean` | Stage PD & Donation game, six guilt strategies, operational IPD round payoffs, derivation of Equation (1) (`payoffMatrix`) |
 | `Papers/arxiv_2302_09859/RiskDominance.lean` | Section 3.1 pairwise risk-dominance conditions (Equations (7)–(9)), cyclic dominance `DGCS ≻ D ≻ DGCN ≻ DGCS`, simultaneous dominance over defective strategies |
 | `Papers/arxiv_2302_09859/PopulationDynamics.lean` | Well-mixed Moran–Fermi fixation & Figure 2 Markov transitions, periodic `L × L` square lattice & Barabási–Albert connectivity, network clustering protection of `DGCN` |
-| `Papers/arxiv_2302_09859.lean` | Umbrella import re-exporting `Defs`, `RiskDominance`, and `PopulationDynamics` |
+| `Papers/arxiv_2302_09859/` | Umbrella import re-exporting `Defs`, `RiskDominance`, and `PopulationDynamics` |

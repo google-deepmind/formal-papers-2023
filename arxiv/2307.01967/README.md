@@ -7,7 +7,7 @@ and Hideo Bannai, *"Linear-time computation of generalized minimal absent words 
 strings"* (`arXiv:2307.01967`).
 
 All declarations live in `namespace Papers.arxiv_2307_01967`, exported by
-`Papers/arxiv_2307_01967.lean`, and are proved under **standard Lean axioms** (`propext`,
+`Papers/arxiv_2307_01967/`, and are proved under **standard Lean axioms** (`propext`,
 `Classical.choice`, `Quot.sound`) with zero `sorry`s and zero megatheorem axioms.
 
 **Scope summary:** Every compiled definition, example, and valid algorithmic theorem of

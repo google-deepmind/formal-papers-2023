@@ -28,7 +28,7 @@ stated.
 
 | Module | Contents |
 |---|---|
-| `Papers/arxiv_2306_09157.lean` | Umbrella module re-exporting all submodules |
+| `Papers/arxiv_2306_09157/` | Umbrella module re-exporting all submodules |
 | `Papers/arxiv_2306_09157/Defs.lean` | Core graph, spectral, conductance, mixing-time, random-walk, star-forest, and cycle-chord definitions |
 | `Papers/arxiv_2306_09157/AlmostRegularSubgraph.lean` | Lemma 2.3 (`lemma_almostregsubgraph`) |
 | `Papers/arxiv_2306_09157/AlmostRegularExpander.lean` | Claim 2.5 (`claim_expcleaning`) and Lemma 2.4 (`lemma_findingalmostregexpander`) |

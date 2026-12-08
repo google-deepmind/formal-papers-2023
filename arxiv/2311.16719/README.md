@@ -58,4 +58,4 @@ All formalizable definitions, examples, lemmas, propositions, and main theorems 
 | [Soundness.lean](Papers/arxiv_2311_16719/Soundness.lean) | Section 4 | `supportsCtx_mtop_elim_base`..`supportsCtx_or_elim_base`, `supportsCtx_*_elim_general`, `soundness` |
 | [Completeness.lean](Papers/arxiv_2311_16719/Completeness.lean) | Section 5 | `supportsCtx_map_atom_iff`, `exists_flat_nat`, `naturalBase`, `naturalBase_*_iff`, `supportsFormula_atom_flat_iff`, `nbiProves_map_nat_of_baseDerives`, `completeness` |
 | [Errata.lean](Papers/arxiv_2311_16719/Errata.lean) | Section 5 (counterexamples) | `paperNaturalBase`, `erratum_botElim_counterexample`, `erratum_botElim_flat_counterexample`, `erratum_mand_counterexample`, `erratum_wand_counterexample` |
-| [../arxiv-2311.16719.lean](Papers/arxiv_2311_16719/) | Umbrella | Exports all eight paper modules |
+| [Papers/arxiv_2311_16719/](Papers/arxiv_2311_16719/) | Umbrella | Exports all eight paper modules |

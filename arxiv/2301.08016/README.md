@@ -23,7 +23,7 @@ This formalization covers all compiled definitions, examples, propositions, theo
 
 | Module | Contents |
 | :--- | :--- |
-| [../arxiv_2301_08016.lean](Papers/arxiv_2301_08016/) | Public barrel re-exporting all formalization modules |
+| [Papers/arxiv_2301_08016/](Papers/arxiv_2301_08016/) | Public barrel re-exporting all formalization modules |
 | [Defs.lean](Papers/arxiv_2301_08016/Defs.lean) | Recurrence & combinatorial weighted/shifted Fibonacci numbers, tiling weights, `HasFaultAt`, `weightedBinom` |
 | [ThetaIdentities.lean](Papers/arxiv_2301_08016/ThetaIdentities.lean) | Section 2 Jacobi theta identities (Eqs. (2.2a)–(2.2b)), doubly periodic balanced theta ratios |
 | [EllipticWeights.lean](Papers/arxiv_2301_08016/EllipticWeights.lean) | Section 2 elliptic Fibonacci weights, 3-variable periodicity & meromorphy, Schlosser–Yoo elliptic numbers, `q`-limits |

@@ -48,7 +48,7 @@ All compiled definitions, constructions, lemmas, propositions, theorems, and rem
 | `Papers/arxiv_2308_14736/ExpMultisection.lean` | Cyclotomic series multisection $e_p(X)\,\mathrm{AH}(X^p)^{1/p} = \sum_{p \mid k} u_k X^k$, odd-prime $p$-integrality of $e_p(X) e_p(-X)$, and mod-$p$ reduction bridge. |
 | `Papers/arxiv_2308_14736/CoefficientFormula.lean` | Congruence $S(X) \equiv L_{p-1}^{(-X^p)}(X) \pmod{X^{p^2}}$, explicit formula for $a_{rp+k}$ (`0 ≤ r, k < p`) via unsigned Stirling numbers (Proposition 4), and concluding mod-$p$ recurrence remark (Remark 8). |
 | `Papers/arxiv_2308_14736/MainTheorems.lean` | Explicit characterizations of $G(X^p)$ and $F(X^p)$ (Theorem 1: Equations (2) and (3)), the $p = 2$ replacement and counterexample (Remark 7), the identity `G(X^p) G(-X^p) T(X) = X^p` (Proposition 2, Equation (4)), $p$-integrality and mod-$p$ congruence for $e_p(X) e_p(-X) T(X)$ (Proposition 3), and small-prime checks (`p = 2, 3, 5`). |
-| `Papers/arxiv_2308_14736.lean` | Root module re-exporting all submodules under `Papers.arxiv_2308_14736`. |
+| `Papers/arxiv_2308_14736/` | Root module re-exporting all submodules under `Papers.arxiv_2308_14736`. |
 
 ## Verification
 

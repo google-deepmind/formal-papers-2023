@@ -46,7 +46,7 @@ Notation index typos normalized directly in Lean: `main.tex:2054, 2058, 2063, 21
 
 | Module | Summary & Key Source Correspondence |
 | :--- | :--- |
-| [`Papers/arxiv_2311_12219.lean`](Papers/arxiv_2311_12219/) | Top-level umbrella re-exporting all 15 paper modules |
+| [`Papers/arxiv_2311_12219/`](Papers/arxiv_2311_12219/) | Top-level umbrella re-exporting all 15 paper modules |
 | [`JordanSetup.lean`](Papers/arxiv_2311_12219/JordanSetup.lean) | Jordan index types (`JordanIdx`, `TailTopIdx`, `TailSuccTopIdx`), `jordanNilp`, projectors `\Sigma`, `D_{ij}`, and holomorphic Riccati decoupling (`(\ref{ta})`–`(\ref{red1})`) |
 | [`Subpencil.lean`](Papers/arxiv_2311_12219/Subpencil.lean) | Column subblocks `\Xi_{jl}`, `\wt\Xi_i`, `\wt\Xi_{\rho 2}`, `W_i`, `W_{\rho+1}`, `G_j^{(\rho)}`, `S_j`, `\wh B`, `\Theta_\rho`, pencil factorization `(\ref{factw})`–`(\ref{invw})`, and `Fin 2` witnesses |
 | [`ScaledPencil.lean`](Papers/arxiv_2311_12219/ScaledPencil.lean) | Diagonal scalings `L(z)`, `R(z)`, scaled exponents `expScaleL`/`expScaleR`, and `U(z)`, `V(z)` (`(\ref{abuv})`) |

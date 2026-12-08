@@ -62,7 +62,7 @@ Paper-independent carriers and background theorems from Sections 2–3 are forma
 
 ## Paper Module Map (`namespace Papers.arxiv_2305_02250`)
 
-Entry point: [`Papers/arxiv_2305_02250.lean`](Papers/arxiv_2305_02250/)
+Entry point: [`Papers/arxiv_2305_02250/`](Papers/arxiv_2305_02250/)
 
 | Module | Paper Section(s) | Main Formalized Results |
 |---|---|---|

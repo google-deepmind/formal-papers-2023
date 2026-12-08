@@ -88,7 +88,7 @@ theorems:
 
 ## Structure
 
-- [Papers/arxiv_2306_02491.lean](Papers/arxiv_2306_02491/) — root re-export module
+- [Papers/arxiv_2306_02491/](Papers/arxiv_2306_02491/) — root re-export module
 - [Papers/arxiv_2306_02491/Defs.lean](Papers/arxiv_2306_02491/Defs.lean) — quotients, the four complete quotient lattices, automata
   predicates, atoms, and the átomaton
 - [Papers/arxiv_2306_02491/AutomataAndAtoms.lean](Papers/arxiv_2306_02491/AutomataAndAtoms.lean) — Brzozowski's theorem (Proposition 2),

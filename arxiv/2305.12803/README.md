@@ -36,5 +36,5 @@ Lean 4 formalization of Attila Joó, *"Finite matchability under the matroidal H
 
 ## Verification
 
-- Umbrella target: `Papers.arxiv_2305_12803` (re-exported by [`../arxiv-2305.12803.lean`](Papers/arxiv_2305_12803/)).
+- Umbrella target: `Papers.arxiv_2305_12803` (re-exported by [`Papers/arxiv_2305_12803/`](Papers/arxiv_2305_12803/)).
 - See `## Formalization Notes` for formalization notes checks.

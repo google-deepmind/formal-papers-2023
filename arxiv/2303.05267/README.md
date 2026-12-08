@@ -179,7 +179,7 @@ well-founded termination, linear step bounds, and weight-`≤ 1` stall character
 
 | Module | Source Sections / Labels | Key Declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv-2303.05267.lean` | Umbrella export | Imports all 13 modules of the formalization |
+| `Papers/arxiv_2303_05267/` | Umbrella export | Imports all 13 modules of the formalization |
 | `Papers/arxiv-2303.05267/Model.lean` | `Section 2` (`Def. 1`, `eq_S_d`, `Remark 1`, `Sec. 2.2`) | `ChamonSite`, `ChamonData`, `ChamonStabSite`, `chamonStabGen`, `chamonStabilizer`, `chamonStabGen_alphaY_eq_one`, `chamonStabGen_comm`, `isStabilizerSubgroup_chamonStabilizer`, `chamonEigenspace`, `chamonStabSpace`, `mem_normalizer_chamon_iff`, `mem_center_sup_chamon_iff` |
 | `Papers/arxiv-2303.05267/LogicalQubits.lean` | `Section 3.1` (`Thm_g=1`, `eq_D_half`, translation) | `IsLogicalQubitFamily`, `logicalY`, `halfPlaneXOp`, `halfPlaneZOp`, `theorem1_halfPlane_logicalQubits`, `theorem1_even_alphaY_counterexample`, `halfPlaneXOp_translate_equiv`, `halfPlaneZOp_translate_equiv` |
 | `Papers/arxiv-2303.05267/EigenspaceDim.lean` | `Section 2.2` ($\dim \mathcal{E}_r = 2^{4\alpha}$), `Section 3` bridge | `mem_ker_chamonStabMap_iff`, `finrank_ker_chamonStabMap_le`, `le_finrank_ker_chamonStabMap_of_canonicalPairs`, `finrank_stabilizerCodespace_chamon`, `chamonCodespaceEquivEigenspace`, `finrank_chamonEigenspace_eq`, `chamonStabSpace_sup_logicalSpan_eq_ker`, `mem_chamonStabSpace_of_symplecticPairing_eq_zero` |

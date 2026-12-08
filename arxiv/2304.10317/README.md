@@ -80,7 +80,7 @@ This formalization covers **every mathematical definition, fixed-point map, Jaco
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2304_10317.lean` | Root umbrella importing all seven modules of `Papers.arxiv_2304_10317`. |
+| `Papers/arxiv_2304_10317/` | Root umbrella importing all seven modules of `Papers.arxiv_2304_10317`. |
 | `Papers/arxiv_2304_10317/Defs.lean` | Core game predicates, Table 1 update maps, Section 3 Taylor gradient updates, and Algorithm 1 (`acomStep`, `acomTrajectory`). |
 | `Papers/arxiv_2304_10317/GameFoundations.lean` | Section 2 zero-sum theorems (`lem:ifandonlyif`, `cor:negdef`), Proposition 2.3 local convergence and counterexamples, Lemma 2.4 (`eqn:boundh`), and Table 1 operator properties. |
 | `Papers/arxiv_2304_10317/TaylorAndSpectrum.lean` | Section 3 `=o[𝓝 0]` Taylor gradient expansions, partial-gradient/Hessian Fréchet lemmas, mixed-partial transpose witness, and block-triangular spectral lemmas. |

@@ -123,7 +123,7 @@ renewable ambiguity set $\Omega(R)$ in the forecast-error parameter $R$ are form
 
 ## Module Structure
 
-- `Papers/arxiv_2302_13962.lean`: top-level umbrella module exporting all modules in
+- `Papers/arxiv_2302_13962/`: top-level umbrella module exporting all modules in
   `namespace Papers.arxiv_2302_13962`.
 - `Papers/arxiv_2302_13962/Defs.lean`: Section 2 (`math_theory.tex`) problem formulations and
   building blocks (`triLevelWorstCaseValue`, `triLevelRobustOptValue`, `ambiguityPolytope`,

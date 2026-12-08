@@ -75,7 +75,7 @@ All declarations live inside `namespace Papers.arxiv_2303_03884` and operate on 
 
 ## Module Structure
 
-- **`Papers/arxiv-2303.03884.lean`**: Root umbrella module re-exporting all eight modules below.
+- **`Papers/arxiv_2303_03884/`**: Root umbrella module re-exporting all eight modules below.
 - **`Papers/arxiv-2303.03884/GibbsGraph.lean`**: General bisexual quadratic stochastic operators (`IsBisexualCubic`, `IsBisexualQSO`, continuity and fixed-point convergence of convergent trajectories), the graph–Gibbs QSOBP construction (`recombCellsF`, `recombCellsM`, `gibbsCoeffF`, `gibbsCoeffM`, `gibbsQSOBP`), Theorem 1 (`gibbsQSOBP_eq_id_of_preconnected`, `gibbsQSOBP_eq_id_iff`, `connected_iff_forall_gibbsQSOBP_eq_id`), and Note 1 witnesses.
 - **`Papers/arxiv-2303.03884/PlanarStability.lean`**: Planar Jacobian matrices (`jacobiMatrix2D`) and hyperbolic, attracting, repelling, and saddle fixed-point definitions (`IsHyperbolicFixedPt2D`, `IsAttractingFixedPt2D`, `IsRepellingFixedPt2D`, `IsSaddleFixedPt2D`; Definitions 1–2).
 - **`Papers/arxiv-2303.03884/SquareSimplexGraph.lean`**: Two-vertex edgeless graph construction on $S^1 \times S^1$, heredity tensors `sec3Pf`/`sec3Pm`, positive Gibbs realization (`exists_gibbsMeasure_sec3`), explicit operator `sec3V`, and Note 2 witnesses.

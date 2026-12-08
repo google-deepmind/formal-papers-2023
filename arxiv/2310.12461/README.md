@@ -27,7 +27,7 @@ The formalization covers:
 
 ## Module Map
 
-- `Papers/arxiv_2310_12461.lean`: root export importing all submodules below.
+- `Papers/arxiv_2310_12461/`: root export importing all submodules below.
 - `Papers/arxiv_2310_12461/Defs.lean`: Euclidean channel spaces (`ChannelVec`, `MultiChannelVec`), single-channel convolution specifications (`ConvKernelSpec`, `ConvKernelSpec.ofTap`, `ConvKernelSpec.circulant1D`), `stdConvApply`, `groupSlice`, `groupMerge`, `groupBlock`, `intergroupMean`, `groupConvApply`, and `balancedGroupConvApply`.
 - `Papers/arxiv_2310_12461/YoungInequality.lean`: `DataAssumptions`, `InputAssumptions`, `single_channel_conv_norm_le`, `young_conv_norm_sq_le`, `young_conv_norm_le`, `young_conv_expectation_le`, and `young_conv_improved_expectation_le`.
 - `Papers/arxiv_2310_12461/Approximability.lean`: `groupConvApproximability`, `balancedGroupConvApproximability`, `groupConvApproximability_le_of_data`, `groupConvApproximability_le_of_input`, `expectation_intergroupMean_norm_sq`, `expectation_sub_intergroupMean_norm_sq_le`, `balancedGroupConvApproximability_le_of_data`, `balancedGroupConvApproximability_le_of_input`, and the Remark 3.7 comparison inequalities.

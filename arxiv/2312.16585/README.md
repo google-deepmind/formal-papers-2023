@@ -22,7 +22,7 @@ This repository formalizes the mathematical definitions, equations, derivations,
 
 ## Module Guide
 
-All modules live under [`Papers/arxiv_2312_16585/`](.) and are re-exported by [`../arxiv-2312.16585.lean`](Papers/arxiv_2312_16585/).
+All modules live under [`Papers/arxiv_2312_16585/`](.) under [`Papers/arxiv_2312_16585/`](Papers/arxiv_2312_16585/).
 
 | Module | Compiled Source | Summary |
 | :--- | :--- | :--- |

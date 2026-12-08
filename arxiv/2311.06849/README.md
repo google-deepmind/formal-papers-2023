@@ -74,7 +74,7 @@ with clamped boundary conditions $u(0) = u'(0) = u(1) = u'(1) = 0$, under real-a
 
 ## Module Map
 
-- `Papers/arxiv-2311.06849.lean` — root umbrella importing all paper modules.
+- `Papers/arxiv_2311_06849/` — root umbrella importing all paper modules.
 - `Papers/arxiv-2311.06849/Defs.lean` — norms (`supNormI`, `l2InnerI`, `l2NormI`, `boundarySupNorm`, `distBoundaryI`), operators (`FourthOrderOp`, `SturmLiouvilleOp`), analytic data and classical solution predicates (`IsAnalyticBoundOnI`, `IsModelBVPData`, `IsModelBVPSolution`), coupled system (`IsAsymptoticTriple`), and expansion terms (`smoothExpansion`, `leftLayerExpansion`, `rightLayerExpansion`, `remainderExpansion`).
 - `Papers/arxiv-2311.06849/Preliminaries.lean` — corrected Proposition 2 inequalities (`prop_MXO_ineq1_corrected`, `prop_MXO_ineq2`), Lemma 4 (`lem_V`, `lem_V_of_nonneg`), Stirling/factorial bounds, and interval derivative helpers.
 - `Papers/arxiv-2311.06849/BoundaryLayerGreen.lean` — Appendix Green's function operators $I_1, I_2, I_3, I_4$, integral solution `boundaryLayerGreenSol`, entireness, ODE satisfaction, boundary slope, decay at $\infty$, and explicit $\kappa$-dependent bounds.

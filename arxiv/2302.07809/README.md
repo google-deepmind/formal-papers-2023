@@ -28,7 +28,7 @@ Lean 4 formalization of Constantin Bacuta, Daniel Hayes, and Tyler O'Grady, *Not
 
 ### Paper Modules (`namespace Papers.arxiv_2302_07809`)
 
-- `Papers/arxiv-2302.07809.lean`: Root export module importing all ten paper modules.
+- `Papers/arxiv_2302_07809/`: Root export module importing all ten paper modules.
 - `Papers/arxiv-2302.07809/Defs.lean`: Continuous Sobolev space `H01` (`TauCeti.D1p0 volume ⟨Ioo 0 1, isOpen_Ioo⟩ 2`), continuous representative `h01Rep`, bilinear forms (`h01InnerForm`, `convectionForm`, `convDiffForm`), `L^2` forcing `l2Forcing`, and PDE/variational predicates (`IsVariational1D`, `IsSimplified1D`, `IsReducedIVP1D`, `IsReducedFinalIVP1D`, `IsClassicalSolution1D`, `IsMultiDimRDWeak`).
 - `Papers/arxiv-2302.07809/MeshDefs.lean`: Uniform 1D mesh, `C^0-P^1` and `C^0-P^2` trial/test spaces (`p1Subspace`, `p2Subspace`, `pgTestSubspace`, `pgWeightedTestSubspace`), stiffness/convection matrices (`stiffnessMatrixS`, `convectionMatrixC`), load vectors, and streamline-diffusion forms and norms.
 - `Papers/arxiv-2302.07809/AbstractSPLS.lean`: Multi-dimensional reaction-diffusion coercivity and well-posedness (Section 1), abstract mixed/SPLS well-posedness and sharp error bounds (Sections 2–3: Proposition 2.1, Theorem 3.1), 1D `H_0^1(0, 1)` variational instantiation, and Section 6 mean-zero/constant data splitting (`variationalSolution1D_split`).

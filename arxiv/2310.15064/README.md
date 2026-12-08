@@ -14,7 +14,7 @@
 
 ## Formalization Scope
 
-This formalization covers all definitions, constructions, intermediate lemmas, propositions, theorems, remarks, and alternative `Walnut`-style verifications in `arxiv3.tex` (`arXiv:2310.15064v3`) inside `namespace Papers.arxiv_2310_15064` (exported by `Papers/arxiv_2310_15064.lean`). Every result is proved directly in Lean 4 **under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`)** with no external axiom pillars and no external `Walnut` oracle calls:
+This formalization covers all definitions, constructions, intermediate lemmas, propositions, theorems, remarks, and alternative `Walnut`-style verifications in `arxiv3.tex` (`arXiv:2310.15064v3`) inside `namespace Papers.arxiv_2310_15064` (exported by `Papers/arxiv_2310_15064/`). Every result is proved directly in Lean 4 **under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`)** with no external axiom pillars and no external `Walnut` oracle calls:
 
 - **Reused canonical carriers**: words and morphic sequences build on `List.IsPowerFreeWord`, `List.IsStrictPowerFreeWord`, `List.HasBoundedPeriod`, `List.IsFactorOfInf`, `WordMorphism`, `TauCeti.DFAO`, `TauCeti.IsAutomatic`, `TauCeti.thueMorse`, `TauCeti.thueMorseMorphism`, Büchi definability (`FirstOrder.Buchi.formulaDFA`, `Nat.buchiLanguage`, `Nat.IsPRecognizable`), asymptotic density (`ProbabilityTheory.HasAsymptoticDensity`), and Markov unichain convergence (`Matrix.IsUnichain`, `ProbabilityTheory.IsStochasticMatrix`), together with the paper-independent infinite-word power-freeness and pseudoperiodicity definitions and the Meleshko–Ochem–Shallit–Shan conjectures added in `PaperLib/Combinatorics/Words/Pseudoperiodic.lean`.
 - **Conditional conjecture reduction**: Meleshko–Ochem–Shallit–Shan Conjecture 34 and its coprime specialization are represented as named `Prop` predicates (`InfiniteWord.MeleshkoPseudoperiodicConjecture`, `InfiniteWord.MeleshkoPseudoperiodicCoprimeConjecture`), and `meleshko_coprime_implies_all` proves the implication unconditionally under standard Lean axioms. Section 4's open problem on the interval $(7/3)^+ \le \alpha < 3$ (`arxiv3.tex:1210–1211`) is a speculative conjecture mentioned in the discussion rather than a theorem proved in the paper.
@@ -25,7 +25,7 @@ This formalization covers all definitions, constructions, intermediate lemmas, p
 | Module | Mathematical Contents |
 | :--- | :--- |
 | `PaperLib/Combinatorics/Words/Pseudoperiodic.lean` | Infinite-word `IsPowerFreeInf`, `IsStrictPowerFreeInf`, `IsPseudoperiodic`, and Meleshko–Ochem–Shallit–Shan conjectures |
-| `Papers/arxiv_2310_15064.lean` | Root module publicly exporting all 16 submodules |
+| `Papers/arxiv_2310_15064/` | Root module publicly exporting all 16 submodules |
 | `Papers/arxiv_2310_15064/Defs.lean` | `ExtReal` ($\hat{\mathbb{R}}$), `critExp`, power-freeness for words and morphisms, named morphisms (`tmMorph`, `thetaMorph`, `truncTM`, `clipTM`, `clipFactorMorph`, `gMorph`, `rhoMorph`, `psiMorph`), sequences `xSeq`/`ySeq`, `hc3DFA`, `xDFAO`, `yDFAO` |
 | `Papers/arxiv_2310_15064/MuAndKobayashi.lean` | Thue's theorem (1912), `t:muexponents`, Kobayashi's criterion (`t:kobayashi`), and minimality (`l:minkobayashi` via `IsLeast`) |
 | `Papers/arxiv_2310_15064/BaseCubefree.lean` | `(18/7)⁺`-freeness and cubefreeness of `gMorph`, `rhoMorph`, and `psiMorph` (`r:3uniform`) |

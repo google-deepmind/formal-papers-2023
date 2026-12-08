@@ -40,7 +40,7 @@ All declarations live strictly inside `namespace Papers.arxiv_2304_06837` and bu
 
 | Module | Source Correspondence (`main.tex`) | Key Declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2304_06837.lean` | Full paper (`arXiv:2304.06837v2`) | Re-exports all three submodules |
+| `Papers/arxiv_2304_06837/` | Full paper (`arXiv:2304.06837v2`) | Re-exports all three submodules |
 | `Papers/arxiv_2304_06837/ClosureAndQuasiClosed.lean` | Lines 39–53 (setup, quasi-closed/critical/essential sets, saturation, Guigues–Duquenne) | `closedSets`, `closureOperatorEquivClosureSystem`, `Obeys`, `IsBasisFor`, `IsQuasiClosedByInter`, `isQuasiClosedByInter_iff_isQuasiClosed`, `essentialSets`, `saturationOp`, `IsCritical`, `guiguesDuquenne_criticalClosureBase`, `guiguesDuquenne_basis_covers_critical` |
 | `Papers/arxiv_2304_06837/QuasiClosedBases.lean` | Lemma `\label{QuasInc}`, Lemma `\label{QuasBasis}`, Theorem `\label{MixBasis}` (lines 55–87) | `quasInc`, `quasInc_isQuasiClosed`, `quasBasis`, `quasBasis_isBasisFor`, `mixBasis`, `mixBasis_fin`, `replaceEssentialClass_isBasisFor` |
 | `Papers/arxiv_2304_06837/OptimalBases.lean` | Corollary `\label{OptRight}` (lines 88–97) & finite witnesses | `basisSize`, `basisRightSize`, `IsOptimalBasis`, `implicationSlice`, `leftSize_implicationSlice_eq_of_isOptimalBasis`, `optRight`, `optRight_sum_fin`, `quasInc_witness_fin3`, `quasBasis_witness_fin3`, `mixBasis_fin_witness_fin3`, `optRight_chainOptimumBaseFin3`, `nonEmptyOptBase_fin2_slice_diff_ncard_same_rightSize` |

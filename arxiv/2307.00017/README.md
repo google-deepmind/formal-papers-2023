@@ -51,7 +51,7 @@ The notes below record mathematical statement and formula discrepancies identifi
 
 ## Module Map
 
-- [`Papers/arxiv-2307.00017.lean`](Papers/arxiv_2307_00017/): Top-level barrel module re-exporting all submodules below.
+- [`Papers/arxiv_2307_00017/`](Papers/arxiv_2307_00017/): Top-level barrel module re-exporting all submodules below.
 - [`Preliminaries.lean`](Papers/arxiv_2307_00017/Preliminaries.lean): Section II (`Eqs. (1)–(8)`). Multivariate lognormal probability density (`lognormalDensity`), moments (`lognormal_mean_eq`, `lognormal_var_eq`, `lognormal_cov_eq`), base-2 differential entropy (`diffEntropyBits_multivariateLogNormal`), block-matrix mutual information (`lognormalMutualInfo_eq_diffEntropyBits_sub` and `toReal_mutualInfoRV_multivariateLogNormal_div_log_two`), and Schur-complement identities (`lognormalMutualInfo_eq_schur₁`, `lognormalMutualInfo_eq_schur₂`, `lognormalMutualInfo_eq_schur_inv`).
 - [`TridiagonalAndKMS.lean`](Papers/arxiv_2307_00017/TridiagonalAndKMS.lean): Section III & Appendix A (`Eqs. (15), (17)–(19), (A1)–(A5)`). Symmetric tridiagonal Toeplitz matrices (`symmTridiag`), three-term determinant recurrence (`thetaRec`, `thetaRec_eq_closedForm`, `det_symmTridiag_eq_thetaRec`), explicit inverse (`symmTridiagInv`, `inv_symmTridiag_eq`), exact all-ones quadratic form (`allOnesQuadForm_symmTridiagInv`) and `O(1)` large-dimension remainder (`allOnesQuadForm_symmTridiagInv_isBigO`), and Kac–Murdock–Szegő matrices and inverses (`kmsMatrix`, `kmsInv`, `inv_kmsMatrix_eq`, `allOnesQuadForm_kmsInv`).
 - [`SpecificNetworks.lean`](Papers/arxiv_2307_00017/SpecificNetworks.lean): Section III (`Cases 1–6`, `Eqs. (9)–(14), (16)–(17), (20)–(22)`). Closed-form mutual information, scaling limits, and counterexamples for:

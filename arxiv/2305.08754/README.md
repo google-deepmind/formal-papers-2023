@@ -39,7 +39,7 @@ All declarations reside strictly in `namespace Papers.arxiv_2305_08754`, built o
 | `Theorem1Refutations.lean` | 1482 | Refutations 1, 3, and 4 of literal Theorem 1 (`MainResult.tex:157-220`): `theorem1_rademacher_discontinuous_counterexample`, `theorem1_gaussian_noniid_step1_counterexample`, `theorem1_rademacher_cond_F10_collapse_counterexample`. |
 | `JointNonVacuity.lean` | 477 | Standing-hypothesis non-vacuity (`MainResult.tex` Sec. I–III): `exists_standing_hypotheses_joint_inhabited`. |
 | `ParetoCounterexample.lean` | 1220 | Refutation 2 of literal Theorem 1 (`MainResult.tex:178-220`): `theorem1_pareto_smooth_controlled_counterexample`. |
-| `Papers/arxiv_2305_08754.lean` | 73 | Top-level module re-exporting all 15 submodules. |
+| `Papers/arxiv_2305_08754/` | 73 | Top-level module re-exporting all 15 submodules. |
 
 ## Verification
 

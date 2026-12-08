@@ -51,7 +51,7 @@ All theorems are proved under standard Lean axioms (`propext`, `Classical.choice
 
 | Module | Paper Section | Key Declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2303_15073.lean` | Umbrella | Re-exports all 12 formalization modules in `Papers.arxiv_2303_15073` |
+| `Papers/arxiv_2303_15073/` | Umbrella | Re-exports all 12 formalization modules in `Papers.arxiv_2303_15073` |
 | `Papers/arxiv_2303_15073/Defs.lean` | Sections 1–2 | `symmOuter`, `symmCross`, `qpObj`, `rltObj`, `qpFeasible`, `qpRecession`, `qpOptVal`, `rltOptVal`, `IsRLTExact` |
 | `Papers/arxiv_2303_15073/RLTFeasible.lean` | Sections 3.1–3.2, 4 | `rltQuadLin`, `rltQuadMat`, `rltFeasible`, `rltRecession`, `symmOuter_mem_rltFeasible`, `symmCross_mem_rltFeasible`, `rltOptVal_le_qpOptVal` |
 | `Papers/arxiv_2303_15073/FacesAndVertices.lean` | Section 2 (Lemma 2.1) | `qpConstraintRank`, `IsFace`, `IsMinimalFace`, `finrank_direction_affineSpan_of_isMinimalFace`, `mem_extremePoints_qpFeasible_iff_*` |

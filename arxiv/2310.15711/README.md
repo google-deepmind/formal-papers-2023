@@ -43,7 +43,7 @@ All declarations live inside `namespace Papers.arxiv_2310_15711`.
 | `Papers/arxiv_2310_15711/Preprocessing.lean` | Extended Bloom filter preprocessing (`preprocess`, `preprocessUnopt`), weak recognition predicates, exact bit-level characterization of chain linking and first-$q$ marking, $2^\alpha$ filter space invariant, factor non-emptiness and adjacent-link invariants, weak recognition soundness and strict-superset witness, and Optimisation 1 bit-minimality and strict-improvement witness. |
 | `Papers/arxiv_2310_15711/Search.lean` | `HC` and `SHC` exact string matching algorithms (repaired and literal Fig. 2 variants), shift safety for empty buckets and unlinked pairs, Optimisation 2 ($v = H_v$) soundness and false-positive pruning witness, Optimisation 3 sentinel fast-skip termination and in-bounds safety, exact string-matching correctness and equality with `kmpMatches` for `HC` and `SHC`, non-vacuity witness over `Fin 4`, and Case-1 Fig. 2 counterexamples. |
 | `Papers/arxiv_2310_15711/Complexity.lean` | `TimeM ℕ`-instrumented implementations, return-value equivalence with pure functions, $O(2^\alpha + m \cdot q)$ preprocessing time, $O(2^\alpha)$ filter space, and $O(nm)$ worst-case searching-phase time bounds for `HC` and `SHC`. |
-| `Papers/arxiv_2310_15711.lean` | Top-level re-export umbrella for `Papers.arxiv_2310_15711`. |
+| `Papers/arxiv_2310_15711/` | Top-level re-export umbrella for `Papers.arxiv_2310_15711`. |
 
 ## Source Correspondence (`arXiv:2310.15711`, `main.tex`)
 

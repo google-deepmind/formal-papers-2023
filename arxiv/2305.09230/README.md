@@ -24,7 +24,7 @@ A *non-adaptive* (oblivious) shortest-path relaxation algorithm fixes a sequence
 
 ## Formalized Results (1:1 Mapping to `main.tex`)
 
-All declarations live in `namespace Papers.arxiv_2305_09230` and are exported by `Papers/arxiv_2305_09230.lean`.
+All declarations live in `namespace Papers.arxiv_2305_09230` under `Papers/arxiv_2305_09230/`.
 
 | Source Item (`main.tex`) | Module | Lean Declaration(s) |
 | :--- | :--- | :--- |
@@ -46,7 +46,7 @@ Concrete non-vacuity witnesses (`witness_complete_deterministic_K3`, `witness_co
 
 ## Module Architecture
 
-- `Papers/arxiv_2305_09230.lean`: top-level public barrel importing all nine submodules.
+- `Papers/arxiv_2305_09230/`: top-level public barrel importing all nine submodules.
 - `Papers/arxiv_2305_09230/Defs.lean`: directed edges, loopless complete digraphs, directed walks, absence of reachable negative cycles, shortest-path distances, relaxation execution (`Cslib.Algorithms.Lean.BellmanFord`), reduced cost, and round-robin Bellman–Ford.
 - `Papers/arxiv_2305_09230/TightEdges.lean`: tight-edge reachability, `{0,1}` tight-edge indicator weights, path weights, greedy subsequence hitting times, and the injective offset-sum lemma.
 - `Papers/arxiv_2305_09230/CompleteDeterministic.lean`: Section 2 Theorem 1.

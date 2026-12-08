@@ -81,7 +81,7 @@ The formalization builds directly on canonical shared types and theorems:
 
 | Module | Source sections & items | Key formalized declarations |
 |:--- |:--- |:--- |
-| [`Papers/arxiv-2305.01055.lean`](Papers/arxiv_2305_01055/) | Root export umbrella (`arXiv:2305.01055v2`) | Re-exports all 10 modules in `Papers.arxiv_2305_01055` |
+| [`Papers/arxiv_2305_01055/`](Papers/arxiv_2305_01055/) | Root export umbrella (`arXiv:2305.01055v2`) | Re-exports all 10 modules in `Papers.arxiv_2305_01055` |
 | [`Defs.lean`](Papers/arxiv_2305_01055/Defs.lean) | Sec. 1–4.1: Problem (P), eqs. (6)–(10), Assumptions 2, 3, 4, 7, Definitions 2.3, 2.5 | `compositeObj`, `augLagrangian`, `criticalSet`, `expected_augLagrangian_sub_eq`, `eEmpiricalLipschitz`, `empiricalLipschitz`, `HasSurjectiveBoundedVar`, `HasFullRankExpectation`, `IsBoundedTrajectory`, `IsSubgaussianRV`, `HasSubgaussianEntries`, `HasBoundedHessian` |
 | [`Algorithms.lean`](Papers/arxiv_2305_01055/Algorithms.lean) | Sec. 3–6: Algorithms 2–4, eqs. (8), (13), Definitions 2.4, 3.1 | `sampleMeanMatrix`, `batchMeanMatrix`, `samplingSchedule`, `xSubproblemObj`, `IsMetaISADStep`, `IsMetaISADRun`, `IsAdaptivePenaltySeq`, `boundedHessianPhi`, `apoBounded`, `IsBoundedHessianISADRun`, `generalAPO`, `IsGeneralISADRun` |
 | [`LinearExtension.lean`](Papers/arxiv_2305_01055/LinearExtension.lean) | Sec. 2.1–2.3: Lemma 2.1, Assumption 3, Lemma 2.3 | `surjective_toEuclideanLin_iff_rank_eq`, `uniformSphereMeasure_submodule_eq_zero`, `extendMatrixSquare`, `expectedMatrix_extendMatrixSquare_fullRank_ae`, `criticalSet_compositeObj_extendMatrixSquare_eq`, `eEmpiricalLipschitz_le_eGlobalLipschitz` |

@@ -34,7 +34,7 @@ All notes below refer to the compiled source `main.tex` of `arXiv:2304.01229v2` 
 - **Source**: [https://arxiv.org/abs/2304.01229](https://arxiv.org/abs/2304.01229), formalized version `arXiv:2304.01229v2` (2023-04-02), compiled source `main.tex`
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), canonical URL [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/), legal code [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode).
 - **Disclaimer of Warranties**: The original work is provided without warranties of any kind, as set forth in Section 5 of the `CC BY 4.0` legal code ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: These Lean 4 modules ([`Papers/arxiv_2304_01229.lean`](Papers/arxiv_2304_01229/) and [`Papers/arxiv_2304_01229/`](./)) together with [`README.md`](README.md) are an AI-generated formalization adapted and translated from the source preprint `arXiv:2304.01229v2`. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules ([`Papers/arxiv_2304_01229/`](Papers/arxiv_2304_01229/) and [`Papers/arxiv_2304_01229/`](./)) together with [`README.md`](README.md) are an AI-generated formalization adapted and translated from the source preprint `arXiv:2304.01229v2`. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 

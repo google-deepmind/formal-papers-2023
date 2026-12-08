@@ -54,7 +54,7 @@ This inline remark is independent of the rest of the paper; none of Lemmas 2.1â€
 
 ## Mathematical Scope
 
-Every definition, lemma, main theorem, remark, and concrete group-theoretic example in the compiled preprint (`main.tex`) is formalized under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with no external axiomatized pillars and no unproved hypotheses. All paper-specific declarations reside in `namespace Papers.arxiv_2310_11809` and are exported via the umbrella module `Papers/arxiv_2310_11809.lean` (`Papers.arxiv_2310_11809`).
+Every definition, lemma, main theorem, remark, and concrete group-theoretic example in the compiled preprint (`main.tex`) is formalized under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with no external axiomatized pillars and no unproved hypotheses. All paper-specific declarations reside in `namespace Papers.arxiv_2310_11809` and are exported via the umbrella module `Papers/arxiv_2310_11809/` (`Papers.arxiv_2310_11809`).
 
 ### Main Formalized Results
 

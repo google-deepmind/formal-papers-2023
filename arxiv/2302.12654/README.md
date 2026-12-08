@@ -201,7 +201,7 @@ imported megatheorems or unproven conjecture hypotheses:
 
 | Paper section | Lean module | Main contents |
 |:--- |:--- |:--- |
-| Umbrella | `Papers/arxiv_2302_12654.lean` | Public re-export of all paper modules |
+| Umbrella | `Papers/arxiv_2302_12654/` | Public re-export of all paper modules |
 | Section 2.1, Algorithm 1 | `Papers/arxiv_2302_12654/SingleObjective.lean` | `Optimization.argminOn`, `epsOptimalSpace`, `Condition`, `truthSpace`, `implicationFn`, `IsNecessaryOn`, `IsNonImpliedNecessaryOn`, `thresholdCond`, `Optimization.IsBinaryVec`, `linearSumCond`, `nonnegLinearSumCondSet`, `alg1Threshold` |
 | Section 2.2, Algorithm 2 | `Papers/arxiv_2302_12654/MultiObjective.lean` | `IsNonnegObjectives`, `objectiveImage`, `paretoFrontObj`, `IsApproxParetoFront`, `Multiobjective.epsilonConstraintSet`, `pointEpsOptimalSpace`, `multiEpsOptimalSpace`, `approxMultiEpsOptimalSpace`, `IsMultiNecessary`, `multiNonImpliedNecessaryConditions`, `multiOptimalThreshold`, `alg2Threshold` |
 | Sections 3, 4, Appendix B | `Papers/arxiv_2302_12654/EnergyScopeModel.lean` | `lpFeasibleSpace`, `typicalDayWeight`, `gwpTot`, `systemCost`, `investedEnergy`, `EstDecisionVar`, `EnergyScopeTechRates`, `estCostVec`, `estEnergyVec`, `estGwpVec`, `estResourceGroupVec`, `eroi`, `relEpsConstraintFeasible`, `BelgianResource`, `EndUseDemandType`, `estdDemo_exogenous_group_necessary_individual_optional` |

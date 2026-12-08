@@ -27,7 +27,7 @@ The concluding reverse-mathematics remarks concerning formalizability inside sub
 
 ## Module Structure
 
-- `Papers/arxiv_2311_13699.lean`: Umbrella module re-exporting all paper modules.
+- `Papers/arxiv_2311_13699/`: Umbrella module re-exporting all paper modules.
 - `Papers/arxiv_2311_13699/CantorMeasure.lean`: Subtraction-free semiring operations (`arithAbsDiff`, `arithFloorDiv`), bitwise complement symmetry on `MeasureTheory.fairCoinMeasure`, cylinder-complement injectivity bounds, and the Kolmogorov zero-one tail contradiction (`not_tailInvariant_half`).
 - `Papers/arxiv_2311_13699/AdditiveCantorSeries.lean`: Rapidly convergent additive Cantor series (`addPartialSum`, `addBoundHyp`, `addSeriesLimit`), finite-union additivity, exponential measure decay (`fairCoinMeasure_add_claim`), and contradiction (`false_of_addCantorSeries`).
 - `Papers/arxiv_2311_13699/MultiplicativeCantorSeries.lean`: Rapidly convergent multiplicative Cantor products (`mulPartialSum`, `mulBoundHyp`, `mulSeriesLimit`), finite-union multiplicativity, exponential measure decay (`fairCoinMeasure_mul_claim`), and contradiction (`false_of_mulCantorSeries`).

@@ -69,7 +69,7 @@ Notes on statement discrepancies observed while formalizing Melanie Kircheis, Da
 
 | File | Content |
 |:--- |:--- |
-| [`Papers/arxiv_2306_17594.lean`](Papers/arxiv_2306_17594/) | Top-level module re-exporting all 16 submodules |
+| [`Papers/arxiv_2306_17594/`](Papers/arxiv_2306_17594/) | Top-level module re-exporting all 16 submodules |
 | [`Defs.lean`](Papers/arxiv_2306_17594/Defs.lean) | `𝓑_{N/2}(ℝ)`, `shannonSamplingSum`, frequency/time window predicates, and explicit window kernels |
 | [`ClassicalShannon.lean`](Papers/arxiv_2306_17594/ClassicalShannon.lean) | Paley–Wiener smooth representatives, WKS series, Parseval identity, and `‖S_T‖ = max s_T` (Lemma 1) |
 | [`ShannonPerturbation.lean`](Papers/arxiv_2306_17594/ShannonPerturbation.lean) | Logarithmic norm bounds (Theorem 2.1), Banach–Steinhaus divergence, Theorem 2.2 bounds + `T = 60000` counterexample, stochastic analysis (Section 2 average-case remark) |

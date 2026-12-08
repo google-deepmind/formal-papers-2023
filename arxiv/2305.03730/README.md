@@ -42,7 +42,7 @@ All results are proved under **standard Lean axioms** (`propext`, `Classical.cho
 
 ## Module Map
 
-- [`Papers/arxiv-2305.03730.lean`](Papers/arxiv_2305_03730/): Root umbrella importing all four modules.
+- [`Papers/arxiv_2305_03730/`](Papers/arxiv_2305_03730/): Root umbrella importing all four modules.
 - [`DualFeasibility.lean`](Papers/arxiv_2305_03730/DualFeasibility.lean): Section 2 equations `(1)`–`(3)`, dual unboundedness dichotomy, and simplex tableau framework.
 - [`NumericalExamples.lean`](Papers/arxiv_2305_03730/NumericalExamples.lean): Section 3 Examples 3.1 and 3.2 (Tables 1–8) and Remark 3.1.
 - [`KleeMinty.lean`](Papers/arxiv_2305_03730/KleeMinty.lean): Section 4 Example 4.1 four-variable Klee–Minty problem, Tables 1–9, and target threshold characterization.

@@ -8,7 +8,7 @@ Lean 4 formalization of V. Manuilov, *A continuous field of Roe algebras*, `arXi
 `Classical.choice`, `Quot.sound`) with zero external axioms and zero unproved conjectures.
 
 All paper-specific declarations live inside `namespace Papers.arxiv_2312_09363` and are exported
-through [`Papers/arxiv_2312_09363.lean`](Papers/arxiv_2312_09363/). Reusable background theory on
+through [`Papers/arxiv_2312_09363/`](Papers/arxiv_2312_09363/). Reusable background theory on
 Fell's continuous fields of $C^*$-algebras and uniform Roe $C^*$-algebras is formalized in:
 
 - [`PaperLib/Analysis/CStarAlgebra/ContinuousField.lean`](https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Analysis/CStarAlgebra/ContinuousField.lean)

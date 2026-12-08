@@ -53,7 +53,7 @@ The following discrepancies were identified while formalizing the compiled text 
 
 ## Module Structure
 
-All paper declarations live in `namespace Papers.arxiv_2311_15178` and are re-exported by [`Papers/arxiv_2311_15178.lean`](Papers/arxiv_2311_15178/).
+All paper declarations live in `namespace Papers.arxiv_2311_15178` under [`Papers/arxiv_2311_15178/`](Papers/arxiv_2311_15178/).
 
 | Module | Paper Sections | Core Content |
 | --- | --- | --- |

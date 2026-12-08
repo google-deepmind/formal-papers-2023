@@ -18,7 +18,7 @@ Lean 4 (`v4.36.0`) formalization of Igor Sedlár, *Kleene Algebra With Tests for
 ## Module Structure
 
 All declarations live in `namespace Papers.arxiv_2303_00322` and are re-exported by
-`Papers/arxiv_2303_00322.lean`:
+`Papers/arxiv_2303_00322/`:
 
 | Module | Contents |
 | :--- | :--- |

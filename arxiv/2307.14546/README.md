@@ -20,7 +20,7 @@ All definitions, contour-integration derivations, principal-branch sign-error cl
 
 ## Module Map
 
-- [`Papers/arxiv_2307_14546.lean`](Papers/arxiv_2307_14546/): Root module importing and exporting all formalization modules.
+- [`Papers/arxiv_2307_14546/`](Papers/arxiv_2307_14546/): Root module importing and exporting all formalization modules.
 - [`Papers/arxiv_2307_14546/Defs.lean`](Papers/arxiv_2307_14546/Defs.lean): Parameters `A, B, C, D, X, Y`, improved constants `A', B', C', D'`, complex-parameter constants `A₁..D₂`, integral definitions, original Gradshteyn–Ryzhik formulas, half-plane `Real.arctan2` identities, and sign-error conditions.
 - [`Papers/arxiv_2307_14546/Derivation.lean`](Papers/arxiv_2307_14546/Derivation.lean): Unit-circle contour substitution `z = e^{ix}`, term-by-term Laurent series integration, and closed-form ${}_0F_1$ and uncombined $I_m$ formulas (Sections 2 & 5).
 - [`Papers/arxiv_2307_14546/ErrorAnalysis.lean`](Papers/arxiv_2307_14546/ErrorAnalysis.lean): Complex half-integer power branch-cut product laws, complete Cases 1–3 and overall sign-error classification for Gradshteyn–Ryzhik 3.937 1 & 2, and branch-cut conjugation repair and counterexamples (Sections 2–4).

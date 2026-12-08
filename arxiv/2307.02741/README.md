@@ -136,7 +136,7 @@ unproved hypotheses:
 
 ## Module Map
 
-- `Papers/arxiv_2307_02741.lean`: top-level umbrella module re-exporting all submodules.
+- `Papers/arxiv_2307_02741/`: top-level umbrella module re-exporting all submodules.
 - `Papers/arxiv_2307_02741/LuneClasses.lean`: lune kernel $q(z) = z + \sqrt{1 + z^2}$
   (`luneKernel`), conformal image `{w ∈ ℂ : |w^2 - 1| < 2|w|}` (`mem_image_luneKernel_ball_iff`),
   subordination characterizations (Definition 1.1), $\mathcal{S}^*_{\text{\leftmoon}}$

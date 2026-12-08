@@ -95,7 +95,7 @@ All paper-specific declarations live in `namespace Papers.arxiv_2312_14531` and 
 the canonical shared carriers `CircleMethod.weylSum`, `CircleMethod.stdExp`,
 `Real.IsQuadraticIrrational`, `ExponentialSum.cubicCompleteSum`, and `Nat.smoothNumbers`.
 
-- **`Papers/arxiv_2312_14531.lean`**: Root module exporting all submodules below.
+- **`Papers/arxiv_2312_14531/`**: Root module exporting all submodules below.
 - **`Papers/arxiv_2312_14531/Defs.lean`**: Cubic interval exponential sums
   `cubicIntervalSum` ($\Sigma(q; u, v; I)$) and `maxCubicIntervalSum` over sub-intervals of
   $(0, N]$, exact quartic difference identities (`diff_pow_four_eq`, `quartic_shift_diff_eq`),

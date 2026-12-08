@@ -16,7 +16,7 @@ Lean 4 formalization of Ákos G. Horváth, *Elementary Constructions of conic se
 
 ## Modules
 
-- `Papers/arxiv_2310_08919.lean`: Umbrella re-export module (`Papers.arxiv_2310_08919`).
+- `Papers/arxiv_2310_08919/`: Umbrella re-export module (`Papers.arxiv_2310_08919`).
 - `Papers/arxiv_2310_08919/Defs.lean`: Canonical Euclidean plane (`EuclideanSpace ℝ (Fin 2)`) and space (`EuclideanSpace ℝ (Fin 3)`) carriers, affine lines, orthogonal affinities, and the four conic definitions (`def:fociandsemiaxes`, `def:focusandleadingcircle`, `def:focusandleadingline`, `def:budden`).
 - `Papers/arxiv_2310_08919/DefinitionsEquiv.lean`: Equivalences among the focus-foci, focus-leading-circle, focus-directrix, and Budden metric/affine definitions, including the affine derivation of the ellipse equation (`fig:affineequation`).
 - `Papers/arxiv_2310_08919/InversionConstructions.lean`: Circle and line inversion properties and construction of a conic from a focus and three points (`fig:threepoints`).

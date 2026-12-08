@@ -50,7 +50,7 @@ Reusable two-dimensional array correlation, 2D-CCC, 2D-ZCACS, Das–Majhi set-si
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2301_02400.lean` | Top-level re-export of all paper modules |
+| `Papers/arxiv_2301_02400/` | Top-level re-export of all paper modules |
 | `Defs.lean` | Roots $\omega_n$, phase matrices, radix/mixed-radix bijections, MVFs $f, a_t^\theta, M^{\mathbf{c},\mathbf{d}}, b_t^{\theta,\mathbf{c},\mathbf{d}}$, array families $\mathbf{A}^t, \Omega_t^{\mathbf{c},\mathbf{d}}, S$, and block-modulation equivalence |
 | `DigitActions.lean` | Shift-invariant coordinate decomposition lemmas and radix carry-free steps |
 | `PhaseDiffs.lean` | Telescoping MVF phase-difference formulas under nonzero 2D shifts |

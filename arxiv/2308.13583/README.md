@@ -9,7 +9,7 @@
 - **Source**: `arXiv:2308.13583v1` (submitted 25 Aug 2023), https://arxiv.org/abs/2308.13583; arXiv math.CA (2023)
 - **Copyright / License**: Dedicated to the public domain under **CC0 1.0 Universal (CC0 1.0) Public Domain Dedication** (`https://creativecommons.org/publicdomain/zero/1.0/`; full legal code at `https://creativecommons.org/publicdomain/zero/1.0/legalcode`; `\copyrightinfo{2009}{American Mathematical Society}` in source template).
 - **Warranty Disclaimer**: Provided "as-is" without warranties of any kind, as set forth in Section 4 of the CC0 1.0 Universal legal code (`https://creativecommons.org/publicdomain/zero/1.0/legalcode`).
-- **Adaptation / Modification Notice**: This directory (`Papers/arxiv_2308_13583/`) and umbrella module (`Papers/arxiv_2308_13583.lean`) contain an AI-generated Lean 4 formalization and accompanying documentation adapted from the `arXiv:2308.13583v1` preprint.
+- **Adaptation / Modification Notice**: This directory (`Papers/arxiv_2308_13583/`) and umbrella module (`Papers/arxiv_2308_13583/`) contain an AI-generated Lean 4 formalization and accompanying documentation adapted from the `arXiv:2308.13583v1` preprint.
 - **Non-Endorsement Notice**: No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ---
@@ -32,7 +32,7 @@ This directory formalizes the definitions, hypergeometric identities, factorizat
 | `Papers/arxiv_2308_13583/JetForms.lean` | Derivative divisibility and Hermite jet representation (`exists_jetWeights_of_dvd_ker`), discrete Sobolev jet bilinear forms (`sobolevJetBilinFormAlpha`, `sobolevJetBilinFormBeta`), discrete jet moment linear functionals and bilinear forms (`jetMomentFunctionalAlpha`, `jetMomentFunctionalBeta`, `jetMomentBilinFormAlpha`, `jetMomentBilinFormBeta`), rank collapse at $c = 0$ (`jetMomentBilinFormBeta_zero_degenerate`), and the Remark 3.6 evaluation-point counterexample (`remark_3_6_L1_typo_counterexample`). |
 | `Papers/arxiv_2308_13583/Orthogonality.lean` | Degenerate bilinear forms $\langle \cdot, \cdot \rangle_1$ and $\langle \cdot, \cdot \rangle_2$ (`degenerateBilinFormAlpha`, `degenerateBilinFormBeta`), three-step proof (i)–(iii), modular Theorem 3.5 (Eqs. (3.16)–(3.17)) gluing theorems, and unconditional general-$N$ existence theorems (`theorem_3_5_exists_alpha_neg`, `theorem_3_5_exists_beta_neg_favard`, `theorem_3_5_exists_beta_neg`). |
 | `Papers/arxiv_2308_13583/Witnesses.lean` | Errata counterexample for the diagonal jet sum in Remark 3.6 (`remark_3_6_diagonal_L0_not_orthogonal_counterexample`) and complete joint non-vacuity witnesses for both $\alpha = -2N - 1$ (`bigMinusOneJacobi_alpha_neg_joint_nonvacuity_witness`) and $\beta = -2N - 1$ (`bigMinusOneJacobi_beta_neg_joint_nonvacuity_witness`) at $N = 1$. |
-| `Papers/arxiv_2308_13583.lean` | Top-level umbrella module re-exporting all eight submodules. |
+| `Papers/arxiv_2308_13583/` | Top-level umbrella module re-exporting all eight submodules. |
 
 ---
 

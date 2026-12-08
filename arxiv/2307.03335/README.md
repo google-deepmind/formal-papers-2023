@@ -230,7 +230,7 @@ All definitions and theorems are stated on shared library types:
 ## Section-to-Module Mapping
 
 All declarations are exported under `namespace Papers.arxiv_2307_03335` via
-`Papers/arxiv_2307_03335.lean`:
+`Papers/arxiv_2307_03335/`:
 
 | Paper section / item | Module | Key declarations |
 |:--- |:--- |:--- |

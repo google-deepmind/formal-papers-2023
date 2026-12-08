@@ -41,7 +41,7 @@ All definitions, propositions, lemmas, theorems, corollaries, and remarks in Sec
 
 ## Module Map
 
-- [`Papers/arxiv_2311_08814.lean`](Papers/arxiv_2311_08814/): Root umbrella importing all formalization modules.
+- [`Papers/arxiv_2311_08814/`](Papers/arxiv_2311_08814/): Root umbrella importing all formalization modules.
 - [`UniformityPrelims.lean`](Papers/arxiv_2311_08814/UniformityPrelims.lean): Relation operations, diagonal entourages $\mathcal{D}_X$, uniformities and bases (Proposition 2.1), induced topologies and `UniformSpace` correspondence (Theorem 2.2), countable-base metrization criteria (Theorem 2.3), right and double coset spaces, and right/left double coset entourages $E_V^r, E_V^l$.
 - [`PointSetMappings.lean`](Papers/arxiv_2311_08814/PointSetMappings.lean): Countable and strongly countable neighborhood bases, feathered topological groups, $G_\delta$-points, perfect / quasi-perfect / sequentially perfect / strongly sequentially perfect mappings, $q$- / strict $q$- / strong $q$-points and spaces, relative pseudocompactness, Lemma 4.2, Proposition 4.6, Lemma 4.8, Proposition 4.10 (with non-surjective counterexample), Proposition 4.12, and Proposition 4.14.
 - [`DoubleCosetUniformity.lean`](Papers/arxiv_2311_08814/DoubleCosetUniformity.lean): Neutral and strongly neutral subgroups, closedness of products and coset projections (Proposition 3.1, Corollary 3.2), openness and regularity of double coset spaces (Proposition 3.3), right and left double coset uniformities (Theorems 3.4 and 3.5), and one-sided coset uniformities (Remarks 1 and 2, with the `Aff1Real` counterexample).

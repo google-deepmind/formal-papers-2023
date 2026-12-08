@@ -105,7 +105,7 @@ All formal theorems in `Papers.arxiv_2303_02501` are proved completely under sta
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2303_02501.lean` | Public umbrella importing all six paper modules |
+| `Papers/arxiv_2303_02501/` | Public umbrella importing all six paper modules |
 | `Papers/arxiv_2303_02501/Defs.lean` | Universal $\alpha$-map, $\mathbb{D}^i(\mathbb{N}_1)$, kernels, Caputo $h$-difference, Gamma asymptotics |
 | `Papers/arxiv_2303_02501/HalfCycleAlgebra.lean` | Half-cycle reindexing and boundary-corrected summation identities (–) |
 | `Papers/arxiv_2303_02501/AsymptoticCycles.lean` | Series coefficients $S_{j+1, l}$, repaired , doubling, trajectory limit equations |

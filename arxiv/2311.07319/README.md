@@ -22,7 +22,7 @@ All eight numbered theorems of the paper—including the main uniform weak Banac
 
 | Module | Contents & Source Correspondence |
 |:--- |:--- |
-| [`Papers/arxiv_2311_07319.lean`](Papers/arxiv_2311_07319/) | Top-level module `Papers.arxiv_2311_07319` exporting all formalized sections. |
+| [`Papers/arxiv_2311_07319/`](Papers/arxiv_2311_07319/) | Top-level module `Papers.arxiv_2311_07319` exporting all formalized sections. |
 | [`Definitions.lean`](Papers/arxiv_2311_07319/Definitions.lean) | Banach--Saks, weak Banach--Saks, uniform Banach--Saks, and uniform weak Banach--Saks properties; structural implications and reflexive equivalence (Section 1); Hilbert-space uniform Banach--Saks theorem (`thm:banach-saks-hilbert`); Dunford--Pettis weak compactness theorem in `L¹(μ)` (`thm:dunford-petit`); and boundary examples `L¹(Fin d)` (Footnote 1) vs. `ℓ¹(ℕ)` (Section 1). |
 | [`Truncation.lean`](Papers/arxiv_2311_07319/Truncation.lean) | Section 2 `L²`-truncation theorem (`thm:eps-uniform-cesaro`): uniform `ε`-Cesàro bounds for weakly null sequences in `L¹(μ)` via Dunford--Pettis tightness/equi-integrability, Markov level-set bounds, Hilbert uniform Banach--Saks in `L²(μ)`, and Riesz duality on finite-measure subsets. |
 | [`MainTheorem.lean`](Papers/arxiv_2311_07319/MainTheorem.lean) | Diagonal subsequence argument proving the uniform weak Banach--Saks property (`thm:uniform-weak-banach-saks`) and Szlenk's weak Banach--Saks theorem (`thm:banach-saks-l1`) for `L¹(μ)` on an arbitrary measure space. |

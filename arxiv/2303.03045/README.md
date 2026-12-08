@@ -47,7 +47,7 @@ The Cayley tree $\Gamma^k$ of order $k \ge 1$ is realized concretely on the free
 
 ## Source Notes
 
-* All paper-specific declarations live in `namespace Papers.arxiv_2303_03045`, exported via the root entry point [`Papers/arxiv_2303_03045.lean`](Papers/arxiv_2303_03045/).
+* All paper-specific declarations live in `namespace Papers.arxiv_2303_03045`, exported via the root entry point [`Papers/arxiv_2303_03045/`](Papers/arxiv_2303_03045/).
 * Four statement discrepancies in Section 5 of `main.tex`—edge boundaries for isolated negative spins, interior disjointness in contour configurations, the baseline ball domain in Lemma 4, and the quantifier domain and $i = 0$ equality in Lemma 6—are repaired and paired with compiling counterexamples in [Formalization Notes](#formalization-notes) and [`ContourBounds.lean`](Papers/arxiv_2303_03045/ContourBounds.lean).
 
 ## Formalization Notes

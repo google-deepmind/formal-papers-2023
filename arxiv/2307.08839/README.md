@@ -81,7 +81,7 @@ This formalization covers all definitions, propositions, lemmas, theorems, and r
 | Section 3.2 (Regime I Mirrored Diamond & Families) | `Papers/arxiv_2307_08839/RegimeOneMirrored.lean` | `mirroredAdversaryChannel`, `isUnambiguous_mirroredAdversaryChannel_pow_iff`, `twoLevel_maxCodeCard_pow_le`, `maxCodeCard_mirroredNet_regimeI`, `multishotCapacityRegimeI_mirroredNet`, `multishotCapacityRegimeI_familyD`, `multishotCapacityRegimeI_familyC` |
 | Section 4 (Regime II Round-by-Round) | `Papers/arxiv_2307_08839/RegimeTwo.lean` | `diamondNet_regimeII_upper_bound`, `maxRoundCodeCard_diamondNet`, `multishotCapacityRegimeII_diamondNet`, `maxRoundCodeCard_familyD`, `multishotCapacityRegimeII_familyD`, `multishotCapacityRegimeII_mirroredNet`, `maxRoundCodeCard_familyC`, `multishotCapacityRegimeII_familyC` |
 | Sections 2–4 (Discrepancies) | `Papers/arxiv_2307_08839/Errata.lean` | `cutset_arbitrary_edgeCut_counterexample`, `prop_lowA1_universal_counterexample`, `example_cne_tetracode_counterexample`, `example_contE_repetition_counterexample`, `scenarioA2_joint_block_coding_counterexample` |
-| Root export | `Papers/arxiv_2307_08839.lean` | Re-exports all seven modules in `namespace Papers.arxiv_2307_08839` |
+| Root export | `Papers/arxiv_2307_08839/` | Re-exports all seven modules in `namespace Papers.arxiv_2307_08839` |
 
 ## Companion Foundation Modules
 

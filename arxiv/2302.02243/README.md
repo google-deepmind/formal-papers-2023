@@ -28,7 +28,7 @@ Every sound definition, construction, lemma, proposition, theorem, corollary, an
 
 | File | Paper section | Key contents |
 | :--- | :--- | :--- |
-| [`Papers/arxiv_2302_02243.lean`](Papers/arxiv_2302_02243/) | Barrel export | Re-exports all seven modules |
+| [`Papers/arxiv_2302_02243/`](Papers/arxiv_2302_02243/) | Barrel export | Re-exports all seven modules |
 | [`Defs.lean`](Papers/arxiv_2302_02243/Defs.lean) | Definitions (`§1–§4`) | `IsNeverZero`, `binomidFactorial` (`StrongDivisibility.corial`), `binomidCoeff`, `binomidInt` (`StrongDivisibility.cnomial`), `IsBinomid`, `rowSeq`, `colSeq`, `binomidPyramid`, `IsBinomidAtLevel`, `IsBinomidAtEveryLevel`, `IsDivisorChain`, `IsDivisible`, `divProd`, `IsDivisorProd`, `IsGCDSeq` (`StrongDivisibility.IsStrongDivisibilitySeq`), `IsComboSum` |
 | [`BinomidTriangle.lean`](Papers/arxiv_2302_02243/BinomidTriangle.lean) | Section 1 (`main.tex:182-548`) | Pascal's triangle $\Delta(I)$, Lemma `bin-basic` (1)--(4), v. Zeipel / Gessel--Viennot determinant `det_choose_eq_binomidCoeff_pascalCol`, `isBinomid_pascalCol`, Proposition `every_level_1`, Remark `log-bin` (1)--(2), level-2 counterexamples (`triangularSeq`, `exLevel2Seq`) |
 | [`BinomidPyramid.lean`](Papers/arxiv_2302_02243/BinomidPyramid.lean) | Section 2 (`main.tex:551-705`) | Lemma `symmetry` (3-fold rotational symmetry), Proposition `ColRow` and its note (`binomidCoeffQ_colSeqQ_eq_rowSeqQ`), Corollary `ColRowBin` (`all_cols_isIntBinomid_iff_all_rows`, `isBinomidAtEveryLevel_iff_pyramid_int`), cross-section corollaries |

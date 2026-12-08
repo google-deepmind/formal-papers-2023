@@ -60,7 +60,7 @@ This folder contains a formalization of Mircea Marin, Temur Kutsia, Cleo Pau, an
 
 | Module | Source Sections | Key Formalized Contents |
 |:--- |:--- |:--- |
-| `Papers.arxiv_2309_13800` (`Papers/arxiv_2309_13800.lean`) | Overview | Public umbrella re-exporting all five paper modules |
+| `Papers.arxiv_2309_13800` (`Papers/arxiv_2309_13800/`) | Overview | Public umbrella re-exporting all five paper modules |
 | `Prelims` (`Prelims.lean`) | Section 2 (`sect:prelim`) | Cliques, maximal cliques, covers, clique-partitions, maximal clique-partitions, configurations, `cfgRepr`, `inPiCP`, `inPiMCP`, `applyDecision`, `InSearchTree`, `IsLeafSearchTree`, Lemma 1, Lemma 2, amended Lemma 3 (`IsPairwiseDisjointCfg`) + `lemma3_literal_counterexample`, Corollary 1, `card_leafSearchTree_eq_prod` |
 | `Pruning` (`Pruning.lean`) | Sections 3–5 & §6 `isT1orT2` | `IsT1Node`, `InT1Tree`, `IsLeafT1Tree`, Proposition 1, amended Corollary 2 + `corollary2_literal_counterexample`, Lemma 4, `IsT2Node`, `InT12Tree`, `IsLeafT12Tree`, `inPiMCPBang`, Lemma 5, Lemma 6, Corollary 3, `IsIncrementalT1OrT2`, `isT1orT2`, equivalence with `IsT1Node ∨ IsT2Node` |
 | `Algorithm` (`Algorithm.lean`) | Section 6 (`sect:algo`) | Computable helpers (`cliquesOfVertexExec`, `cliquesOfSetExec`, `rigidCliquesExec`, `algoIsT1OrT2Exec`), recursive DFS enumerators (`enumerateConfigs`, `enumerateMCP`) proved sound, complete, duplicate-free (`Nodup`), and exact in count, explicit stack machine `RepairedSearchState` (`runRepairedSearch_eq_enumerateMCP`), and `PaperSearchState` counterexamples (`paper_s_zero_counterexample`, `paper_inplace_mutation_counterexample`) |

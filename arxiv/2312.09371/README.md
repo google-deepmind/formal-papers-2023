@@ -27,7 +27,7 @@ range in Lemma 5.7 (`v = 132`), and minor index adjustments in intermediate proo
 
 | Module | Contents |
 |---|---|
-| `Papers/arxiv_2312_09371.lean` | Top-level umbrella re-exporting all modules |
+| `Papers/arxiv_2312_09371/` | Top-level umbrella re-exporting all modules |
 | `Papers/arxiv_2312_09371/Defs.lean` | `IsSubgraphDecomposition`, `IsUniformFactor`, `IsUniformlyResolvableDecomp`, `IsK2StarURD`, `IsStarFactorDecomposition`, `HasKvMinusIDecomp`, `RawStar`, `antipodalSubgraph`, `IsAlmostStarFactor`, `PartIBaseFactor`, `BalancedStarArray` |
 | `Papers/arxiv_2312_09371/StarBlocks.lean` | Contiguous `P₁` pure-star blocks (`p1PureStars`) and greedy `P₃` prime-star builders (`greedyPrimeStars`) |
 | `Papers/arxiv_2312_09371/AlmostFactorBase.lean` | `AlmostFactorBlueprint`, greedy completion (`AlmostFactorBlueprint.ofGreedy`), and master Section 3 verification bridge (`AlmostFactorBlueprint.exists_almostStarFactor`) |

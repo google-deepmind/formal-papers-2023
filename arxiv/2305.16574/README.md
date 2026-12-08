@@ -171,7 +171,7 @@ assumptions of the source paper, together with the repaired construction used in
 
 | Module | Contents |
 |:--- |:--- |
-| [`../arxiv-2305.16574.lean`](Papers/arxiv_2305_16574/) | Top-level export importing all eight paper modules |
+| [`Papers/arxiv_2305_16574/`](Papers/arxiv_2305_16574/) | Top-level export importing all eight paper modules |
 | [`Defs.lean`](Papers/arxiv_2305_16574/Defs.lean) | Binary CbD systems (`BinarySystem`), multimaximal couplings, cyclic systems (`CyclicSystem`), content bit-flips, and consistification |
 | [`LinearPrograms.lean`](Papers/arxiv_2305_16574/LinearPrograms.lean) | Global state space `CyclicState`, full ($12n \times 2^{2n}$) and reduced ($4n \times 2^{2n}$) matrices, `IsNoncontextual`, `CNT3` / `CNTF` LPs, and pyramid `quasiCouplingPyramid` |
 | [`Consistification.lean`](Papers/arxiv_2305_16574/Consistification.lean) | Invariance `cntf_consistify_eq` ($\mathrm{CNTF}(\mathcal{R}_n^\ddagger) = \mathrm{CNTF}(\mathcal{R}_n)$) |

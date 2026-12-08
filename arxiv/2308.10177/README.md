@@ -59,7 +59,7 @@ Lean 4 formalization of Charlotte Aten, *A partition formula from idempotents*
 - **Disclaimer of Warranties**: The original paper is licensed under CC BY 4.0 without warranties
   of any kind, as set forth in Section 5 (*Disclaimer of Warranties and Limitation of Liability*)
   of the CC BY 4.0 legal code (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2308_10177.lean` and
+- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2308_10177/` and
   `Papers/arxiv_2308_10177/*.lean`, together with `README.md`, are an AI-generated
   formalization adapted from `arXiv:2308.10177v1` by translating and formalizing its mathematical
   definitions, statements, and proofs in Lean 4. No endorsement by or affiliation with the original

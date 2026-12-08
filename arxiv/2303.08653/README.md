@@ -37,7 +37,7 @@ This formalization covers all mathematical definitions, intermediate estimates, 
 
 ## Source-to-Formalization Mapping
 
-All declarations live inside `namespace Papers.arxiv_2303_08653` and are re-exported by `Papers/arxiv_2303_08653.lean`.
+All declarations live inside `namespace Papers.arxiv_2303_08653` under `Papers/arxiv_2303_08653/`.
 
 | Source Item (`arXiv:2303.08653v2`, `paper.tex`) | Lean Module | Key Declarations |
 | --- | --- | --- |

@@ -24,7 +24,7 @@ proved with zero `sorry`s and depend solely on **standard Lean axioms** (`propex
 
 ### Paper Modules (`Papers/arxiv_2302_11620/`)
 
-* [`Papers/arxiv_2302_11620.lean`](Papers/arxiv_2302_11620/) (`Papers.arxiv_2302_11620`):
+* [`Papers/arxiv_2302_11620/`](Papers/arxiv_2302_11620/) (`Papers.arxiv_2302_11620`):
   Root module re-exporting all formalization submodules.
 * [`Derivations.lean`](Papers/arxiv_2302_11620/Derivations.lean) (`Papers.arxiv_2302_11620.Derivations`):
   Universal ordinary derivations (`Section 2.4`), secondary derivations (`Definition 3.1`), tensor

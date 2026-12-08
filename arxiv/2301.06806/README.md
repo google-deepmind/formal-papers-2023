@@ -24,7 +24,7 @@ meta-learning reformulations, nonconvexity and nonsmoothness counterexamples for
   (https://creativecommons.org/publicdomain/zero/1.0/legalcode), the original work is provided
   "as-is", without warranties or representations of any kind.
 - **Modifications / Adaptation Notice**: The Lean 4 modules under [`Papers/arxiv_2301_06806/`](.)
-  and [`Papers/arxiv_2301_06806.lean`](Papers/arxiv_2301_06806/), together with this `README.md` and
+  and [`Papers/arxiv_2301_06806/`](Papers/arxiv_2301_06806/), together with this `README.md` and
   [Formalization Notes](#formalization-notes), constitute an AI-generated formalization adapted from the source
   preprint `arXiv:2301.06806v1` (including mathematical repairs for statement discrepancies
   documented in [Formalization Notes](#formalization-notes)). No endorsement by, or affiliation with, the original
@@ -63,7 +63,7 @@ meta-learning reformulations, nonconvexity and nonsmoothness counterexamples for
 
 ## Section-to-Module Mapping
 
-- **Umbrella entrypoint**: [`Papers/arxiv_2301_06806.lean`](Papers/arxiv_2301_06806/) (`Papers.arxiv_2301_06806`).
+- **Umbrella entrypoint**: [`Papers/arxiv_2301_06806/`](Papers/arxiv_2301_06806/) (`Papers.arxiv_2301_06806`).
 
 | Manuscript Section / Item | Module | Key Lean Declarations (`Papers.arxiv_2301_06806.*`) |
 | :--- | :--- | :--- |

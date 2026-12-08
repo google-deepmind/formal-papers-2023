@@ -24,7 +24,7 @@ Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`s and
 ## Module Map
 
 All paper declarations live inside `namespace Papers.arxiv_2309_17030`, exported via
-`Papers/arxiv_2309_17030.lean`:
+`Papers/arxiv_2309_17030/`:
 
 | Module | Paper Sections / Labels | Key Declarations |
 | --- | --- | --- |

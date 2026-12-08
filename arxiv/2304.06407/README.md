@@ -29,7 +29,7 @@ Every definition, conjecture statement, observation, lemma, and theorem in the c
   - `cycleSixGraph`: 6-vertex edge-minimum valid experiment graph with `dimension = 2` and `edgeCount = 6`, establishing joint non-vacuity of all standing hypotheses in Sections 3 and 4.
   - `completeFourGraph`: 4-vertex valid experiment graph ($K_4$) with `dimension = 3 ≥ 4 / √2`, proving that the hypothesis $n > 4$ in Theorem 1 is sharp.
   - `simpleGraph_matchingIndex_lt_div_sqrt_two`: bridge corollary applying Theorem 1 to `SimpleGraph.matchingIndex` from `PaperLib.Combinatorics.SimpleGraph.Ghz.Basic`.
-- **`Papers/arxiv_2304_06407.lean`**: Package root re-exporting all five submodules.
+- **`Papers/arxiv_2304_06407/`**: Package root re-exporting all five submodules.
 
 ## Statement Correspondence (`main.tex` to Lean 4)
 

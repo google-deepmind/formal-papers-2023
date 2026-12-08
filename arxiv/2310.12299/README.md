@@ -181,7 +181,7 @@ assumptions of the paper, and the corresponding repaired Lean theorem.
 - **Copyright Notice**: Copyright © 2023 Ali Alshawabkeh, Georgios Tzounas, Ángel Molina-García, and Federico Milano (retained under the license below; the source preprint acknowledges support from Sustainable Energy Authority of Ireland Grant No. RDD/00681 and Seneca Foundation Grant No. 22213/EE/23).
 - **License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — canonical license URL: https://creativecommons.org/licenses/by/4.0/ ; full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 - **Disclaimer of Warranties**: In accordance with Section 5 of CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode), the original work is licensed "as-is" and "as-available", without warranties or representations of any kind.
-- **Adaptation / Modification Notice**: The Lean 4 source files (`Papers/arxiv_2310_12299.lean` and `Papers/arxiv_2310_12299/*.lean`) together with `README.md` are an AI-generated formalization adapted from `arXiv:2310.12299v2`.
+- **Adaptation / Modification Notice**: The Lean 4 source files (`Papers/arxiv_2310_12299/` and `Papers/arxiv_2310_12299/*.lean`) together with `README.md` are an AI-generated formalization adapted from `arXiv:2310.12299v2`.
 - **Non-Endorsement**: Nothing in this adapted work implies endorsement by, or affiliation with, the original authors or their institutions.
 
 ## Scope

@@ -26,7 +26,7 @@ This formalization builds directly on canonical `Mathlib`, `Cslib`, and `CslibFr
 
 ## Module Structure
 
-Root export: [`Papers/arxiv_2311_01725.lean`](Papers/arxiv_2311_01725/) (`namespace Papers.arxiv_2311_01725`).
+Root export: [`Papers/arxiv_2311_01725/`](Papers/arxiv_2311_01725/) (`namespace Papers.arxiv_2311_01725`).
 
 | Module | Paper Coverage | Key Definitions & Theorems |
 | --- | --- | --- |

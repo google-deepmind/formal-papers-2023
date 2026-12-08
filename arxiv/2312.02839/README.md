@@ -31,7 +31,7 @@ thresholds, and baseline gaps are formalized directly in `DofRegimes.lean`.
 
 | Module | Role | Key Declarations |
 | --- | --- | --- |
-| `Papers/arxiv_2312_02839.lean` | Umbrella re-export | Re-exports all five submodules |
+| `Papers/arxiv_2312_02839/` | Umbrella re-export | Re-exports all five submodules |
 | `Papers/arxiv_2312_02839/Defs.lean` | Section II system model, cache placement, XOR decoding, symmetric rate, DoF & multicast signal decomposition (Eqs. `(1)`–`(5)`) | `MimoCodedCachingNetwork`, `channelLaw`, `noiseLaw`, `decodeXorCodeword_eq`, `symmetricRate_eq_mul_div`, `maxDof`, `dofObjective_le_maxDof`, `substreamCount_spec`, `substreamCount_mul_eq_of_dvd`, `rxSignal_multicast_decomp` |
 | `Papers/arxiv_2312_02839/Beamforming.lean` | Section III beamforming carriers, LMMSE combiner, SINR/MSE, SCA tangent, Lagrangian, KKT operators & Algorithm 2 maps (Eqs. `(6)`–`(18)`) | `rxCovMatrix`, `lmmseCombiner`, `sinr`, `mse`, `mmse`, `scaSlope`, `scaIntercept`, `scaTangent`, `IsScaEpigraphFeasible`, `DualMultipliers`, `scaLagrangian`, `IsKktStationary`, `kktPrecoderMatrix`, `kktPowerMultiplier`, `subgradientV`, `projectedSubgradientStep`, `normalizeUserDualWeights` |
 | `Papers/arxiv_2312_02839/LmmseOptimality.lean` | Receive covariance positive definiteness, LMMSE optimality, MMSE–SINR duality, SCA majorization & Algorithm 1 monotonicity | `rxCovMatrix_posDef`, `mse_eq_mmse_add_quadForm`, `mmse_le_mse`, `mse_eq_mmse_iff`, `mmse_eq_inv_one_add_sinr`, `sinr_le_sinr_lmmseCombiner`, `inv_two_pow_ge_scaTangent`, `isMajorizerOn_inv_two_pow`, `algorithm1_step_monotone` |

@@ -51,7 +51,7 @@ Both discrepancies recorded below are minor typographical statement discrepancie
 
 ## Module Map
 
-Root entrypoint: [`Papers/arxiv_2308_15959.lean`](Papers/arxiv_2308_15959/) (imports all 15 leaf modules below).
+Root entrypoint: [`Papers/arxiv_2308_15959/`](Papers/arxiv_2308_15959/) (imports all 15 leaf modules below).
 
 | Module | Paper Section | Summary of Formalized Content |
 | :--- | :--- | :--- |

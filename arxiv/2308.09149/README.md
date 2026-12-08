@@ -6,7 +6,7 @@
 - **Title**: *On the tower factorization of integers*
 - **Journal**: *The American Mathematical Monthly* **131** (2024), no. 6, 511–518
 - **arXiv**: [`arXiv:2308.09149v1`](https://arxiv.org/abs/2308.09149)
-- **Lean umbrella**: `Papers.arxiv_2308_09149` (`Papers/arxiv_2308_09149.lean`)
+- **Lean umbrella**: `Papers.arxiv_2308_09149` (`Papers/arxiv_2308_09149/`)
 - **Axioms**: Standard Lean axioms only (`propext`, `Classical.choice`, `Quot.sound`).
 
 ## Scope
@@ -68,4 +68,4 @@ This formalization covers all definitions, examples, lemmas, and theorems in Sec
 - **Copyright**: Copyright © 2023 Jean-Marie De Koninck and William Verreault, retained under CC BY 4.0
 - **Source**: <https://arxiv.org/abs/2308.09149> (`arXiv:2308.09149v1`; published in *Amer. Math. Monthly* **131** (2024), no. 6, 511–518)
 - **License**: Creative Commons Attribution 4.0 International (<https://creativecommons.org/licenses/by/4.0/>; full legal code at <https://creativecommons.org/licenses/by/4.0/legalcode>), provided without warranties (Section 5 of CC BY 4.0).
-- **Adaptation notice**: The Lean 4 files in `Papers/arxiv_2308_09149.lean` and `Papers/arxiv_2308_09149/` together with `README.md` are an AI-generated Lean 4 formalization adapted from the source preprint. No endorsement by the original authors is implied.
+- **Adaptation notice**: The Lean 4 files in `Papers/arxiv_2308_09149/` and `Papers/arxiv_2308_09149/` together with `README.md` are an AI-generated Lean 4 formalization adapted from the source preprint. No endorsement by the original authors is implied.

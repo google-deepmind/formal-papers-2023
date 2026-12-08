@@ -37,4 +37,4 @@ Non-vacuity of the joint standing hypotheses and main theorem is verified explic
 | `Papers/arxiv-2302.13366/Necessity.lean` | Section 2: Theorem 2.1 (necessity, Cases 1 & 2) | `exists_memNeumannHarmonicSpace_manifoldRelCapacity_lt_top_of_isDirichletPLaplaceSolution` |
 | `Papers/arxiv-2302.13366/Sufficiency.lean` | Section 2: Theorem 2.1 (sufficiency) | `exists_isDirichletPLaplaceSolution_of_memNeumannHarmonicSpace_manifoldRelCapacity_lt_top` |
 | `Papers/arxiv-2302.13366/MainResult.lean` | Section 2: Theorem 2.1 & intended-domain witness | `exists_isDirichletPLaplaceSolution_iff`, `exists_isDirichletPLaplaceSolution_flatClosedBall` |
-| `Papers/arxiv-2302.13366.lean` | Umbrella export | Re-exports all modules above |
+| `Papers/arxiv_2302_13366/` | Umbrella export | Re-exports all modules above |

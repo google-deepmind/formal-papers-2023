@@ -7,7 +7,7 @@ Lean 4 formalization of:
 - **Authors**: Philipp Grohs, Lukas Liehr, Martin Rathmair
 - **Title**: *Phase retrieval in Fock space and perturbation of Liouville sets*
 - **Preprint / Publication**: `arXiv:2308.00385` (dated `2025-03-06`), *Revista Matemática Iberoamericana*, DOI: https://doi.org/10.4171/rmi/1517
-- **Umbrella Module**: `Papers/arxiv-2308.00385.lean` (`namespace Papers.arxiv_2308_00385`)
+- **Umbrella Module**: `Papers/arxiv_2308_00385/` (`namespace Papers.arxiv_2308_00385`)
 
 ## Scope
 
@@ -19,7 +19,7 @@ All declarations depend only on **standard Lean axioms** (`propext`, `Classical.
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv-2308.00385.lean` | Umbrella module re-exporting all 17 modules of the formalization. |
+| `Papers/arxiv_2308_00385/` | Umbrella module re-exporting all 17 modules of the formalization. |
 | `Papers/arxiv-2308.00385/Defs.lean` | Definitions and basic API: Fock/Gabor phase retrieval (`IsFockPhaseRetrievalSet`, `IsGaborPhaseRetrievalSet`), Liouville and $1/2$-, $1/4$-Liouville sets, uniform distribution (`IsUniformlyDistributed`), $f$-closeness and uniform closeness (`IsFClose`, `IsDeltaUniformlyClose`, `IsUniformlyClose`), triangle angles (`triVertexAngle`, `triMiddleAngle`), noncollinearity and `IsAngleCondition`, symmetry classes (`realL2`, `evenL2`, `evenRealL2`, `symEven`, `symConj`, `symEvenConj`, `reflectionInvariantLattices`), `fockKernelDist`, `dirDeriv`. |
 | `Papers/arxiv-2308.00385/SquareWeierstrass.lean` | Normalized square-lattice Weierstrass sigma product (`weierstrassSquareProdN`), uniform convergence on compacta, lattice periodicity, and distance lower bounds (`main.tex:487-495`). |
 | `Papers/arxiv-2308.00385/SeipGenerating.lean` | Reindexed Seip generating function (`reindexedSeq`, `seipGeneratingFun`), growth estimates, and node derivative lower bound `exists_deriv_lowerBound_seipGeneratingFun` (`main.tex:492-507`). |

@@ -25,7 +25,7 @@ This package formalizes the paper's complete theory of centralizers $\mathcal{Z}
 
 ## Module Architecture
 
-The umbrella module `Papers/arxiv_2311_04134.lean` re-exports all 27 modules under `Papers/arxiv_2311_04134/`:
+The umbrella module `Papers/arxiv_2311_04134/` re-exports all 27 modules under `Papers/arxiv_2311_04134/`:
 
 1. `ExponentialIntertwining.lean` — Planar domains ($\mathbb{D}$, $\mathbb{D}\setminus\{0\}$, $\mathbb{H}$, $-\mathbb{H}$, horizontal strips), $w \mapsto e^{2\pi i w}$, and Appendix Lemma `Lem:intertwining-exp` (I–III).
 2. `FunctionSpaces.lean` — `HolMap`, `HolSelfMap`, `UnivalentMap`, `UnivalentSelfMap`, compact-open / locally uniform topology, Montel compactness, automorphisms, and `zpowAut`.

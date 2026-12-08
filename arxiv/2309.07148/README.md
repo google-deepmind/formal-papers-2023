@@ -42,7 +42,7 @@ The main results of Daniel Cao Labora, *"An extension of the Cartwright-McMullen
 
 ## Scope
 
-This directory provides a complete, `sorry`-free Lean 4 formalization of `arXiv:2309.07148v1` (`StieltjesInterpolation.tex`, compiled lines 1–230) inside `namespace Papers.arxiv_2309_07148`, exported via `Papers/arxiv-2309.07148.lean`.
+This directory provides a complete, `sorry`-free Lean 4 formalization of `arXiv:2309.07148v1` (`StieltjesInterpolation.tex`, compiled lines 1–230) inside `namespace Papers.arxiv_2309_07148`, exported via `Papers/arxiv_2309_07148/`.
 
 Every definition, proposition, lemma, remark, theorem, and proof argument in the compiled paper — including both the $L^p[a, b]$ ($1 \le p \le \infty$) development and the Section 1 continuous-function space $\mathcal{C}([a, b])$ analogues — is proved unconditionally under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with **zero megatheorems** and zero unproved external hypotheses.
 

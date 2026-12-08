@@ -33,7 +33,7 @@ The compiled `v2` source `{main.tex,sect_1.tex,sect_2.tex}` already fixes or omi
 - **Source**: https://arxiv.org/abs/2312.04439v2 (`arXiv:2312.04439v2`); DOI: https://doi.org/10.1016/j.jcta.2024.105961; Journal of Combinatorial Theory, Series A 209 (2025), #105961
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv-2312.04439.lean`, `Papers/arxiv-2312.04439/*.lean`) and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2312_04439/`, `Papers/arxiv-2312.04439/*.lean`) and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 
@@ -50,7 +50,7 @@ Supporting reusable library modules used:
 - `PaperLib.Combinatorics.Additive.NathansonStructure` (Nathanson's Fundamental Theorem of Additive Combinatorics and asymptotic sumset stabilization)
 - `PaperLib.Combinatorics.Additive.BoxingDimension` (`Set.boxingDim`, `Finset.boxingDim`, `Set.IsWellSeparated`, unique ordered interval decompositions)
 
-Paper modules exported by `Papers/arxiv-2312.04439.lean` (all declarations in `namespace Papers.arxiv_2312_04439`):
+Paper modules exported by `Papers/arxiv_2312_04439/` (all declarations in `namespace Papers.arxiv_2312_04439`):
 
 | Module | Source Location | Key Declarations |
 |:--- |:--- |:--- |

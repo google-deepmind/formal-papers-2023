@@ -178,7 +178,7 @@ theorem errata_lemma2_palindromic_degeneracy (c U : ℝ) :
 
 ## Scope & Canonical Mathematical Objects
 
-All formalizations are placed inside `namespace Papers.arxiv_2307_01059` (`Papers/arxiv_2307_01059.lean` and its five submodules) on canonical `Mathlib`, `TauCeti`, and `PaperLib` carriers:
+All formalizations are placed inside `namespace Papers.arxiv_2307_01059` (`Papers/arxiv_2307_01059/` and its five submodules) on canonical `Mathlib`, `TauCeti`, and `PaperLib` carriers:
 
 - Finite-dimensional $D$-dimensional lattices live in `EuclideanSpace ℝ (Fin D)`.
 - Quantum density matrices use `Matrix.IsDensityMatrix` (`PaperLib.InformationTheory.QuantumEntropy.Gibbs`).

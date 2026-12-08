@@ -12,7 +12,7 @@ This formalization covers all mathematical problem definitions, Constraint Progr
 
 ## Module Map
 
-- **`Papers/arxiv_2307_03523.lean`**: Root umbrella module re-exporting all formalization modules below.
+- **`Papers/arxiv_2307_03523/`**: Root umbrella module re-exporting all formalization modules below.
 - **`Papers/arxiv_2307_03523/Defs.lean`** (Sections 1, 2.1, 3.1; Figure 1):
   - `Papers.arxiv_2307_03523.ProblemInstance`, `droneEligible`, `IsSingleTruck`, `IsDroneNode`, `droneNodes`: problem data for PDSVRP-c and its single-truck specialization PDSTSP-c ($s = 1$).
   - `Papers.arxiv_2307_03523.truckRouteDuration`, `Schedule`, `Schedule.makespan`: closed truck tour durations and combinatorial truck-and-collective-drone schedules with makespan $\alpha$.

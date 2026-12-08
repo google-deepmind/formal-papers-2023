@@ -64,7 +64,7 @@ sequence `Real.egyptianGreedyRem θ : ℕ → ℝ` matches $e_m$ directly:
 
 ### Paper Modules (`Papers/arxiv_2306_12564/`)
 
-- `Papers/arxiv_2306_12564.lean`:
+- `Papers/arxiv_2306_12564/`:
   Public umbrella re-exporting all six modules below.
 - `Papers/arxiv_2306_12564/Defs.lean`:
   Core definitions `upsilon`, `upsilonNonneg`, `bestNumDenom`, `phi`, `minIntInvStep`, and

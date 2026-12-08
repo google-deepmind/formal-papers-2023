@@ -42,7 +42,7 @@ Formalization in Lean 4 of Layth Al-Hellawi, Rachael Alvir, Barbara F. Csima, an
 
 ## Module Map
 
-- [`../arxiv-2309.01844.lean`](Papers/arxiv_2309_01844/): root module importing all 16 leaf modules.
+- [`Papers/arxiv_2309_01844/`](Papers/arxiv_2309_01844/): root module importing all 16 leaf modules.
 - [`Defs.lean`](Papers/arxiv_2309_01844/Defs.lean): acceptable Gödel numbering `evalCode`, s-m-n combinators, `pfunOracle`/`funOracle`, $\mathbf{0}'$-decision and selectors, and computable sets `compSet`.
 - [`NumberedGroups.lean`](Papers/arxiv_2309_01844/NumberedGroups.lean): numbered computable abelian groups `CompGroup`, computable subgroups `compSubgroup`, restriction, isomorphism indices `IsGroupIsoIndex`, and uniform numbering constructors.
 - [`WalkerAlgebra.lean`](Papers/arxiv_2309_01844/WalkerAlgebra.lean): classical Walker Cancellation Theorem, Lemma 2.2 counterexample and torsion-free repair, Cohn's prime-power common-complement exchange, Claim 2.5.1 matrix criterion, and internal direct-sum assembly.

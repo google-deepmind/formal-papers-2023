@@ -28,7 +28,7 @@ Lean 4 (`v4.36.0`, module system) formalization of Miklós Bóna, Ovidiu Costin,
 
 | Module | Contents |
 | :--- | :--- |
-| [Papers/arxiv_2312_01190.lean](Papers/arxiv_2312_01190/) | Public umbrella exporting all ten modules below |
+| [Papers/arxiv_2312_01190/](Papers/arxiv_2312_01190/) | Public umbrella exporting all ten modules below |
 | [GenFun.lean](Papers/arxiv_2312_01190/GenFun.lean) | Series $H(z)$, `H_sq_eq_besselI_zero`, saddle-point parameters `x1Opt`/`x2Opt`, Stirling bounds, `log_log_asymptotic` |
 | [Defs.lean](Papers/arxiv_2312_01190/Defs.lean) | Canonical `SimpleGraph.IsTree.outDegreeCounts` twin definitions (`IsTwinPair`), Stanley `MCount`, `twinCount`, `expectedTwins`, `expectedTwins_eq_formula` |
 | [BesselBound.lean](Papers/arxiv_2312_01190/BesselBound.lean) | Laplace integral `GLaplace`, contour-shifted right-half-plane decay, Lemma 1 (`lemma_one`) |

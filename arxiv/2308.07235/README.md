@@ -23,7 +23,7 @@ This formalization covers all mathematical definitions, claims, upper bounds, re
 
 ## Module Structure
 
-All declarations live in `namespace Papers.arxiv_2308_07235` and are re-exported by `Papers/arxiv_2308_07235.lean`.
+All declarations live in `namespace Papers.arxiv_2308_07235` under `Papers/arxiv_2308_07235/`.
 
 | Module | Source section (`main.tex`) | Main contents |
 | :--- | :--- | :--- |

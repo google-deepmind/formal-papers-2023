@@ -76,7 +76,7 @@ definitions (with no duplicated carriers):
 
 ## Module Overview
 
-- `Papers/arxiv_2307_00853.lean` — Public umbrella re-exporting all 26 submodules.
+- `Papers/arxiv_2307_00853/` — Public umbrella re-exporting all 26 submodules.
 - `Defs.lean` — Segments, `orient`, `ProperCross`, `SegCross`, `IsLine`, `LineCrossSeg`,
   `linePotential`, `LineSeparates`, `SegSeparates`, `IsValidMultigraph`, `IsMatching`,
   `CrossingFree`, `IsUncrossable`, `IsFlipOutcome`, `FlipStep`, `Reachable{RI,R,I}`,

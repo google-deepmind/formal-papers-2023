@@ -84,7 +84,7 @@ This formalization covers all sections, propositions, lemmas, theorems, corollar
 
 | Source Location (`arXiv:2309.13284v1`) | Lean Module | Key Declarations |
 | --- | --- | --- |
-| Root export | `Papers/arxiv_2309_13284.lean` | Public re-export of all paper modules |
+| Root export | `Papers/arxiv_2309_13284/` | Public re-export of all paper modules |
 | Section 2 (Proposition 2.1–Theorem 2.1) | `Papers/arxiv_2309_13284/Reduced.lean` | `dimfinite`, `oellermann_strongMetricDim`, `gallai_theorem`, `piIdealComplement`, `lemma2g_vertex`, `lemma2g_adj`, `cor1_iso`, `dimprod2`, `dimprod22` |
 | Section 3, Part 1 (Remark 3.1–Theorem 3.1) | `Papers/arxiv_2309_13284/NonReduced.lean` | `sameSupport`, `zeroCompCount`, `dimprod4_*`, `dimprod5`, `dimprod5_iso`, `dimprod5_connected`, `dimprod6`, `isomorphism3` |
 | Section 3, Part 2 support | `Papers/arxiv_2309_13284/MixedProductSupport.lean` | `mixedLeftComp`, `mixedRightComp`, `mixedSameSupport`, `mixedZeroCompCount`, `mixedNonZeroCompSubgraph`, `piComp`, `piSameSupport`, `piZeroCount`, `piNonZeroCompSubgraph`, `piNonZeroCompSubgraph_connected`, `piNonZeroCompSubgraph_indepNum` |

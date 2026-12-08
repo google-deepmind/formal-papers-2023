@@ -32,7 +32,7 @@ Every definition, identity, lemma, proposition, theorem, corollary, and concludi
 
 ## Module Map
 
-- [`Papers/arxiv_2306_13638.lean`](Papers/arxiv_2306_13638/) — root export module importing all four submodules.
+- [`Papers/arxiv_2306_13638/`](Papers/arxiv_2306_13638/) — root export module importing all four submodules.
 - [`Basic.lean`](Papers/arxiv_2306_13638/Basic.lean) — Binet formulas, fundamental Lucas identities (Theorem 2.1, parts (1)–(3)), strong divisibility (`gcd_lucasU`), parity-split congruences (Lemma 3.1, Eqs. (1)–(2); Lemma 3.2, Eqs. (3)–(5)), parity-bit congruences (Corollary 3.3, Eqs. (6)–(7)), the law of repetition, and the shifted congruence modulo `U_k`.
 - [`Congruences.lean`](Papers/arxiv_2306_13638/Congruences.lean) — general quotient congruence modulo `U_n` (Theorem 4.1) and specializations to Fibonacci and Mersenne sequences (Theorem 4.2, Eqs. (19)–(22)).
 - [`CarmichaelAndLegendre.lean`](Papers/arxiv_2306_13638/CarmichaelAndLegendre.lean) — Carmichael's primitive prime divisor theorem for real Lucas sequences (Theorem 4.4), the sign-symmetric `n = 12` counterexample, and Legendre-index divisibility `p ∣ F_{p - (5/p)}` with the primitive divisor lower bound `n - 1 ≤ p` (Theorem 4.5).

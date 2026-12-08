@@ -50,7 +50,7 @@ The empirical sections of `arXiv:2305.01281v1` (Sections 4–5 and Appendices C�
 
 | Module / File | Paper Correspondence | Key Formalized Declarations |
 |---|---|---|
-| `Papers/arxiv_2305_01281.lean` | Paper root | Re-exports all eight formalization modules below |
+| `Papers/arxiv_2305_01281/` | Paper root | Re-exports all eight formalization modules below |
 | `Papers/arxiv_2305_01281/Basic.lean` | Section 2, Eqs. (1)–(2) | `targetRisk`, `sourceRisk`, `regressionFn`, `targetRegressionFn`, `sourceRegressionFn`, `HasCovariateShift`, `HasBoundedDensityRatio`, `HasBoundedLabels`, `targetRisk_sub_eq_integral_sq`, `targetRisk_sub_eq_iw_integral_sq` |
 | `Papers/arxiv_2305_01281/LeastSquares.lean` | Section 2, Algorithm 1, Eq. (3); Appendix A, Lemma 4 | `empGramMatrix`, `empRhsVector`, `iwaWeights`, `iwaAggregation`, `popGramMatrix`, `popRhsVector`, `idealWeights`, `idealAggregation`, `hasDerivAt_l2SqError_update`, `least_squares_sol`, `least_squares_sol_unique`, `targetRisk_opt_le_binary`, `targetRisk_opt_le_model`, `binary_inf_targetRisk_le_model_inf` |
 | `Papers/arxiv_2305_01281/RKHSModel.lean` | Appendix A, Hypothesis 1, Eqs. (5)–(11) & (16) | `IsRKHSModelSpace`, `pointwiseOp`, `pointwiseHSOp`, `popCovOp`, `popCovHSOp`, `popRhsElem`, `empTargetCovOp`, `empIwCovOp`, `empIwRhsElem`, `IsRKHSModelSpace.pointwiseOp_norm_chain`, `IsRKHSModelSpace.popCovOp_norm_chain`, `IsRKHSModelSpace.targetRisk_sub_eq_norm_sqrt_popCovOp_sq`, `IsRKHSModelSpace.popCovOp_apply_eq_popRhsElem`, `empGramMatrix_eq_inner_empTargetCovOp`, `empRhsVector_eq_inner_empIwRhsElem`, `IsRKHSModelSpace.popGramMatrix_eq_inner_sqrt`, `IsRKHSModelSpace.popRhsVector_eq_inner_sqrt` |

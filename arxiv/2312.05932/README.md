@@ -60,7 +60,7 @@ This directory contains a Lean 4 (`v4.36.0`, `module` system) formalization of Z
 | §§2.1.1–2.1.3 (`eq:Moments`, `eq:ziqMean`, `eq:ziqVar`, `eq:CLTSn`, `eq:Approx1BoxVersion`) | Raw moments $(\alpha q + 1)^{-1}$, mean, variance, Strong Law of Large Numbers, general i.i.d. CLT, and uniform/pointwise convergence of Approximation 1 (`normalApproxFormula`) | [`Moments.lean`](Papers/arxiv_2312_05932/Moments.lean) |
 | §§2.2.1–2.2.2 (`eq:CumulantSubstep`, `eq:ThirdCumulant`, `eq:Approx2BoxVersion`), §4.3 | Exponential integrability, cumulants $\kappa_1, \kappa_2, \kappa_3$, Cramér's condition for $z_i^q$ ($q > 0$), uniform and pointwise $o(d^{-1/2})$ Edgeworth expansion (`improvedNormalApprox`), and exact reduction at $q = 1$ | [`EdgeworthApprox.lean`](Papers/arxiv_2312_05932/EdgeworthApprox.lean) |
 | §§3, 4.1–4.2, 4.4, §2.2.2 formalization notes | Euclidean ball volume comparisons, heuristic CLT divergence at $r = \sqrt{d/3}$ and fixed $r > 0$, tail negativity witnesses & asymptotics, clamping/absolute-value stability, saturation threshold $r \ge d^{1/q}$, $q = 1/2$ behavior, and disproofs/repairs for §2.2.2 lines 309 and 314 | [`RegimesAndErrata.lean`](Papers/arxiv_2312_05932/RegimesAndErrata.lean) |
-| Umbrella | Public re-export of all four modules | [`../arxiv-2312.05932.lean`](Papers/arxiv_2312_05932/) |
+| Umbrella | Public re-export of all four modules | [`Papers/arxiv_2312_05932/`](Papers/arxiv_2312_05932/) |
 
 ## Verification
 

@@ -10,7 +10,7 @@
 - **Copyright**: Copyright © 2018, 2023 Pavel S. Gevorgyan, retained under the Creative Commons Attribution 4.0 International license.
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`, https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The source work is provided "as-is" without warranties or conditions of any kind, as set forth in Section 5 of CC BY 4.0.
-- **Modifications**: The Lean 4 modules in `Papers/arxiv-2307.16539/`, the umbrella file `Papers/arxiv-2307.16539.lean`, and the companion documentation `README.md` are an AI-generated formalization adapted from the source preprint `arXiv:2307.16539v1`; no endorsement by the original author is implied.
+- **Modifications**: The Lean 4 modules in `Papers/arxiv-2307.16539/`, the umbrella file `Papers/arxiv_2307_16539/`, and the companion documentation `README.md` are an AI-generated formalization adapted from the source preprint `arXiv:2307.16539v1`; no endorsement by the original author is implied.
 
 ## Mathematical Scope
 

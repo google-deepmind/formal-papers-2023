@@ -71,7 +71,7 @@ This Lean 4 development formalizes the mathematical model, fixed-point bounding 
 
 ## Module Map
 
-Root import: `Papers.arxiv_2307_12277` (`Papers/arxiv_2307_12277.lean`).
+Root import: `Papers.arxiv_2307_12277` (`Papers/arxiv_2307_12277/`).
 
 | Module | Contents | Source Anchor |
 |:--- |:--- |:--- |

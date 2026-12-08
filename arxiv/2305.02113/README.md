@@ -72,7 +72,7 @@ Every definition, lemma, proposition, theorem, corollary, and proof in `template
 
 ## Module Map
 
-- [`Papers/arxiv_2305_02113.lean`](Papers/arxiv_2305_02113/): Root umbrella re-exporting all modules of the paper.
+- [`Papers/arxiv_2305_02113/`](Papers/arxiv_2305_02113/): Root umbrella re-exporting all modules of the paper.
 - [`MetricPolytope.lean`](Papers/arxiv_2305_02113/MetricPolytope.lean): Metric cone, metric polytope, cut metrics as vertices, cut polytope, facets, and $S_n$-action.
 - [`OuterEllipsoid.lean`](Papers/arxiv_2305_02113/OuterEllipsoid.lean): Fact 1.1, John's outer contact characterization (Theorem 2.1), and outer Löwner–John ball of $\mathcal{M}_n$ (Theorem 1.2).
 - [`InnerObjective.lean`](Papers/arxiv_2305_02113/InnerObjective.lean): Eigenvalue forms, facet quadratic forms, log-determinant objective, and unmodified unboundedness counterexample.

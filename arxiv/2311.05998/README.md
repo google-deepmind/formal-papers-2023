@@ -60,7 +60,7 @@ All references below refer to `main.tex` (`arXiv:2311.05998v1`, source license r
 
 | Module | Paper Coverage | Main Contents |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2311_05998.lean` | Root export | Public re-export of the paper formalization modules |
+| `Papers/arxiv_2311_05998/` | Root export | Public re-export of the paper formalization modules |
 | `Papers/arxiv_2311_05998/Defs.lean` | Sections 2–6, Figs. 1 & 4 | Parity operator, quasiperiodic conditions, Helmholtz operator, surface impedances (using `ConservationLaw.leftLimit`/`rightLimit`), bulk index, Floquet inner product, Berry connection, Zak phase, segment/flux/cell transfer matrices, Drude permittivity, layered and five-particle unit cells |
 | `Papers/arxiv_2311_05998/MirrorSymmetry.lean` | Sections 3.1–3.3, App. B | Interface impedance gluing (Lemma 3.3), dispersion frequency monotonicity (Lemma 3.4), parity intertwining and band-edge commutation (Lemmas 3.5–3.8), edge boundary vanishing under same parity, and non-degenerate band-edge counterexample to Lemma 3.9 |
 | `Papers/arxiv_2311_05998/InterfaceExistence.lean` | Sections 3.4–3.5, App. A.1 | Bulk index (`±1`), band-edge surface impedance limits (Lemma 3.11), strict frequency decrease of surface impedances via Wronskian integration (Theorem 3.12) for classical and piecewise-`C¹` flux systems, and band-gap sign/IVT helpers |

@@ -25,7 +25,7 @@ topological equivalence via Whitney $C^\infty$ diffeomorphism approximation; see
 
 ## Module Map
 
-- [`Papers/arxiv_2310_09936.lean`](Papers/arxiv_2310_09936/): root export module exporting the
+- [`Papers/arxiv_2310_09936/`](Papers/arxiv_2310_09936/): root export module exporting the
   core definitions, Sections 2--3, counterexamples, and headline Theorems 3.6, 4.2, and 5.2.
 - [`Defs.lean`](Papers/arxiv_2310_09936/Defs.lean): Euclidean state space `Vec n := EuclideanSpace ℝ (Fin n)`, continuous
   linear operators `LinOp n`, transition matrix `IsTransitionMatrix`, uniform bound (2.3)

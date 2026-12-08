@@ -85,5 +85,5 @@ The notes below record mathematical discrepancies identified in the compiled LaT
 - **Copyright**: Copyright © 2023 Vyacheslav Yu. Shaprynskiǐ (retained under CC BY 4.0)
 - **License**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: Provided without warranties as set forth in Section 5 of CC BY 4.0.
-- **Modification Notice**: The Lean 4 files in `Papers/arxiv-2305.17466/` and `Papers/arxiv-2305.17466.lean`, together with `README.md`, constitute an AI-generated formalization adapted from `arXiv:2305.17466`.
+- **Modification Notice**: The Lean 4 files in `Papers/arxiv-2305.17466/` and `Papers/arxiv_2305_17466/`, together with `README.md`, constitute an AI-generated formalization adapted from `arXiv:2305.17466`.
 - **Non-Endorsement**: No endorsement by the original author is implied.

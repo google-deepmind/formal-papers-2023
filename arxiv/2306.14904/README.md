@@ -20,7 +20,7 @@ All definitions and theorems live in `namespace Papers.arxiv_2306_14904`, buildi
 
 | Module | Summary |
 | :--- | :--- |
-| `Papers/arxiv_2306_14904.lean` | Public umbrella re-exporting all modules of the formalization. |
+| `Papers/arxiv_2306_14904/` | Public umbrella re-exporting all modules of the formalization. |
 | `Papers/arxiv_2306_14904/Defs.lean` | `MulTransducer b` (with `multiplier : ℕ`, carry states `Fin T.multiplier`, digits `Fin b`), `toLTS` (`Cslib.LTS`), `toDigraph` (`Digraph`), `Cslib.Automata.Transducer` instance, deterministic runs, fundamental base-`b` multiplication correctness (`translates_ofDigits_eq`), closed-loop predicates (`IsClosedWalk`, `IsClosedLoop`, `IsNonzeroReadLoop`), minimum lengths, and `canonicalCarry`. |
 | `Papers/arxiv_2306_14904/ShortestLoop.lean` | Sharp repaired Conjecture 1 (`conjecture_1_repaired`), sharp repaired Theorem 1 (`theorem_1_repaired`, `theorem_1_nonzeroRead`), sharp repaired Corollary 1 (`corollary_1_repaired`, `corollary_1_nonzeroRead`), exact `2 ≤ m < b` length-`3` characterization (`minClosedLoopLength_of_lt_base`), and complete Corollary 2 (`corollary_2_range`, `corollary_2_set_eq`, `corollary_2_card`, `corollary_2_finset_card`). |
 | `Papers/arxiv_2306_14904/Counterexamples.lean` | Real-logarithm form of repaired Corollary 1 (`nat_log_eq_floor_real_log`, `corollary_1_repaired_real_log`), compiling counterexamples under standard Lean axioms for the three literal discrepancies documented in `## Formalization Notes`, verification of the paper's worked examples (Sections 1.1, 1.2, and 3), and a joint non-vacuity witness (`nonvacuity_main_results`). |

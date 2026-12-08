@@ -14,7 +14,7 @@ by **Qian Zhang, Mingjie Shao, Qiang Li, and Ju Liu** (`arXiv:2312.07941v2`).
 - **Source**: [https://arxiv.org/abs/2312.07941](https://arxiv.org/abs/2312.07941) (`arXiv:2312.07941v2`, submitted 13 December 2023)
 - **Public-domain dedication**: [Creative Commons CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) ([legal code](https://creativecommons.org/publicdomain/zero/1.0/legalcode))
 - **Disclaimer of warranties**: Provided as-is without warranties of any kind under Section 4 of the CC0 1.0 Universal legal code.
-- **Adaptation & non-endorsement notice**: These Lean 4 modules (`Papers/arxiv_2312_07941.lean` and `Papers/arxiv_2312_07941/*.lean`) and companion documentation (`README.md`) are an AI-generated mathematical formalization adapted from `arXiv:2312.07941v2`. The original authors do not endorse this formalization.
+- **Adaptation & non-endorsement notice**: These Lean 4 modules (`Papers/arxiv_2312_07941/` and `Papers/arxiv_2312_07941/*.lean`) and companion documentation (`README.md`) are an AI-generated mathematical formalization adapted from `arXiv:2312.07941v2`. The original authors do not endorse this formalization.
 
 ---
 

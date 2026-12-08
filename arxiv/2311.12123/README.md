@@ -2,7 +2,7 @@
 
 > This formalization is of v2 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
 
-Formalization in Lean 4 of Christopher Beem, Mario Martone, Matteo Sacchi, Palash Singh, and Jake Stedman, *Simplifying the Type $A$ Argyres--Douglas Landscape* (`arXiv:2311.12123v2`), inside `namespace Papers.arxiv_2311_12123` exported via [Papers/arxiv_2311_12123.lean](Papers/arxiv_2311_12123/).
+Formalization in Lean 4 of Christopher Beem, Mario Martone, Matteo Sacchi, Palash Singh, and Jake Stedman, *Simplifying the Type $A$ Argyres--Douglas Landscape* (`arXiv:2311.12123v2`), inside `namespace Papers.arxiv_2311_12123` exported via [Papers/arxiv_2311_12123/](Papers/arxiv_2311_12123/).
 
 ## Scope & Carriers
 
@@ -13,7 +13,7 @@ Formalization in Lean 4 of Christopher Beem, Mario Martone, Matteo Sacchi, Palas
 
 ## Module Map
 
-- [Papers/arxiv_2311_12123.lean](Papers/arxiv_2311_12123/): Root export module importing all 12 submodules.
+- [Papers/arxiv_2311_12123/](Papers/arxiv_2311_12123/): Root export module importing all 12 submodules.
 - [IrregularHitchin.lean](Papers/arxiv_2311_12123/IrregularHitchin.lean): Irregular Hitchin parameter datum `IrregularHitchinDatum` (`n, m, k, b, q, p`), Type IIB quasi-homogeneous hypersurface scaling weights (`typeIEmptyWeights`, `typeIIEmptyWeights`, `typeIIEmptyBWeights`, `typeIMaximalWeights`, `typeIIMaximalWeights`), Appendix B notation dictionary (`fromCDZG`, `WangXieLabel`, `fromXieGeneral`, `fromCecottiIN`, `fromA1DN`), and concrete domain datum witnesses (`witness644`, `witness866`, `witness345`, `witness424`, `witness424_spec`).
 - [IrregularGrading.lean](Papers/arxiv_2311_12123/IrregularGrading.lean): Primitive root grading phase (`gradingPhase`), block-cycle permutation (`blockCyclePerm`, `IrregularHitchinDatum.cyclePerm`, `orderOf_cyclePerm`), inner $\mathbb{Z}/n\mathbb{Z}$-grading automorphisms of $\mathfrak{sl}_N(\mathbb{C})$ (`permConjAut`, `gradingConjAut`), graded Cartan coefficient matrices (`gradedCartanCoeff`, `gradedCartanSl`, `gradedCartanSlOfNotDvd`), eigenvalue and converse characterization theorems (`gradingConjAut_gradedCartanSl`, `exists_gradedCartanCoeff_of_mem_diagonalCartan_of_eigen`), and grading/Cartan witnesses (`witness644_spec`, `witness644Leading`, `witness644Leading_spec`, `witness866_spec`, `witness345_spec`, `witness424_unramified_traceless`).
 - [CoulombSpectrum.lean](Papers/arxiv_2311_12123/CoulombSpectrum.lean): Gaiotto pole orders `poleOrder`, partial box counts `boxesUpToCol`, Newton polygon Coulomb branch scaling-dimension multiset `coulombSpectrum` and equivalence `coulombSpectrum_eq_newtonPolygon`, rank/coupling counts, conformality consistency, and dominance monotonicity (`coulombSpectrum_le_of_dominates`).

@@ -194,11 +194,11 @@ the source while keeping every original case intact:
 - **Copyright**: Copyright © 2023–2024 Lukas Liehr (retained by the original author(s) / copyright holder(s) under CC BY 4.0).
 - **Source Paper License**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original preprint is provided under CC BY 4.0 subject to its disclaimer of warranties and limitation of liability (Section 5 of [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv-2308.05722.lean` and `Papers/arxiv-2308.05722/**/*.lean`) and accompanying `README.md` is a modified, adapted work generated autonomously by AI from the source preprint: informal definitions, lemmas, and theorems were translated into Lean 4 declarations with machine-checked proofs (and any formalization discrepancies recorded in `## Formalization Notes`). Nothing in this formalization implies endorsement by, or affiliation with, the original authors or copyright holders.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2308_05722/` and `Papers/arxiv-2308.05722/**/*.lean`) and accompanying `README.md` is a modified, adapted work generated autonomously by AI from the source preprint: informal definitions, lemmas, and theorems were translated into Lean 4 declarations with machine-checked proofs (and any formalization discrepancies recorded in `## Formalization Notes`). Nothing in this formalization implies endorsement by, or affiliation with, the original authors or copyright holders.
 
 ## Summary
 
-- **Root umbrella**: [`Papers/arxiv-2308.05722.lean`](Papers/arxiv_2308_05722/) (`module Papers.arxiv_2308_05722`, namespace `Papers.arxiv_2308_05722`).
+- **Package modules**: [`Papers/arxiv_2308_05722/`](Papers/arxiv_2308_05722/) (`module Papers.arxiv_2308_05722`, namespace `Papers.arxiv_2308_05722`).
 - **Library reuse**: built directly over `Mathlib`, `TauCeti`, and `PaperLib` modules (`PaperLib.Analysis.Gabor`, `PaperLib.Analysis.SeipSamplingInterpolation.BeurlingDensity.UniformlyDiscrete`, `PaperLib.Analysis.Complex.HardySpace.HalfPlane`, `PaperLib.Analysis.CoronaCauchyBeltrami`, `PaperLib.Analysis.LaplaceTransform.PaleyWiener`, `PaperLib.Analysis.LaplaceTransform.LerchLaplaceUniqueness`).
 - **Formalization notes**: 3 mathematical inaccuracies found and proved false in the original paper (Pólya--Szegő Blaschke theorem `thm:ps`, Laplace uniqueness criterion `cor:laplace_polya`, and causal $L^2(\mathbb{R}_+)$ Gabor phase retrieval `thm:main_laplace`); formal counterexamples and sharp amended theorems are documented in `## Formalization Notes`.
 
@@ -232,7 +232,7 @@ CausalLaplace ──▶ LaplaceBlaschke (Cayley RHP↔D, Erratum 1 / thm:ps, Err
 | [`GaborBargmann.lean`](Papers/arxiv_2308_05722/GaborBargmann.lean) | 719 | `liehrGaussian`, `gaborTransform`, symplectic Fourier identity, `bargmannTransform`, `bargmannSpace`, $\mathcal{E}(\mathbb{C}) \subseteq \mathcal{B}(L^2(\mathbb{R}))$, `lma:GBLrelation` part 1, `rot2D`, `thm:gabor_impl` |
 | [`GaborLaplace.lean`](Papers/arxiv_2308_05722/GaborLaplace.lean) | 894 | `L2Pos`, `L2Icc` & strict inclusions, `lma:GBLrelation` part 2, `thm:general_laplace`, Note 3 counterexample + four sharp `thm:main_laplace` repairs, `cor:perturb` & uniform discreteness, `L2HardyPos` transfer |
 | [`WrightPauli.lean`](Papers/arxiv_2308_05722/WrightPauli.lean) | 706 | `DoesOperatorPhaseRetrieval`, invariance under equivalences, Pauli $\{I, \mathfrak{F}\}$ counterexample, `wrightOp` & `wrightSelfAdjointOp` self-adjointness, `thm:wright`, self-adjoint Wright conjecture witness |
-| [`../arxiv-2308.05722.lean`](Papers/arxiv_2308_05722/) | — | Pure-import umbrella re-exporting all 7 modules |
+| [`Papers/arxiv_2308_05722/`](Papers/arxiv_2308_05722/) | — | Pure-import umbrella re-exporting all 7 modules |
 
 ## Source Correspondence Table
 

@@ -28,7 +28,7 @@ proved sharp `Õ((log(1/ε))²)` expected-channel-uses upper bound.
 ## Overview & Module Structure
 
 All declarations live inside `namespace Papers.arxiv_2311_10971` and are exported by
-`Papers/arxiv_2311_10971.lean`. The formalization directly reuses upstream `CslibFrontier`
+`Papers/arxiv_2311_10971/`. The formalization directly reuses upstream `CslibFrontier`
 carriers: `Cslib.Quantum.{pauliX, pauliZ, bell, IsDensityMatrix, pureState, partialTraceLeft,
 partialTraceRight}` (`CslibFrontier.Foundations.Quantum.{Pauli, Bell, DensityMatrix}`) and
 `Nat.{twoTower, logStar, le_twoTower_logStar}` (`CslibFrontier.Foundations.Data.Nat.LogStar`).

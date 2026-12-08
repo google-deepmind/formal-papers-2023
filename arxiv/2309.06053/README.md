@@ -64,7 +64,7 @@ graphical theory across:
 ## Module Structure
 
 All paper declarations live in `namespace Papers.arxiv_2309_06053` and are re-exported by the
-root module `Papers/arxiv_2309_06053.lean`:
+root module `Papers/arxiv_2309_06053/`:
 
 - `Papers/arxiv_2309_06053/Defs.lean` — path classes (Definitions 1–2, Remarks 1–2), refined
   connection and setwise separation relations (Definition 3), symmetric/sufficient/minimal

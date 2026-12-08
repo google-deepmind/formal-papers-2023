@@ -87,7 +87,7 @@ All notes below pertain strictly to the compiled text of `ParKirSch23_preprint.t
 - **Source**: [https://arxiv.org/abs/2307.15489](https://arxiv.org/abs/2307.15489) (`arXiv:2307.15489v1`, 2023-07-28 preprint; no DOI supplied).
 - **Source Paper License**: Creative Commons Attribution 4.0 International (**CC BY 4.0**), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (full legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
 - **Disclaimer of Warranties**: The original preprint and this adapted formalization are provided as-is without warranties of any kind (see Section 5 of CC BY 4.0 at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: This Lean 4 library (`Papers/arxiv-2307.15489.lean` and `Papers/arxiv-2307.15489/*.lean`) together with `README.md` is an AI-generated formalization adapted from the `arXiv:2307.15489v1` preprint, translating its definitions, theorems, and proofs into Lean 4 (including repaired statements and counterexamples documented in `## Formalization Notes`). No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: This Lean 4 library (`Papers/arxiv_2307_15489/` and `Papers/arxiv-2307.15489/*.lean`) together with `README.md` is an AI-generated formalization adapted from the `arXiv:2307.15489v1` preprint, translating its definitions, theorems, and proofs into Lean 4 (including repaired statements and counterexamples documented in `## Formalization Notes`). No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 
@@ -98,7 +98,7 @@ All notes below pertain strictly to the compiled text of `ParKirSch23_preprint.t
 
 | Module | Topic |
 |:--- |:--- |
-| [Papers/arxiv-2307.15489.lean](Papers/arxiv_2307_15489/) | Umbrella module re-exporting the entire formalization |
+| [Papers/arxiv_2307_15489/](Papers/arxiv_2307_15489/) | Umbrella module re-exporting the entire formalization |
 | [ContinuousScaleSpace.lean](Papers/arxiv_2307_15489/ContinuousScaleSpace.lean) | Continuous tubes, 2D Gaussian scale-space (`K_{t/2} ⋆ f`, classical & `L²` Neumann PDE), differential invariants, extended-real/Bochner energies, and parabolic scale invariance |
 | [PrototypicalBlob.lean](Papers/arxiv_2307_15489/PrototypicalBlob.lean) | Prototypical 2D Gaussian blob, normalized vs unnormalized Laplacian global/local extremality, and `ex:prototypical_blob` counterexamples |
 | [BayesianTubes.lean](Papers/arxiv_2307_15489/BayesianTubes.lean) | Posterior scale-space pushforward kernel, linear-Gaussian deconvolution, posterior-density sample sorting, minimal-volume MCMC spanned tubes, and bisection credibility |

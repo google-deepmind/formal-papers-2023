@@ -119,7 +119,7 @@ This formalization covers all definitions, theorems, proof arguments, remarks, a
 
 | Module | Contents |
 |:--- |:--- |
-| [Papers/arxiv_2301_00107.lean](Papers/arxiv_2301_00107/) | Umbrella module re-exporting all three submodules |
+| [Papers/arxiv_2301_00107/](Papers/arxiv_2301_00107/) | Umbrella module re-exporting all three submodules |
 | [IrreducibilityCriterion.lean](Papers/arxiv_2301_00107/IrreducibilityCriterion.lean) | Root bound, factor bound, main theorem, Theorem A, `coeffRatioMax`, Theorem B |
 | [FamilyExamples.lean](Papers/arxiv_2301_00107/FamilyExamples.lean) | Polynomial families and irreducibility proofs for Examples 1, 2, and 4 |
 | [NumericalExample.lean](Papers/arxiv_2301_00107/NumericalExample.lean) | Example 3 polynomial, Pocklington primality, and minimality proofs for $n = 9, 28$ |

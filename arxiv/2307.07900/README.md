@@ -238,7 +238,7 @@ lemma, proposition, theorem, corollary, and concrete example in *Fragmenting any
 a Signed Tiling* (`arXiv:2307.07900`), proved entirely under standard Lean axioms (`propext`,
 `Classical.choice`, `Quot.sound`) with no external axioms or unproven hypotheses. All declarations
 reside in `namespace Papers.arxiv_2307_07900` and are re-exported from
-`Papers/arxiv_2307_07900.lean`.
+`Papers/arxiv_2307_07900/`.
 
 ### Main Formalized Results
 
@@ -282,7 +282,7 @@ witness in `Errata.lean`.
 
 | Module | Source Sections | Key Formalized Results |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2307_07900.lean` | Umbrella | Re-exports all 12 modules below. |
+| `Papers/arxiv_2307_07900/` | Umbrella | Re-exports all 12 modules below. |
 | `Papers/arxiv_2307_07900/Defs.lean` | §§2, 3.1–3.2 | Half-open parallelepipeds/zonotopes, `IsGenericDirection`, Lemmas 2.2, 2.3, 2.5, `fragmentMatrix`, `tile`, `signedTileCount`, `exists_isGenericDirection`. |
 | `Papers/arxiv_2307_07900/AverageWeight.lean` | §4 | Lemmas 4.1, 4.2, Theorem 4.3, Corollary 4.4. |
 | `Papers/arxiv_2307_07900/Facets.lean` | §§5.1–5.2 | `FacetIndex`, `facetSet`, `tildeFacet`, Lemmas 5.4, 5.5, 5.6, Proposition 5.8, Corollary 5.9, Proposition 5.10. |

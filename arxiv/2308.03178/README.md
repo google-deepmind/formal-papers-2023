@@ -16,7 +16,7 @@ Lean 4 formalization of Denys Slobodianiuk, *The set of limits of Riemann integr
 
 ## Module Map
 
-- [Papers/arxiv_2308_03178.lean](Papers/arxiv_2308_03178/): Root export module for `Papers.arxiv_2308_03178`.
+- [Papers/arxiv_2308_03178/](Papers/arxiv_2308_03178/): Root export module for `Papers.arxiv_2308_03178`.
 - [Defs.lean](Papers/arxiv_2308_03178/Defs.lean): Section 1 definitions (`IsNonemptyValued`, `IsBoundedMultifunction`, `multiNormBound`, `IsCompactValued`, `IsConvexValued`, `convMultifunction`, `multiSum`, `multiLimitSet`), singleton correspondence (`multiLimitSet_singleton`), Minkowski-hull commutation (`convexHull_multiSum`), Hausdorff limit lemmas, and linear-isometry invariance.
 - [ConvexHullInvariance.lean](Papers/arxiv_2308_03178/ConvexHullInvariance.lean): Section 2 results — Kadets nontrivial-infratype theorem (`theorem 1`), Shevchenko quantitative estimate (`shevchenko_hausdorffDist_multiSum_le`), `I(F) = I(conv F)` equivalence (`infratype equivalence`) and non-B-convex necessity converse (`forall_multiLimitSet_conv_eq_iff_hasNontrivialInfratype`), compact-valued invariance via the approximation property (`Compact with approx`, `Isometric approx embedding`, `compact`), and `theorem 4` (`multiLimitSet_subset_conv_iff_forall_convex`).
 - [KadetsExample.lean](Papers/arxiv_2308_03178/KadetsExample.lean): Section 2.2 $L_1[0, 1]$ counterexample (`kadets_prime_branch_collision` and repaired dyadic `kadetsDyadicF` proving `kadetsE 0 1 ∈ multiLimitSet kadetsDyadicF` and `¬ Convex ℝ (kadetsE 0 1)`).

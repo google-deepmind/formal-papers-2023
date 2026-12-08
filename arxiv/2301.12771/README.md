@@ -157,4 +157,4 @@ Over an algebraically closed field $k$ of characteristic zero, the paper investi
 | Sec. 2.5.1 part 2 (1639–1672) | `Papers/arxiv_2301_12771/LargeAntichains.lean` | Maximal classes below $\Sigma_1$ and the large antichain theorem (Theorem 47: `exists_large_antichain_sigmaGeTwo`) |
 | Sec. 3.0 (1674–1768) | `Papers/arxiv_2301_12771/InfiniteSets.lean` | Incomparability with finite/cofinite sets, $2^{|k|}$ maximal classes in $\Sigma_{|k|} \cap \check{\Sigma}_{|k|}$ (Theorem 48), and Baire category theorems on $\mathcal{P}(k)$ (Theorem 49, Proposition 50) |
 | Sec. 3.1 (1769–1826) | `Papers/arxiv_2301_12771/ComplexSubfield.lean` | Density in $\mathbb{C}$, boundedness invariance, order-embedded $\mathbb{Z}$-chain (Proposition 51), and non-linear bireducibility of infinite/coinfinite sets (Section 3.1) |
-| Umbrella | `Papers/arxiv_2301_12771.lean` | Re-exports all 16 leaf modules under `namespace Papers.arxiv_2301_12771` |
+| Umbrella | `Papers/arxiv_2301_12771/` | Re-exports all 16 leaf modules under `namespace Papers.arxiv_2301_12771` |

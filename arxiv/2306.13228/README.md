@@ -52,7 +52,7 @@ Notes on specific items:
 
 ## Module Map
 
-Root entry point: [Papers/arxiv_2306_13228.lean](Papers/arxiv_2306_13228/).
+Root entry point: [Papers/arxiv_2306_13228/](Papers/arxiv_2306_13228/).
 
 | Module | Contents & Paper Correspondence |
 |:--- |:--- |

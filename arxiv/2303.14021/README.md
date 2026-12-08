@@ -160,7 +160,7 @@ Reusable paper-independent variational-analysis background is placed in:
   `PaperLib/Optimization/VariationalAnalysis/ProximalCalculus.lean`: `halfInfDistSq`, Fréchet
   gradient of half squared distance to closed convex sets, `proximalOp`, and `proximalOp_norm`.
 
-Paper-specific modules (exported via `Papers/arxiv_2303_14021.lean`):
+Paper-specific modules (exported via `Papers/arxiv_2303_14021/`):
 
 - `Papers/arxiv_2303_14021/Defs.lean`: Sections 1–2 (`Eq. (1)`, `Eq. (2)`, `Definition 1`,
   `Example 1`, `Proposition 1`, `Definition 2`).

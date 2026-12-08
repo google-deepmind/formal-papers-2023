@@ -38,7 +38,7 @@ through Sub-Pattern Combination*, `arXiv:2305.14892v2` (`main_final_arxiv.tex`).
 
 | Module | Sections / Items | Key Declarations |
 | :--- | :--- | :--- |
-| `Papers.arxiv_2305_14892` (`Papers/arxiv-2305.14892.lean`) | Root export | Re-exports all six paper modules |
+| `Papers.arxiv_2305_14892` (`Papers/arxiv_2305_14892/`) | Root export | Re-exports all six paper modules |
 | `Prelims` (`Prelims.lean`) | Sec. II (Eqs. (2)–(6), Def. 1, Ex. 1) | `awgnCondLikelihood`, `mlDecode_iff_min_sqDist`, `codeword_mem_iff_syndrome`, `reliabilitySort`, `logisticWeight`, `distinctPartitionsBounded`, `distinctPartitionsEquiv`, `partToErrorVecEquiv`, `exPermut_sort_eq`, `exPermut_errorPatterns` |
 | `NearMLOrdering` (`NearMLOrdering.lean`) | Sec. III (Assump. 1, Eqs. (10)–(15), Prop. 1, Remark 2) | `sqEuclidDistZ`, `sedIncrease`, `sedIncrease_eq_four_sum_abs`, `EquidistantReliabilities`, `sedIncrease_equidistant`, `prop1_literal_false`, `prop1_wL_dist_repaired`, `remark1_strictMono_of_rho_zero`, `remark1_false_of_pos_rho`, `nearML_nonvacuity_witness` |
 | `SegmentedCodes` (`SegmentedCodes.lean`) | Sec. IV & IX (Eq. (17), Ex. 2, Eq. (18), Lemma 1, Eqs. (19)–(20)) | `rowSupport`, `errorSubpattern`, `syndrome_eq_one_iff_odd`, `isParityCheckMatrix_mul_of_isUnit`, `exH1SubsetH2`, `exH1SubsetH2_syndrome_erratum`, `exH1SubsetH2_linearCode`, `nestedTwoRow_segmentation`, `nestedThreeRow_segmentation`, `ebch128_literal_h2_eq_one_impossible`, `ebch128_and_pac64_joint_witness`, `bitonicStages_eq`, `constrainedSearchSpace_card` |

@@ -61,7 +61,7 @@ Formalization notes comparing the compiled LaTeX source `main.tex` (`arXiv:2306.
 - **Source**: https://arxiv.org/abs/2306.12889 (`arXiv:2306.12889v1`, submitted 2023-06-07; arXiv `math.OC` 2023)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_12889.lean` and `Papers/arxiv_2306_12889/*.lean`) and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2306_12889/` and `Papers/arxiv_2306_12889/*.lean`) and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 
@@ -87,4 +87,4 @@ This formalization covers all definitions, lemmas, propositions, theorems, corol
 | §2 & §5 Accommodation options problem (Tables 1, 2, 5, 6, 7) | `Papers/arxiv_2306_12889/AccommodationExample.lean` | `muAnthony`, `muBrittany`, `muCharley`, `condChoquet`, exact rational scores and preferences for all 18 Table 7 cells |
 | §§2–6 Worked examples, Knapsack (Tables 3–4) & Appendix Algs. 3–5 | `Papers/arxiv_2306_12889/Examples.lean` | `algSetEnum`, `algMeasEnum`, `algPermLookup`, `gsf_eq_algFromIdxMap_full`, `gsf_knapsack`, `gsf_knapsack_two_hundred`, `knapsack_optimal_subset` |
 | Source statement discrepancy counterexamples | `Papers/arxiv_2306_12889/Errata.lean` | Counterexamples corresponding to `## Formalization Notes` |
-| Top-level re-export | `Papers/arxiv_2306_12889.lean` | Imports and re-exports all modules |
+| Top-level re-export | `Papers/arxiv_2306_12889/` | Imports and re-exports all modules |

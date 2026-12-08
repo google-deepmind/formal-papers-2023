@@ -18,7 +18,7 @@ All **27 compiled results** (1 Proposition, 4 Lemmas, 21 Theorems, and 1 Corolla
 
 ## Architecture & Upstream Libraries
 
-The formalization exports all results through `Papers/arxiv_2309_02749.lean` across 36 submodules in `Papers/arxiv_2309_02749/`, reusing canonical carriers from:
+The formalization exports all results through `Papers/arxiv_2309_02749/` across 36 submodules in `Papers/arxiv_2309_02749/`, reusing canonical carriers from:
 
 - **Mathlib**: `Language`, `Language.IsRegular`, `Language.IsContextFree`, `ContextFreeGrammar`, `ContextFreeRule`, `DFA`, `NFA`, `FreeGroup`, `Subgroup`, `ZMod`, `Multiplicative`, `Primrec`, `Computable`, `ComputablePred`, `Nat.Partrec.Code`.
 - **TauCeti**: `TauCeti.Computability.Primrec.{Bitwise, FiniteSet, List}` (primitive-recursive finite-set and list combinators).

@@ -16,7 +16,7 @@ Lean 4 (`v4.36.0`) formalization of Peter Davies, *"Optimal Message-Passing with
 
 ## Overview & Module Structure
 
-All public declarations live in `namespace Papers.arxiv_2303_15346` and are re-exported by `Papers/arxiv-2303.15346.lean`:
+All public declarations live in `namespace Papers.arxiv_2303_15346` under `Papers/arxiv_2303_15346/`:
 
 | Module | Contents |
 | :--- | :--- |

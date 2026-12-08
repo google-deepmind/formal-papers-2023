@@ -20,7 +20,7 @@ This package formalizes all mathematical definitions, scheduling policies, offli
 
 ### Modules
 
-- `Papers/arxiv_2301_10377.lean`: root re-export module for `Papers.arxiv_2301_10377`.
+- `Papers/arxiv_2301_10377/`: root re-export module for `Papers.arxiv_2301_10377`.
 - `Papers/arxiv_2301_10377/Defs.lean`: discrete-time single-machine preemptive scheduling framework (`LinearJob`, `ExpJob`, `Schedule`, `workDone`, `completionTime`, `expPotential`, `linTotalCost`, `expTotalCost`, `mixedTotalCost`), policy predicates (`IsHPF`, `IsHWF`, `IsNaive`, `IsThresholdAlg`, `IsExpFirstAlg`), and constructive existence of valid schedules for every finite instance (`greedySchedule`, `exists_valid_*`).
 - `Papers/arxiv_2301_10377/NaiveAndSmith.lean`: Section 2.2 linear Smith's rule offline preemptive optimality and 2-approximation; Section 3.1 Naïve `Ω(M / s_min)` lower bound and exponential offline Smith's rule; Section 3.2 `L_OPT + E_OPT ≤ C_OPT` decomposition bound.
 - `Papers/arxiv_2301_10377/PotentialLemma.lean`: Least-Laxity-First (`IsLLF`) equivalence with HPF, the Section 3.2 Case 1 **Potential Lemma**, and the coupled interleaving state-machine tail-count bound.

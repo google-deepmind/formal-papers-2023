@@ -79,7 +79,7 @@ All citations below refer to the compiled LaTeX source `doubleColumn_finalJourna
 
 | File | Namespace / Declarations | Paper Correspondence |
 |:--- |:--- |:--- |
-| [`../arxiv-2308.08917.lean`](Papers/arxiv_2308_08917/) | Root export module for `Papers.arxiv_2308_08917` | Umbrella export |
+| [`Papers/arxiv_2308_08917/`](Papers/arxiv_2308_08917/) | Root export module for `Papers.arxiv_2308_08917` | Umbrella export |
 | [`Defs.lean`](Papers/arxiv_2308_08917/Defs.lean) | `pamLevel`, `qamAxis`, `qamConstellation`, `qamMatrixSet`, `qamAvgEnergy`, `qamConvexHull`, `qamProj`, `pamHardSlice`, `qamHardSlice`, `UplinkObservation`, `UplinkRealization`, `adminObjective`, `adminAugLagrangian`, `jedObjective`, `jedUnscaledLagrangian`, `jedScaledLagrangian`, `JedAmState`, `JedAdmmState`, `UnfoldedLayerWeights`, `UnfoldedNetworkWeights`, `RealJedState` | Sections I–V definitions, Tables I–II, Eqs. (1)–(3), (6)–(8), (10)–(11) |
 | [`SystemModel.lean`](Papers/arxiv_2308_08917/SystemModel.lean) | `UplinkRealization.fullRx_eq`, `card_qamConstellation`, `qamConstellation_four`, `qamAvgEnergy_eq`, `qamAvgEnergy_four`, `convexHull_qamConstellation_eq`, `isMinOn_frobenius_qamProj_iff`, `qamHardSlice_mem`, `isMinOn_frobenius_qamHardSlice`, `admin_eq_split`, `admin_admmAugLagrangian_eq` | Section II (Eq. (1)) & Section III-A (Eqs. (2)–(6)) |
 | [`DetectionAndJEDAM.lean`](Papers/arxiv_2308_08917/DetectionAndJEDAM.lean) | `jed_discrete_relaxation_le`, `jed_relaxation_tight_of_mem`, `jedAmInit`, `jedAmStep1`, `jedAmStep2`, `jedAmIterate`, `jedAmDetect`, `isLeast_jedAmInit`, `pinv_mul_isLeastSquaresSol_col`, `isLeast_frobenius_pinv_mul`, `isLeast_jedAmStep2`, `jedAmStep1Paper_erratum_witness` | Section III-B, Eqs. (7)–(8), Algorithm 1 (`JED-AM`) |

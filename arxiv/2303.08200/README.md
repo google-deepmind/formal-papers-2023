@@ -79,7 +79,7 @@ Mohamadichamgavi, and Raffi Vardanyan, *"Small time delay approximation in repli
 
 ## Module Inventory
 
-- `Papers/arxiv_2303_08200.lean`: top-level umbrella export.
+- `Papers/arxiv_2303_08200/`: top-level umbrella export.
 - `Papers/arxiv_2303_08200/DelayReplicator.lean`: Section 2 discrete and continuous DDE setup.
 - `Papers/arxiv_2303_08200/SmallDelayApprox.lean`: Section 3 Taylor approximation and stationary
   quadratic.

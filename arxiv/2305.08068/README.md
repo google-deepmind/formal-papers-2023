@@ -12,7 +12,7 @@ Lean 4 formalization of Fredric D. Ancel, *A Pythagorean Theorem for Volume* (`a
 - **Source**: [https://arxiv.org/abs/2305.08068](https://arxiv.org/abs/2305.08068) (`arXiv:2305.08068v1`, `arXiv math.MG (2023)`, submitted `2023-05-14`, manuscript date `2023-05-13`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) — [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv-2305.08068.lean`, `Papers/arxiv-2305.08068/*.lean`) and companion `README.md` is an AI-generated mathematical formalization adapted from `Pythag-volume.tex`.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2305_08068/`, `Papers/arxiv-2305.08068/*.lean`) and companion `README.md` is an AI-generated mathematical formalization adapted from `Pythag-volume.tex`.
 - **Non-Endorsement**: No endorsement by or affiliation with Fredric D. Ancel or the licensor is implied.
 
 ## Scope & Foundational Assumptions

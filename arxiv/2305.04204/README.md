@@ -22,7 +22,7 @@ compiling counterexample and repaired statement in [Formalization Notes](#formal
 ## Module Map
 
 All paper declarations live inside `namespace Papers.arxiv_2305_04204` and are re-exported by
-`Papers/arxiv_2305_04204.lean`:
+`Papers/arxiv_2305_04204/`:
 
 | Module | Contents (paper references) |
 | :--- | :--- |

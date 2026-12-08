@@ -22,7 +22,7 @@ Lean 4 formalization of Bartosz Sobolewski and Lukas Spiegelhofer, *Block occurr
 
 ## Module Overview
 
-All declarations are isolated inside `namespace Papers.arxiv_2309_00142` and re-exported by `Papers/arxiv_2309_00142.lean`:
+All declarations are isolated inside `namespace Papers.arxiv_2309_00142` and re-exported by `Papers/arxiv_2309_00142/`:
 
 | Module | Paper Section | Key Declarations |
 | :--- | :--- | :--- |

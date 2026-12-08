@@ -5,7 +5,7 @@
 - **Authors**: Anton D. Baranov, Ilgiz R. Kayumov, Diana M. Khammatova, and Ramis Sh. Khasyanov
 - **Publication**: *Archiv der Mathematik* **121** (2023), 189–199, DOI `10.1007/s00013-023-01876-9`
 - **arXiv version**: `arXiv:2302.05522v1` (`weissler2.tex`)
-- **Entrypoint**: `Papers/arxiv_2302_05522.lean` (`Papers.arxiv_2302_05522`)
+- **Entrypoint**: `Papers/arxiv_2302_05522/` (`Papers.arxiv_2302_05522`)
 
 ## Source & Attribution
 

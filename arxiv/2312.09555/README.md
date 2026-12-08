@@ -18,7 +18,7 @@ packings"*, `arXiv:2312.09555v1` (`stress_correlation.tex`).
 ## Overview & Module Structure
 
 All declarations live in `namespace Papers.arxiv_2312_09555` and are re-exported by
-[`Papers/arxiv_2312_09555.lean`](Papers/arxiv_2312_09555/):
+[`Papers/arxiv_2312_09555/`](Papers/arxiv_2312_09555/):
 
 - [`Defs.lean`](Papers/arxiv_2312_09555/Defs.lean): One-sided repulsive harmonic potential and force vector, $C^2$-smoothed
   cutoff Lennard-Jones potential and bidisperse interaction lengths, 2D triangular and 3D FCC

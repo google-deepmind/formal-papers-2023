@@ -22,7 +22,7 @@ terahertz MIMO benchmarks from `arXiv:2303.08017v1`.
   full legal code [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode).
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of
   `CC BY 4.0`; see [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2303_08017.lean` and
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2303_08017/` and
   `Papers/arxiv_2303_08017/*.lean`) and companion `README.md` (`## Formalization Notes`) are an
   AI-generated mathematical formalization adapted from the source preprint `arXiv:2303.08017v1`,
   including repaired formulations where printed equations contain algebraic or typographical

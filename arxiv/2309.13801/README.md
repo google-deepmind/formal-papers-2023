@@ -31,7 +31,7 @@ Note on informal proof prose (`arXiv:2309.13801v1`):
   without warranties or representations of any kind (see Section 5 of CC BY 4.0,
   <https://creativecommons.org/licenses/by/4.0/legalcode>).
 - **Modifications / Adaptation Notice**: This directory (`Papers/arxiv_2309_13801/`, `README.md`,
-  `## Formalization Notes`, and `Papers/arxiv_2309_13801.lean`) is an AI-generated Lean 4 formalization adapted
+  `## Formalization Notes`, and `Papers/arxiv_2309_13801/`) is an AI-generated Lean 4 formalization adapted
   from the source paper, translating the nominal $\lambda$-calculus with explicit substitutions,
   $\alpha$-equivalence relation, capture-avoiding metasubstitution, and all formal lemmas and proofs
   into Lean 4. Notably, whereas the Coq formalization postulated the axiom `Eq_implies_equality`
@@ -41,7 +41,7 @@ Note on informal proof prose (`arXiv:2309.13801v1`):
 
 ## Formalization Scope and Module Structure
 
-- Umbrella module: [`Papers/arxiv_2309_13801.lean`](Papers/arxiv_2309_13801/)
+- Package modules: [`Papers/arxiv_2309_13801/`](Papers/arxiv_2309_13801/)
   (`Papers.arxiv_2309_13801`, declarations in `namespace Papers.arxiv_2309_13801`).
 - Every formalizable definition, lemma, and corollary in `mourafrom2023.tex`
   is formalized completely under standard Lean axioms (`propext`, `Classical.choice`,

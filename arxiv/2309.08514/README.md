@@ -20,7 +20,7 @@ and Sweta Ahlawat (`arXiv:2309.08514v1`).
 * **Disclaimer of Warranties**: The original paper is provided under `CC BY 4.0` without warranties
   or conditions of any kind (see Section 5, *Disclaimer of Warranties and Limitation of Liability*,
   of https://creativecommons.org/licenses/by/4.0/legalcode).
-* **Modifications / Adaptation Notice**: `Papers/arxiv_2309_08514.lean`, the Lean 4 modules under
+* **Modifications / Adaptation Notice**: `Papers/arxiv_2309_08514/`, the Lean 4 modules under
   `Papers/arxiv_2309_08514/`, and the companion files `README.md` constitute an
   AI-generated Lean 4 formalization adapted and translated from `arXiv:2309.08514v1`. No
   endorsement by, or affiliation with, the original authors or copyright holders is implied.

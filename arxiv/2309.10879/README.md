@@ -50,7 +50,7 @@ The notes below record typographical discrepancies and boundary conventions in D
 
 ## Module Overview
 
-All declarations live in `namespace Papers.arxiv_2309_10879` and are re-exported by `Papers/arxiv_2309_10879.lean`:
+All declarations live in `namespace Papers.arxiv_2309_10879` under `Papers/arxiv_2309_10879/`:
 
 1. **`Papers/arxiv_2309_10879/Partition.lean`** (Sections 1–4 notation)
    - `TaggedPartition a b`: tagged partition `(Π, T)` of `[a, b]` with strictly increasing nodes `a = ξ₀ < ξ₁ < ⋯ < ξₙ = b` and strictly increasing tags `t₁ < ⋯ < tₙ` satisfying `tₖ ∈ [ξₖ₋₁, ξₖ]`.

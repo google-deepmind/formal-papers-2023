@@ -68,7 +68,7 @@ This file records compiled statement discrepancies observed in Dheer Noal Desai,
 
 ## Scope & Main Formalized Results
 
-All paper declarations live inside `namespace Papers.arxiv_2303_15635` and are re-exported by `Papers/arxiv_2303_15635.lean`.
+All paper declarations live inside `namespace Papers.arxiv_2303_15635` under `Papers/arxiv_2303_15635/`.
 
 | Paper item (`main.tex`) | Lean declaration(s) | Notes |
 |:--- |:--- |:--- |
@@ -92,7 +92,7 @@ All paper declarations live inside `namespace Papers.arxiv_2303_15635` and are r
 
 ### Paper Modules (`Papers/arxiv_2303_15635/`)
 
-- `Papers/arxiv_2303_15635.lean`: Umbrella entry point re-exporting all 15 paper modules.
+- `Papers/arxiv_2303_15635/`: Umbrella entry point re-exporting all 15 paper modules.
 - `Papers/arxiv_2303_15635/IntersectingCycles.lean`: Definitions and bipartition/containment API for $C_{2k_1,\dots,2k_t}$, $\mathcal{CP}_{2k_1,\dots,2k_{t_1};2p_1,\dots,2p_{t_2}}$, and non-center edge-deleted subgraphs.
 - `Papers/arxiv_2303_15635/Definitions.lean`: Extremal templates ($M_k$, $S_{n,k}$, $S_{n,k}^+$, $F_{n,k}$, $K_{a,b}^p$, $K_{a,b}^m$), Section 2 auxiliary constants (`sectionTwoBounds`), and Perron-weight/distance-layer subsets.
 - `Papers/arxiv_2303_15635/TemplatePathLemmas.lean`: Intersecting-cycle containment, template freeness, bipartite path slicing (Lemmas 3.4–3.5), and neighborhood edge/degree-sum bounds.

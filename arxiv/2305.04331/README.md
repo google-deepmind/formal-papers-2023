@@ -10,7 +10,7 @@
 - **Source**: [https://arxiv.org/abs/2305.04331](https://arxiv.org/abs/2305.04331) (`arXiv:2305.04331v3`, submitted 2023-05-07, updated 2024-03-18; `L80_arXiv_v3.tex`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original paper is provided on an "as-is" and "as-available" basis without warranties of any kind, as set forth in Section 5 of the Creative Commons Attribution 4.0 International Public License ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2305_04331.lean` and `Papers/arxiv_2305_04331/`, together with `README.md`, constitute an AI-generated formalization adapted from `arXiv:2305.04331v3` by translating its analytical equations, architectures, and structural properties into Lean 4. No endorsement by, or affiliation with, the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2305_04331/` and `Papers/arxiv_2305_04331/`, together with `README.md`, constitute an AI-generated formalization adapted from `arXiv:2305.04331v3` by translating its analytical equations, architectures, and structural properties into Lean 4. No endorsement by, or affiliation with, the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 
@@ -34,7 +34,7 @@ All paper-specific declarations reside in `namespace Papers.arxiv_2305_04331`, a
 | `L80_arXiv_v3.tex` Sec. II (`Eq_Z` / `Eq. (2)`, `Eq_loss1` / `Eq. (3)`, `Eq_loss2` / `Eq. (4)`, Table I, Fig. 1) & Sec. IV (`Eq_loss_vanilla` / `Eq. (7)`, Table II, Figs. 6, 9) | `Papers/arxiv_2305_04331/NeuralParameterization.lean` | Normalized `tanh` MLPs over `NeuralNetwork.ANN`, smoothness/boundedness/Lipschitz bounds, paper architectures (`[3,5,3]`, `[6,5,3]`, Settings I–IV, `NN5`), empirical $L^2$ losses, hemisphere visualization surfaces |
 | `L80_arXiv_v3.tex` Sec. III (`Sec_slow_erg`, Fig. 4 / `Fig_sojourn`) | `Papers/arxiv_2305_04331/LobeTransitions.lean` | Right/left lobes and grey zone $(-y_b, y_b)$, fast-burst extremum immunity, IVT earliest zero-crossing instants, sojourn telescoping, exponential vs bounded-barrier tail integrals |
 | `L80_arXiv_v3.tex` Sec. II (`Eq_residual_err` / `Eq. (5)`, `Eq_low-passNN` / `Eq. (6)`, Figs. 2–3), Sec. IV (Figs. 7–8), Appendix A (`Sect_Appendix_HLF`) | `Papers/arxiv_2305_04331/FilteringAndClosure.lean` | $T_{GW}$ moving-average filter & harmonic cancellation, HF residual mean bound, slow & vanilla neural closure ODEs, finite-sample non-identifiability, filtered-input quadratic gap, Setting-I symmetry breaking, joint intended-domain benchmark witness |
-| Top-level export | `Papers/arxiv_2305_04331.lean` | Re-exports all five modules |
+| Top-level export | `Papers/arxiv_2305_04331/` | Re-exports all five modules |
 
 ## Verification
 

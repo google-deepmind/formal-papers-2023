@@ -32,7 +32,7 @@ proved repairs under [Formalization Notes](#formalization-notes) below.
 
 ## Module Structure
 
-- [`Papers/arxiv_2304_11198.lean`](Papers/arxiv_2304_11198/): top-level module re-exporting the four
+- [`Papers/arxiv_2304_11198/`](Papers/arxiv_2304_11198/): top-level module re-exporting the four
   submodules below.
 - [`Papers/arxiv_2304_11198/Controller.lean`](Papers/arxiv_2304_11198/Controller.lean): prescribed performance function
   $\psi_i(t)$, normalized auxiliary error $\theta_i = z_i / \psi_i$, approximation-free control

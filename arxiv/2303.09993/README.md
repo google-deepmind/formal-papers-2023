@@ -78,7 +78,7 @@ noted below.
 ## Module Structure
 
 All paper-specific declarations reside inside `namespace Papers.arxiv_2303_09993` and are
-re-exported by `Papers/arxiv-2303.09993.lean`:
+re-exported by `Papers/arxiv_2303_09993/`:
 
 | Module | Paper Coverage | Main Declarations |
 |:--- |:--- |:--- |

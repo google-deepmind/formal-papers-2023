@@ -61,7 +61,7 @@ published article in *ESAIM: COCV* 30 (2024) 71, DOI `10.1051/cocv/2024062`).
 - **Disclaimer of Warranties**: The source work is provided under CC BY 4.0 as-is and without
   warranties of any kind; see Section 5 of the CC BY 4.0 legal code
   (<https://creativecommons.org/licenses/by/4.0/legalcode>).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2303_05598.lean` and
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2303_05598/` and
   `Papers/arxiv_2303_05598/*.lean`), and `README.md` constitute an AI-generated Lean 4
   formalization adapted from the source preprint `arXiv:2303.05598`, translating the mathematical
   definitions, theorems, proofs, and examples into machine-checked Lean 4 code. No endorsement by
@@ -112,7 +112,7 @@ Lean axioms only (no custom axioms or unproven assumptions):
 | Section 2–3: Theorem , Remark , intended-domain witness | `Papers/arxiv_2303_05598/MainTheorem.lean` | `lyapunovFn_hasDerivAt_eq_neg_boundary_add_volume`, `main_theorem_finite_horizon`, `main_theorem_global`, `main_theorem_with_remainder_global`, `barotropicEuler_disk_main_theorem_witness` |
 | Section 4: general nonlinear linearization (`\eqref{eq:gen_hyp_pde}`–`\eqref{approx:F}`) | `Papers/arxiv_2303_05598/HyperbolicSystem.lean` | `linearizedSource`, `linearizedFluxJacobian`, `hasFDerivAt_nonlinearFlux_at_steadyState`, `isLittleO_linearization_of_steadyState` |
 | Section 4.1 & Appendix A: 2D barotropic Euler equations & eigenstructure | `Papers/arxiv_2303_05598/BarotropicEuler.lean` | `symmTransform_mul_primJac1_mul_inv`, `charpoly_eulerPencil_factored`, `eulerTransformMatrix_diag`, `eulerNormalizedLMI_posDef_of_diagDom`, `exists_eulerNormalizedLMI_posDef_iff_supersonic`, `unitSquare_thirdTerm_neg_counterexample`, `unitSquareBoundaryFlux_nonneg_of_repaired_control` |
-| Umbrella export | `Papers/arxiv_2303_05598.lean` | Re-exports all four modules above |
+| Umbrella export | `Papers/arxiv_2303_05598/` | Re-exports all four modules above |
 
 ## Building & Checking
 

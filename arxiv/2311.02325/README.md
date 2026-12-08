@@ -49,7 +49,7 @@ Standing domain assumptions from the paper—such as upward directedness and non
 
 ## Module Map
 
-- `Papers/arxiv_2311_02325.lean`: public umbrella importing all three modules below.
+- `Papers/arxiv_2311_02325/`: public umbrella importing all three modules below.
 - `Papers/arxiv_2311_02325/Preliminaries.lean`: Section 2 definitions, bridges to `UniformSpace` and `MetricSpace`, Pervin-type uniformization, product $g$-quasi uniformity, and metric Lebesgue / $G$-Cauchy results.
 - `Papers/arxiv_2311_02325/LebesgueAndGCompleteness.lean`: Section 3 net notions, Lebesgue and (weak) $G$-completeness hierarchy, compactness theorem, discrete-integer counterexample, and countable-base theorem.
 - `Papers/arxiv_2311_02325/ProductSpaces.lean`: Section 4 product lemmas and theorems, Example 4.8 counterexample, Remark 4.11 separation, and joint non-vacuity checks.

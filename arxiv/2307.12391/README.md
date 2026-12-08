@@ -43,7 +43,7 @@ This formalization covers Henning Krause, *An analogue of Stone duality via supp
 
 | Source Section (`main.tex`) | Lean Module | Key Formalized Results |
 |:--- |:--- |:--- |
-| Umbrella export | [`Papers/arxiv_2307_12391.lean`](Papers/arxiv_2307_12391/) | Public re-export of all formalization modules |
+| Umbrella export | [`Papers/arxiv_2307_12391/`](Papers/arxiv_2307_12391/) | Public re-export of all formalization modules |
 | §1 Spaces & §2 Semilattices | [`SpacesAndSemilattices.lean`](Papers/arxiv_2307_12391/SpacesAndSemilattices.lean) | Sierpiński space (`Prop`), `opensOrderIsoContinuousProp`, `closedsOrderIsoContinuousPropDual`, `IdealSpectrum`, `SupportDatum`, `semilatAdjunction`, `isTerminalUniversalSupportDatum`, `principalOrderIsoCompactSemilat`, `IdealSpectrum.specializes_iff`, `semilatSierpinskiEquiv` |
 | §3 Bounded lattices & §4 Hochster duality | [`BoundedLatticesAndHochster.lean`](Papers/arxiv_2307_12391/BoundedLatticesAndHochster.lean) | `PrimeIdealSpectrum`, `ClosedSupportDatum`, `bddLatClosedAdjunction`, `isTerminal_universalClosedSupportDatum`, `HochsterDual`, `OpenSupportDatum`, `openSupportEquivClosedSupportDual`, `bddLatOpenAdjunction`, `hochsterDualHomeomorphJPrimeFilter`, `SpectralSpace` instances, `bddLatOpenSierpinskiEquiv` |
 | §5 Frames and coherence | [`FramesAndCoherence.lean`](Papers/arxiv_2307_12391/FramesAndCoherence.lean) | `stoneHomEquiv` (`\eqref{stone}`), `instIsSpatialOrderIdeal`, `idealFrameAdjunction` (`\eqref{Hom}`), `ptIdealHomeomorphHochsterDual` (`\eqref{Hochster}`), `idealOrderIsoOpensHochsterDual`, `stoneViaIdealOpenHomEquiv_eq_bddLatOpenHomEquiv`, `stoneSierpinskiEquiv`, `idealOrderIsoSupBotHomPropDual`, `isEmpty_orderIso_ideal_supBotHomPropDual_withTop_nat` |

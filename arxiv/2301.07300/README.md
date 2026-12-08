@@ -29,7 +29,7 @@ proof scope.
 
 ## Module Structure
 
-- `Papers/arxiv_2301_07300.lean` — root umbrella re-exporting all modules below.
+- `Papers/arxiv_2301_07300/` — root umbrella re-exporting all modules below.
 - `Papers/arxiv_2301_07300/Defs.lean` — Section 2 preliminaries: graph density, $k$-plexes,
   $\delta(S, v)$, $\delta_k^-(S, v)$, $\omega_k(G, S)$, upper-bound predicate, valid
   candidate sets, branch-and-bound pruning soundness, and baseline Graph Color Bound (GCB).

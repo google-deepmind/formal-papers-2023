@@ -288,7 +288,7 @@ and counterexamples live inside `namespace Papers.arxiv_2312_14863` and cover Se
 | Section 3 (Prop. 3.1, Eq. (3)--(6), Lex distances, Prop. 3.2) | [`Products.lean`](Papers/arxiv_2312_14863/Products.lean) | Cartesian product characterization, co-orientation sufficiency proof, lexicographic vertex and edge-pair distance formulas, and edgeless-right-factor closeness formulas and counterexamples |
 | Section 4 `Gt-NEDB` (Intro remark, Lem. 4.1--4.3) | [`NicelyBalanced.lean`](Papers/arxiv_2312_14863/NicelyBalanced.lean) | Bipartite `Gt-EDB` vs `Gt-NEDB` counterexamples, equidistant edge counts, closed-form edge-Szeged index, diameter bound, and `Gt-NEDB` Cartesian products |
 | Section 1 shell notes & Section 4 `Gt-SEDB` (Ex. 4.4, Lem. 4.5) | [`StronglyBalanced.lean`](Papers/arxiv_2312_14863/StronglyBalanced.lean) | Edge-shell `(0, 0)` and disjointness witnesses, `c3c4Compl` ($\overline{C_3 \sqcup C_4}$) counterexample at `t = 1`, and shifted vs full-range ratio `Gt-SEDB` theory |
-| Paper umbrella export | [`Papers/arxiv-2312.14863.lean`](Papers/arxiv_2312_14863/) | Re-exports all paper modules under `namespace Papers.arxiv_2312_14863` |
+| Paper umbrella export | [`Papers/arxiv_2312_14863/`](Papers/arxiv_2312_14863/) | Re-exports all paper modules under `namespace Papers.arxiv_2312_14863` |
 
 ## Verification
 

@@ -37,7 +37,7 @@ All definitions, lemmas, propositions, theorems, corollaries, concrete examples,
 
 | Module | Contents | Lines |
 | --- | --- | ---: |
-| `Papers/arxiv_2306_03685.lean` | Thin umbrella re-exporting all package modules | 60 |
+| `Papers/arxiv_2306_03685/` | Thin umbrella re-exporting all package modules | 60 |
 | `Papers/arxiv_2306_03685/Defs.lean` | `IsClashFree`, `sigma`, `rectCells`, rectangle packing iff, `k = 1` counterexample, standing non-vacuity | 457 |
 | `Papers/arxiv_2306_03685/KnownBounds.lean` | Mammoliti–Simpson upper bound & Theorem 3.7, Blackburn's theorem, Theorem 1 bullet 1 | 1021 |
 | `Papers/arxiv_2306_03685/StructureBase.lean` | `lem:rowcolumnfree`, `lem:touching`, `lem:threadsize`, clockwise/anticlockwise predicates | 1217 |

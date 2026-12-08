@@ -16,7 +16,7 @@ Complete, `sorry`-free Lean 4 (`v4.36.0`) formalization of Dmitry Filippov, *"Ca
 
 ## Scope & Summary
 
-Every compiled mathematical definition, lemma, theorem, and corollary in `main.tex` is formalized in `namespace Papers.arxiv_2308_09621`, exported via [Papers/arxiv_2308_09621.lean](Papers/arxiv_2308_09621/):
+Every compiled mathematical definition, lemma, theorem, and corollary in `main.tex` is formalized in `namespace Papers.arxiv_2308_09621`, exported via [Papers/arxiv_2308_09621/](Papers/arxiv_2308_09621/):
 
 1. **Constructive First-Order Logic** ([ConstructiveLogic.lean](Papers/arxiv_2308_09621/ConstructiveLogic.lean)): Syntax and Hilbert-style proof system of intuitionistic first-order logic over Mathlib's `FirstOrder.Language`, sound semantics in complete Heyting algebras (`HeytingStructure`, `hilbertProvable_sound`), and independence of the Law of Excluded Middle (`not_hilbertProvable_lem`).
 2. **MLTT Identity Types, Equivalences, Univalence & Truncations** ([MlttIdentity.lean](Papers/arxiv_2308_09621/MlttIdentity.lean)): Groupoid semantics on Mathlib's `CategoryTheory.Grpd` for identity types, based path induction (`basedPathIndGrpd`), equivalence of based path induction with transport + uniqueness of based paths (`basedPathInd_iff_transport_and_idUniq`), path groupoid laws, coproduct uniqueness, `ap`, `transport`, homotopies, equivalences, univalence (realized on `SetUniverse`), mere propositions, propositional truncation, sets, and $n$-truncated types.

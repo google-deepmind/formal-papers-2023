@@ -33,7 +33,7 @@ Source checked: compiled `main.tex` of Bruce Levin and Erik Learned-Miller, *Log
 
 ## Module Map
 
-All declarations live in `namespace Papers.arxiv_2311_02763` and are exported through [`Papers/arxiv_2311_02763.lean`](Papers/arxiv_2311_02763/):
+All declarations live in `namespace Papers.arxiv_2311_02763` under [`Papers/arxiv_2311_02763/`](Papers/arxiv_2311_02763/):
 
 - [`Papers/arxiv_2311_02763/Defs.lean`](Papers/arxiv_2311_02763/Defs.lean):
   - Discrete simplex $\Omega_{m,n}$ (`discreteSimplex`), rectangular censoring subsets $R_{m,n}(l, u)$ (`rectFinset`), prefix partial sums $S_k(x)$ (`partialSum`), and partial-sum interval censoring subsets $W_{m,n}(l, u)$ (`partialSumFinset`, including nonemptiness `partialSumFinset_nonempty`).

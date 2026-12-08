@@ -27,7 +27,7 @@ None.
 
 | File | Description |
 |:--- |:--- |
-| `Papers/arxiv_2312_14881.lean` | Umbrella module exporting all paper submodules |
+| `Papers/arxiv_2312_14881/` | Umbrella module exporting all paper submodules |
 | `Papers/arxiv_2312_14881/Defs.lean` | `ℤ`-valued improper interval coloring helpers and degree-`2` vertex attachments |
 | `Papers/arxiv_2312_14881/Preliminaries.lean` | Section 2: Vizing, König, Asratian–Kamalian, regular Class 1/2, `Δ ≤ 5`, forests, wheels |
 | `Papers/arxiv_2312_14881/Multipartite.lean` | Section 3: `⌈r/2⌉` multipartite bound, `K_{s,t,s,t}`, and `2^ℓ`-part `K_{s,t,...,s,t}` |

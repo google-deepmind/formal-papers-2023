@@ -30,7 +30,7 @@ Non-vacuity and joint hypothesis consistency are verified in Lean on concrete in
 
 | Module | Source Section / Labels | Key Declarations (`Papers.arxiv_2301_04800.*`) |
 | :--- | :--- | :--- |
-| `Papers/arxiv_2301_04800.lean` | Umbrella export | Publicly re-exports all 8 modules |
+| `Papers/arxiv_2301_04800/` | Umbrella export | Publicly re-exports all 8 modules |
 | `PivotalVariance.lean` | `std_dev_up`, Kesten pivotal-edge variance, `var_xy` | `variance_le_sum_integral_posPart_update_sub_pi`, `minWeightSum`, `argMinWeightSum`, `variance_minWeightSum_le_of_iIndepFun`, `variance_minWeightSum_le_card`, `measureReal_sum_gt_mul_one_add_le_exp_of_iIndepFun`, `variance_add_le_two_mul` |
 | `Trees.lean` | Section 2 (`sec_mst`), `min_weight_tree`, `yj_def`, `mst_z`, `yj_exp_one` | `completeTreeEdgeSets`, `treeWeight`, `minWeightTree`, `le_minWeightTree_of_card_lt`, `minWeightOutside`, `greedyStepWeight`, `minWeightTree_le_sum_greedyStepWeight`, `greedyPrefixFactor` |
 | `TreeDeviation.lean` | Section 2: Lemma `yj_lem` (`eyj_est_lem`, `eyj_est_lem2`), Theorem `mst_thm` (`mst_dev`) | `exists_integral_minWeightOutside_bounds`, `exists_integral_exp_mul_minWeightOutside_le`, `variance_minWeightTree_le`, `exists_minWeightTree_deviation_bounds`, `powerLawProductMeasure`, `exists_powerLawEdgeWeight_minWeightTree_bounds` |

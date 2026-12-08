@@ -21,7 +21,7 @@ Five compiled mathematical statements in `arXiv:2305.07837v1` do not hold as sta
 
 | File | Paper Reference | Contents |
 | :--- | :--- | :--- |
-| [`Papers/arxiv_2305_07837.lean`](Papers/arxiv_2305_07837/) | All | Root export module re-exporting all six submodules |
+| [`Papers/arxiv_2305_07837/`](Papers/arxiv_2305_07837/) | All | Root export module re-exporting all six submodules |
 | [`Basic.lean`](Papers/arxiv_2305_07837/Basic.lean) | §2.1–2.3, §3.1 | Tensor norms, mode-3 DFT, $\odot_v$, $*_v$, $T_{vp}$, associativity & `Proposition 3.4` refutations/repairs |
 | [`ZDFT.lean`](Papers/arxiv_2305_07837/ZDFT.lean) | §3.2–3.3, App. A–C | Mode-3 ZDFT/IZDFT, $\mathrm{Rank}_v$, H-product, `Theorem 3.10` refutation & sharp rank bounds |
 | [`OptimizationModel.lean`](Papers/arxiv_2305_07837/OptimizationModel.lean) | §3.4 | TV operators, VTCTF-TV / V-TCTF models, block convexity, PAM subproblem well-posedness |

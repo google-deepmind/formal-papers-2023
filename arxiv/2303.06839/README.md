@@ -101,4 +101,4 @@ Two minor typographical discrepancies in `arXiv:2303.06839v1` (Table 1 Row 2 Col
 | `Papers/arxiv_2303_06839/VarianceAsymptotics.lean` | Sections 2.1 & 2.2 | Corollary 2.9, Proposition 2.12, and standard Gaussian instantiations |
 | `Papers/arxiv_2303_06839/TableConstants.lean` | Section 2.2 | Table 1 (all 5 rows on canonical measures + `polylog 2` integral identity) and Note 1 counterexample |
 | `Papers/arxiv_2303_06839/ExamplesAndApplications.lean` | Sections 2.2 & 3 | Examples 2.1 and 2.2, tail scaling of $\ell H(\ell)$, Note 2 counterexample, and Section 3 truncation grid and power-law / log-log identities |
-| `Papers/arxiv_2303_06839.lean` | All | Top-level paper umbrella module |
+| `Papers/arxiv_2303_06839/` | All | Top-level paper umbrella module |

@@ -36,7 +36,7 @@ canonical shared definitions:
 | Corollary 1.2 (`main.tex:169-172`) | `corollary_1_2` | `Papers/arxiv_2303_01314/UpperBounds.lean` |
 | Theorem 1.3 (`main.tex:176-177, 273-290`) | `theorem_1_3`, `theorem_1_3_witness_infinite` | `Papers/arxiv_2303_01314/UpperBounds.lean` |
 | Theorem 1.4 (`main.tex:181-186, 294-401`) | `theorem_1_4` | `Papers/arxiv_2303_01314/LowerBound.lean` |
-| Entrypoint | — | `Papers/arxiv_2303_01314.lean` |
+| Entrypoint | — | `Papers/arxiv_2303_01314/` |
 
 Note: In `UpperBounds.lean`, the proof of `theorem_1_1` for `k ≥ 4` pairs `lemma_2_1` with the
 lifted 3-fold bound `orderedRep_le_three_fourths_natCount_pow` (from `Lemma22.lean`) and

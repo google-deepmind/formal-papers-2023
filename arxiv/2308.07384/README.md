@@ -27,7 +27,7 @@ Source: `arXiv:2308.07384v1` (`main.tex`, submitted 2023-08-14).
 - **Source**: https://arxiv.org/abs/2308.07384 (`arXiv:2308.07384v1`, submitted 2023-08-14; staged TeX source at `main.tex`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (**CC BY 4.0**), https://creativecommons.org/licenses/by/4.0/ (full legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The original work is licensed "as-is" and without warranties of any kind, as set forth in Section 5 of CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2308_07384.lean` and `Papers/arxiv_2308_07384/*.lean`) and companion documentation (`README.md`) constitute an AI-generated machine-checked formalization adapted from `arXiv:2308.07384v1`, translating the paper's mathematical definitions, propositions, and theorems into Lean 4. No endorsement by, or affiliation with, the original authors or their institutions is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2308_07384/` and `Papers/arxiv_2308_07384/*.lean`) and companion documentation (`README.md`) constitute an AI-generated machine-checked formalization adapted from `arXiv:2308.07384v1`, translating the paper's mathematical definitions, propositions, and theorems into Lean 4. No endorsement by, or affiliation with, the original authors or their institutions is implied.
 
 ## Conditional Hypotheses & Scope
 

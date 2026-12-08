@@ -48,7 +48,7 @@ All compiled discrepancies below are Case-1 sign repairs: the paper's main concl
 
 ## Module Map
 
-Root re-export module: [Papers/arxiv_2301_04143.lean](Papers/arxiv_2301_04143/) (`Papers.arxiv_2301_04143`).
+Root re-export module: [Papers/arxiv_2301_04143/](Papers/arxiv_2301_04143/) (`Papers.arxiv_2301_04143`).
 
 ### Paper Formalization (`Papers/arxiv_2301_04143/`)
 

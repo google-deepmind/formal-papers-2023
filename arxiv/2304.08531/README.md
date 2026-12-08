@@ -101,7 +101,7 @@ Throughout the source paper, a circuit consists of a finite connected directed m
 
 ## Module Overview and Source Correspondence
 
-Umbrella module: [`Papers/arxiv-2304.08531.lean`](Papers/arxiv_2304_08531/).
+Package modules: [`Papers/arxiv_2304_08531/`](Papers/arxiv_2304_08531/).
 
 | Source section & label | Content | Formal declarations & modules |
 |:--- |:--- |:--- |

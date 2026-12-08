@@ -172,7 +172,7 @@ axioms, with zero external megatheorem axioms and zero unproved conjecture hypot
 
 | File | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2302_02280.lean` | Umbrella module re-exporting all formalization modules |
+| `Papers/arxiv_2302_02280/` | Umbrella module re-exporting all formalization modules |
 | `Papers/arxiv_2302_02280/ModelAndInvariance.lean` | Section 2 model, Section 3 nondimensionalization, Lemma 1 & Appendix A.1 trapping, Carathéodory well-posedness |
 | `Papers/arxiv_2302_02280/Equilibria.lean` | Thresholds, Eq. (6), Theorem 2, Appendix A.2, and boundary equilibrium characterizations & counterexamples |
 | `Papers/arxiv_2302_02280/Stability.lean` | Jacobian linearization, relative stability in $\Omega$, Theorem 3, and boundary $\Omega$-stability characterization |

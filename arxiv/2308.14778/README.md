@@ -20,7 +20,7 @@ Lean 4 formalization of Stijn Cambie, Penny Haxell, Ross J. Kang, and Ronen Wdow
 
 ## Module Map
 
-- [Papers/arxiv_2308_14778.lean](Papers/arxiv_2308_14778/) — root export importing all submodules (namespace `Papers.arxiv_2308_14778`).
+- [Papers/arxiv_2308_14778/](Papers/arxiv_2308_14778/) — root export importing all submodules (namespace `Papers.arxiv_2308_14778`).
 - [GraphJoining.lean](Papers/arxiv_2308_14778/GraphJoining.lean) — disjoint vertex-partitioned graph joining (Lemma 3.1), $(k_A, k_B, D_A, D_B)$-graphs (`KBDAGraph`), deficits, and class-distribution/shrinking/degree-weakening operations.
 - [SufficientCondition.lean](Papers/arxiv_2308_14778/SufficientCondition.lean) — Haxell's minimal total-domination lemma (Theorem 2.1), sufficient condition $D_B / k_A + D_A / k_B \le 1$ (Theorem 1.3), positive half of Corollary 1.5, and non-vacuity witnesses.
 - [SharpnessConstruction.lean](Papers/arxiv_2308_14778/SharpnessConstruction.lean) — parameter normalization (Observation 3.2), Phases I–III (Lemma 3.3, Phase I Claim, Lemma 3.4), sharpness construction (Theorem 1.4), symmetric characterization (Corollary 1.5), and full `↔` resolution of Problem 1.2.

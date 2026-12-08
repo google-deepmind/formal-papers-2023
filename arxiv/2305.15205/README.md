@@ -20,7 +20,7 @@ All mathematical definitions, constructions, lemmas, propositions, theorems, and
 
 ## Module Map
 
-- [`Papers/arxiv_2305_15205.lean`](Papers/arxiv_2305_15205/) (`Papers.arxiv_2305_15205`): Root module re-exporting all formalization leaves.
+- [`Papers/arxiv_2305_15205/`](Papers/arxiv_2305_15205/) (`Papers.arxiv_2305_15205`): Root module re-exporting all formalization leaves.
 - [`Papers/arxiv_2305_15205/DiscreteQuadraticVariation.lean`](Papers/arxiv_2305_15205/DiscreteQuadraticVariation.lean): Uniform partition grid (`uniformPartitionPt`), discrete quadratic variations `V^n_{1,2}` (`firstQuadVar`) and `V^n_{2,2}` (`secondQuadVar`), Minkowski triangle inequalities, sharp Cauchy bound `V^n_{2,2}(f) ≤ 4 V^n_{1,2}(f)` with equality iff `f` is constant on partition nodes (Remark 3.5), and quadratic variation vanishing on continuous monotone paths.
 - [`Papers/arxiv_2305_15205/FractionalBrownianHolder.lean`](Papers/arxiv_2305_15205/FractionalBrownianHolder.lean): Pathwise `λ`-Hölder seminorms and chaining bound on `[0, T]`, almost-sure positivity (`ae_pos_fbmHolderConst`) and finite `L^p` moments `𝔼[Λ^p] < ∞` for `0 < λ < H` (Remark 2.1), and the measurable random-time/random-variable eventual `T^{H + δ}` polynomial growth envelope of fractional Brownian motion (`exists_aemeasurable_sup_abs_le_rpow`, `ae_eventually_sup_abs_le_rpow`, Theorem 4.2).
 - [`Papers/arxiv_2305_15205/FbmQuadraticVariation.lean`](Papers/arxiv_2305_15205/FbmQuadraticVariation.lean): Weak consistency in probability of `(n / T)^{-1 + 2 H} V^n_{1,2}(σ B^H) → σ^2 T` and `(n / T)^{-1 + 2 H} V^n_{2,2}(σ B^H) → (4 - 2^{2 H}) σ^2 T` for `H ∈ (0, 1)` and `σ ∈ ℝ` (Theorem 3.2).

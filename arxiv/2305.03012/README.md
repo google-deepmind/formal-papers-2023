@@ -18,7 +18,7 @@ None.
 - **Copyright:** Copyright © 2023 Davi Castro-Silva (retained under the source license).
 - **License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`) — [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
 - **Disclaimer of Warranties:** Provided without warranties of any kind, as set forth in Section 5 of the `CC BY 4.0` license.
-- **Adaptation Notice:** The Lean 4 modules (`Papers/arxiv_2305_03012.lean` and `Papers/arxiv_2305_03012/*.lean`) together with `README.md` constitute an AI-generated formalization adapted from the `arXiv:2305.03012v1` preprint.
+- **Adaptation Notice:** The Lean 4 modules (`Papers/arxiv_2305_03012/` and `Papers/arxiv_2305_03012/*.lean`) together with `README.md` constitute an AI-generated formalization adapted from the `arXiv:2305.03012v1` preprint.
 - **Non-Endorsement:** No endorsement of this adaptation by the original author or licensor is implied.
 
 ## Scope & Foundations

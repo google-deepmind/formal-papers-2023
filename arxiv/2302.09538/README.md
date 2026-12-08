@@ -63,7 +63,7 @@ Two statement discrepancies identified in `arXiv:2302.09538v1` (the power-law eq
 
 ## Module Map
 
-Root umbrella module: `Papers/arxiv_2302_09538.lean` (re-exporting all 12 modules under `Papers.arxiv_2302_09538`).
+Root umbrella module: `Papers/arxiv_2302_09538/` (re-exporting all 12 modules under `Papers.arxiv_2302_09538`).
 
 | Module | Source Coverage (`main.tex`) | Key Declarations |
 | :--- | :--- | :--- |

@@ -35,7 +35,7 @@ All definitions, constructions, and theorems are proved unconditionally **under 
 
 | Module | Contents |
 |:--- |:--- |
-| [`Papers/arxiv_2301_05077.lean`](Papers/arxiv_2301_05077/) | Top-level re-export module for all nine leaf modules |
+| [`Papers/arxiv_2301_05077/`](Papers/arxiv_2301_05077/) | Top-level re-export module for all nine leaf modules |
 | [`Defs.lean`](Papers/arxiv_2301_05077/Defs.lean) | `ChargingNetwork`, zone partitions, deployment feasibility, `SP-CFL`, and LP relaxation comparison |
 | [`MultiPeriod.lean`](Papers/arxiv_2301_05077/MultiPeriod.lean) | `spThroughput`, rolling `activeWindow`/`activeChargerLoad`, and `MP-CFL` feasibility and optimality |
 | [`TimeAggregation.lean`](Papers/arxiv_2301_05077/TimeAggregation.lean) | `timeAggAssignment`, `R_k ∣ T` relaxation bound, `R_k ∤ T` sharpness, and uniform-demand equivalence |

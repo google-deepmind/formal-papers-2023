@@ -20,7 +20,7 @@ Multi-Platform Binary Decision Diagram Package* (`arXiv:2305.00039`).
 ## Scope & Upstream Reuse
 
 All declarations live inside `namespace Papers.arxiv_2305_00039`, are re-exported by
-`Papers/arxiv_2305_00039.lean`, contain zero `sorry`/`admit`/`native_decide`, and depend solely
+`Papers/arxiv_2305_00039/`, contain zero `sorry`/`admit`/`native_decide`, and depend solely
 on standard Lean axioms.
 
 The formalization builds directly on canonical upstream libraries rather than duplicating shared

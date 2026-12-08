@@ -22,7 +22,7 @@ This formalization covers all definitions, constructions, figures, lemmas, and t
 
 ## Module Structure
 
-- [Papers/arxiv_2303_15476.lean](Papers/arxiv_2303_15476/): umbrella module re-exporting all formalization modules.
+- [Papers/arxiv_2303_15476/](Papers/arxiv_2303_15476/): umbrella module re-exporting all formalization modules.
 - [Papers/arxiv_2303_15476/Construction.lean](Papers/arxiv_2303_15476/Construction.lean):
   - `figureOneMatrix`, `figureOneColoring`, `tikzColorGraph`
   - `figureOneColoring_labelGraph_eq_tikzColorGraph`

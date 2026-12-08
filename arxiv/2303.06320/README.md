@@ -20,7 +20,7 @@ integral bisubmodular polyhedron"* (`arXiv:2303.06320v1`,
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY
   4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
 - **Modifications / Adaptation Notice**: These Lean 4 modules under `Papers/arxiv_2303_06320/` and
-  `Papers/arxiv_2303_06320.lean`, together with this `README.md`, are an
+  `Papers/arxiv_2303_06320/`, together with this `README.md`, are an
   AI-generated mathematical formalization adapted from the source preprint. No endorsement by or
   affiliation with the original authors or copyright holders is implied.
 

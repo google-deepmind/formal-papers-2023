@@ -70,7 +70,7 @@ The following seven statement discrepancies were noted in the compiled LaTeX sou
 
 ## Mathematical Scope
 
-All definitions and theorems in `Papers/arxiv-2310.02662.lean` and `Papers/arxiv-2310.02662/*.lean` are proved in **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with no external axiom pillars and no unproven conjecture assumptions.
+All definitions and theorems in `Papers/arxiv_2310_02662/` and `Papers/arxiv-2310.02662/*.lean` are proved in **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with no external axiom pillars and no unproven conjecture assumptions.
 
 - **Formalized analytical content**:
   - **Frames, rotation matrices, and Euler–Poinsot equations (Section 2 & Section 3.1)**: principal moments `CoinInertia` (`0 < I_x < I_y < I_z` for symmetric inhomogeneous coins and `0 < I_x = I_y < I_z` for uniform coins), explicit 3D and planar centroid-centered particle realizations, $Z$–$X$–$Z$ Euler rotation matrices `rotMatrixA1` and `rotMatrixA2` in $\mathrm{SO}(3)$, dual Euler angle parameterizations, equivalence between the body-frame angular-momentum ODEs and the Euler-angle ODEs (Eq. (9)), conservation of rotational kinetic energy and angular-momentum norm (Eq. (10)), and global Cauchy existence, smoothness, and uniqueness of trajectories via Jacobi elliptic functions (`Kinematics.lean`, `EulerAngles.lean`).
@@ -84,7 +84,7 @@ All definitions and theorems in `Papers/arxiv-2310.02662.lean` and `Papers/arxiv
 
 | Paper Section (`arXiv:2310.02662v1`) | Lean Module | Key Declarations |
 |:--- |:--- |:--- |
-| Umbrella export | `Papers/arxiv-2310.02662.lean` | Re-exports all seven modules below |
+| Umbrella export | `Papers/arxiv_2310_02662/` | Re-exports all seven modules below |
 | §2 Preliminaries (Eqs. (1)–(7)) & §3.1 Dynamic equations (Eqs. (8)–(10)) | `Papers/arxiv-2310.02662/Kinematics.lean` | `CoinInertia`, `CoinInertia.IsNonUniform`, `CoinInertia.IsUniform`, `unitAngMomRef`, `unitAngMomBody`, `eulerMatrix`, `rotMatrixA1`, `rotMatrixA2`, `coinAttitude`, `IsBodyAngMomSolution`, `rotEnergy`, `IsEulerAngleSolution`, `IsEulerAngleSolution.attitude_rigidBody_motion` |
 | §3.1 Global trajectories & uniqueness (Eqs. (8)–(9)) | `Papers/arxiv-2310.02662/EulerAngles.lean` | `coinAngMomUnit`, `coinTheta`, `coinPhi`, `coinPsi`, `eq_of_isBodyAngMomSolution_eq_at`, `existsUnique_isEulerAngleSolution`, `literal_eq8_violates_norm_and_eq9` |
 | §3.2 The normal $\bm{n}^r$ (Theorem 3.1, Corollary 3.1.1, Eq. (11), Remarks on precession & nutation, Eqs. (12)–(17)) & §5 fair region area | `Papers/arxiv-2310.02662/NormalEvolution.lean` | `normalVecRef`, `normal_evolution`, `normalVecRef_dot_e2`, `heads_up_iff`, `IsEulerAngleSolution.deriv_psi_bounds_of_isNonUniform`, `nutationC1`, `nutationC2`, `thetaMin`, `thetaMax`, `coinTheta_mem_Icc`, `literal_remark_nutation_false`, `fairRegion`, `mem_fairRegion_iff_nutationC1_neg`, `fairRegion_volume_pos` |

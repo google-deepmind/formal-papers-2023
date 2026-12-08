@@ -114,7 +114,7 @@ counterexamples and amended formulations under standard Lean axioms (`propext`,
 
 ## Module Structure
 
-- `Papers/arxiv_2307_03059.lean` — Top-level umbrella re-exporting all modules for
+- `Papers/arxiv_2307_03059/` — Top-level umbrella re-exporting all modules for
   `arXiv:2307.03059v2`.
 - `Papers/arxiv_2307_03059/Syntax.lean` — Section 2 syntax: subexponential structural axioms
   `SubexpAxiom`, simply dependent multimodal linear logic signatures `SDML`, classical formulas

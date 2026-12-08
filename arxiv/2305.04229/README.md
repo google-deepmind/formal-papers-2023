@@ -14,7 +14,7 @@
 
 ## Formalization Scope
 
-All declarations live in `namespace Papers.arxiv_2305_04229`, exported through [`Papers/arxiv_2305_04229.lean`](Papers/arxiv_2305_04229/). The formalization covers every mathematical claim, ODE reduction, elliptic-integral trajectory, relativistic metric derivation, dissipative system, and multipole expansion across Sections 1–4 and Appendices A–C of `Marek_main5.tex` (up to `\end{document}` at line 2560; Section 5 Conclusions consists of prose outlook with no theorem statements).
+All declarations live in `namespace Papers.arxiv_2305_04229`, exported through [`Papers/arxiv_2305_04229/`](Papers/arxiv_2305_04229/). The formalization covers every mathematical claim, ODE reduction, elliptic-integral trajectory, relativistic metric derivation, dissipative system, and multipole expansion across Sections 1–4 and Appendices A–C of `Marek_main5.tex` (up to `\end{document}` at line 2560; Section 5 Conclusions consists of prose outlook with no theorem statements).
 
 All proofs, counterexamples, and sharp repairs are verified on canonical `Mathlib`, `TauCeti`, and `PaperLib` carriers:
 - `Vec3 := EuclideanSpace ℝ (Fin 3)` and `Vec4 := EuclideanSpace ℝ (Fin 4)` with `TauCeti.PDE.crossVec3`, `TauCeti.effectivePotential`, `TauCeti.rungeLenz`, `TauCeti.Manifold.schwarzschildLapse`, `TauCeti.Manifold.minkowskiBilin4`, and `PaperLib.Dynamics.Kepler.Basic`;
@@ -27,7 +27,7 @@ All minor typographical, sign, prefactor, exponent, and parameter-regime discrep
 
 | Module | Paper Coverage (`Marek_main5.tex`) | Summary |
 | :--- | :--- | :--- |
-| [`Papers/arxiv_2305_04229.lean`](Papers/arxiv_2305_04229/) | Full paper | Public re-export of all 16 leaf modules |
+| [`Papers/arxiv_2305_04229/`](Papers/arxiv_2305_04229/) | Full paper | Public re-export of all 16 leaf modules |
 | [`Basic.lean`](Papers/arxiv_2305_04229/Basic.lean) | Secs. 2–3 | Conservation of energy & angular momentum, polar kinematics, `rPerp`, standard & alternative LRL `altLRL`, radial Laplace equivalence, 3D circular Kepler witness |
 | [`EllipticIntegrals.lean`](Papers/arxiv_2305_04229/EllipticIntegrals.lean) | App. C & Secs. 4.3/4.4.1/4.4.2/4.7/4.8 | `Si`/`Ci` asymptotic series, Legendre `F`/`Π` radial derivatives and special cases, endpoint-singular definite integrals, `erratum_legendrePi_one_neg_*`, `erratum_cosineIntegral_asymptotic_sign`, `erratum_dS_deriv_legendreF_neg` |
 | [`GeneralAnsatz.lean`](Papers/arxiv_2305_04229/GeneralAnsatz.lean) | Sec. 4 & Table 1 | General `(S, P)` and `(g, h)` ansatz `genLRL`, `(e1)`–`(e6)` decoupling, `odeP1`/`odeP2`/`gFromH`, general modulus & orbit equation, constant-`h` Kepler check, Table 1, unit-vector & row-4 errata |

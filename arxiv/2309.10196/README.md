@@ -76,7 +76,7 @@ All compiled definitions, lemmas, propositions, theorems, corollaries, and mathe
 
 | Module | Paper Section | Contents |
 |:--- |:--- |:--- |
-| [`Papers/arxiv-2309.10196.lean`](Papers/arxiv_2309_10196/) | Root export | Re-exports all paper modules under `Papers.arxiv_2309_10196` |
+| [`Papers/arxiv_2309_10196/`](Papers/arxiv_2309_10196/) | Root export | Re-exports all paper modules under `Papers.arxiv_2309_10196` |
 | [`Defs.lean`](Papers/arxiv_2309_10196/Defs.lean) | Section 2 | Projective coordinates `normRep`, $\mathsf{PRM}_q(d, m)$, projective reduction $C_q(d, m)$, evaluation isomorphism `projReducedEvalEquiv` (`lemp3`, `cor:lem1`), saturation (`lemp4`) |
 | [`MinimumDistance.lean`](Papers/arxiv_2309_10196/MinimumDistance.lean) | Section 3 | Point-hyperplane incidence, sharp Lemma 3.1 repairs, Theorem 3.2 (`maxzero`) bound & equality union of hyperplanes, Corollary 3.3 (`mindis`), Remark 3.4 |
 | [`MinimumWeight.lean`](Papers/arxiv_2309_10196/MinimumWeight.lean) | Section 4 | Lemma 4.1 (`lem:LineLem`), Lemma 4.2 (`lem:Lem-cFcG`), canonical form `prmMinWeightPoly`, Theorem 4.3 (`prm:charmin`) |

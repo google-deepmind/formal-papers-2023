@@ -14,11 +14,11 @@ None. (See `## Formalization Notes`. Note a minor internal cross-reference typo 
 - **Source**: [https://arxiv.org/abs/2305.18574](https://arxiv.org/abs/2305.18574) (`arXiv:2305.18574v2`, submitted 2023-05-29;On_number_of_primitive_and_quasi-primitive_characters.tex`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) — [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original preprint is licensed without warranties of any kind as set forth in Section 5 of CC BY 4.0 ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2305_18574.lean` and `Papers/arxiv_2305_18574/` together with this `README.md` constitute an AI-generated Lean 4 formalization adapted from the source preprint. Mathematical definitions, lemmas, propositions, theorems, corollaries, and proofs have been translated into machine-checked Lean 4 code. No endorsement by or affiliation with Riad Youmbai, Gang Chen, or any copyright holder is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2305_18574/` and `Papers/arxiv_2305_18574/` together with this `README.md` constitute an AI-generated Lean 4 formalization adapted from the source preprint. Mathematical definitions, lemmas, propositions, theorems, corollaries, and proofs have been translated into machine-checked Lean 4 code. No endorsement by or affiliation with Riad Youmbai, Gang Chen, or any copyright holder is implied.
 
 ## Scope
 
-- **Root umbrella**: `Papers/arxiv_2305_18574.lean` (`Papers.arxiv_2305_18574`)
+- **Package modules**: `Papers/arxiv_2305_18574/` (`Papers.arxiv_2305_18574`)
 - **Formalization scope**: Complete, unconditional formalization of all definitions, lemmas, theorems, corollaries, and Section 3 counterexample and inclusion remarks in `arXiv:2305.18574v2`.
 
 ## Mathematical Overview
@@ -64,4 +64,4 @@ For a finite group $G$ with derived subgroup $G' = [G, G]$ and complex irreducib
 | `Papers/arxiv_2305_18574/DerivedRestriction.lean` | Cyclic-quotient character extension (Lemma 2.4) and derived-subgroup irreducibility for quasi-primitive and primitive characters (Theorem 2.5, Corollary 2.6) |
 | `Papers/arxiv_2305_18574/SymmetricWitnesses.lean` | Degree-$3$ $S_4$ counterexample, degree-$4$ nonlinear primitive $S_5$ witness, and non-nilpotent metabelian $D_3$ witness |
 | `Papers/arxiv_2305_18574/MainResults.lean` | Metabelian $M$-group theorem (Corollary 2.7), divisibility by $|G : G'|$ (Theorem 2.8), $\mathrm{Irr}_{G'}(G)$ inclusion chain, and joint witnesses |
-| `Papers/arxiv_2305_18574.lean` | Paper root umbrella |
+| `Papers/arxiv_2305_18574/` | Paper root umbrella |

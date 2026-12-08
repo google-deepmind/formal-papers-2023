@@ -30,7 +30,7 @@ All mathematical definitions, implicit differentiation identities, forward and r
 
 ## Section-to-Module Overview
 
-All declarations live inside `namespace Papers.arxiv_2306_15243` and are re-exported by [`Papers/arxiv_2306_15243.lean`](Papers/arxiv_2306_15243/).
+All declarations live inside `namespace Papers.arxiv_2306_15243` under [`Papers/arxiv_2306_15243/`](Papers/arxiv_2306_15243/).
 
 | Source Section | Lean 4 Module | Key Formalized Results |
 |:--- |:--- |:--- |

@@ -30,7 +30,7 @@ None.
 
 | Module | Coverage |
 |:--- |:--- |
-| `Papers/arxiv_2308_04418.lean` | Top-level umbrella re-exporting all submodules |
+| `Papers/arxiv_2308_04418/` | Top-level umbrella re-exporting all submodules |
 | `Papers/arxiv_2308_04418/SystemModel.lean` | Coaxial square-array sets in `EuclideanSpace ℝ (Fin 3)`, Fraunhofer thresholds, Conditions 1–2, bandwidth & power formulas |
 | `Papers/arxiv_2308_04418/FraunhoferGeometry.lean` | Appendix A & Fig. 5 extremal ray lengths, $\pi/8$ phase discrepancy, exact vs. high-frequency Fraunhofer threshold, single-array reduction |
 | `Papers/arxiv_2308_04418/StationaryBounds.lean` | Section 3.1 SNR monotonicity, quadratic discriminant & Vieta root positivity, frequency invariance, symmetric array uniqueness, stationary limit |

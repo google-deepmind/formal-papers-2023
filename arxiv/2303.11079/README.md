@@ -133,7 +133,7 @@ formalization of:
   "as-is" without warranties or representations of any kind, as set forth in Section 5 of the
   CC BY 4.0 Legal Code (https://creativecommons.org/licenses/by/4.0/legalcode).
 - **Modifications / Adaptation Notice**: These Lean 4 modules
-  ([`Papers/arxiv_2303_11079.lean`](Papers/arxiv_2303_11079/) and
+  ([`Papers/arxiv_2303_11079/`](Papers/arxiv_2303_11079/) and
   `Papers/arxiv_2303_11079/*.lean`) and companion documentation (`README.md`,
   `## Formalization Notes`) are an AI-generated formalization adapted from the source preprint
   `arXiv:2303.11079v1`, translating and formalizing its mathematical definitions, algorithms,
@@ -173,4 +173,4 @@ $1 \times 1$ exact Step-3 argmin witness, a $2 \times 1$ ridge benchmark, a 2-bu
 | Section IV: DC-OPF & Relaxed DC-OPF Foundations (Eqs. (5)–(6), Assumptions 1–2) | [`DcOpf.lean`](Papers/arxiv_2303_11079/DcOpf.lean) | `DcOpfModel`, `maxPopulationCostCoeff`, `dcOpfFeasibleSet`, `dcOpfCost`, `exists_isMinOn_dcOpfFeasibleSet`, `IsOpfPopulationFeasible`, `HasOpfPopulationSensitivityOn`, `relaxedDcOpfFeasibleSet`, `relaxedDcOpfCost`, `exists_isMinOn_relaxedDcOpfFeasibleSet`, `abs_relaxedDcOpfCost_sub_le`, `measurable_relaxedDcOpfCost` |
 | Section IV, Section V.B & Appendix C: Transmission Capacity Obfuscation (Algorithm 2, Eq. (7), Theorem 6, Remark 1, Eq. (8)) | [`TransmissionCapacityObfuscation.lean`](Papers/arxiv_2303_11079/TransmissionCapacityObfuscation.lean) | `tcoScore`, `tcoSelectModelExpMeasure`, `tcoSelectModelRnmMeasure`, `tcoSelectModelLiteralRnmMeasure`, `tcoWorstCostMeasure`, `tcoBilevelFeasible`, `tcoBilevelObj`, `tcoMechanism`, `isAlphaDPOn_tcoMechanism_of_split`, `isAlphaDP_tcoMechanism`, `tcoMechanismRnm`, `isAlphaDPOn_tcoMechanismRnm_of_split`, `tcoMechanismLiteralRnm`, `isAlphaDPOn_tcoMechanismLiteralRnm_of_split`, `isAlphaDPOn_tcoNoisyScoreMeasure`, `meanRelativeSuboptimality` |
 | Section IV & Note 2 Witnesses | [`OpfWitnesses.lean`](Papers/arxiv_2303_11079/OpfWitnesses.lean) | `witnessPop`, `isOpfPopulationFeasible_witnessPop`, `maxPopulationCostCoeff_witnessPop`, `hasOpfPopulationSensitivityOn_witnessPop`, `isAlphaDPOn_tcoMechanism_witness`, `radialPop`, `isOpfPopulationFeasible_radialPop`, `maxPopulationCostCoeff_radialPop`, `hasOpfPopulationSensitivityOn_radialPop`, `not_isAlphaDPOn_tcoSelectModelLiteralRnmMeasure` |
-| Umbrella Re-export | [`Papers/arxiv_2303_11079.lean`](Papers/arxiv_2303_11079/) | Re-exports all six submodules |
+| Umbrella Re-export | [`Papers/arxiv_2303_11079/`](Papers/arxiv_2303_11079/) | Re-exports all six submodules |

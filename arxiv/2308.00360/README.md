@@ -64,7 +64,7 @@ Qingna Li, *An Efficient Algorithm for Computational Protein Design Problem*
 - **Source**: [https://arxiv.org/abs/2308.00360](https://arxiv.org/abs/2308.00360) (`arXiv:2308.00360v2`); arXiv math.OC (2023-08-01)
 - **Source Paper License**: CC0 1.0 Universal (CC0 1.0) Public Domain Dedication ([https://creativecommons.org/publicdomain/zero/1.0/](https://creativecommons.org/publicdomain/zero/1.0/), legal code: [https://creativecommons.org/publicdomain/zero/1.0/legalcode](https://creativecommons.org/publicdomain/zero/1.0/legalcode))
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 4(b) of CC0 1.0; see [https://creativecommons.org/publicdomain/zero/1.0/legalcode](https://creativecommons.org/publicdomain/zero/1.0/legalcode)).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2308_00360.lean` and `Papers/arxiv_2308_00360/**/*.lean`), and `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2308_00360/` and `Papers/arxiv_2308_00360/**/*.lean`), and `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope
 
@@ -98,7 +98,7 @@ using no external axioms or custom assumptions.
 
 | Paper Section | Module | Main Contents |
 |:--- |:--- |:--- |
-| Entrypoint | [`Papers/arxiv_2308_00360.lean`](Papers/arxiv_2308_00360/) | Umbrella exporting all nine modules |
+| Entrypoint | [`Papers/arxiv_2308_00360/`](Papers/arxiv_2308_00360/) | Umbrella exporting all nine modules |
 | Section 2, notation | [`Papers/arxiv_2308_00360/Formulation.lean`](Papers/arxiv_2308_00360/Formulation.lean) | Block vectors, $\ell_0$/support/argmax sets, CPD energy & QSAP matrix models |
 | Sections 2–3 | [`Papers/arxiv_2308_00360/Feasibility.lean`](Papers/arxiv_2308_00360/Feasibility.lean) | QSAP/RQSAP feasible sets, simplex-product compactness, global attainment, flattening to $\mathbb{R}^m$ |
 | Section 3 | [`Papers/arxiv_2308_00360/Relaxation.lean`](Papers/arxiv_2308_00360/Relaxation.lean) | Proposition 3.1 (`blockGrad`, `hasGradientAt_qsapObj`, `qsapObj_eq_blockGrad_dot_add_blockRest`, `blockUpdateAffineMap`) |

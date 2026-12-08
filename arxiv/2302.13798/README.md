@@ -56,7 +56,7 @@ of the network-flow, Dinitz blocking-flow, and minimum-cost flow libraries in
   Load** (`Cluster.findNegCycleOrPotentialBounded_spec`, `Cluster.minimizeTransferLoad_correct`),
   end-to-end **Compute Layout** (`Cluster.computeLayout_correct`), and the Figure 1 joint
   non-vacuity witness (`garage_nonvacuity_witness`).
-- **`Papers/arxiv_2302_13798.lean`**: Public entry module re-exporting all submodules.
+- **`Papers/arxiv_2302_13798/`**: Public entry module re-exporting all submodules.
 
 ## Statement Correspondence
 

@@ -104,7 +104,7 @@ Lean 4 counterexample and/or exact repaired theorem in `Papers.arxiv_2312_09934`
 
 ## Module Map
 
-- `Papers/arxiv_2312_09934.lean`: root export module importing all 11 paper submodules.
+- `Papers/arxiv_2312_09934/`: root export module importing all 11 paper submodules.
 - `Papers/arxiv_2312_09934/Defs.lean`: matrix normal forms, projective coordinates on $\mathbb{P}^1(F)$,
   rank-one matrices, `projLineGraph`, `idemNilpGraph`, `classQuotientGraph`, $S_0, S_j, T_j$,
   $H_1 \dots H_4$, `diagT`, and `diagNilp`.

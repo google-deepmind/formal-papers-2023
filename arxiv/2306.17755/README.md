@@ -24,7 +24,7 @@ This formalization builds directly on the online competitive-analysis and list-u
 
 ## Module Structure
 
-- `Papers/arxiv_2306_17755.lean`: Root export module.
+- `Papers/arxiv_2306_17755/`: Root export module.
 - `Papers/arxiv_2306_17755/Defs.lean`: Online MSSC problem (`msscProblem`), requests (`MSSCRequest`), 1-based positions (`pos`), access cost (`accessCostStep`, `firstElem`), static and learning benchmarks (`staticCost`, `IsStaticCompetitive`, `learningCost`, `IsLearningCompetitive`), and MTF-based schedules (`IsMTFBasedSchedule`).
 - `Papers/arxiv_2306_17755/Algorithm.lean`: Routine 1 (`dlmFetch`), Algorithm 2 (`dlmWith`, `dlm`), parameterized `\DLM_c` (`dlmC`), termination (Lemma 1), and post-/mid-reordering budget invariants (Observation 2).
 - `Papers/arxiv_2306_17755/Potential.lean`: Dyadic position split (`binExp`, `binRem`), parameter constraints and canonical parameters (Fact 1), potentials `Φ` and `Ψ`, non-negativity (Lemma 4), and single-element position-increment bounds (Lemmas 5 and 6).

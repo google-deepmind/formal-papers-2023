@@ -21,7 +21,7 @@ two minor statement refinements documented in [`## Formalization Notes`](#formal
 ## Module Structure
 
 All declarations live under `namespace Papers.arxiv_2302_04968` and are re-exported by
-`Papers/arxiv_2302_04968.lean`:
+`Papers/arxiv_2302_04968/`:
 
 - `Papers/arxiv_2302_04968/Defs.lean`: Combinatorial optimization problems (`CombinatorialOptProblem`),
   qubit Hilbert space (`QubitSpace N`), feasible and optimal subspaces (`solutionSpace`,

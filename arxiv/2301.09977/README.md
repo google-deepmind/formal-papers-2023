@@ -10,7 +10,7 @@ All definitions, intermediate lemmas, and main theorems in `Papers/arxiv_2301_09
 
 ## Module Map
 
-- [`Papers/arxiv_2301_09977.lean`](Papers/arxiv_2301_09977/): Public umbrella re-exporting all submodules below.
+- [`Papers/arxiv_2301_09977/`](Papers/arxiv_2301_09977/): Public umbrella re-exporting all submodules below.
 - [`Papers/arxiv_2301_09977/Operators.lean`](Papers/arxiv_2301_09977/Operators.lean):
   - `euclidOfFun`, `CalculusMatrix.euclideanJacobianMat` (`def:jacobian`, Appendix A), `gradient` (`def:gradient`, Appendix A), and `gradient_apply_eq_fderiv` / `jacobian_row_eq_gradient` on `EuclideanSpace ℝ (Fin n)`.
   - `gradient_eq_jacobian_transpose` (Section 3 Lemma): $\nabla_{\mathbf{x}} f(\mathbf{x}) = (\mathbf{J}_{\mathbf{x}} f(\mathbf{x}))^\top$ for differentiable scalar functions $f : \mathbb{R}^n \to \mathbb{R}$.

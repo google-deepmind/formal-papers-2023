@@ -30,7 +30,7 @@ Formalization in Lean 4 of Devsi Bantva and P L Vihol, *"Some techniques to find
 
 | Module | Source Coverage | Key Declarations (`Papers.arxiv_2303_06432.*`) |
 | :--- | :--- | :--- |
-| `Papers/arxiv_2303_06432.lean` | Package entry point | Re-exports all 12 submodules below |
+| `Papers/arxiv_2303_06432/` | Package entry point | Re-exports all 12 submodules below |
 | [`RadioLabeling.lean`](Papers/arxiv_2303_06432/RadioLabeling.lean) | Section 1 (`def:rn`, `L(2,1)`-labelings) | `isRadioLabeling_diam_iff_dist`, `maxLabel`, `radioNumber_le_maxLabel`, `IsOptimalRadioLabeling`, `exists_isOptimalRadioLabeling`, `exists_sorted_equiv_of_isRadioLabeling`, `isRadioLabeling_diam_iff_isL21Labeling_of_diam_eq_two`, `radioNumber_diam_eq_lambdaNumber_of_diam_eq_two` |
 | [`WeightCenter.lean`](Papers/arxiv_2303_06432/WeightCenter.lean) | Section 2, Theorems 2.1–2.3 (`thm:lb`, `thm:ub`) | `centerParity`, `treeRadioLowerBound`, `IsLowerBoundTree`, `IsTree.two_mul_totalCentroidDist_add_card_eq_of_pair`, `IsTree.liu_lowerBound_eq_treeRadioLowerBound`, `IsTree.treeRadioLowerBound_le_radioNumber`, `IsTree.liu_lowerBound_le_radioNumber`, `IsLowerBoundOrder`, `labelingOfOrder`, `IsTree.radioNumber_eq_treeRadioLowerBound_iff` |
 | [`LiuCharacterization.lean`](Papers/arxiv_2303_06432/LiuCharacterization.lean) | Section 2, Theorem 2.1 (`eq:lb0`), singleton bounds | `InSameBranch`, `InDifferentBranches`, `IsLiuLowerBoundOrder`, `IsTree.liu_lowerBound_eq_iff`, `IsLowerBoundOrder.two_mul_centroidDist_le_diam_add_one`, `two_le_diam_of_singleton_weightCenter_of_isLowerBoundOrder`, `two_mul_totalCentroidDist_le_of_singleton_lowerBound` |

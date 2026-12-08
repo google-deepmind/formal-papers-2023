@@ -6,7 +6,7 @@ This directory contains a Lean 4 formalization of Tian-Xiao He, *The $m$th-order
 Numbers* (`arXiv:2312.17153v1`), proved under standard Lean axioms (`propext`,
 `Classical.choice`, `Quot.sound`) with zero custom axioms, zero imported megatheorems, and zero
 unproved conjectures. All paper-specific declarations live inside
-`namespace Papers.arxiv_2312_17153` and are exported by `Papers/arxiv_2312_17153.lean`.
+`namespace Papers.arxiv_2312_17153` under `Papers/arxiv_2312_17153/`.
 
 ## Formalization Notes
 

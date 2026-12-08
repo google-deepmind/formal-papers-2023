@@ -47,7 +47,7 @@ The notes below record mathematical discrepancies identified in the compiled LaT
 
 | Module | Main Contents |
 | --- | --- |
-| [`Papers/arxiv_2307_07406.lean`](Papers/arxiv_2307_07406/) | Public umbrella exporting all formalization modules |
+| [`Papers/arxiv_2307_07406/`](Papers/arxiv_2307_07406/) | Public umbrella exporting all formalization modules |
 | [`Basic.lean`](Papers/arxiv_2307_07406/Basic.lean) | `globalObj`, `globalGrad`, smoothness/descent inequalities via `TauCeti.HasLipschitzGrad`, step-size schedules `fedAvgStepSize`, `zetaParam`, `fedAvgRoundWeight`, `fedAvgMinRounds`, reciprocal geometric bounds |
 | [`SamplingMoments.lean`](Papers/arxiv_2307_07406/SamplingMoments.lean) | Independent-variable Fubini expectation & `L²(μ)` propagation, orthogonality, pairwise variance identities, and uniform without-replacement client-sampling moments via `ProbabilityTheory.miniBatchAvg` |
 | [`NoisySGD.lean`](Papers/arxiv_2307_07406/NoisySGD.lean) | `NoisySGDSystem`, causal independence, `L²(μ)` iterate regularity, per-step descent, Section III-A `Noisy-SGD` theorem (`noisySGD_convergence`, `noisySGD_convergence_sInf`), and `O(1/√T)` SNR control corollary (`noisySGD_snr_control_rate`, `noisySGD_snr_isBigO`, `noisySGD_snr_noise_ratio_tendsto_zero`) |

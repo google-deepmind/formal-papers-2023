@@ -7,7 +7,7 @@ Lean 4 (`v4.36.0`) formalization of:
 - **Authors**: Feihu Liu and Guoce Xin
 - **Title**: *A Combinatorial Approach to Frobenius Numbers of Some Special Sequences (Complete Version)*
 - **Source**: `arXiv:2303.07149v1` (2023-03-13; DOI `10.1016/j.aam.2024.102719`; compiled LaTeX source at `main.tex`)
-- **Lean entry point**: `Papers/arxiv_2303_07149.lean` (`Papers.arxiv_2303_07149`)
+- **Lean entry point**: `Papers/arxiv_2303_07149/` (`Papers.arxiv_2303_07149`)
 
 ## Source & Attribution
 
@@ -56,7 +56,7 @@ While formalizing `arXiv:2303.07149v1` (`main.tex`), four statements in the sour
 
 | Module | Source Coverage | Summary |
 | :--- | :--- | :--- |
-| [`../arxiv-2303.07149.lean`](Papers/arxiv_2303_07149/) | Umbrella | Publicly re-exports all nine submodules below |
+| [`Papers/arxiv_2303_07149/`](Papers/arxiv_2303_07149/) | Umbrella | Publicly re-exports all nine submodules below |
 | [`Reduction.lean`](Papers/arxiv_2303_07149/Reduction.lean) | Section 2 | Denumerants (`Nat.denumerant`), optimization problems `O_B(M)` (`optRepCount`, `optIntRepCount`), shift reductions, Shockley scaling, floor/ceil monotonicity |
 | [`TwoVarReduction.lean`](Papers/arxiv_2303_07149/TwoVarReduction.lean) | Sections 3.1, 3.4; App. Props 1, 3 | Two-variable greedy & signed optimization; `(a, ha+d, ha+jd)`, Roberts's `(a, a+1, a+j)`, Hujter's case, `(a, ha-d, ha+d)` |
 | [`ShortThreeVar.lean`](Papers/arxiv_2303_07149/ShortThreeVar.lean) | Sections 3.2, 3.3; App. Props 2, 4 | `(a, ha+d, ha+2d, ha+jd)` (repaired threshold), Dulmage–Mendelsohn `j = 4, 5, 6`, and `(a^2, ha^2+d, ha^2+ad, ha^2+(a+1)d)` |

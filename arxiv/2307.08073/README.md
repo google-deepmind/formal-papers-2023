@@ -87,7 +87,7 @@ and Theorem 3.1 takes `1 ≤ n`.
 
 ## Module Map & Theorem Correspondence
 
-- `Papers/arxiv_2307_08073.lean`: top-level umbrella module exporting all declarations in
+- `Papers/arxiv_2307_08073/`: top-level umbrella module exporting all declarations in
   `Papers.arxiv_2307_08073`.
 - `Papers/arxiv_2307_08073/Defs.lean`:
   - Section 1 (Eqs. (1.1)–(1.2), `main.tex:71-82`): classical Mersenne (`mersenne` from

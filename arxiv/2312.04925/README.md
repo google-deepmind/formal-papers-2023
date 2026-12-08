@@ -52,7 +52,7 @@ The notes below record every source statement in `main.tex` that does not hold a
 - **Copyright**: Copyright © 2023–2024 Matthew Kwan and Yuval Wigderson (retained by the original author(s) / copyright holder(s) under CC BY 4.0).
 - **Source Paper License**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original preprint is provided under CC BY 4.0 subject to its disclaimer of warranties and limitation of liability (Section 5 of [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv-2312.04925.lean` and `Papers/arxiv-2312.04925/**/*.lean`) and accompanying `README.md` is a modified, adapted work generated autonomously by AI from the source preprint: informal definitions, lemmas, and theorems were translated into Lean 4 declarations with machine-checked proofs (and any formalization discrepancies recorded in `## Formalization Notes`). Nothing in this formalization implies endorsement by, or affiliation with, the original authors or copyright holders.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2312_04925/` and `Papers/arxiv-2312.04925/**/*.lean`) and accompanying `README.md` is a modified, adapted work generated autonomously by AI from the source preprint: informal definitions, lemmas, and theorems were translated into Lean 4 declarations with machine-checked proofs (and any formalization discrepancies recorded in `## Formalization Notes`). Nothing in this formalization implies endorsement by, or affiliation with, the original authors or copyright holders.
 
 ## Conditional Hypotheses
 
@@ -70,7 +70,7 @@ Three reusable Layer 3 modules (under standard Lean axioms) (with matching Stack
 
 ## Layer 4 Paper Modules (`Papers/arxiv-2312.04925/`)
 
-Umbrella module: [`Papers/arxiv-2312.04925.lean`](Papers/arxiv_2312_04925/) (`'Papers.arxiv_2312_04925'`).
+Package modules: [`Papers/arxiv_2312_04925/`](Papers/arxiv_2312_04925/) (`'Papers.arxiv_2312_04925'`).
 
 | Module | Scope |
 |:--- |:--- |

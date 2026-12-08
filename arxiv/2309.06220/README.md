@@ -30,7 +30,7 @@ Complete Lean 4 formalization of Tom Fisher and Mengzhen Liu, *Minimisation of 2
 
 ## Module Map
 
-Root export module: [`Papers/arxiv-2309.06220.lean`](Papers/arxiv_2309_06220/)
+Package modules: [`Papers/arxiv_2309_06220/`](Papers/arxiv_2309_06220/)
 
 | Module | Paper Coverage (`main.tex`) | Key Declarations |
 |---|---|---|

@@ -40,7 +40,7 @@ The formalization covers every mathematical definition, convexity/concavity clai
 
 ## Module Map
 
-- [`Papers/arxiv_2310_17872.lean`](Papers/arxiv_2310_17872/) — Top-level module re-exporting all formalization components.
+- [`Papers/arxiv_2310_17872/`](Papers/arxiv_2310_17872/) — Top-level module re-exporting all formalization components.
 - [`Papers/arxiv_2310_17872/SystemModel.lean`](Papers/arxiv_2310_17872/SystemModel.lean) — Section II system model: FDMA uplink/downlink transmission rates, bottleneck adapter parameter count, four-stage latency (`T^{(t_1)}`–`T^{(t_4)}`) and energy (`E^{(t_1)}`–`E^{(t_4)}`) formulas, user service score (`v_{n,m}`), service-cost ratio (SCR), and Dinkelbach Problem (3).
 - [`Papers/arxiv_2310_17872/AoPart1Qcqp.lean`](Papers/arxiv_2310_17872/AoPart1Qcqp.lean) — Section III-A (first half): bilinear mixed-integer reformulation (Problems (4)–(6)), standard QCQP reformulation (`theorem1_qcqp_reformulation`, `theorem1_qcqp_bijection`, Theorem 1), diagonal-matrix constraint equivalence, and fixed-association LP convexity in `(φ, T)`.
 - [`Papers/arxiv_2310_17872/AoPart1Sdr.lean`](Papers/arxiv_2310_17872/AoPart1Sdr.lean) — Section III-A (second half): homogenized semidefinite relaxation lifting (`theorem2_sdr_lifting_and_rank1_iff`, Theorem 2), rank-1 PSD converse (`trace_sdrObjMatP1_vecMulVec_eq`, `theorem2_sdr_rank1_vecMulVec_iff`), convexity and lower-bound properties of Problem `\mathcal{P}_3`, SDR column extraction, fractional row normalization, and Hungarian bipartite matching (`exists_hungarian_full_assignment`, `exists_hungarian_bipartite_matching`, `not_exists_bipartiteMatching_rowSum_eq_one_of_gt`).

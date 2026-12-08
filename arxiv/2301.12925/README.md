@@ -16,7 +16,7 @@ Complete Lean 4 formalization of Aadil Oufkir, *"Sample-Optimal Quantum Process 
 
 ## Main Results
 
-All declarations live in `namespace Papers.arxiv_2301_12925` and are re-exported from `Papers.arxiv_2301_12925` (`Papers/arxiv_2301_12925.lean`).
+All declarations live in `namespace Papers.arxiv_2301_12925` and are re-exported from `Papers.arxiv_2301_12925` (`Papers/arxiv_2301_12925/`).
 
 ### Lower Bound (Section 2)
 

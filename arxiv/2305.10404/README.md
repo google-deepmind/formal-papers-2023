@@ -20,7 +20,7 @@ All structural definitions, propositions, lemmas, theorems, corollaries, and the
 
 | Module | Scope & Primary Contents |
 | :--- | :--- |
-| [../arxiv_2305_10404.lean](Papers/arxiv_2305_10404/) | Public root export module importing all 12 paper modules |
+| [Papers/arxiv_2305_10404/](Papers/arxiv_2305_10404/) | Public root export module importing all 12 paper modules |
 | [Preliminaries.lean](Papers/arxiv_2305_10404/Preliminaries.lean) | Classical codes, Singleton bound, $\mathcal{R} = \mathbb{F}_q[u]/\langle u^2 - u\rangle$ (`IdempRing`), idempotent components, $\mathbb{F}_q\mathcal{R}$-linear codes, `mixedInner`, `mixedDual`, separability, and skew shifts (Sec. 2, Defs. 2–5) |
 | [SkewPoly.lean](Papers/arxiv_2305_10404/SkewPoly.lean) | `SkewPoly` via `TauCeti.OreExtension`, componentwise skew cyclicity (Def. 1, Thm. 2.1), and `wordToSkewQuotEquiv` |
 | [SkewCyclic.lean](Papers/arxiv_2305_10404/SkewCyclic.lean) | Generator polynomials over $\mathcal{R}$ (Thm. 2.2), right Euclidean division `rightDiv`/`rightMod`, and principality |

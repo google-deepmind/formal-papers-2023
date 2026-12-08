@@ -18,7 +18,7 @@ All theorems, examples, basis/dimension computations, surface-classification pro
 
 ## Module Overview
 
-Root export module: [`Papers/arxiv_2307_15211.lean`](Papers/arxiv_2307_15211/) (`Papers.arxiv_2307_15211`).
+Package modules: [`Papers/arxiv_2307_15211/`](Papers/arxiv_2307_15211/) (`Papers.arxiv_2307_15211`).
 
 | Module | Paper Coverage | Key Formalized Declarations |
 | :--- | :--- | :--- |

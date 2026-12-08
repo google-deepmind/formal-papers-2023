@@ -131,7 +131,7 @@ formalization.
   `main.tex` (`arXiv:2305.18587v1`)—including Theorem 1.1 (`buchbergerCriterion`, recalled 1-to-1
   from `TauCeti.RingTheory.MvPolynomial.Groebner.Buchberger`) and all new results of Sections
   2–3—is formalized inside `namespace Papers.arxiv_2305_18587` and exported by
-  `Papers/arxiv_2305_18587.lean` (with the underlying Section 1 definition of a Gröbner basis
+  `Papers/arxiv_2305_18587/` (with the underlying Section 1 definition of a Gröbner basis
   supplied by `TauCeti`'s `MonomialOrder.IsGroebnerBasis`).
 - Five formalization notes in `arXiv:2305.18587v1` (Theorem 2.1(i) odd-path factor $z_P$,
   Section 2 Example (i) star center label, Corollary 3.3 at $n = 1$, Section 3 Remark 2

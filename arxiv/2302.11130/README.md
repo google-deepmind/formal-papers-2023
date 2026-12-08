@@ -170,7 +170,7 @@ axioms or external megatheorems.
 
 ## Module Structure
 
-- [`Papers/arxiv_2302_11130.lean`](Papers/arxiv_2302_11130/): top-level module exporting the four
+- [`Papers/arxiv_2302_11130/`](Papers/arxiv_2302_11130/): top-level module exporting the four
   formalization modules.
 - [`MutualCoupling.lean`](Papers/arxiv_2302_11130/MutualCoupling.lean):
   - Section I-C matrix notations ($\mathrm{diag}(\bm{A})$, $\bm{A}^*$) and free-space wavenumber

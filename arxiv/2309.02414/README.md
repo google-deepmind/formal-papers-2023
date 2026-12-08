@@ -42,7 +42,7 @@ See [Formalization Notes](#formalization-notes) for two source discrepancies rec
 | `Papers/arxiv_2309_02414/PolarizationShelling.lean` | Theorem 3.1 `(c) ⇒ (a)` via PEO lexicographic shelling of the polarized complex and depolarization regular sequence | `isCohenMacaulayOver_of_isChordal_of_isUnmixed`, `isCohenMacaulay_of_isChordal_of_isUnmixed` |
 | `Papers/arxiv_2309_02414/Examples.lean` | Examples 2.12, 2.13, and 3.2 | `example_2_12_not_isUnmixed`, `example_2_13_not_isUnmixed`, `example_3_2_not_isChordal`, `example_3_2_not_isUnmixed`, `example_3_2_not_isCohenMacaulay` |
 | `Papers/arxiv_2309_02414/Main.lean` | Theorems 3.1 and 3.3, Abstract corollary, non-vacuity witness | `cohenMacaulay_iff_isUnmixed_of_isChordal`, `cohenMacaulay_weightedChordal_tfae`, `cohenMacaulay_weightedChordal_necessary`, `cohenMacaulay_weightedChordal_characterization`, `weightedPath4_witness` |
-| `Papers/arxiv_2309_02414.lean` | Root umbrella | Re-exports all modules above |
+| `Papers/arxiv_2309_02414/` | Root umbrella | Re-exports all modules above |
 
 ## Formalization Notes
 

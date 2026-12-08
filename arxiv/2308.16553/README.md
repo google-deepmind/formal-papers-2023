@@ -50,7 +50,7 @@ Every discrepancy below was identified while formalizing Mariusz Meszka, Anita P
 
 | Module | Contents |
 | :--- | :--- |
-| [Papers/arxiv_2308_16553.lean](Papers/arxiv_2308_16553/) | Standalone `public import` entry point re-exporting all 13 modules |
+| [Papers/arxiv_2308_16553/](Papers/arxiv_2308_16553/) | Standalone `public import` entry point re-exporting all 13 modules |
 | [Defs.lean](Papers/arxiv_2308_16553/Defs.lean) | Circular/linear distances (`circDist`, `linearDist`), `edgeLengths`, `edgeLinearLengths`, `multiplicityList`, `IsNearOneFactor`, `subgraphOfDisjointPairs`, `relabelUnit`, `shiftSubgraphNat`, `concatSubgraph`, `concatEvenBlocks`, Remark 2.1, $K_4$ & $K_{10}$ examples |
 | [Preliminaries.lean](Papers/arxiv_2308_16553/Preliminaries.lean) | Section 2 Propositions 2.3–2.6, 2.8, 2.10, 2.11 and Examples 2.7, 2.9, 2.12 |
 | [KingPrime.lean](Papers/arxiv_2308_16553/KingPrime.lean) | Section 1 odd-order involution equivalence, `BacherConjecture`, `PasottiPellegriniConjecture`, divisor necessity, $|S| \le 1$, Theorem 1.2 (odd-prime king's problem via Combinatorial Nullstellensatz & Good's proof of Dyson's identity) |

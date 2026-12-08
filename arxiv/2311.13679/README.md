@@ -16,7 +16,7 @@ Lean 4 formalization of Joseph Slote, *Parity vs. AC0 with simple quantum prepro
 
 ## Module Structure
 
-All declarations live inside `namespace Papers.arxiv_2311_13679` and are exported through `Papers/arxiv_2311_13679.lean`:
+All declarations live inside `namespace Papers.arxiv_2311_13679` under `Papers/arxiv_2311_13679/`:
 
 - `Papers/arxiv_2311_13679/Defs.lean` — Layered 2-qubit `QNC0` circuits (`QuantumLayer`, `LayeredQCircuit`, `QNC0Circuit`), quantum observables, nonlocal and no-signaling channels, parity games, `k`-wise and blockwise approximate degree, `wireSize`, `MainConjecture` (Conjecture 1), `BlockwiseQuestion` (Question 1), and `LMNFourierDecayQuestion`.
 - `Papers/arxiv_2311_13679/AncillaFree.lean` — Section 1 correlation symmetry (Lemma 6, `lem:correlation`), lightcone orthogonality (Lemma 7, `lem:lightcone`), ancilla-free correlation bound (Theorem 4, `thm:ancilla-free`), Trojan horse example (Example 1), and Section 1 non-vacuity witness.

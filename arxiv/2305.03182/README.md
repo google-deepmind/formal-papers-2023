@@ -71,7 +71,7 @@ The notes below record verified mathematical and typographical discrepancies fou
 
 ## Module Map
 
-Root re-export: [Papers/arxiv_2305_03182.lean](Papers/arxiv_2305_03182/)
+Root re-export: [Papers/arxiv_2305_03182/](Papers/arxiv_2305_03182/)
 
 | Module | Contents |
 | --- | --- |

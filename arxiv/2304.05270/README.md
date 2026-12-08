@@ -8,7 +8,7 @@ the standard-basis unit-cost Word-RAM model (`Cslib.WordRAM`) and `Cslib`'s long
 subsequence length (`Cslib.Algorithms.Lean.EditDistance.lcsLength`).
 
 All definitions, lemmas, and theorems live in `namespace Papers.arxiv_2304_05270`, re-exported
-by `Papers/arxiv_2304_05270.lean`. Every compiled original result of `arXiv:2304.05270` is
+by `Papers/arxiv_2304_05270/`. Every compiled original result of `arXiv:2304.05270` is
 proved unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`),
 with zero `sorry`s, zero megatheorem axioms, and concrete non-degenerate joint non-vacuity
 witnesses for every main theorem.

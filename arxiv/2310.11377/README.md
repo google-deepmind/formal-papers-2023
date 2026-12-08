@@ -48,7 +48,7 @@ theoretical theorems.
   `genPeelRounds_general_le`), convergence of the approximation ratio as `p → ∞`
   (`tendsto_approx_ratio_general`, `tendsto_approx_ratio_half`), and concrete witnesses
   (`counterexample_excluding_init_K2`, `nonvacuity_completeGraph_four`).
-- `Papers/arxiv_2310_11377.lean`: Top-level re-export module for `Papers.arxiv_2310_11377`.
+- `Papers/arxiv_2310_11377/`: Top-level re-export module for `Papers.arxiv_2310_11377`.
 
 ## Source Correspondence
 

@@ -5,7 +5,7 @@
 * **Author**: Friedrich Pillichshammer
 * **Publication**: *Journal of Complexity* (2023), DOI: `10.1016/j.jco.2023.101739`
 * **arXiv**: `arXiv:2301.06853v3`
-* **Umbrella module**: `Papers.arxiv_2301_06853` (`Papers/arxiv_2301_06853.lean`)
+* **Umbrella module**: `Papers.arxiv_2301_06853` (`Papers/arxiv_2301_06853/`)
 
 ## Source & Attribution
 

@@ -30,7 +30,7 @@ Lean 4 (`v4.36.0`, `module` system) formalization of Milan Bašić, Aleksandar I
 
 | Module | Summary |
 | :--- | :--- |
-| [`Papers/arxiv_2307_09081.lean`](Papers/arxiv_2307_09081/) | Root umbrella exporting all 16 submodules under `Papers.arxiv_2307_09081` |
+| [`Papers/arxiv_2307_09081/`](Papers/arxiv_2307_09081/) | Root umbrella exporting all 16 submodules under `Papers.arxiv_2307_09081` |
 | [`Defs.lean`](Papers/arxiv_2307_09081/Defs.lean) | `gcdLayer`, Euler-totient degree formula, connectedness iff `D.gcd id = 1`, congruence-walk distance equivalence |
 | [`DivisorBounds.lean`](Papers/arxiv_2307_09081/DivisorBounds.lean) | `maxDiamBound` (`r(n)`), `simplePrimeCount` (`s(n)`), `privatePrimes`, minimal-connected reduction, Figure 1 (`n = 12`) |
 | [`ModularSums.lean`](Papers/arxiv_2307_09081/ModularSums.lean) | Prime-factor gcd equivalences, CRT lifting, prime-power splitting, Lemma 3.3 + `n = 6, d = 1, l = 2` parity obstruction |

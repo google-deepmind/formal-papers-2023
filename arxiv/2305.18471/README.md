@@ -55,7 +55,7 @@ This document records three verified discrepancies in Bohan Wang, Huishuai Zhang
 
 ## Module Map
 
-- [../arxiv_2305_18471.lean](Papers/arxiv_2305_18471/) — Top-level entry module re-exporting all public modules of `Papers.arxiv_2305_18471`.
+- [Papers/arxiv_2305_18471/](Papers/arxiv_2305_18471/) — Top-level entry module re-exporting all public modules of `Papers.arxiv_2305_18471`.
 - [Defs.lean](Papers/arxiv_2305_18471/Defs.lean) — Core operators (`partialDeriv`, `hadamardMul`, `hadamardSq`, `hadamardInvSqrt`, `hadamardInvFourthRoot`), natural gradient filtration (`gradFiltration`), Algorithms 1–3 (`adaGradNormIter`, `adaGradIter`, `rrIter` and deterministic `detAdaGradNormIter`, `detAdaGradIter`), Assumptions 1–6 (`IsLSmooth`, `IsAffineNoiseVariance`, `IsCoordAffineNoiseVariance`, `IsRRAffineVariance`, `IsStochasticLSmooth`, `IsL0L1Smooth`), auxiliary potential functions, Theorem 2 constants, `minGradNormSq`, and `DivergesGradNorm`.
 - [SeriesAndProb.lean](Papers/arxiv_2305_18471/SeriesAndProb.lean) — Lemma 10 series summation inequalities, universal log-linear and quadratic-logarithmic solvers, iterate boundedness, adaptedness, automatic integrability, conditional Cauchy–Schwarz, Jensen inequalities, and Markov tail reduction.
 - [AdaGradNorm.lean](Papers/arxiv_2305_18471/AdaGradNorm.lean) — Lemma 4 (`adaGradNorm_error_le`), Stage I (`adaGradNorm_stage1_sum_le`), Stage II (`adaGradNorm_expected_sqrt_cond_le`), Theorem 2 (`adaGradNorm_convergence`), Remark 3 strong growth rate (`adaGradNorm_strongGrowth_convergence`), and non-vacuity witness (`adaGradNorm_intended_domain_nonvacuity`).

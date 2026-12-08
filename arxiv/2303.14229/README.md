@@ -40,7 +40,7 @@ tree corollary is proved completely (`0` `sorry`s) under **standard Lean axioms*
 
 ## Module Structure & Source Mapping
 
-All declarations live in `namespace Papers.arxiv_2303_14229` (`Papers/arxiv_2303_14229.lean`).
+All declarations live in `namespace Papers.arxiv_2303_14229` (`Papers/arxiv_2303_14229/`).
 
 | Module | Contents & Main Declarations | Source Location |
 |:--- |:--- |:--- |

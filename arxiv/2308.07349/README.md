@@ -43,7 +43,7 @@ The items below document mathematical discrepancies encountered while formalizin
 - **Source**: [`https://arxiv.org/abs/2308.07349`](https://arxiv.org/abs/2308.07349) (`arXiv:2308.07349v1` `v1`, `2023-08-14` TeX source; arXiv `math.CO`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) — canonical URL: [`https://creativecommons.org/licenses/by/4.0/`](https://creativecommons.org/licenses/by/4.0/), full legal text: [`https://creativecommons.org/licenses/by/4.0/legalcode`](https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The original paper and its adapted formalization are provided as-is without warranties of any kind (see Section 5 of the CC BY 4.0 legal code at [`https://creativecommons.org/licenses/by/4.0/legalcode`](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2308_07349.lean` and the submodules under `Papers/arxiv_2308_07349/`) together with [`README.md`](README.md) is an AI-generated mathematical adaptation translated and formalized in Lean 4 from the original LaTeX preprint. No endorsement by or affiliation with the original author or copyright holder is implied.
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2308_07349/` and the submodules under `Papers/arxiv_2308_07349/`) together with [`README.md`](README.md) is an AI-generated mathematical adaptation translated and formalized in Lean 4 from the original LaTeX preprint. No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Scope
 
@@ -56,7 +56,7 @@ The items below document mathematical discrepancies encountered while formalizin
 
 ## Module Structure and Source Correspondence
 
-Umbrella module: [`Papers/arxiv_2308_07349.lean`](Papers/arxiv_2308_07349/) (`Papers.arxiv_2308_07349`, all declarations strictly inside `namespace Papers.arxiv_2308_07349`).
+Package modules: [`Papers/arxiv_2308_07349/`](Papers/arxiv_2308_07349/) (`Papers.arxiv_2308_07349`, all declarations strictly inside `namespace Papers.arxiv_2308_07349`).
 
 | Module | Source section (`main.tex`) | Key Lean declarations |
 |:--- |:--- |:--- |

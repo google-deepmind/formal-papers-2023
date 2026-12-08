@@ -14,7 +14,7 @@ All proofs are verified by Lean 4 (`v4.36.0`) under the standard Lean axioms (`p
 
 ### Paper Modules (`Papers/arxiv_2306_12116/`)
 
-- `Papers/arxiv_2306_12116.lean` — root export module for `Papers.arxiv_2306_12116`.
+- `Papers/arxiv_2306_12116/` — root export module for `Papers.arxiv_2306_12116`.
 - `Papers/arxiv_2306_12116/Defs.lean` — bounded delays (`BoundedDelay`, `StrictlyPosBoundedDelay`), `BoundedInitialHistory`, Assumption 2.1 (`Assumption21`), Assumption 2.2 (`AssumptionDanbian`), `DiagonalOneSidedLipschitz`, componentwise Khasminskii matrices / Assumption 2.3 (`ComponentwiseKhasminskiiMatrix`, `Assumption22`), matrix stability criteria (`ConditionChangshu`, `ConditionChangshu3`), `LinearGrowthDrift`, `KhasminskiiLinearGrowth`, `KhasminskiiStabilityCond`, discrete `θ`-EM and MTEM schemes (`IsThetaEulerScheme`, `modifiedTruncatedFun`, `IsMTEMTruncationRate`, `mtemScheme`), and stability predicates (`IsContinuousMSES`, `IsDiscreteMSES`, `erealLogAbsDiv`, `IsDiscreteASES`).
 - `Papers/arxiv_2306_12116/ExactSolution.lean` — growth inequality `(2.8)` (`khasminskiiLinearGrowthConst`, `componentwiseKhasminskiiMatrix_khasminskiiLinearGrowth`), diagonal negativity (`ComponentwiseKhasminskiiMatrix.diag_neg`), exponential perturbation `(2.10)` (`exists_beta_of_conditionChangshu`), and Theorem 2.4 (`theorem1_exists_unique`, `theorem1_mses`, `theorem1`).
 - `Papers/arxiv_2306_12116/MTEMStability.lean` — discrete MSES-to-ASES (`isDiscreteASES_of_isDiscreteMSES`), existence of MTEM truncation rates (`Assumption21.exists_monotone_lipschitz_bound`, `exists_isMTEMTruncationRate`), Lemma 4.1 (`lemma1`), Lemma 4.2 (`lemma2_of_zero`, `assumption21_assumption22_eval_zero`, `lemma2_of_assumption22`), and Theorem 4.4 (`theorem2`, `theorem2_of_assumption21`).

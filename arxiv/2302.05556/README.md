@@ -66,7 +66,7 @@ used.
 
 ## Module Map
 
-- **`Papers.arxiv_2302_05556`** (`Papers/arxiv-2302.05556.lean`): Umbrella module re-exporting
+- **`Papers.arxiv_2302_05556`** (`Papers/arxiv_2302_05556/`): Umbrella module re-exporting
   all seven submodules below.
 - **`Papers/arxiv-2302.05556/Coefficients.lean`**:
   - Binomial weights `binomialAggWeights`, iterated forward-difference expansion

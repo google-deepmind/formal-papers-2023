@@ -29,7 +29,7 @@ original hypotheses, and the sharp amended theorem.
 
 ## Architecture & Module Map
 
-Exported via `Papers/arxiv_2302_10379.lean` (all declarations live in `namespace Papers.arxiv_2302_10379`):
+Exported via `Papers/arxiv_2302_10379/` (all declarations live in `namespace Papers.arxiv_2302_10379`):
 
 | Module | Contents & Source Correspondence |
 |:--- |:--- |

@@ -20,7 +20,7 @@
   warranties of any kind (see Section 5 of the
   [CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode)).
 - **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv-2306.15979/` and
-  `Papers/arxiv-2306.15979.lean`, together with this `README.md`, are an
+  `Papers/arxiv_2306_15979/`, together with this `README.md`, are an
   AI-generated formalization adapted from the source preprint above: all definitions, lemmas, and
   theorems have been translated into Lean 4 and formally verified. No endorsement by or affiliation
   with the original authors or copyright holders is implied.
@@ -81,7 +81,7 @@ The formalization establishes all compiled definitions, lemmas, and theorems in 
 | `Papers/arxiv-2306.15979/MeasureLemma.lean` | Steinhaus–Weil theorem for locally compact Polish groups (`one_mem_interior_mul_inv_of_polish_haar_pos`) and small-diameter image lemma (`exists_measurableSet_small_image_diam`). |
 | `Papers/arxiv-2306.15979/RealPolynomial.lean` | Finite-difference antiderivatives in `Polynomial 𝕜`, bounded-polynomial rigidity, and continuous difference-polynomial characterization on `ℝ`. |
 | `Papers/arxiv-2306.15979/CocycleContinuity.lean` | Main automatic continuity theorems for cocycles, homomorphisms (Weil), maps with continuous differences, Leibman polynomials, real difference polynomials, Fréchet's theorem, and concrete non-degenerate witnesses on `ℝ`. |
-| `Papers/arxiv-2306.15979.lean` | Top-level paper umbrella re-exporting all modules. |
+| `Papers/arxiv_2306_15979/` | Top-level paper umbrella re-exporting all modules. |
 
 ## Formalization Notes
 

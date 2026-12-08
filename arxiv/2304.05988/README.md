@@ -20,7 +20,7 @@ This formalization covers all mathematical models, convex relaxations, block-mat
 
 ## Module Map
 
-- [Papers/arxiv_2304_05988.lean](Papers/arxiv_2304_05988/): Root export importing all ten submodules.
+- [Papers/arxiv_2304_05988/](Papers/arxiv_2304_05988/): Root export importing all ten submodules.
 - [StaticModel.lean](Papers/arxiv_2304_05988/StaticModel.lean) (Sections 2 & 2.1): `LocNetwork`, oriented arc/anchor indexing (`Arc`, `AnchorPair`), nonconvex MLE objective (`mleDistObj`, `mleAngObj`, `mleObj`), orientation-sum equivalences (`mleObj_eq_sum_arc`), exact sphere reformulation (`norm_sub_sub_sq_eq_sInf`), and closed-ball distance minimization (`isGLB_sq_norm_sub_closedBall`).
 - [StaticRelaxation.lean](Papers/arxiv_2304_05988/StaticRelaxation.lean) (Section 2.1): Static convex relaxation (`staticDistObj`, `staticAngObj`, `staticRelaxObj`, `IsStaticFeasible`) and sphere/closed-ball exactness relations (`isLeast_staticDistObj_sphere`, `isLeast_staticDistObj_feasible`, `mleObj_eq_sInf_staticRelaxObj_sphere_of_no_bearing`).
 - [DynamicModel.lean](Papers/arxiv_2304_05988/DynamicModel.lean) (Section 3): Time-step indexing (`stepPrev`, `stepCurr`), `DynLocNetwork`, slice extraction (`DynLocNetwork.slice`), horizon objectives (`dynDistObj`, `dynVelObj`, `dynAngObj`, `dynRelaxObj`), feasibility `IsDynFeasible`, and `T = 1` specialization to the static model (`dynRelaxObj_T_one_eq_staticRelaxObj`, `isDynFeasible_T_one_iff`).

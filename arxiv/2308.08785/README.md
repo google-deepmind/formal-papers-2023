@@ -6,7 +6,7 @@ Lean 4 (`v4.36.0`) formalization of the mathematical theory, algorithms, reversi
 
 * Ningyi Xie, Xinwei Lee, Dongsheng Cai, Yoshiyuki Saito, Nobuyoshi Asai, and Hoong Chuin Lau, *A Feasibility-Preserved Quantum Approximate Solver for the Capacitated Vehicle Routing Problem*, `arXiv:2308.08785` (2023).
 
-All definitions and theorems live in `namespace Papers.arxiv_2308_08785`, are re-exported by [`Papers/arxiv_2308_08785.lean`](Papers/arxiv_2308_08785/), and are proved unconditionally under the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`, zero `admit`, zero `native_decide`, and zero `megatheorem` axioms. Five typographical or algebraic discrepancies in the compiled preprint (`arXiv:2308.08785`) are formally documented with compiling counterexample theorems and repaired formulations in [`## Formalization Notes`](#formalization-notes).
+All definitions and theorems live in `namespace Papers.arxiv_2308_08785`, live under [`Papers/arxiv_2308_08785/`](Papers/arxiv_2308_08785/), and are proved unconditionally under the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`, zero `admit`, zero `native_decide`, and zero `megatheorem` axioms. Five typographical or algebraic discrepancies in the compiled preprint (`arXiv:2308.08785`) are formally documented with compiling counterexample theorems and repaired formulations in [`## Formalization Notes`](#formalization-notes).
 
 ## Source & Attribution
 

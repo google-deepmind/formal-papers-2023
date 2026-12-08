@@ -50,7 +50,7 @@ All definitions, theorems, corollaries, and illustrative examples from Sections 
 
 | Source section | Lean module | Summary |
 |:--- |:--- |:--- |
-| Umbrella | [`Papers/arxiv_2307_04524.lean`](Papers/arxiv_2307_04524/) | Re-exports all paper modules under `Papers.arxiv_2307_04524`. |
+| Umbrella | [`Papers/arxiv_2307_04524/`](Papers/arxiv_2307_04524/) | Re-exports all paper modules under `Papers.arxiv_2307_04524`. |
 | Section 1 (`lines 70–160`) | [`Preliminaries.lean`](Papers/arxiv_2307_04524/Preliminaries.lean) | Sessa coincidences, Jungck weak compatibility, Wang (1984), Ran–Reurings (2004), Jleli–Samet class $\Theta$, Górnicki's right-inverse lemma, regular ordered spaces, Yeşilkaya–Aydın Theorems 1.3–1.5, and Popescu's Lemma 1.2. |
 | Section 2 (`lines 161–422`) | [`MainResults.lean`](Papers/arxiv_2307_04524/MainResults.lean) | Ordered $(\varphi, \eta)$-expansive mappings, Theorem 2.1, Corollary 2.1, Theorem 2.3, the counterexample to unmodified Theorem 2.2, and repaired min-type fixed-point theorems under $(\theta_3)$/polynomial growth or compactness. |
 | Section 2 (`lines 255–290, 428–433`) | [`Examples.lean`](Papers/arxiv_2307_04524/Examples.lean) | Example 2.1 (ultrametric ordered space $Y$, $\varphi(t) = e^{e^{-1/t}}$, failure of $q$-expansiveness, and two distinct fixed points $0, 1$) and Example 2.2 ($[0,1]$ with $U(x)=x/4$, $V(x)=x/12$, $\theta(t)=e^t \notin \Theta$). |

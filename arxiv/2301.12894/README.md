@@ -258,7 +258,7 @@ the paper, alongside a formal proof of the amended statement.
   (legalcode:
   [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Warranty Disclaimer**: Provided without warranties, as set forth in Section 5 of CC BY 4.0.
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2301_12894.lean`
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2301_12894/`
   and `Papers/arxiv_2301_12894/*.lean`), together with this `README.md` and
   [Formalization Notes](#formalization-notes), is an AI-generated adaptation derived from the source preprint, with
   explicit repaired hypotheses and compiling counterexamples documented in `## Formalization Notes`.
@@ -300,7 +300,7 @@ the paper, alongside a formal proof of the amended statement.
 
 | Paper Section / Labels | Formalized Results | Lean Module |
 |:--- |:--- |:--- |
-| Umbrella entrypoint | Re-exports all six paper modules (`Preliminaries`, `EightElemLattice`, `DirectTransform`, `InverseTransform`, `TransformationSystems`, `Counterexamples`) | [`Papers/arxiv_2301_12894.lean`](Papers/arxiv_2301_12894/) |
+| Umbrella entrypoint | Re-exports all six paper modules (`Preliminaries`, `EightElemLattice`, `DirectTransform`, `InverseTransform`, `TransformationSystems`, `Counterexamples`) | [`Papers/arxiv_2301_12894/`](Papers/arxiv_2301_12894/) |
 | Section 2 (Examples 2.1–2.3, Lemmas 2.1–2.3, dual properties) | 1-to-1 Section 2 recalls, unit-interval Gödel/t-norm/t-conorm connectives, `FiveElemPrimeBot`, Example 2.2–2.3 counterexamples | [`Preliminaries.lean`](Papers/arxiv_2301_12894/Preliminaries.lean) |
 | Section 3 (Figure 1) | Eight-element complete distributive lattice `EightElemLattice`, `thetaM`, `etaM`, `ex31Negator`, computable implicators | [`EightElemLattice.lean`](Papers/arxiv_2301_12894/EightElemLattice.lean) |
 | Section 3 (`\label{FP}`, `\label{p32a}`–`\label{3.4}`) | `LFuzzyPartition`, direct $F$-transforms, duality & cross-duality (including direct implicator-duality forms), monotonicity, core bounds, `EP` equivariance, join/meet preservation, extremal characterizations, Example 3.1, Remark 3.1, Prop 3.4(ii)–(iii) counterexamples | [`DirectTransform.lean`](Papers/arxiv_2301_12894/DirectTransform.lean) |

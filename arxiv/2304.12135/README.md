@@ -55,7 +55,7 @@ A few notational and proof-step clarifications in `arXiv:2304.12135v2`—each ac
 
 ## Module Guide
 
-- **`Papers/arxiv_2304_12135.lean`**: Top-level import hub re-exporting all four paper modules.
+- **`Papers/arxiv_2304_12135/`**: Top-level import hub re-exporting all four paper modules.
 - **`Papers/arxiv_2304_12135/DefectPolynomial.lean`**: Rising-step product $f(n, k)$ (`strongDefectProd`), telescoping ratio identity, quartic polynomial and unique positive root $\beta_n$ (`strongDefectBeta`), unimodal maximization factor $f_S(n)$ (`strongDefectFactor`), subset-product maximization (`prod_subset_le_strongDefectFactor`), strict comparison $f_S(n) < f_H(n)$ for $n \ge 2$, and exact rational plus decimal error bounds for all ten ranks $n \in \{4, 5, 6, 7, 8, 9, 10, 15, 20, 30\}$ in Table 1.
 - **`Papers/arxiv_2304_12135/StronglyReduced.lean`**: Definition and linear-isometry invariance of strongly reduced bases (`IsStronglyReduced`), unconditional existence (`exists_isStronglyReduced`), `GL_n(ℤ)` basis transformation (`exists_gl_isStronglyReduced`), successive-minima length bound (`IsStronglyReduced.norm_sq_le_max_mul_successiveMin_sq`, Theorem 1), and four-vector exactness (`IsStronglyReduced.norm_eq_successiveMin_of_lt_four`).
 - **`Papers/arxiv_2304_12135/SharpnessWitnesses.lean`**: Rank-5 half-integer lattice $D_5^*$ witness certifying sharpness of both the four-vector exactness threshold and the $5/4$ length bound at index 5 (`isStronglyReduced_halfIntFiveBasis`, `norm_sq_last_halfIntFiveBasis`), plus counterexamples for the transposed Gram–Schmidt subscripts and universal Condition 1 reading (`errata_transposed_gsoMu_counterexample`, `not_forall_minima_triangular_int_lattice_two`).

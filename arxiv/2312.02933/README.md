@@ -31,7 +31,7 @@ Lean 4 formalization of *Hook lengths in self-conjugate partitions* by Tewodros 
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2312_02933.lean` | Umbrella module re-exporting the formalization |
+| `Papers/arxiv_2312_02933/` | Umbrella module re-exporting the formalization |
 | `Papers/arxiv_2312_02933/SelfConjugate.lean` | Self-conjugate partitions, hook multisets, $sc(n)$, $q^\star(n)$, $a_t^\star(n)$, $asc_t(n)$, Sylvester's bijection |
 | `Papers/arxiv_2312_02933/SelfConjugateSeries.lean` | Generating series $\sum sc(n) q^n = \prod (1 + q^{2n+1})$ and values $sc(0)$–$sc(12)$ |
 | `Papers/arxiv_2312_02933/BinaryAbacus.lean` | Canonical bi-infinite binary sequence bijection $\varphi$, Littlewood decomposition $\phi_t$, and hook-length scaling |

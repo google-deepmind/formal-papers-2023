@@ -14,7 +14,7 @@ supplemented either by the initial snapshot $w_0 = u_h(t^0)$ ($\tilde{C} = 1$) o
 
 All declarations live inside `namespace Papers.arxiv_2306_03550`:
 
-- `Papers/arxiv_2306_03550.lean`: root barrel module re-exporting all formalization submodules.
+- `Papers/arxiv_2306_03550/`: root barrel module re-exporting all formalization submodules.
 - `Papers/arxiv_2306_03550/DifferenceOperators.lean`:
   - First- and second-order backward divided differences (`backwardDiff1`, `backwardDiff2`, `bdfStepDiff`), snapshot mean (`snapshotMean`), initial snapshot choices (`InitialSnapshotOption`, `initialSnapshot`, `tildeC`).
   - **Lemma 1**: `norm_sq_le_init_add_sum_backwardDiff1`, `norm_sq_le_mean_add_sum_backwardDiff1`, `norm_sq_le_initialSnapshot_add_sum_backwardDiff1`.

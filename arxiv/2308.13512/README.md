@@ -22,7 +22,7 @@ This package formalizes all theoretical definitions, algorithms, lemmas, corolla
 
 ### Module Architecture
 
-- `Papers/arxiv_2308_13512.lean`: root umbrella importing all submodules.
+- `Papers/arxiv_2308_13512/`: root umbrella importing all submodules.
 - `Papers/arxiv_2308_13512/Defs.lean`: scaled Bernoulli and scaled Poisson laws, regularized upper incomplete gamma function `Q` and inverse `Q⁻¹`, exact bin-load distribution `binLaw`, overflow probability, viability predicates, optimal bin count `optBins`, deterministic and stochastic online Any-Fit interfaces (`RealAnyFitPacker`, `StochasticAnyFitPacker`), and Algorithm 1 (`RPAPParams.rpapPack`).
 - `Papers/arxiv_2308_13512/StochasticOrder.lean`: Chebyshev viability bound for minor bins, Bernoulli–Poisson stochastic dominance, convolution monotonicity via quantile coupling, Poisson majorization of sums of independent scaled Bernoulli items, scaled Poisson viability equivalence, and full RPAP viability (`rpap_isViablePacking`).
 - `Papers/arxiv_2308_13512/GammaInequality.lean`: unconditional proof of the inverse regularized incomplete gamma scaling inequality `Q⁻¹(k, β) ≤ (k / (k + 1)) * Q⁻¹(k + 1, β)` (`lem_inv_gamma_ineq`), closed-form lower bounds `(a! * α)^(1/a) ≤ Q⁻¹(a, 1 - α)`, and small-`α` asymptotics `Q⁻¹(a, 1 - α) / (a! * α)^(1/a) → 1`.

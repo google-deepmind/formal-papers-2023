@@ -140,7 +140,7 @@ non-$G$-cospectrality already rules out any $G$-cospectrality-preserving switchi
 
 ### Paper Modules (`namespace Papers.arxiv_2304_03555`)
 
-- [`Papers/arxiv_2304_03555.lean`](Papers/arxiv_2304_03555/): root export module.
+- [`Papers/arxiv_2304_03555/`](Papers/arxiv_2304_03555/): root export module.
 - [`WQHPartition.lean`](Papers/arxiv_2304_03555/WQHPartition.lean): `optionSingle`, `edgeOpt`, `neighborhoodGainSum`,
   `pairNeighborhoodGainSum`, `trivialUnitary_neighborhoodGainSum`, `wqhBlockPart`,
   `IsVertexPartition`, `IsWQHPartitionCond4`, `IsGWQHPartition`, `IsPiWQHPartition`, and

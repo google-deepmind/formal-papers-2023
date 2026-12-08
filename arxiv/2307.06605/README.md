@@ -16,7 +16,7 @@ Formalization of Ziheng Zhang, Wen Chen, Qingqing Wu, Zhendong Li, Xusheng Zhu, 
 
 ## Module Map
 
-- [Papers/arxiv_2307_06605.lean](Papers/arxiv_2307_06605/) — Umbrella module exporting the entire formalization.
+- [Papers/arxiv_2307_06605/](Papers/arxiv_2307_06605/) — Umbrella module exporting the entire formalization.
 - [Defs.lean](Papers/arxiv_2307_06605/Defs.lean) — Core IOS allocation (`IosAllocation`, `ESFeasible`, `MSFeasible`), time-switching schedule (`TimeSwitchSchedule`, `TSFeasible`), steering vectors (`steeringVec`, `upaSteerVec`), Rician/target response channels (`ricianChannel`, `targetRespMatrix`), network architecture (`IsacNetwork`, `deltaStep`), beamformers (`TxBeamformer`, `SdrTxBeamformer`), and proper complex Gaussian `SignalEnsemble`.
 - [SystemModel.lean](Papers/arxiv_2307_06605/SystemModel.lean) — Section II (`bare_jrnl.tex:518-646`): ES/MS/TS matrix characterizations, transmit power trace identity (`txPowerExp_eq_trace`), achievable MIMO communication rate `achievableRate` and log-det difference identity (`achievableRate_eq_logDet_sub`), target echo SINR (`targetSINR`, `targetSINRSdr`), and Problem (P0) feasibility (`ProblemP0Feasible`).
 - [SubproblemOne.lean](Papers/arxiv_2307_06605/SubproblemOne.lean) — Section III.A (`bare_jrnl.tex:649-682`) and Appendix A Step (3) (`1038-1048`): radar signal/clutter covariances (`radarSignalCov`, `radarInterfNoiseCov`), generalized Rayleigh quotient equivalence (`targetSINRSdr_eq_generalizedRayleigh`), matrix square-root whitening (`whiteningMat`, `generalizedRayleigh_eq_complexRayleigh_whitened`), top-eigenvector optimality (`optimalRadarRxVector`, `optimalRadarRxVector_isMax`, `targetSINRSdr_le_optimal`), and Step (3) monotonicity (`subproblem1_minSINR_mono`).

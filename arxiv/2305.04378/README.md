@@ -51,7 +51,7 @@ The following three minor boundary/range omissions were identified during formal
 
 This package (`Papers.arxiv_2305_04378`) is a complete Lean 4 formalization of every definition, lemma, proposition, and theorem in `lng2.tex` (`arXiv:2305.04378v2`), verified entirely under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero external axiomatizations and zero `sorry`s.
 
-All declarations live strictly inside `namespace Papers.arxiv_2305_04378`, exported via `Papers/arxiv_2305_04378.lean`.
+All declarations live strictly inside `namespace Papers.arxiv_2305_04378`, exported via `Papers/arxiv_2305_04378/`.
 
 ### Main Results Formalized
 
@@ -102,4 +102,4 @@ Three minor boundary/range conditions in `lng2.tex` admit counterexamples as lit
   - `InfiniteLUpperCore.lean`, `InfiniteLUpper.lean` (`\label{lemma-L-inf-ub}` + Note #3), `InfiniteLLowerCore.lean` (`\label{lemma-L-inf-lb0}`–`\label{lemma-L-inf-lb2}`), `InfiniteLLowerProb.lean` (`\label{lemma-L-inf-lb3}`–`\label{lemma-L-inf-lb5}`), `InfiniteLShapes.lean`.
 - **Small Examples (`sec-examples`)**:
   - `SmallExamplesCore.lean`, `SmallExample223.lean`, `SmallExamples.lean` (all 13 $3 \times 3$ zero-sets + $\{2, 2, 4\}$ and $\{3, 3, 4\}$).
-- **Umbrella**: `Papers/arxiv_2305_04378.lean`.
+- **Umbrella**: `Papers/arxiv_2305_04378/`.

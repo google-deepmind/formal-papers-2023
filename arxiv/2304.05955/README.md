@@ -68,7 +68,7 @@ Notes on benign source typos and indexing conventions handled faithfully during 
 
 ## Scope & Module Map
 
-- `Papers/arxiv_2304_05955.lean`: root umbrella importing all paper modules.
+- `Papers/arxiv_2304_05955/`: root umbrella importing all paper modules.
 - `Papers/arxiv_2304_05955/DAEPencils.lean`: Section II-C trapezoidal stability function and
   A-stability theorem (`eq:stabfunc`–`eq:itm:stability`), plus Section IV-A semi-explicit DAE
   equilibrium, sparse pencil $P(s) = sE - A$, dense Schur-complement pencil $P_{\mathrm{dense}}(s) =

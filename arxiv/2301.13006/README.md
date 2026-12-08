@@ -130,4 +130,4 @@ Statement discrepancies identified while formalizing the source archive (`arXiv:
 | `ParamVerify.lean` | `algorithm.tex`, `analysis.tex`, `analysis_part2.tex`, `main_result.tex` parameter inequalities & counterexamples | `explicitParams_valid_of_ge_two`, `exists_remark_one_first_term_gt_sq_eps`, `exists_remark_one_tau0_ratio_lt_two_mul_B`, `not_exists_params_trunc_and_tau0_ratio`, `exists_main_result_tMax_threshold_counterexample`, `exists_regGame_saddle_rowSum_l1_ne_penalizedObj` |
 | `Convergence.lean` | `main_result.tex` | `otExtragradPlan_eq_of_subsingleton`, `theory_OT_subsingleton`, `theory_OT_rect_explicit`, `theory_OT_rect_explicit_otMinCost`, `theory_OT_explicit`, `theory_OT_rect`, `theory_OT`, `theory_OT_normalized`, `exists_main_result_tMax_threshold_counterexample_plan`, `exists_nontrivial_theory_OT_witness_fin_two`, `exists_theory_OT_witness_fin_one` |
 
-Umbrella entrypoint: `Papers/arxiv_2301_13006.lean`.
+Umbrella entrypoint: `Papers/arxiv_2301_13006/`.

@@ -4,7 +4,7 @@
 
 This directory contains a `sorry`-free Lean 4 formalization of Christof Schötz,
 *Quadruple Inequalities: Between Cauchy--Schwarz and Triangle* (`arXiv:2307.01361v5`), exported via
-`Papers/arxiv_2307_01361.lean`. All 64 theorems, propositions, lemmas, corollaries, remarks, and
+`Papers/arxiv_2307_01361/`. All 64 theorems, propositions, lemmas, corollaries, remarks, and
 benchmark examples in the compiled `arXiv:2307.01361v5` manuscript hold as stated and are proved
 under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`s.
 
@@ -21,7 +21,7 @@ under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with ze
 - **Disclaimer of Warranties**: The original work is provided "as-is" without warranties or
   representations of any kind, as set forth in Section 5 (Disclaimer of Warranties and Limitation
   of Liability) of CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2307_01361.lean` and
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2307_01361/` and
   `Papers/arxiv_2307_01361/*.lean`) and companion documentation (`README.md`) are
   an AI-generated formalization adapted and translated from the source preprint into Lean 4. No
   endorsement by or affiliation with the original author is implied.

@@ -7,7 +7,7 @@ Formalization in Lean 4 of Vassilis Apidopoulos, Cesare Molinari, Lorenzo Rosasc
 
 ## Module Map
 
-- [`Papers/arxiv_2305_06682.lean`](Papers/arxiv_2305_06682/): Root umbrella re-exporting all modules in `namespace Papers.arxiv_2305_06682`.
+- [`Papers/arxiv_2305_06682/`](Papers/arxiv_2305_06682/): Root umbrella re-exporting all modules in `namespace Papers.arxiv_2305_06682`.
 - [`Defs.lean`](Papers/arxiv_2305_06682/Defs.lean): Core definitions and standing assumptions (`IsProperConvexLsc`, `exactDual`, `inexactDual`, `bregmanDiv`, `lagrangian`, `IsPrimalDualSol`, `NoiseBound`, `HasDualChainRule`, `IsDualSubgradientFlowSol`, `IsTikhonovPath`, `tailAvg`).
 - [`DualityAndTikhonov.lean`](Papers/arxiv_2305_06682/DualityAndTikhonov.lean): KKT optimality and qualification conditions (Section 3.1), saddle-point and Lagrangian gap characterizations (Section 3.3), strong-convexity Bregman lower bound (Section 3.4), and Tikhonov regularization rates (Theorem 3.2 / Appendix B).
 - [`EnergyDissipation.lean`](Papers/arxiv_2305_06682/EnergyDissipation.lean): Bihari–LaSalle square-root integral lemma (Lemma A.1), dual subgradient flow uniqueness, and energy dissipation of the inexact dual objective (Proposition 4.1).

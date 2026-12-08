@@ -22,7 +22,7 @@ None.
 
 ## Module Map
 
-- `Papers/arxiv_2306_04016.lean`: top-level barrel re-exporting all submodules.
+- `Papers/arxiv_2306_04016/`: top-level barrel re-exporting all submodules.
 - `Papers/arxiv_2306_04016/Defs.lean`: adjacency matrices (`paramAdjMatrix`, `signedAdjMatrix`, `zeroDiagSignedAdjMatrix`), matrix polytopes (`partialPermMatrices`, `doublySubstochasticFixedSum`, `canonicalCoreMatrix`, `seedDirectSum`), objective functions (`matchingTraceObj`, `seededMatchingObj`, `glapObj`), `ssSGM`/`GLAP` operators, and the correlated Bernoulli model (`CorrelatedBernoulliParams`, `IsCorrelatedBernoulliGraphs`, `correlatedBernoulliSampleMeasure`, `ConsistencyAssumptions` with sequence `q : ℕ → ℝ`).
 - `Papers/arxiv_2306_04016/ObjectiveEquivalences.lean`: Frobenius, disagreeing-pair, and trace equivalences, `{0, 1}`-adjacency counterexample, seeded reduction, and diagonal shift invariance.
 - `Papers/arxiv_2306_04016/PolytopeAndAssignment.lean`: Lemma 1 (`convexHull_partialPermMatrices`) via Mathlib's Birkhoff–von Neumann theorem (`Mathlib.Analysis.Convex.Birkhoff`), and Lemma 2 (`upperLeft_isMaxOn_glapObj_of_augmented_isMaxOn`, `glapSolve` optimality) via `PaperLib.Optimization.Combinatorial.Hungarian`.

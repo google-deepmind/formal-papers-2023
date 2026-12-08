@@ -18,7 +18,7 @@ All declarations in `Papers/arxiv-2306.10685/` reside inside `namespace Papers.a
 
 ## Module Overview
 
-Entry point: `Papers/arxiv-2306.10685.lean` (re-exports all 14 modules below).
+Entry point: `Papers/arxiv_2306_10685/` (re-exports all 14 modules below).
 
 - `Papers/arxiv-2306.10685/Defs.lean`: Periodic solenoidal Hilbert spaces `H d`, `V d`, Bochner solution space `Y d T = L²(0, T; V d)`, separable orthonormal basis `yBasis`, Stokes eigenbasis encoders/decoders (`encoderH`, `decoderH`, `projH`, `encoderY`, `decoderY`, `projY`), `FNNClass`, Lemma 2.3 (`lipschitzWith_encoderH`, `lipschitzWith_decoderH`, `lipschitzWith_encoderY`, `lipschitzWith_decoderY`), Assumptions 2.4–2.5 (`SatisfiesEnergyBound`, `IsLowDimInit`), projection errors (`projErrH`, `empProjErrH`, `projErrY`, `empProjErrY`), and reduced/neural operators (`psiReduced`, `psiApprox`, `psiNN`).
 - `Papers/arxiv-2306.10685/WeakSolution.lean`: Smooth divergence-free compactly-supported test fields `IsSmoothDivFreeTestField`, distributional weak Navier-Stokes equation `IsWeakNS` (eq. (3)), literal and repaired energy inequalities (`IsEnergyInequalityLiteral`, `IsEnergyInequality`), and `IsLerayHopfWeakSol` (Definition 2.2).

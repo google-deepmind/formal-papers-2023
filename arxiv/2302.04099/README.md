@@ -23,7 +23,7 @@ typographical slips in intermediate proof displays.
 - **Source**: https://arxiv.org/abs/2302.04099 (`arXiv:2302.04099v2`, dated 2023-10-14; Version 1 posted 2023-02-08)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — canonical summary https://creativecommons.org/licenses/by/4.0/, full legal code https://creativecommons.org/licenses/by/4.0/legalcode
 - **Disclaimer of Warranties**: The original paper is provided on an "as-is" and "as-available" basis without warranties or representations of any kind, as set forth in Section 5 of `CC BY 4.0` (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2302_04099/`, `Papers/arxiv_2302_04099.lean`, and the accompanying `README.md` files constitute an AI-generated formalization adapted from `arXiv:2302.04099v2` by translating and generalizing its mathematical definitions, algorithmic schemes, and convergence proofs into Lean 4. No endorsement by, or affiliation with, the original author is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2302_04099/`, `Papers/arxiv_2302_04099/`, and the accompanying `README.md` files constitute an AI-generated formalization adapted from `arXiv:2302.04099v2` by translating and generalizing its mathematical definitions, algorithmic schemes, and convergence proofs into Lean 4. No endorsement by, or affiliation with, the original author is implied.
 
 ## Mathematical Scope
 

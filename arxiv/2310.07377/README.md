@@ -37,7 +37,7 @@ Every paper declaration lives inside `namespace Papers.arxiv_2310_07377`.
 
 | Module | Role & Paper Correspondence | Key Declarations |
 |:--- |:--- |:--- |
-| [Papers/arxiv_2310_07377.lean](Papers/arxiv_2310_07377/) | Public package entrypoint re-exporting all formalization modules | — |
+| [Papers/arxiv_2310_07377/](Papers/arxiv_2310_07377/) | Public package entrypoint re-exporting all formalization modules | — |
 | [RationalDegreeBase.lean](Papers/arxiv_2310_07377/RationalDegreeBase.lean) | Function-field rational map degree, cleared systems, algebraic independence & Jacobian nondegeneracy | `ratMapDegree`, `ratMapFiber`, `ratMapDegree_eq_zero_of_dependent_subset`, `det_ratMapJacobiNumPoly_ne_zero_of_finite` |
 | [RationalDegree.lean](Papers/arxiv_2310_07377/RationalDegree.lean) | Generic Zariski-open fiber counting over algebraically closed characteristic-zero fields | `exists_zariskiOpen_ratMapFiber_ncard_eq`, `ratMapDegree_eq_of_exists_zariskiOpen`, `ratMapDegree_sum` |
 | [CrossRatioDegree.lean](Papers/arxiv_2310_07377/CrossRatioDegree.lean) | Section 1 (`eq:PiT`), **Lemma 2.1** (`lem:Surplus`), **Lemma 2.5** (`lem:3Overlap`) | `crossRatioDegree`, `exists_zariskiOpen_crossRatio_fiber_ncard_eq`, `crossRatioDegree_surplus`, `crossRatioDegree_three_overlap` |

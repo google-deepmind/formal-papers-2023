@@ -36,7 +36,7 @@ All 17 mathematical results (2 definitions, 7 lemmas, 3 propositions, 1 corollar
 
 ## Module Structure
 
-- [`Papers/arxiv_2307_15357.lean`](Papers/arxiv_2307_15357/): Root umbrella importing all submodules.
+- [`Papers/arxiv_2307_15357/`](Papers/arxiv_2307_15357/): Root umbrella importing all submodules.
 - [`Defs.lean`](Papers/arxiv_2307_15357/Defs.lean): Path diagrams, row counts, Lemma 1, Proposition 2, `sweep` (Definition 3), `osweep` (Definition 4), `hib`, and `minDiagram`.
 - [`HPathStep2.lean`](Papers/arxiv_2307_15357/HPathStep2.lean): Subdiagrams, Step 2 trace invariants, Step 3 unlabeled shifts, and flow conservation.
 - [`HPath.lean`](Papers/arxiv_2307_15357/HPath.lean): Lemmas 8, 9, and 11 for Algorithm $\mathrm{HPath}^{\phi_k^{-1}}$.

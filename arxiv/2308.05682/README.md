@@ -78,7 +78,7 @@ Formalizing Yan V. Fyodorov, *"On the density of complex eigenvalues of Wigner r
 
 | Module | Source correspondence (`K-eigenvalues.tex`) | Content |
 |:--- |:--- |:--- |
-| `Papers/arxiv-2308.05682.lean` | Umbrella | Public export of all modules in `Papers.arxiv_2308_05682`. |
+| `Papers/arxiv_2308_05682/` | Umbrella | Public export of all modules in `Papers.arxiv_2308_05682`. |
 | `Papers/arxiv-2308.05682/Defs.lean` | Eqs. (1)–(16), (18)–(29) | Tight-binding Hamiltonian, Wigner reaction matrix, Heidelberg $S$-matrix, two-resolvent trace correlator, Cartan coordinate $x_\gamma(u, v)$, differential operators, $\sigma$-model kernels, and explicit densities. |
 | `Papers/arxiv-2308.05682/WignerMatrix.lean` | Section 1, Eqs. (1)–(3) | Tight-binding Hermiticity/adjacency specialization, Hermiticity/unitarity at zero absorption ($\alpha = 0$), lower-half-plane eigenvalues ($\mathrm{Im}\,K_c < 0$) and contraction ($\Vert S x \Vert \le \Vert x \Vert$) for $\alpha > 0$, and top-left resolvent minor identification. |
 | `Papers/arxiv-2308.05682/SpectralResolvent.lean` | Section 2.1, Eqs. (5)–(9) | Spectral decomposition for diagonal and similarity-diagonalizable $K$-matrices, partial fractions, and Lorentzian/Cauchy Fourier transforms for $q > 0$. |

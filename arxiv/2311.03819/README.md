@@ -6,7 +6,7 @@ Formalization in Lean 4 of Pasquale Cascarano, Alessandro Benfenati, Ulugbek S. 
 Xiaojian Xu, *"Constrained Regularization by Denoising with Automatic Parameter Selection"*
 (`arXiv:2311.03819`).
 
-* **Umbrella module**: `Papers.arxiv_2311_03819` ([`Papers/arxiv_2311_03819.lean`](Papers/arxiv_2311_03819/))
+* **Umbrella module**: `Papers.arxiv_2311_03819` ([`Papers/arxiv_2311_03819/`](Papers/arxiv_2311_03819/))
 * **Lean namespace**: `ConstrainedRED`
 * **Axiom basis**: standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`)
 

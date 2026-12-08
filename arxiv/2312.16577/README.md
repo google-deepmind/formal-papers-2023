@@ -117,7 +117,7 @@ together with the corresponding counterexample theorems and repaired declaration
 
 | Module | Paper Section | Summary |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2312_16577.lean` | Root umbrella | Re-exports all eleven paper modules under `Papers.arxiv_2312_16577`. |
+| `Papers/arxiv_2312_16577/` | Root umbrella | Re-exports all eleven paper modules under `Papers.arxiv_2312_16577`. |
 | `Papers/arxiv_2312_16577/Model1DRiemann.lean` | Section 1 | 1D Euler–Poisson equations, conservation form, Riemann invariants, polytropic sound speed/density inversion, and 1D Jeans dispersion. |
 | `Papers/arxiv_2312_16577/Model3DEquations.lean` | Sections 2–3 | Dimensional and dimensionless 3D isothermal Euler–Poisson equations (`1o`–`4o`, `1`–`4`), uniform equilibrium, linearization (`4a`–`4c`), and spherical radial operators (`P-r`). |
 | `Papers/arxiv_2312_16577/Model3DJeans.lean` | Section 2 | Linearized 3D wave PDE (`leq`), dispersion $\omega^2 = \|\mathbf{k}\|^2 - 1$ (`ldrj`), Jeans growth rate $\mathrm{Im}\,\omega(k)$ (`Jgr`, `Fig. imoF`), and growing modes. |

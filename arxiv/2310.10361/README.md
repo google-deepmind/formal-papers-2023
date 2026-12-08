@@ -84,7 +84,7 @@ All sections (Sections 1–8) and the six computer-assisted exceptional triples 
 ## Section-to-Module Mapping
 
 All paper declarations live inside `namespace Papers.arxiv_2310_10361` and are re-exported by
-`Papers/arxiv-2310.10361.lean`:
+`Papers/arxiv_2310_10361/`:
 
 | Paper section | Source items | Lean module |
 |:--- |:--- |:--- |

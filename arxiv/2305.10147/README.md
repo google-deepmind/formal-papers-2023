@@ -30,7 +30,7 @@ The formalization covers both the quantum operator factorization framework (Sect
 | Section 5.3 (KC) | Classical radial KC shift $\Sigma^\pm_r$, dilation-exponential ladder $\Lambda^\pm_r$, symmetries $\mathcal{S}^\pm_{r,\theta}$, real polynomial symmetries and Runge–Lenz vector (`TauCeti.rungeLenz`) | `Papers/arxiv_2305_10147/ClassicalKC.lean`, `Papers/arxiv_2305_10147/ClassicalKCRungeLenz.lean` |
 | Table 1 & Section 6.1 | General phase-bracket theorem, Table 1 polar decompositions, KC action–angle variables $(J_\varphi, \xi_\varphi; J_\theta, \xi_\theta; J_r, \xi_r)$, full 15-bracket Darboux canonicity and differential linear independence (Delaunay and shifted charts), energy inversion $H_{\mathrm{KC}}(J)$, frequency $\partial H_{\mathrm{KC}} / \partial J_r = \alpha(H_{\mathrm{KC}})$, $(2\pi J, \xi/(2\pi))$ rescaling | `Papers/arxiv_2305_10147/ClassicalSymplectic.lean`, `Papers/arxiv_2305_10147/ClassicalKCActionAngle.lean`, `Papers/arxiv_2305_10147/ClassicalCanonicalCharts.lean` |
 | Section 6.2 | HO action–angle variables $(J_\varphi, \xi_\varphi; J_\theta, \xi_\theta; J_r, \xi_r)$, full 15-bracket Darboux canonicity and differential linear independence (Delaunay and shifted charts), energy inversion $H(J) = \omega(2J_r + 2J_\theta + |J_\varphi|)$, and Hakobyan et al. scaling correspondence for both KC and HO | `Papers/arxiv_2305_10147/ClassicalHOActionAngle.lean`, `Papers/arxiv_2305_10147/ClassicalHOCanonicalCharts.lean` |
-| Umbrella | Root export module re-exporting all 14 submodules | `Papers/arxiv_2305_10147.lean` |
+| Umbrella | Root export module re-exporting all 14 submodules | `Papers/arxiv_2305_10147/` |
 
 ## Formalization Notes
 

@@ -278,7 +278,7 @@ formalization (`arXiv:2309.07264v2`):
 ## Module Guide
 
 All paper declarations reside in `namespace Papers.arxiv_2309_07264` and are re-exported by
-`Papers/arxiv_2309_07264.lean`:
+`Papers/arxiv_2309_07264/`:
 
 | Module | Contents |
 |:--- |:--- |

@@ -96,7 +96,7 @@ Appendix B are formalized as stated under standard Lean axioms.
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2312_05969.lean` | Root re-export module for all 12 paper leaves |
+| `Papers/arxiv_2312_05969/` | Root re-export module for all 12 paper leaves |
 | `Papers/arxiv_2312_05969/Quasirandom.lean` | `GraphSeq`, `SkeletalGraph`, `IsQuasirandomWith`, `quasirandom_seq_tfae`, `(P2)` formalization note counterexample, `IsForcingSet`, `isForcingSet_edge_evenCycle` |
 | `Papers/arxiv_2312_05969/Defs.lean` | `vertexCount`, `edgeCount`, `SimpleGraph.maxCutSize` adapters, connected non-bipartite bounds, `PartLabeledGraph`, `JointHom`, `condHomCount`, `rootedHomCount`, `singleVertex`, `disconnectedPair`, `ofRooted` |
 | `Papers/arxiv_2312_05969/Operations.lean` | `doubleOver`, `attachLeaves`, `doubleOverZeroOneAttachOneIso`, `singleEdge`, `pathTwo`, `fourCycle`, conditional count identities |

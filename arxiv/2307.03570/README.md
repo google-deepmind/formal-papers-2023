@@ -51,7 +51,7 @@ The notes below record minor statement and proof-exposition discrepancies identi
 
 - **Axioms**: Every theorem and lemma is proved unconditionally under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 - **General Theory**: The foundational model of two-player zero-sum absorbing games, the Attia–Oliu-Barton auxiliary matrix $W_\lambda(z)$, the perturbed Shapley–Snow square-kernel theorem, Kohlberg's limit-value existence theorem $v(G) = \lim_{\lambda \to 0^+} v_\lambda(G)$, stationary limit guarantee bounds, Everett's Big Match separation, algebraicity over $\mathbb{Q}$ for rational absorbing games, and canonical `Prop` definitions of Oliu-Barton's two open problems are formalized in `PaperLib.Probability.AbsorbingGame.{Defs,ShapleySnow,LimitValue}`.
-- **Paper-Specific Results**: All declarations specific to `arXiv:2307.03570` are isolated in `namespace Papers.arxiv_2307_03570` across `Papers/arxiv_2307_03570/{PolynomialAlgebra,SmallDeterministic,StarredThreeByThree,QuadraticTwoByTwo}.lean` and exported by `Papers/arxiv_2307_03570.lean`.
+- **Paper-Specific Results**: All declarations specific to `arXiv:2307.03570` are isolated in `namespace Papers.arxiv_2307_03570` across `Papers/arxiv_2307_03570/{PolynomialAlgebra,SmallDeterministic,StarredThreeByThree,QuadraticTwoByTwo}.lean` and exported by `Papers/arxiv_2307_03570/`.
 
 ## Formalization Correspondence
 

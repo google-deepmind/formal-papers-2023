@@ -49,7 +49,7 @@ Figure 1 summary diagram in `arXiv:2312.08328v2` (`main.tex` and `content.tex`) 
 | `Papers/arxiv_2312_08328/SemiHausdorff.lean` | Regular open sets, semiregularity (P10), semi-Hausdorff (P169), $T_1$ semiregular $\Rightarrow \mathrm{sH}$, $T_2 \Rightarrow \mathrm{sH} \Rightarrow T_1$, semiregularity of `SpaceS97`, point-doubling non-$\mathrm{sH}$ / non-$\mathrm{RC}$, hyperconnected and nowhere-locally-compact obstructions to $\mathrm{sH}$, and `SpaceS185`. |
 | `Papers/arxiv_2312_08328/LocallyHausdorff.lean` | Locally Hausdorff (P84), $T_2 \Rightarrow \mathrm{lH} \Rightarrow T_1$, homeomorphisms of nonempty open sets in uncountable cocountable spaces, failure of $\mathrm{lH}$ on `SpaceS17` and `SpaceS29`, local metrizability and $\mathrm{lH}$ of `SpaceS185`, $\mathrm{lH}$ of point-doubling, and `SeqCone` / `SpaceS186`. |
 | `Papers/arxiv_2312_08328/Summary.lean` | Formalization of Figure 1 (`PropertyTag`, `DirectArrow`, `DiagramImplies`) and the exact equivalence `figure_summary_iff` / `figure_summary_nontrivial_iff` across all 100 ordered pairs of the ten separation axioms. |
-| `Papers/arxiv_2312_08328.lean` | Top-level umbrella module re-exporting all modules of the formalization. |
+| `Papers/arxiv_2312_08328/` | Top-level umbrella module re-exporting all modules of the formalization. |
 
 ## Formalization Notes
 

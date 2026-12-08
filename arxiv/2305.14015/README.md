@@ -14,7 +14,7 @@
 
 ## Mathematical Scope
 
-This directory formalizes `arXiv:2305.14015v1` (`ftt_ineq_04.tex`) under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with no external axiom pillars or unproven conjecture hypotheses. All paper-specific definitions, lemmas, theorems, repaired statements, and counterexample witnesses reside in `namespace Papers.arxiv_2305_14015` and are exported via `Papers/arxiv_2305_14015.lean`.
+This directory formalizes `arXiv:2305.14015v1` (`ftt_ineq_04.tex`) under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with no external axiom pillars or unproven conjecture hypotheses. All paper-specific definitions, lemmas, theorems, repaired statements, and counterexample witnesses reside in `namespace Papers.arxiv_2305_14015` under `Papers/arxiv_2305_14015/`.
 
 Every sound definition, lemma, and theorem of Sections 1–4 is formalized on canonical finite-dimensional Euclidean, matrix-exponential, Chebyshev-polynomial, and modified-Bessel carriers (`EuclideanSpace ℝ (Fin n)`, `Matrix (Fin n) (Fin n) ℝ`, `Matrix.upperJordanBlock`, `Matrix.IsDissipative`, `NormedSpace.exp`, `Polynomial.Chebyshev.U`, and `Real.besselI`). Four printed statements in `arXiv:2305.14015v1` (Theorem 1.4, Theorem 3.3, Equation (3.4), and the converse direction `(i) ⇒ (ii)` of Theorem 4.1) are false in the generality printed; for each, both compiling standard-Lean-axioms disproofs under all standing hypotheses and complete proofs of the sharp repaired statements are included (detailed under `## Formalization Notes` below).
 

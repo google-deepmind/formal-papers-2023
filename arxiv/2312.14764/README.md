@@ -22,7 +22,7 @@ Lean 4 formalization of the mathematical theory in Sections 2–6 and Appendix A
 
 ## Section-to-Module Mapping
 
-All declarations live inside `namespace Papers.arxiv_2312_14764` and are re-exported by `Papers/arxiv-2312.14764.lean`.
+All declarations live inside `namespace Papers.arxiv_2312_14764` under `Papers/arxiv_2312_14764/`.
 
 | Paper section (`OD_mixed.tex`) | Lean module | Main results |
 | :--- | :--- | :--- |

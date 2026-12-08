@@ -69,7 +69,7 @@ Three compiled source statements exhibit mathematical discrepancies relative to 
 
 | Module | Source Section | Summary of Formalized Content |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2308_05570.lean` | Umbrella | Public root module importing all 9 formalization leaves |
+| `Papers/arxiv_2308_05570/` | Umbrella | Public root module importing all 9 formalization leaves |
 | [`MarketModel.lean`](Papers/arxiv_2308_05570/MarketModel.lean) | Section 2 | Social planner problem (`socialPlannerProgram`), KKT optimality on `EuclideanSpace ℝ G`, intercept clearing, payoffs, `IsCompetitiveEquilibrium`, `IsRealTimeSubgameNash`, `IsTwoStageNash`, `IsSymmetricBids` |
 | [`StandardMarket.lean`](Papers/arxiv_2308_05570/StandardMarket.lean) | Section 3.1 & Apps. A–B | Standard CE existence/characterization (Theorem 1), augmented real-time subgame convex program `augProgram` and unique equilibrium (Theorem 2), and single-generator nonexistence |
 | [`StandardNash.lean`](Papers/arxiv_2308_05570/StandardNash.lean) | Section 3.2 & App. C | Closed-form symmetric standard Nash equilibrium, existence/uniqueness (Theorem 3), day-ahead vs. real-time threshold (Corollary 1), single-generator two-stage nonexistence |

@@ -112,7 +112,7 @@ Scope boundaries and formalization notes:
 
 | Module | Paper Section(s) | Main Contents |
 |:--- |:--- |:--- |
-| [Papers/arxiv_2312_00650.lean](Papers/arxiv_2312_00650/) | Sections 2–8 | Umbrella export for `Papers.arxiv_2312_00650` |
+| [Papers/arxiv_2312_00650/](Papers/arxiv_2312_00650/) | Sections 2–8 | Umbrella export for `Papers.arxiv_2312_00650` |
 | [Basic.lean](Papers/arxiv_2312_00650/Basic.lean) | Sections 2–3 | `IsRulegraph`, `IsSubposition`, `Rulegraph`, `IsGamegraph`, `Gamegraph`, `Outcome`, `outcomeOf`, `normalOutcome`, `misereOutcome`, `isGamegraph_of_finite_unique_source`, `fig1Rulegraph`, `Rulegraph.subgamegraph`, `IsRulegraphFor`, `Rulegraph.sigma`, `Rulegraph.nimNumber`, `Rulegraph.fbd`, `Rulegraph.sum`, `Gamegraph.sum`, `nimAdd`, `nimNumber_sum`, `nimGamegraph`, `nimLT` |
 | [OptionPreserving.lean](Papers/arxiv_2312_00650/OptionPreserving.lean) | Section 4 | `IsOptionPreserving`, `IsSourcePreserving`, `isSourcePreserving_iff_surjective`, `fig7LeftMap`, `fig7RightMap`, `isOptionPreserving_implies_faithful_hom`, `fig9Map`, `Rulegraph.image`, `Gamegraph.image`, `IsValuation`, `valuationOf`, `eq_of_isOptionPreserving_of_isValuation`, `mouseMaze`, `mouseOutcome_not_valuation` |
 | [Examples.lean](Papers/arxiv_2312_00650/Examples.lean) | Section 4 (Examples) | Multi-pile and `(3, 2)` NIM (`nimTupleToMultiset_isOptionPreserving`, `nim32Map_properties`), Wythoff `(1, 2)` (`wythoff12Map_properties`, `wythoff_sum_not_optionPreserving`), Grundy's game from `7` (`grundyFilterMap_isOptionPreserving`, `grundy7_morphisms_and_nimNumber`), and geodetic achievement on `Pₘ □ Pₙ` (`geodeticClosure_gridGraph_eq_univ_iff`, `geodeticMatrixMap_isOptionPreserving`, `fig6_geodetic_checks`) |

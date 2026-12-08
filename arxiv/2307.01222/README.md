@@ -67,7 +67,7 @@ Every formalizable definition, observation, proposition, lemma, theorem, corolla
 
 | Paper Section | Lean Module | Main Declarations |
 |:--- |:--- |:--- |
-| Umbrella export | [`Papers/arxiv_2307_01222.lean`](Papers/arxiv_2307_01222/) | Re-exports all four modules in `Papers.arxiv_2307_01222` |
+| Umbrella export | [`Papers/arxiv_2307_01222/`](Papers/arxiv_2307_01222/) | Re-exports all four modules in `Papers.arxiv_2307_01222` |
 | Sections 1–2 (Definitions, Observation 1, Propositions 1–2, Corollary 1) | [`Defs.lean`](Papers/arxiv_2307_01222/Defs.lean) | `IsMinimalCoalitionPartition`, `minCoalitionNumber`, `IsMinMinCoalitionPartition`, `isCoalitionPartition_mergeParts`, `minCoalitionNumber_le_card_parts`, `minCoalitionNumber_le_coalitionNumber`, `minCoalitionNumber_eq_deleteUniversalVerts_add`, `two_le_minCoalitionNumber` |
 | Section 2 (Theorem 1 sharpness) & Section 3 (Family $\mathcal{M}$, Proposition 3, Theorem 2) | [`Bounds.lean`](Papers/arxiv_2307_01222/Bounds.lean) | `minCoalitionNumber_bounds`, `minCoalitionNumber_pathGraph`, `minCoalitionNumber_completeMultipartiteGraph_two`, `InFamilyM`, `HasPairwiseNonUniversalDomination`, `InFamilyM.minCoalitionNumber_eq`, `minCoalitionNumber_eq_card_iff_inFamilyM` |
 | Section 4 Part 1 (Lemma 1, Corollaries 2–4, Theorem 3, Heawood & Petersen graphs) | [`SmallValues.lean`](Papers/arxiv_2307_01222/SmallValues.lean) | `minCoalitionNumber_eq_two_of_minDegree_eq_one`, `minCoalitionNumber_star`, `IsTree.minCoalitionNumber_eq_two_iff`, `three_le_minCoalitionNumber_iff`, `minCoalitionNumber_eq_two_iff`, `minCoalitionNumber_cycleGraph`, `heawoodGraph_minCoalitionNumber_eq_two`, `petersenGraph_minCoalitionNumber_eq_three` |

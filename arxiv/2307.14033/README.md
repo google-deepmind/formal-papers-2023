@@ -52,7 +52,7 @@ The following four statement discrepancies appear in the compiled text of Jaka H
 - **Source**: <https://arxiv.org/abs/2307.14033> (`arXiv:2307.14033v1`, dated `2023-07-26`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0), <https://creativecommons.org/licenses/by/4.0/> (full legal code: <https://creativecommons.org/licenses/by/4.0/legalcode>)
 - **Disclaimer of Warranties**: The source paper is provided without warranties of any kind (see Section 5 of CC BY 4.0 at <https://creativecommons.org/licenses/by/4.0/legalcode>).
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (all `.lean` modules under `Papers/arxiv_2307_14033/` and `Papers/arxiv_2307_14033.lean`, together with `README.md`) is an AI-generated adaptation translating the mathematical definitions, theorem statements, and proofs of the source preprint into Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (all `.lean` modules under `Papers/arxiv_2307_14033/` and `Papers/arxiv_2307_14033/`, together with `README.md`) is an AI-generated adaptation translating the mathematical definitions, theorem statements, and proofs of the source preprint into Lean 4. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope & Overview
 
@@ -73,7 +73,7 @@ Four minor statement discrepancies in `arXiv:2307.14033v1` are amended in the fo
 
 | Module | Source section / results | Main declarations |
 |:--- |:--- |:--- |
-| [Papers/arxiv_2307_14033.lean](Papers/arxiv_2307_14033/) | Umbrella re-export | Re-exports all fifteen submodules |
+| [Papers/arxiv_2307_14033/](Papers/arxiv_2307_14033/) | Umbrella re-export | Re-exports all fifteen submodules |
 | [Prelim.lean](Papers/arxiv_2307_14033/Prelim.lean) | Section 3 (Lemma 3.1, Corollaries 3.2–3.3, Lemma 3.4) | `percolatingSet_inter_nonempty_of_forbidden`, `isForbiddenSubgraph_three_of_path_boundary_boxProd`, `isForbiddenSubgraph_three_of_cycle_boxProd`, `isForbiddenSubgraph_three_of_p2_boundary_boxProd`, `isForbiddenSubgraph_three_of_col_fiber_boxProd`, `isForbiddenSubgraph_three_of_row_fiber_boxProd`, `isForbiddenSubgraph_three_of_c4_boxProd`, `exists_min_three_grid_no_consec_nonCorner`, `not_exists_min_pathBox_two_three_no_consec_boundary` |
 | [Grid3xmSetup.lean](Papers/arxiv_2307_14033/Grid3xmSetup.lean) | Section 3.1 setup | `aOdd3`, `bEven3`, `cOdd3`, `IsOptimalMinSet3`, `exists_isOptimalMinSet3`, `targetSet3`, `card_targetSet3`, `isPercolatingSet_targetSet3` |
 | [Grid3xmSymmetry.lean](Papers/arxiv_2307_14033/Grid3xmSymmetry.lean) | Section 3.1 symmetry & swap lemmas | `isOptimalMinSet3_image_revRow`, `corners_mem_of_isMin`, `b0_blast_notMem`, `resolve_row_triple_in_swap` |

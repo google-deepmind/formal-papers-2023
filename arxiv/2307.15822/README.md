@@ -240,7 +240,7 @@ proved repair in `Papers.arxiv_2307_15822`.
 
 ## Module Map
 
-Root entry point: [Papers/arxiv_2307_15822.lean](Papers/arxiv_2307_15822/)
+Root entry point: [Papers/arxiv_2307_15822/](Papers/arxiv_2307_15822/)
 
 | Module | Paper Section | Contents |
 |:--- |:--- |:--- |

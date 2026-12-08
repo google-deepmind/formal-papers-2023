@@ -21,7 +21,7 @@ Bogdan Alecu, Vladimir E. Alekseev, Aistis Atminas, Vadim Lozin, and Viktor Zama
 Every compiled definition, lemma, theorem, corollary, construction, and open conjecture in Sections
 1–6 of `main.tex` (`arXiv:2303.04453v1`) is formalized in
 `namespace Papers.arxiv_2303_04453` on canonical `SimpleGraph` and `BipartiteGraph` carriers and
-exported via `Papers/arxiv_2303_04453.lean`.
+exported via `Papers/arxiv_2303_04453/`.
 
 ## Formalization Notes
 

@@ -72,7 +72,7 @@ This section records statement discrepancies discovered during formalization of 
 
 ### Paper Modules (`Papers/arxiv_2312_02347/`)
 
-- [`Papers/arxiv_2312_02347.lean`](Papers/arxiv_2312_02347/) — top-level umbrella module re-exporting all six submodules.
+- [`Papers/arxiv_2312_02347/`](Papers/arxiv_2312_02347/) — top-level umbrella module re-exporting all six submodules.
 - [`Defs.lean`](Papers/arxiv_2312_02347/Defs.lean) — definitions and basic API for `IsPnsDrazinInverseOf`, `IsPnsDrazinInvertible`, `pnsDrazinInverse`, `pnsSpectralIdem`, `IsStarPnsDrazinInverseOf`, `IsStarPnsDrazinInvertible`, `starPnsDrazinInverse`, Remark 3.2 equivalence, `IsPseudoPiPolarRing`, `IsSpecialLocalRing`, and `PseudoPiPolarPiUUConjecture`.
 - [`SpectralEquality.lean`](Papers/arxiv_2312_02347/SpectralEquality.lean) — Section 2 radical calculus (Lemma 2.1), Mosić's idempotent characterization and explicit inverse formula (Lemma 2.2), seven-way `List.TFAE` characterization of $a^\Pi = b^\Pi$ (Theorem 2.3), specializations (Corollary 2.4 and Corollary 2.5), and a noncommutative $M_3(\mathbb{Q})$ joint witness.
 - [`PseudoPolarBridge.lean`](Papers/arxiv_2312_02347/PseudoPolarBridge.lean) — Section 2 four-way characterization bridging $pns$-Drazin and pseudo Drazin invertibility (Theorem 2.6), fixed-$y$ counterexample and repairs (Corollary 2.7), $M_k(F)$ separation example (Example 2.8), and pseudo-polar power characterization (Corollary 2.9).

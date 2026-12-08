@@ -12,7 +12,7 @@ Lean 4 formalization of Yan Li, *"On coupled envelope evolution equations in the
 - **Source:** [https://arxiv.org/abs/2303.09276](https://arxiv.org/abs/2303.09276) (`arXiv:2303.09276v1`, DOI `https://doi.org/10.1017/jfm.2023.205`, *J. Fluid Mech.* 2023)
 - **Source Paper License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties:** Provided without warranties of any kind (see Section 5 of CC BY 4.0 at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice:** This directory (`Papers/arxiv_2303_09276/`) and the umbrella file `Papers/arxiv_2303_09276.lean` are an AI-generated Lean 4 formalization adapted from `arXiv:2303.09276v1`, translating and formalizing the mathematical definitions, identities, boundary-value derivations, harmonic decompositions, exponential-integrator solutions, wave-action laws, resonance/bound-wave arguments, perturbation comparisons, and discrepancy counterexamples into Lean 4. No endorsement by or affiliation with the original author(s) or copyright holder(s) is implied.
+- **Modifications / Adaptation Notice:** This directory (`Papers/arxiv_2303_09276/`) and the umbrella file `Papers/arxiv_2303_09276/` are an AI-generated Lean 4 formalization adapted from `arXiv:2303.09276v1`, translating and formalizing the mathematical definitions, identities, boundary-value derivations, harmonic decompositions, exponential-integrator solutions, wave-action laws, resonance/bound-wave arguments, perturbation comparisons, and discrepancy counterexamples into Lean 4. No endorsement by or affiliation with the original author(s) or copyright holder(s) is implied.
 
 ## Scope & Overview
 
@@ -20,7 +20,7 @@ This package formalizes the mathematical derivations and propositions across Sec
 
 ## Module Structure
 
-All declarations reside strictly in `namespace Papers.arxiv_2303_09276` and are re-exported via `Papers/arxiv_2303_09276.lean`:
+All declarations reside strictly in `namespace Papers.arxiv_2303_09276` under `Papers/arxiv_2303_09276/`:
 
 - `Papers/arxiv_2303_09276/Defs.lean`: 2D horizontal plane `Vec2`, 2D physicist Fourier transform pair (`physFourier`, `physFourierInv`), strict Heaviside step function `heaviside`, envelope spectrum `envSpectrum`, envelope transform `envTransform`, carrier phase `carrierPhase`, linear dispersion `dispersionOmega`, vertical hyperbolic profile `verticalProfile`, `modalPotential`, horizontal partial/shifted derivatives (`partialVec2`, `gradVec2`, `shiftedPartial`, `shiftedGrad`), complex inner product/norm (`cdot2`, `cnormSq2`), linear/exponential propagator matrices (`ceeeLinMat`, `ceeeExpMat`), and wave-action normal-mode variable `waveActionVar`.
 - `Papers/arxiv_2303_09276/PotentialFlow.lean`: Section 2.1–2.3 and Section 3.1 (`sec:problem_Def`, `sec:reviewHOS`). Free-surface chain rules (`surfacePsi`, `surfaceW`, `kinematic_bc_surface`, `dynamic_bc_surface`), vertical profile derivative tower and 3D modal Laplace/seabed/surface conditions (`mode3D`, `modalPotential_laplace`, `modalPotential_seabed_deriv`, `modalPotential_surface_deriv`), and HOS Taylor recursion cancellation (`hosPhi0Rec`, `hosWDef`, `hosPhi0_taylor_cancellation`, `hosW_taylor_expansion`, `hosScriptW`, `hosScriptT`, `hos_series_matches_bcnew_sf`).

@@ -54,7 +54,7 @@ Three statement discrepancies in Section 2 of `arXiv:2304.11166v1`—a typograph
 
 ## Module Map
 
-- [`Papers/arxiv-2304.11166.lean`](Papers/arxiv_2304_11166/): Top-level module exporting all formalization files.
+- [`Papers/arxiv_2304_11166/`](Papers/arxiv_2304_11166/): Top-level module exporting all formalization files.
 - [`Papers/arxiv-2304.11166/Defs.lean`](Papers/arxiv_2304_11166/Defs.lean): Finite-world gambles `W → ℝ`, coherent previsions `IsCoherentPrevision` via `PMF W`, conditional previsions `condPrevision`, local and global Total Trust (`TotallyTrustsWRT`, `TotallyTrusts`), local and global strict propriety (`IsLocallyStrictlyProper`, `IsGloballyStrictlyProper`), desirable gamble sets (`desirableSet`, `worldDesirableSet`), error sets (`typeOneErrorSet`, `typeTwoErrorSet`), Konek's global inaccuracy score (`globalInaccuracy`, `IsGlobalInaccuracyMeasure`), Almost Everywhere Trust (`AlmostEverywhereTrusts`), and the canonical Gaussian product witness `stdGaussianProductMeasure`.
 - [`Papers/arxiv-2304.11166/LocalAccuracy.lean`](Papers/arxiv_2304_11166/LocalAccuracy.lean): Zero-threshold equivalence (`totallyTrusts_iff_zero`), `X`-extensionality (`IsXExtensional`), Brier and threshold-perturbed local scores (`brierLocalScore`, `thresholdBrierScore`), and Theorem 1 (`local_accuracy_characterisation`).
 - [`Papers/arxiv-2304.11166/AlmostEverywhereTrust.lean`](Papers/arxiv_2304_11166/AlmostEverywhereTrust.lean): Open violation-set construction avoiding expert zero-hyperplanes (`open_violation_set_exists`, Lemma 1) and equivalence between Total Trust and Almost Everywhere Trust (`totallyTrusts_iff_almostEverywhereTrusts`, Proposition 1).

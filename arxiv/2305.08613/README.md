@@ -196,7 +196,7 @@ statement proved in Lean under standard Lean axioms.
 
 | Module | Paper Section(s) | Summary |
 |:--- |:--- |:--- |
-| `Papers/arxiv-2305.08613.lean` | All | Public umbrella module re-exporting all leaf modules |
+| `Papers/arxiv_2305_08613/` | All | Public umbrella module re-exporting all leaf modules |
 | `Papers/arxiv-2305.08613/Defs.lean` | Sec. 2, 4 | Canonical `EuclideanSpace ℝ (Fin 3)` calculus, `reflectX1`, `liaVelocity`, `interactionVelocity`, `SatisfiesAntiparallelVortexPDE`, `initialStretchedModulus` |
 | `Papers/arxiv-2305.08613/Derivation.lean` | Sec. 2 | Biot–Savart and Rosenhead integrands, cutoff self-induction `ρ → 0⁺` logarithmic limit, linearized external-flow `α → +∞` limit, time rescaling |
 | `Papers/arxiv-2305.08613/GeneralizedFrenet.lean` | Sec. 3.1 | Generalized Frenet frames, spatial Frenet ODEs, relations to `InnerProductGeometry.frenetCurvature` and `InnerProductGeometry.frenetTorsion`, stationary `ω` formula |

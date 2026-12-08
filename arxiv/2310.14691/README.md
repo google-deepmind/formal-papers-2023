@@ -45,7 +45,7 @@ the compiled source are documented with compiling counterexamples and sharp repa
 
 | Module | Contents |
 | :--- | :--- |
-| [`../arxiv-2310.14691.lean`](Papers/arxiv_2310_14691/) | Top-level export module (`Papers.arxiv_2310_14691`) |
+| [`Papers/arxiv_2310_14691/`](Papers/arxiv_2310_14691/) | Top-level export module (`Papers.arxiv_2310_14691`) |
 | [`TimeSeriesGraphs.lean`](Papers/arxiv_2310_14691/TimeSeriesGraphs.lean) | Digraph cycle/path/$\sigma$-separation notions, `FTCG`, `derivedESCG`, `derivedSCG`, candidate predicates |
 | [`ProblemSetup.lean`](Papers/arxiv_2310_14691/ProblemSetup.lean) | Adjustment formula `backdoorAdjustmentSum`, `IsDoFreeIdentifiable`, `IsValidAdjustmentSetOver`, `IsBackdoorOverCandidates`, universal backdoor soundness |
 | [`ESCGIdentifiability.lean`](Papers/arxiv_2310_14691/ESCGIdentifiability.lean) | ESCG adjustment set `adjustmentSetB`, `escg_identifiable`, `densestCandidateFTCG`, `escg_backdoor_of_densest_sound` |

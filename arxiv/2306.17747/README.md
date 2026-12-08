@@ -43,7 +43,7 @@ This Lean 4 formalization proves all analytical results in Sections 2.1, 2.3, 3.
 
 ## Module Map
 
-- `Papers/arxiv_2306_17747.lean`: Root export module importing all formalization components.
+- `Papers/arxiv_2306_17747/`: Root export module importing all formalization components.
 - `Papers/arxiv_2306_17747/Defs.lean`: Core definitions for Prisoner's Dilemma payoffs, AI policies, Fermi imitation probabilities, finite-population birth-death transition rates, fixation probabilities, decomposition factors `G_{AI}(N, M)` and `F_{AI}(N, M)`, risk dominance `H_{AI}(N, M)`, and infinite-population replicator quantities.
 - `Papers/arxiv_2306_17747/FinitePopulation.lean`: Proofs of finite-population payoff expansions, birth-death fixation ratio decomposition, stationary distribution, risk dominance, selection-intensity regime switching, and concrete donation-game non-vacuity checks.
 - `Papers/arxiv_2306_17747/InfinitePopulation.lean`: Proofs of infinite-population replicator vector-field identities, finite-to-infinite scaling bounds, boundary sign criteria, Intermediate Value Theorem interior equilibrium existence, and Discriminatory AI fixed-point analysis.

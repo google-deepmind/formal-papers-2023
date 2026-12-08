@@ -37,7 +37,7 @@ All discrepancies below refer to the compiled LaTeX source of Hùng Việt Chu, 
 
 This directory contains a complete formalization in Lean 4 of Sections 1–5 of Hùng Việt Chu's paper *Approximation by Egyptian fractions and the weak greedy algorithm* (`arXiv:2302.01747`), verified under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
-All declarations live in `namespace Papers.arxiv_2302_01747` and are re-exported by `Papers/arxiv_2302_01747.lean`.
+All declarations live in `namespace Papers.arxiv_2302_01747` under `Papers/arxiv_2302_01747/`.
 
 ### Indexing Convention
 

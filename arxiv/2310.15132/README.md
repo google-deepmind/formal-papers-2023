@@ -233,7 +233,7 @@ theorems are documented in `## Formalization Notes`.
 
 ## Module Map
 
-- [`Papers/arxiv_2310_15132.lean`](Papers/arxiv_2310_15132/) — Umbrella module re-exporting all five
+- [`Papers/arxiv_2310_15132/`](Papers/arxiv_2310_15132/) — Umbrella module re-exporting all five
   leaf modules.
 - [`Papers/arxiv_2310_15132/Defs.lean`](Papers/arxiv_2310_15132/Defs.lean) — Star-shaped sets and unit-sphere MGFs
   (`starSegmentUnion`, `IsStarShapedWithMGF`, `starMGF`, `existsUnique_starMGF`,

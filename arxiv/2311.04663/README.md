@@ -45,7 +45,7 @@ This formalization covers all definitions, lemmas, propositions, theorems, and c
 
 ## Module Map
 
-- [Papers/arxiv_2311_04663.lean](Papers/arxiv_2311_04663/): Public umbrella re-exporting all modules of the formalization.
+- [Papers/arxiv_2311_04663/](Papers/arxiv_2311_04663/): Public umbrella re-exporting all modules of the formalization.
 - [Papers/arxiv_2311_04663/Defs.lean](Papers/arxiv_2311_04663/Defs.lean): Ultrametric sequence space `SeqSpace N`, quasi-periodic and quasi-normal sequences, greedy $L$-partitions, decomposition sets $\mathcal{A}_{L,M}$ and $\mathcal{B}_{L,k}$, gap-bounded sets $\mathcal{N}_{L,c}$ and $\mathcal{N}_0$, weight families $f^L_r$, and finite-occurrence sets $\mathcal{F}_{n,M}$ and $\mathcal{F}$.
 - [Papers/arxiv_2311_04663/GaugeFunction.lean](Papers/arxiv_2311_04663/GaugeFunction.lean): Inverse gauge $\psi(t) = t^{1/t}$ and implicit gauge $\phi : (0, 1) \to (0, 1)$, first and second derivative bounds, convexity of $\psi$ on $(0, 1/3)$, concavity and strict monotonicity of $\phi$ on $(0, 1/27)$, and the dyadic floor estimate $\psi(\varepsilon) \le 2^{-\lfloor -\log_2(\varepsilon)/\varepsilon \rfloor}$.
 - [Papers/arxiv_2311_04663/GreedyPartition.lean](Papers/arxiv_2311_04663/GreedyPartition.lean): Index-wise minimality and reciprocal-sum optimality of the greedy $L$-partition (unweighted and for weight families), simplified characterizations of quasi-normality, complement decompositions of $\mathcal{N}$ and $\mathcal{N}_f$, prefix-preserving buffer-and-cycle sequences, and lower porosity of $\mathcal{B}_{N,k}$.

@@ -28,7 +28,7 @@ numerical verification (§4.6), and Shannon entropy analysis (§4.7, Eq. 2).
 
 ## Module Overview
 
-- [`Papers/arxiv_2311_18085.lean`](Papers/arxiv_2311_18085/): top-level umbrella module re-exporting
+- [`Papers/arxiv_2311_18085/`](Papers/arxiv_2311_18085/): top-level umbrella module re-exporting
   all paper modules inside `namespace Papers.arxiv_2311_18085`.
 - [`Papers/arxiv_2311_18085/Defs.lean`](Papers/arxiv_2311_18085/Defs.lean): `KeyMatrix`, `RowKey`, `keyIdentifier`,
   `substBlock`, `encryptBlocks`, `encryptList`, `encryptAlphabet`, `recoverRowKey`, `decodeBlock`,

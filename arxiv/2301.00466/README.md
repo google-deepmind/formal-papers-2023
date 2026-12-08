@@ -20,11 +20,11 @@ None. See `## Formalization Notes`.
 - **Source**: [https://arxiv.org/abs/2301.00466](https://arxiv.org/abs/2301.00466) (formalized version: `arXiv:2301.00466v1`, `Barbalat_lemmas.tex`)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: Pursuant to Section 5 of `CC BY 4.0`, the original preprint is provided without warranties of any kind (see [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode), Section 5).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2301_00466.lean` and `Papers/arxiv_2301_00466/*.lean`) and companion documentation (`README.md`) constitute an AI-generated formalization adapted from `arXiv:2301.00466v1`, translating its informal mathematical definitions, statements, remarks, and proofs into machine-checked Lean 4. No endorsement by or affiliation with the original author is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2301_00466/` and `Papers/arxiv_2301_00466/*.lean`) and companion documentation (`README.md`) constitute an AI-generated formalization adapted from `arXiv:2301.00466v1`, translating its informal mathematical definitions, statements, remarks, and proofs into machine-checked Lean 4. No endorsement by or affiliation with the original author is implied.
 
 ## Scope & Foundations
 
-- **Umbrella module**: [`Papers/arxiv_2301_00466.lean`](Papers/arxiv_2301_00466/) (`namespace Papers.arxiv_2301_00466`)
+- **Package modules**: [`Papers/arxiv_2301_00466/`](Papers/arxiv_2301_00466/) (`namespace Papers.arxiv_2301_00466`)
 - **Coverage**: All five sections (Section 1 definitions, norms, and Footnote 1 vector-norm invariance; Sections 2–4 Lemmas 1–7 and Remarks 1–3; Section 5 Lemmas 8–9 and Remark 4) are formalized in full for scalar functions (`ℝ → ℝ`), Euclidean vector signals (`ℝ → EuclideanSpace ℝ (Fin n)`), and general real normed/Banach spaces, accompanied by non-degenerate intended-domain witnesses and hypothesis-sharpness counterexamples.
 - **Reused upstream modules**: `Mathlib` (`MeasureTheory.MemLp`, `MeasureTheory.IntegrableOn`, `MeasureTheory.LocallyIntegrableOn`, `UniformContinuousOn`, `DifferentiableOn`, `EuclideanSpace`) and `PaperLib` (`PaperLib.Analysis.ODE.BarbalatSplit`, `PaperLib.Analysis.ODE.LyapunovComparison`).
 

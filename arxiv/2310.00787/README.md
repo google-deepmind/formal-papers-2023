@@ -241,7 +241,7 @@ Two non-theorem items in `main.tex` contain no mathematical claims in scope:
 
 ## Module Map
 
-All seven modules are re-exported by the root module `Papers/arxiv_2310_00787.lean`:
+All seven modules are re-exported by the root module `Papers/arxiv_2310_00787/`:
 
 | Module | Paper Section(s) | Main Contents |
 | --- | --- | --- |

@@ -4,7 +4,7 @@
 
 Lean 4 formalization of *Efficient Quantum Algorithm for All Quantum Wavelet Transforms* by Mohsen Bagherimehrab and Alan Aspuru-Guzik (`arXiv:2309.09350`, DOI `10.1088/2058-9565/ad3d7f`).
 
-All theorems, lemmas, corollaries, matrix identities, and concrete witnesses are proved unconditionally under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero megatheorems and zero `sorry`. Every declaration lives in `namespace Papers.arxiv_2309_09350` and is exported through [Papers/arxiv_2309_09350.lean](Papers/arxiv_2309_09350/). Five literal statement discrepancies in the compiled preprint source (`main.tex`, `arXiv:2309.09350`) are documented below in `## Formalization Notes`, each accompanied by a compiling counterexample and a sharp repair that preserves all three main theorems (Theorems 1–3).
+All theorems, lemmas, corollaries, matrix identities, and concrete witnesses are proved unconditionally under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero megatheorems and zero `sorry`. Every declaration lives in `namespace Papers.arxiv_2309_09350` and is exported through [Papers/arxiv_2309_09350/](Papers/arxiv_2309_09350/). Five literal statement discrepancies in the compiled preprint source (`main.tex`, `arXiv:2309.09350`) are documented below in `## Formalization Notes`, each accompanied by a compiling counterexample and a sharp repair that preserves all three main theorems (Theorems 1–3).
 
 ## Source & Attribution
 
@@ -54,7 +54,7 @@ During formalization of the compiled preprint (`main.tex`, `arXiv:2309.09350`), 
 
 | Module | Role |
 | :--- | :--- |
-| [Papers/arxiv_2309_09350.lean](Papers/arxiv_2309_09350/) | Root export module for all 17 submodules. |
+| [Papers/arxiv_2309_09350/](Papers/arxiv_2309_09350/) | Root export module for all 17 submodules. |
 | [Defs.lean](Papers/arxiv_2309_09350/Defs.lean) | Binary register encoding, `WaveletFilter K` (Haar & Daubechies D4), kernel/shift/LCU/multi-level/packet matrices, gate sets, ancilla/borrowed implementation predicates. |
 | [KernelLCU.lean](Papers/arxiv_2309_09350/KernelLCU.lean) | Kernel unitarity, `G'`/`USHIFT` counterexamples, repaired Eq. `\ref{eq:WU}` and LCU decomposition Eq. `\ref{eq:LCU}`. |
 | [MultiLevel.lean](Papers/arxiv_2309_09350/MultiLevel.lean) | Unitarity and recursive/product identities (Eqs. `\ref{eq:mQWT_recursive}`–`main.tex:804`) for `multilevelQWT` and `packetQWT`. |

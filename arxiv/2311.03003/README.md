@@ -30,7 +30,7 @@ Lean 4 formalization of Yu. M. Poluektov and A. A. Soroka's paper on exact Gamma
 
 | File | Mathematical scope |
 |:--- |:--- |
-| [Papers/arxiv_2311_03003.lean](Papers/arxiv_2311_03003/) | Barrel module exporting all seven formalization modules |
+| [Papers/arxiv_2311_03003/](Papers/arxiv_2311_03003/) | Barrel module exporting all seven formalization modules |
 | [AppendixGamma.lean](Papers/arxiv_2311_03003/AppendixGamma.lean) | Appendix A (`(A1)`–`(A11)`): Gamma integrals, Malmstén, Stirling, digamma, reflection, harmonic values, Gauss partial fractions, trigamma monotonicity |
 | [Fermi.lean](Papers/arxiv_2311_03003/Fermi.lean) | Section 2 (`(1)`–`(5)`, `(9)`–`(17)`, Fig. 1): Fermi combinatorial/Stirling/Gamma weights and entropies, three-branch Stirling roots, FD and `1/z` approximations, exact distribution and large-`z` limits |
 | [FermiThermo.lean](Papers/arxiv_2311_03003/FermiThermo.lean) | Section 2 thermodynamics (`(3)`–`(4)`, `(6)`–`(8)`, `(12)`, `(18)`–`(19)`, Fig. 1): numerical Stirling errors, exact vs FD ordering, multi-level Lagrangian optimality, finite partial levels, `dΩ = -S dT - N dμ`, low-`T` Nernst vs Planck Third Law, `Fin 3` witness |

@@ -44,7 +44,7 @@ The notes below record mathematical statement discrepancies identified while for
 - **Source**: <https://arxiv.org/abs/2311.04387v2> (formalized version: `arXiv:2311.04387v2`, submitted 2023-11-07)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) â€” <https://creativecommons.org/licenses/by/4.0/> (legal code: <https://creativecommons.org/licenses/by/4.0/legalcode>)
 - **Disclaimer of Warranties**: The original work is provided on an "as-is" basis, without warranties or conditions of any kind, as set forth in Section 5 of the Creative Commons Attribution 4.0 International Public License (<https://creativecommons.org/licenses/by/4.0/legalcode>).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv-2311.04387.lean` and `Papers/arxiv-2311.04387/*.lean`) and companion documentation (`README.md`) are an AI-generated formalization adapted from `arXiv:2311.04387v1`, translating and formalizing the paper's definitions, propositions, lemmas, theorems, and proofs in Lean 4 (including repaired Laplace-transform formulas documented in `## Formalization Notes`). No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2311_04387/` and `Papers/arxiv-2311.04387/*.lean`) and companion documentation (`README.md`) are an AI-generated formalization adapted from `arXiv:2311.04387v1`, translating and formalizing the paper's definitions, propositions, lemmas, theorems, and proofs in Lean 4 (including repaired Laplace-transform formulas documented in `## Formalization Notes`). No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Mathematical Scope
 
@@ -72,4 +72,4 @@ All mathematical definitions, propositions, lemmas, and theorems in Sections 2â€
 | Section 4 (Proposition 4.1) | `Papers/arxiv_2311_04387/OverlapModel.lean` | `minAdjOverlap`, `minAdjOverlap_eq_indicator`, `min_customerOverlap_adj_eq_indicator` |
 | Section 4 (Theorems 4.2, 4.3, and 4.4) | `Papers/arxiv_2311_04387/MinOverlap.lean` | `mm1MinAdjOverlapMeasure`, `probReal_mm1MinAdjOverlap_gt`, `moment_mm1MinAdjOverlap`, `variance_mm1MinAdjOverlap`, `laplace_mm1MinAdjOverlap`, `mgf_mm1MinAdjOverlap` |
 | Laplace-transform discrepancies & joint intended-domain witness | `Papers/arxiv_2311_04387/Errata.lean` | `laplace_mm1MaxOverlap_eq_printed_iff`, `laplace_mm1MinAdjOverlap_eq_printed_iff`, `stationary_maxOverlap_laplace_counterexample_half_one`, `stationary_minAdjOverlap_laplace_counterexample_half_one`, `mm1_stationary_four_fifths_one_joint_witness` |
-| Paper umbrella | `Papers/arxiv_2311_04387.lean` | Re-exports `OverlapModel`, `MaxOverlap`, `MinOverlap`, and `Errata` |
+| Paper umbrella | `Papers/arxiv_2311_04387/` | Re-exports `OverlapModel`, `MaxOverlap`, `MinOverlap`, and `Errata` |

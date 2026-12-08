@@ -15,7 +15,7 @@
 ## Scope & Verification
 
 - **Source file**: `kproductfree.tex` (`arXiv:2302.03748`)
-- **Entry module**: `Papers/arxiv_2302_03748.lean` (`Papers.arxiv_2302_03748`, with sub-namespaces `FG` and `FS`)
+- **Entry module**: `Papers/arxiv_2302_03748/` (`Papers.arxiv_2302_03748`, with sub-namespaces `FG` and `FS`)
 - **Shared `PaperLib` module**: `PaperLib.Combinatorics.Additive.ProductFree`
 - **Reused upstream foundations**:
   - `PaperLib.GroupTheory.FreeGroup.CentralTree` (word-metric spheres, balls, and prefix counts on `FreeGroup α`)
@@ -82,6 +82,6 @@ All compiled theorem, proposition, and lemma statements (, , , , , and ) in `kpr
 | `Papers/arxiv_2302_03748/FreeSemigroupBound.lean` | 988 |
 | `Papers/arxiv_2302_03748/Tightness.lean` | 989 |
 | `Papers/arxiv_2302_03748/Main.lean` | 999 |
-| `Papers/arxiv_2302_03748.lean` | 129 |
+| `Papers/arxiv_2302_03748/` | 129 |
 | **Total (`Papers/arxiv-2302.03748*`)** | **5,809** |
 | **Total including shared `PaperLib` module** | **6,727** |

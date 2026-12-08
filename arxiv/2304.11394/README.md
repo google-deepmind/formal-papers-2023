@@ -16,7 +16,7 @@
 
 This directory formalizes Zixuan Feng, *Spin Statistics and Field Equations for any Spin*
 (`arXiv:2304.11394v1`, compiled source `main.tex`) in Lean 4 inside
-`namespace Papers.arxiv_2304_11394`, exported via `Papers/arxiv_2304_11394.lean`.
+`namespace Papers.arxiv_2304_11394`, exported via `Papers/arxiv_2304_11394/`.
 
 - **Axioms**: Every theorem in this formalization is proved under standard Lean axioms (`propext`,
   `Classical.choice`, `Quot.sound`), with zero additional axioms (see [Axioms](#axioms)).

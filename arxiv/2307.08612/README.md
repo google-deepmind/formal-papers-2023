@@ -58,7 +58,7 @@ All mathematical definitions, propositions, and supporting structural results in
 
 ## Module Map
 
-- `Papers/arxiv-2307.08612.lean`: Root module re-exporting all formalization leaves.
+- `Papers/arxiv_2307_08612/`: Root module re-exporting all formalization leaves.
 - `Papers/arxiv-2307.08612/TrendPatterns.lean`: Trajectories (`traj`, `revTraj`), time-reversibility (`IsReversibleProcess`, `pathReverseKLDiv`), trend runs (`IsUptrend`, `IsDowntrend`, `IsConstantTrend`, `uptrendDuration`, `downtrendDuration`), trend distributions (`uptrendDist`, `downtrendDist`), the trend irreversibility index (`trendIrreversibilityIndex`, `trendIrreversibilityIndexReal`), and invariance theorems for i.i.d. and reversible processes.
 - `Papers/arxiv-2307.08612/RandomWalkIrreversibility.lean`: Nearest-neighbor random walk on $\mathbb{Z}$ (`rwStepPMF`, `rwKernel`, `rwLaw`, `rwEntropyProductionRate`), geometric duration laws (`uptrendDist_rwLaw_singleton`, `downtrendDist_rwLaw_singleton`), Proposition 2.1 (`prop_DKL_up_down`, `prop_DKL_up_down_of_hasLaw`), the dual divergence identity (`eq_DKL_down_up`), and counterexamples to source notation discrepancies.
 - `Papers/arxiv-2307.08612/MarketInefficiency.lean`: Logarithmic returns (`logReturn`, `sum_logReturn_eq_log_div`), binary sign discretization (`returnSign`, `signProcess`), block Shannon entropy (`jointEntropy`), the Brouty–Garcin inefficiency index (`inefficiencyIndex`), conditional-entropy and efficiency characterizations (`inefficiencyIndex_eq_log_two_sub_condEntropy`, `inefficiencyIndex_nonneg`, `inefficiencyIndex_eq_zero_iff`, `inefficiencyIndex_eq_zero_of_iIndep_fair`), and the reversible-yet-inefficient witness (`exists_reversible_inefficient`).

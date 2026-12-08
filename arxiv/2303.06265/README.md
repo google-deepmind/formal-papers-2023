@@ -10,7 +10,7 @@
 - **Journal Publication**: *Proceedings of the American Mathematical Society, Series B* **10** (2023), 382–397, DOI: [10.1090/bproc/190](https://doi.org/10.1090/bproc/190)
 - **Copyright**: Copyright © 2023 Daniel Azagra, Anthony Cappello, Piotr Hajłasz (retained under CC BY 4.0).
 - **Source License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`, <https://creativecommons.org/licenses/by/4.0/>; legal code: <https://creativecommons.org/licenses/by/4.0/legalcode>). Provided without warranties of any kind (see Section 5 of the CC BY 4.0 legal code for the disclaimer of warranties and limitation of liability).
-- **Adaptation & Modification Notice**: The Lean 4 modules under `Papers/arxiv_2303_06265/`, the umbrella file `Papers/arxiv_2303_06265.lean`, and the companion `README.md` constitute an AI-generated formalization adapted from the source preprint `arXiv:2303.06265v2`.
+- **Adaptation & Modification Notice**: The Lean 4 modules under `Papers/arxiv_2303_06265/`, the umbrella file `Papers/arxiv_2303_06265/`, and the companion `README.md` constitute an AI-generated formalization adapted from the source preprint `arXiv:2303.06265v2`.
 - **Non-Endorsement**: Nothing in this formalization implies endorsement by Daniel Azagra, Anthony Cappello, Piotr Hajłasz, or the American Mathematical Society.
 
 ## Formalization Notes
@@ -34,7 +34,7 @@ All paper declarations live in `namespace Papers.arxiv_2303_06265`.
 
 | Paper Section & Results | Lean Module | Key Declarations |
 | :--- | :--- | :--- |
-| Umbrella export | `Papers/arxiv_2303_06265.lean` | Re-exports all 15 paper modules |
+| Umbrella export | `Papers/arxiv_2303_06265/` | Re-exports all 15 paper modules |
 | §1–§3, §7 definitions & §2 preliminaries (Equations (4), (5), (6), Lemma 2.1) | `Papers/arxiv_2303_06265/Defs.lean` | `IsC11On`, `IsC11LocOn`, `abs_sub_sub_fderiv_le_of_isC11On`, `dist_metricProj_eq_infDist`, `lipschitzWith_one_metricProj`, `IsClosedConvexBody`, `IsConvexHypersurface`, `HasC11LocGraph`, `innerParallelBody`, `ballUnionBody`, `HasSecondOrderTaylorAt`, `ContainsLine`, `IsEssentiallyCoercive`, `epigraphOn`, `graphOn`, `convexEnvelope` |
 | §3 Part 1: Inner parallel bodies, McMullen's lemma & quadratic touch (Lemmas 3.1, 3.2, 3.3, 3.5, Corollary 3.6) | `Papers/arxiv_2303_06265/InnerParallel.lean` | `convex_innerParallelBody`, `euclideanHausdorffMeasure_frontier_innerParallelBody_le`, `tendsto_euclideanHausdorffMeasure_frontier_sdiff_ballUnionBody`, `ae_frontier_exists_closedBall_subset`, `differentiableAt_and_isBigO_of_le_isC11On`, `ae_differentiableAt_and_isBigO_of_convexOn` |
 | §3 Part 2: Rolling-ball characterization of $C^{1,1}$ boundaries (Lemma 3.8) & epigraph/sublevel bridges | `Papers/arxiv_2303_06265/C11Boundary.lean`, `Papers/arxiv_2303_06265/C11BoundaryBridge.lean` | `hasC11LocGraph_frontier_of_ballUnionBody_eq`, `exists_ballUnionBody_eq_of_hasC11LocGraph_frontier`, `hasC11LocGraph_frontier_iff_exists_ballUnionBody_eq`, `isC11LocOn_inf_epigraph_of_hasC11LocGraph`, `hasC11LocGraph_frontier_sublevel_of_isC11LocOn` |

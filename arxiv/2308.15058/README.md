@@ -22,7 +22,7 @@ complete ternary tree inefficiency.
 ## Modules
 
 All declarations live under `namespace Papers.arxiv_2308_15058` and are re-exported from
-`Papers/arxiv_2308_15058.lean`:
+`Papers/arxiv_2308_15058/`:
 
 - `Papers/arxiv_2308_15058/LinkingScheme.lean`: Acyclic digraphs, shortest dipaths, linking schemes,
   hash labelings, label reconstruction from out-neighborhoods, prefix authentication under

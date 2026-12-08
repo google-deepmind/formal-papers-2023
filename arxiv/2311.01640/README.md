@@ -37,7 +37,7 @@ Paper-independent matroid relaxation and panhandle carriers reside in reusable l
 
 ## Paper Module Map
 
-- [`Papers/arxiv_2311_01640.lean`](Papers/arxiv_2311_01640/): root module re-exporting all submodules below.
+- [`Papers/arxiv_2311_01640/`](Papers/arxiv_2311_01640/): root module re-exporting all submodules below.
 - [`ChainForests.lean`](Papers/arxiv_2311_01640/ChainForests.lean): ordered chain forests, leaders/trailers, natural order, weights, $\gamma(\mathcal{F}, \ell)$, $\mathsf{CF}(q, s, k)$, $\mathsf{CF}(q, s, k, \ell, m)$, and Section 2 examples.
 - [`ValuedForests.lean`](Papers/arxiv_2311_01640/ValuedForests.lean): valued $A$-distinguished forests, weak compositions, $DCF(q, s)$, $DCF(q, s, k, \ell, m)$, $\mathsf{CF}^1$, and $DCF^1$.
 - [`ElemSymRange.lean`](Papers/arxiv_2311_01640/ElemSymRange.lean): elementary symmetric range sums $\Pi^n_{a,b}$, Vieta/Pochhammer identities, interval splitting, and `elemSymRange_convention_erratum`.

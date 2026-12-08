@@ -16,7 +16,7 @@ Complete, `sorry`-free Lean 4 (`v4.36.0`) formalization of François Sellier's p
 
 ## Module Overview
 
-Root umbrella: `Papers/arxiv_2308_06520.lean` (`Papers.arxiv_2308_06520`). All declarations live inside `namespace Papers.arxiv_2308_06520`.
+Package modules: `Papers/arxiv_2308_06520/` (`Papers.arxiv_2308_06520`). All declarations live inside `namespace Papers.arxiv_2308_06520`.
 
 | Module | Contents |
 | :--- | :--- |

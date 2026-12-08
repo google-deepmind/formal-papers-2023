@@ -39,7 +39,7 @@ with compiling counterexamples and sharp repairs under `## Formalization Notes` 
 
 | Module | Contents |
 |---|---|
-| `Papers/arxiv_2305_16773.lean` | Root module re-exporting all 10 leaf modules. |
+| `Papers/arxiv_2305_16773/` | Root module re-exporting all 10 leaf modules. |
 | `Papers/arxiv_2305_16773/Defs.lean` | `WeightedDigraph`, incidence subsets, measures, relative weights $\mathrm{rel}^\pm$, weighted Hilbert spaces $\ell_2(X, m)$, and canonical orthonormal basis $\delta_x$. |
 | `Papers/arxiv_2305_16773/Operators.lean` | Evaluation maps $d^\pm$, discrete gradient $d = d^+ + d^-$, adjoints $(d^\pm)^*, d^*$, degree/adjacency/Laplacian operators $\mathcal{D}^\pm, \mathcal{A}^\pm, \mathcal{L}^\pm, \mathcal{L}$, Proposition 2.10, Corollary 2.11, and Remark 2.12 matrix formulas. |
 | `Papers/arxiv_2305_16773/Connectivity.lean` | Directed paths, reachability preorder $\rightsquigarrow$, chains and maximal chains, sources, sinks, stream, directed components, Propositions 3.3, 3.6, 3.8, 3.11, and Remark 3.10. |

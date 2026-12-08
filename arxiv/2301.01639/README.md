@@ -12,7 +12,7 @@ Lean 4 formalization of **Marko Voutilainen, Lauri Viitasaari, and Pauliina Ilmo
 - **Source**: https://arxiv.org/abs/2301.01639 (`arXiv:2301.01639v1`); arXiv math.PR (2023)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2301_01639.lean` and `Papers/arxiv_2301_01639/*.lean`) and companion `README.md` (`## Formalization Notes`) files are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2301_01639/` and `Papers/arxiv_2301_01639/*.lean`) and companion `README.md` (`## Formalization Notes`) files are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope & Mathematical Coverage
 
@@ -51,4 +51,4 @@ All definitions, lemmas, theorems, and corollaries in Sections 2.1 and 2.2 of `a
 | Section 2.3 | `Papers/arxiv_2301_01639/FractionalSheet.lean` | Schur product closure of covariance kernels, rectangular increment shift-invariance for `ProbabilityTheory.twoSidedFbmCov`, and canonical $N$-parameter fractional Brownian sheets on $\mathbb{R}^N$ |
 | Section 2.3 | `Papers/arxiv_2301_01639/DiscreteSheet.lean` | Integer-lattice and exponential-grid sampling of fractional Brownian sheets, `fouFirstNoise`, `fouFirstKind`, `fouSecondKind`, `fouSecondNoise`, noise distinctness, and boundary-extension counterexamples |
 | Section 2.2, Section 2.3 | `Papers/arxiv_2301_01639/OrnsteinUhlenbeck.lean` | Synthesis connecting `fouFirstKind` and `fouSecondKind` directly to `MemClassG`, `IsStationaryDiscreteField`, and the AR(1) characterisation and uniqueness theorems, plus non-vacuity witnesses |
-| Umbrella | `Papers/arxiv_2301_01639.lean` | Re-exports all seven paper modules |
+| Umbrella | `Papers/arxiv_2301_01639/` | Re-exports all seven paper modules |

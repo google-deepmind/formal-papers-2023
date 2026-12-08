@@ -17,7 +17,7 @@ Complete, `sorry`-free Lean 4 (`v4.36.0`) formalization under standard Lean axio
 
 ## Overview & Module Map
 
-All declarations live inside `namespace Papers.arxiv_2308_07014` and are re-exported by `Papers/arxiv_2308_07014.lean`.
+All declarations live inside `namespace Papers.arxiv_2308_07014` under `Papers/arxiv_2308_07014/`.
 
 | Module | Summary |
 | :--- | :--- |

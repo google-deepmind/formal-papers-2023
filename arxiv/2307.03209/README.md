@@ -5,7 +5,7 @@
 Lean 4 formalization of Pralhad M. Shinde, *Laplacian Spectra of Semigraphs* (`arXiv:2307.03209v1`,
 submitted July 2023). All definitions, theorems, counterexamples, and sharp repairs are proved
 under standard Lean axioms inside `namespace Papers.arxiv_2307_03209` and exported by
-[`Papers/arxiv_2307_03209.lean`](Papers/arxiv_2307_03209/).
+[`Papers/arxiv_2307_03209/`](Papers/arxiv_2307_03209/).
 
 ## Scope & Summary
 
@@ -37,7 +37,7 @@ Every compiled mathematical definition, worked example, observation, lemma, rema
 
 | Module | Contents |
 | --- | --- |
-| [`Papers/arxiv_2307_03209.lean`](Papers/arxiv_2307_03209/) | Top-level export umbrella |
+| [`Papers/arxiv_2307_03209/`](Papers/arxiv_2307_03209/) | Top-level export umbrella |
 | [`Edge.lean`](Papers/arxiv_2307_03209/Edge.lean) | `SemigraphEdge`, reversal quotient, `IsEnd`, `IsMiddle`, `edgeDist`, `ConsecAdj` |
 | [`Defs.lean`](Papers/arxiv_2307_03209/Defs.lean) | `Semigraph`, vertex/edge types, `IsConnected`, `adjMatrix`, `laplacianMatrix`, `signlessLaplacianMatrix`, `laplacianEigenvalues`, `maxDegree` |
 | [`LaplacianPSD.lean`](Papers/arxiv_2307_03209/LaplacianPSD.lean) | Observation 2.2, Lemma 2.3, Theorem 2.4, Remark 2.5, Theorem 2.6, Examples 1.2 & 2.1 |

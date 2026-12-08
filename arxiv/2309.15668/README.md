@@ -88,7 +88,7 @@ preprint are documented with formalized counterexamples and non-vacuity witnesse
 
 ## Module Map
 
-- [`Papers/arxiv-2309.15668.lean`](Papers/arxiv_2309_15668/): Root umbrella re-exporting all five
+- [`Papers/arxiv_2309_15668/`](Papers/arxiv_2309_15668/): Root umbrella re-exporting all five
   modules below.
 - [`Papers/arxiv-2309.15668/Basic.lean`](Papers/arxiv_2309_15668/Basic.lean): $s$-ary sub-packetization coordinates
   `SubpacketCoord n s`, digit replacements `replaceDigit` / `replaceDigits`, UER multi-node repair

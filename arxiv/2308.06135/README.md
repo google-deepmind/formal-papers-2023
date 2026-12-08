@@ -86,7 +86,7 @@ The source distribution provides `Logistic_Laguerre.tex` without standalone imag
 
 | Paper Section | Source Lines | Lean Module | Summary |
 |:--- |:--- |:--- |:--- |
-| Umbrella export | 1–485 | [`Papers/arxiv_2308_06135.lean`](Papers/arxiv_2308_06135/) | Re-exports all five sections |
+| Umbrella export | 1–485 | [`Papers/arxiv_2308_06135/`](Papers/arxiv_2308_06135/) | Re-exports all five sections |
 | Section 1 | 51–107 | [`Papers/arxiv_2308_06135/ClassicalLogistic.lean`](Papers/arxiv_2308_06135/ClassicalLogistic.lean) | Classical Verhulst, normalized, and bi-rate logistic ODEs and asymptotics |
 | Section 2 | 108–179 | [`Papers/arxiv_2308_06135/GeneralizedLogistic.lean`](Papers/arxiv_2308_06135/GeneralizedLogistic.lean) | Richards, Birch, general LC second-order framework, $\cosh$, and two-exponential logistics (repaired Eq. `(2.11)`) |
 | Section 3 | 181–283 | [`Papers/arxiv_2308_06135/LaguerreLogistic.lean`](Papers/arxiv_2308_06135/LaguerreLogistic.lean) | Laguerre derivatives, Tricomi functions $e_0, e_\nu$, stretched Korf ODE, and Laguerre logistic Theorems 3.1–3.2 |

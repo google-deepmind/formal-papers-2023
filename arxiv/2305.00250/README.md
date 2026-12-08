@@ -44,7 +44,7 @@ DOI `10.1088/1361-6420/ad0dba`).
 
 | Module | Contents & Source Correspondence |
 | :--- | :--- |
-| [`Papers/arxiv_2305_00250.lean`](Papers/arxiv_2305_00250/) | Root umbrella importing all 8 submodules |
+| [`Papers/arxiv_2305_00250/`](Papers/arxiv_2305_00250/) | Root umbrella importing all 8 submodules |
 | [`Defs.lean`](Papers/arxiv_2305_00250/Defs.lean) | Green's functions (`freeSpaceGreen`, `freeSpaceGreenOutgoing`, `farFieldGreen`), `sphereSurfaceMeasure`, Lippmann–Schwinger equation (`IsLippmannSchwingerSolution`), DSM operators (`dsmOperator`, `dsmOperatorLp`), near-/far-field, normalized (`normalizedNearFieldIndex_le_one`, `normalizedFarFieldIndex_le_one`), and half-circle (`halfCircleIndex`) index functions, 2D rotation/reflection symmetries (`rotationEquiv`, `rotationOp`, `reflectEquiv`, `reflectOp`), equispaced directions, DSM-DL averaging, `relu`, and `relativeL2Error` |
 | [`HankelDerivatives.lean`](Papers/arxiv_2305_00250/HankelDerivatives.lean) | Reality of `besselY`, non-vanishing of `hankelH1`/`hankelH2` on `(0, ∞)`, `m`-th `s`-derivatives of `s ↦ s^{-ν/2} H_ν^{(j)}(k √s)`, and polynomial chain-rule expansion `iteratedDeriv_comp_quad_zero` |
 | [`AnalyticContinuation.lean`](Papers/arxiv_2305_00250/AnalyticContinuation.lean) | Complexified segment geometry and holomorphic extension proving `dsmOperator_eq_zero_on_ball_of_eq_zero_on_open` from any nonempty open `Ω ⊆ B(0, R)` to `B(0, R)` |

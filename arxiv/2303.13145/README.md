@@ -7,7 +7,7 @@
   (`main.tex`;
   *Graphs and Combinatorics*, DOI `10.1007/s00373-024-02815-3`)
 - **Lean umbrella**: `Papers.arxiv_2303_13145`
-  ([Papers/arxiv_2303_13145.lean](Papers/arxiv_2303_13145/))
+  ([Papers/arxiv_2303_13145/](Papers/arxiv_2303_13145/))
 
 ## Source & Attribution
 

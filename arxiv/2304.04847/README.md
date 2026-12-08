@@ -88,7 +88,7 @@ together with standard-Lean-axioms counterexample/disproof theorems in
 
 All Lean 4 proofs are **zero-`sorry`** and depend strictly on **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) — no custom axioms or external axiomatic pillars are used; all characteristic root perturbations, Cauchy contour-shift estimates, Fourier inversion at $r_1 = 0$, Green's kernel positivity, Perron operator inversion, monotone iteration, and traveling-wave existence are proved directly in Lean 4.
 
-Every formalizable definition, lemma, proposition, theorem, corollary, and PDE verification from `main.tex` (`arXiv:2304.04847v1`) is formalized inside `namespace Papers.arxiv_2304_04847` (`Papers/arxiv_2304_04847.lean`):
+Every formalizable definition, lemma, proposition, theorem, corollary, and PDE verification from `main.tex` (`arXiv:2304.04847v1`) is formalized inside `namespace Papers.arxiv_2304_04847` (`Papers/arxiv_2304_04847/`):
 
 - **Amended claims**: Literal `Lemma 3.7` (`main.tex:242–253`) and the `Bridge Claim` (`main.tex:332–350`) have counterexamples formalized in their literal forms and proved in amended forms (`lemma_3_7_repaired`, `bridge_claim_pos_eta`).
 - **Disproved `Claim 7` & independent replacement for `Corollary 3.11`**: `Claim 7` (`main.tex:352–387`) has a counterexample formalized in both literal and $C^1$-amended forms (see `## Formalization Notes`), while **Corollary 3.11** (`main.tex:388–390`) is proved in full under standard Lean axioms (`corollary_3_11` and generalized `travelingWave_existence_above_threshold`) via an alternative valid $C^1$ monotone exponential quasi-lower profile `altQuasiLower` and the full delayed characteristic branch `etaNu1`.
@@ -106,7 +106,7 @@ Every formalizable definition, lemma, proposition, theorem, corollary, and PDE v
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2304_04847.lean` | Root umbrella re-exporting all 11 modules |
+| `Papers/arxiv_2304_04847/` | Root umbrella re-exporting all 11 modules |
 | `Defs.lean` | Standing parameters `Params`, `sampleParams`, `BC²` (`IsBC2`), `HasWeakSecondDeriv`, `nicholsonF`, `(H1)`–`(H2)`, upper/lower & quasi-solutions, `IsTravelingWave`, `GammaProfile` |
 | `CharacteristicRoots.lean` | `(CE)` / Lemma 3.3 (`eta1`, `eta1Pos`), `(CE1)` / Lemma 3.7 disproof & repair (`stripVRepaired`, `eta2`), full delayed characteristic root `etaNu1` |
 | `BridgeClaim.lean` | Cubic bridge polynomials (`bridgePolyLit`, `bridgePolyCorr`), `bridge2`, negative-evaluation machinery for Claim 7 disproofs |

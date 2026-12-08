@@ -40,7 +40,7 @@ All sound definitions, propositions, lemmas, theorems, corollaries, and examples
 
 ## Module Map
 
-- [`Papers/arxiv_2305_06423.lean`](Papers/arxiv_2305_06423/): Umbrella module exporting the entire formalization.
+- [`Papers/arxiv_2305_06423/`](Papers/arxiv_2305_06423/): Umbrella module exporting the entire formalization.
 - [`Papers/arxiv_2305_06423/Defs.lean`](Papers/arxiv_2305_06423/Defs.lean): CSS pairs and codes, non-degenerate CSS codes (`IsNonDegenerateCSS`), CSS-T predicate (Definition 1), binary Reed–Muller codes (Definition 2), puncturing/shortening (Definition 10 and Theorem 11), and code rates and relative distances.
 - [`Papers/arxiv_2305_06423/Asymptotics.lean`](Papers/arxiv_2305_06423/Asymptotics.lean): Standard normal CDF and extended `EReal` extension, Berry–Esseen binomial approximation, and Propositions 3–6.
 - [`Papers/arxiv_2305_06423/SelfDualExistence.lean`](Papers/arxiv_2305_06423/SelfDualExistence.lean): Self-dual subcode existence via `PaperLib` Gaussian binomial subspace counting (Proposition 9), non-vacuity witness, punctured/shortened CSS-T criteria (Corollary 12), and equivalence with `QuantumCoding.IsCSSTPair`.

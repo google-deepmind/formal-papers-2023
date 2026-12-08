@@ -39,7 +39,7 @@ Decision-making under deep uncertainty involves multiple conflicting criteria an
 
 ### Paper-Specific Modules (`Papers/arxiv_2312_11745/`)
 
-- [`Papers/arxiv_2312_11745.lean`](Papers/arxiv_2312_11745/): Top-level umbrella importing all six paper modules below.
+- [`Papers/arxiv_2312_11745/`](Papers/arxiv_2312_11745/): Top-level umbrella importing all six paper modules below.
 - [`Papers/arxiv_2312_11745/MultiStageFramework.lean`](Papers/arxiv_2312_11745/MultiStageFramework.lean):
   - Multi-scenario Pareto optimality (`scenarioObjVec`, `multiScenarioObj`, `IsMultiScenarioParetoOptimal`, `isMultiScenarioParetoOptimal_iff`, `sbmop_printedInequality_counterexample`).
   - Scenario trees, non-anticipative multi-stage policies, meta-decisions, and meta-objectives (`ScenarioPrefix`, `ScenarioPath`, `MultiStagePolicy`, `metaDecision`, `metaDecision_nonanticipative`, `MetaObjective`, `card_metaObjective`).

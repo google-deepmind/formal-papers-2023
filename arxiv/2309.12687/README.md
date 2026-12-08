@@ -82,7 +82,7 @@ The following five items record verified statement discrepancies in the compiled
 
 ## Module Map
 
-All modules live under `Papers/arxiv-2309.12687/` and are re-exported by [`Papers/arxiv-2309.12687.lean`](Papers/arxiv_2309_12687/):
+All modules live under `Papers/arxiv-2309.12687/` under [`Papers/arxiv_2309_12687/`](Papers/arxiv_2309_12687/):
 
 | Module | Contents |
 |:--- |:--- |

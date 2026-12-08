@@ -26,7 +26,7 @@ the analytical $K_2$/$K_3$ examples are formalized in full.)
 ## Main Results
 
 Every declaration lives in `namespace Papers.arxiv_2309_09956` and is exported by
-`Papers/arxiv_2309_09956.lean`.
+`Papers/arxiv_2309_09956/`.
 
 | Paper item (`main.tex`) | Lean declaration(s) | Module |
 | :--- | :--- | :--- |
@@ -77,7 +77,7 @@ axioms so the formalization remains completely unconditional:
 
 ## Module Structure
 
-- `Papers/arxiv_2309_09956.lean`: top-level umbrella re-exporting all 12 submodules.
+- `Papers/arxiv_2309_09956/`: top-level umbrella re-exporting all 12 submodules.
 - `Papers/arxiv_2309_09956/LocalComplementation.lean`: local complementation, LC-equivalence,
   vertex-minors, `IsVertexMinorUniversal`, matching graphs, and small examples (`K₂`, `K₃`).
 - `Papers/arxiv_2309_09956/LocalDegreeBounds.lean`: odd neighborhoods, local sets, local minimum

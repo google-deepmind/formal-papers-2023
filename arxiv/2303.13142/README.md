@@ -23,7 +23,7 @@ Bernoulli–Euler–Lagrange–Aitken–Nikiporets type numerical method for roo
   set forth in Section 5 of the `CC BY 4.0` legal code
   (https://creativecommons.org/licenses/by/4.0/legalcode).
 - **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv-2303.13142` (and
-  [`Papers/arxiv_2303_13142.lean`](Papers/arxiv_2303_13142/)) together with `README.md` constitute an
+  [`Papers/arxiv_2303_13142/`](Papers/arxiv_2303_13142/)) together with `README.md` constitute an
   AI-generated formalization adapted from the preprint `arXiv:2303.13142v2`, translating its
   definitions, theorems, corollaries, examples, and proofs into machine-checked Lean 4 code and
   recording statement repairs and counterexamples where needed. No endorsement by or affiliation with
@@ -31,7 +31,7 @@ Bernoulli–Euler–Lagrange–Aitken–Nikiporets type numerical method for roo
 
 ## Mathematical Scope
 
-- **Umbrella module**: [`Papers/arxiv_2303_13142.lean`](Papers/arxiv_2303_13142/)
+- **Package modules**: [`Papers/arxiv_2303_13142/`](Papers/arxiv_2303_13142/)
   (`Papers.arxiv_2303_13142`), with all public declarations inside `namespace Papers.arxiv_2303_13142`.
 - **Coverage & statement discrepancies**: Every definition, display identity, corollary (`\ref{l-1}`
   and its Laurent counterpart), and benchmark example (`P(z) = z^2 - 1`) in `arXiv:2303.13142v2` is
@@ -61,7 +61,7 @@ Bernoulli–Euler–Lagrange–Aitken–Nikiporets type numerical method for roo
 | [`TiedModuliCriteria.lean`](Papers/arxiv_2303_13142/TiedModuliCriteria.lean) | 647 | Multi-frequency unit-circle ratio non-convergence engine, Euler's `z^2 - 1` example, grouped root-product weights, and exact iff criteria for Taylor and Laurent Hadamard ratio convergence |
 | [`TiedModuli.lean`](Papers/arxiv_2303_13142/TiedModuli.lean) | 482 | Repaired tied-moduli divergence theorems under two surviving extremal weights and unconditional special cases (`r = 1`, single boundary tie, constant-modulus prefix/suffix) |
 | [`TiedModuliCounterexamples.lean`](Papers/arxiv_2303_13142/TiedModuliCounterexamples.lean) | 624 | Degree-`9` simple-root counterexamples exhibiting fifth-root cancellation and universal refutations of Theorems 3 & 6 |
-| [`../arxiv-2303.13142.lean`](Papers/arxiv_2303_13142/) | 150 | Root umbrella re-exporting all eight modules |
+| [`Papers/arxiv_2303_13142/`](Papers/arxiv_2303_13142/) | 150 | Root umbrella re-exporting all eight modules |
 
 ## Source-to-Lean Correspondence
 

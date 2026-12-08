@@ -44,7 +44,7 @@ The formalization establishes the unified degenerate-metric proximal point frame
 
 ## Module Structure
 
-- `Papers/arxiv_2305_02165.lean`: root module exporting all formalization modules.
+- `Papers/arxiv_2305_02165/`: root module exporting all formalization modules.
 - `Papers/arxiv_2305_02165/Defs.lean`: problem formulations, algorithm update predicates, and gap-approximation definitions.
 - `Papers/arxiv_2305_02165/SplittingEquiv.lean`: proximal point equivalences for PPM, PDHG, and ADMM.
 - `Papers/arxiv_2305_02165/ErgodicRates.lean`: unified $\mathcal{O}(1/k)$ ergodic rate theorem and corollaries for PPM, PDHG, and ADMM.

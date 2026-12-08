@@ -153,7 +153,7 @@ The following discrepancies were identified while formalizing Jiali Deng and Gio
 - **Disclaimer of Warranties**: The source work and this adapted formalization are provided as-is
   without warranties of any kind (see Section 5 of CC BY 4.0 at
   <https://creativecommons.org/licenses/by/4.0/legalcode>).
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2312_01489.lean`,
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2312_01489/`,
   `Papers/arxiv_2312_01489/*.lean`, `Papers/arxiv_2312_01489/README.md`, and
   `## Formalization Notes`) is an AI-generated translation and formalization adapted
   from the source preprint above. No endorsement by or affiliation with the original authors or

@@ -58,7 +58,7 @@ Three statement discrepancies in the source paper (`arXiv:2303.01133`) are resol
 | `Papers/arxiv_2303_01133/SymplecticGroups.lean` | §3.3 (`conju.tex`), §6 (`symp.tex:2-72`) | `symplecticGroupMulEquivPaper`, `isAcceptable_symplecticGroup_of_succ` (`prop:smaller-symp`), `not_isAcceptable_symplecticGroup_one` (`prop:sp2-not-acc`), `slTwoMulEquivSymplecticOne`, `not_isAcceptable_sl_two` (`cor:sp2-not-acc`), `not_isAcceptable_symplecticGroup` (`th:symplectic-not-acc`), `not_isAcceptable_paperSymplecticGroup` |
 | `Papers/arxiv_2303_01133/OrthogonalGroups.lean` | §3.3 (`conju.tex`), §6 (`symp.tex:73-195`) | `isAcceptable_oddOrthogonal_of_succ` (`prop:orthogonal-induction`), `not_isAcceptable_oddOrthogonal_two` (`prop:Ortho5-not-acceptable`), `not_isAcceptable_oddOrthogonal` (`thm:OddOrth-not-acceptable`), `isAcceptable_evenOrthogonal_of_succ` (`prop:induction-orthogonal`), `not_isAcceptable_evenOrthogonal_two` (`prop:orth+4-not-accp`), `not_isAcceptable_evenOrthogonal` (`thm:Orth-odd-not-acc`), `evenOrthogonalGroupEquivMatrix`, `oddOrthogonalGroupEquivMatrix`, `not_isAcceptable_evenOrthogonalMatrix`, `not_isAcceptable_oddOrthogonalMatrix` |
 | `Papers/arxiv_2303_01133/OrthogonalClassification.lean` | §3.3 (`conju.tex:33-34`), §6 (`symp.tex`) | `nondegenerate_stdEvenQuadraticForm`, `nondegenerate_stdOddQuadraticForm`, `equivalent_stdEvenQuadraticForm_of_even_finrank`, `equivalent_stdOddQuadraticForm_of_odd_finrank`, `not_isAcceptable_orthogonalGroup_of_nondegenerate` |
-| `Papers/arxiv_2303_01133.lean` | Umbrella | Re-exports all ten modules above |
+| `Papers/arxiv_2303_01133/` | Umbrella | Re-exports all ten modules above |
 
 ## Building
 

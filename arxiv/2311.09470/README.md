@@ -68,7 +68,7 @@ verified with zero `sorry`s strictly under standard Lean axioms (`propext`, `Cla
 
 | File | Coverage (`arXiv:2311.09470v4`) |
 | :--- | :--- |
-| `Papers/arxiv_2311_09470.lean` | Root umbrella re-exporting all paper modules |
+| `Papers/arxiv_2311_09470/` | Root umbrella re-exporting all paper modules |
 | `Papers/arxiv_2311_09470/Defs.lean` | Section 1–4 & Appendix A–E canonical definitions (`blockInteractionMatrix`, `qveProfileMatrix`, `IsLVEquilibrium`, `IsFeasibleLVEquilibrium`, `IsNonInvadableEquilibrium`, `IsSurvivingHeuristicsSolution`, `critFeasThreshold`, `stieltjesTransform`, `IsQVESolution`, `IsReducedBlockQVESolution`) |
 | `Papers/arxiv_2311_09470/Equilibrium.lean` | Section 1 macroscopic moment/norm bounds, Section 2 non-invadability limit and Theorem 1 (Takeuchi-Adachi), Theorem 2 (`2`-block and `b`-block unique globally stable equilibrium under repaired right scaling `diag(β)`), Remark 3 single-community threshold, and Gaussian counterexample to left scaling |
 | `Papers/arxiv_2311_09470/StieltjesQVE.lean` | Appendix A Stieltjes transform properties, Proposition 4 inversion with point-mass counterexamples and sharp `y Im g(x + i y)` repair, Appendix B.2 block-constant QVE reduction and Banach contraction solver for `Im(z) > 2 √‖((s ⊙ s) + (s ⊙ s)ᵀ) diag(β)‖_∞` |

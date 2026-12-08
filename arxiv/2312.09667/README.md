@@ -76,7 +76,7 @@ The notes below record nine mathematical discrepancies observed in the compiled 
 
 ## Paper Modules & Result Map
 
-All declarations live inside `namespace Papers.arxiv_2312_09667` and are re-exported by `Papers/arxiv_2312_09667.lean`.
+All declarations live inside `namespace Papers.arxiv_2312_09667` under `Papers/arxiv_2312_09667/`.
 
 | Module | Paper Coverage | Main Declarations |
 |:--- |:--- |:--- |

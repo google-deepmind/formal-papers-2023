@@ -14,7 +14,7 @@
 
 ## Overview & Scope
 
-This directory contains a complete, `sorry`-free Lean 4 formalization of `arXiv:2306.17409v1` (`Poisson-like-va.tex`), verified strictly under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with no additional axioms or external hypotheses. All paper declarations reside in `namespace Papers.arxiv_2306_17409` and are exported by `Papers/arxiv_2306_17409.lean`.
+This directory contains a complete, `sorry`-free Lean 4 formalization of `arXiv:2306.17409v1` (`Poisson-like-va.tex`), verified strictly under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with no additional axioms or external hypotheses. All paper declarations reside in `namespace Papers.arxiv_2306_17409` under `Papers/arxiv_2306_17409/`.
 
 Three minor typographical discrepancies in the compiled source of `arXiv:2306.17409v1` (one coefficient typo in Example 4.1 and two typos in Example 4.2) are documented with formal counterexamples and sharp repairs in [Formalization Notes](#formalization-notes).
 
@@ -31,7 +31,7 @@ Paper-independent algebraic and differential-geometric foundations developed for
 
 | Module | Paper Section | Contents |
 | --- | --- | --- |
-| `Papers/arxiv_2306_17409.lean` | All | Umbrella module re-exporting all 14 leaf modules |
+| `Papers/arxiv_2306_17409/` | All | Umbrella module re-exporting all 14 leaf modules |
 | `CoboundaryCohomology.lean` | Sec. 1–2 | Def. 2.1 (graded Lie superalgebra / Jacobi equivalence), Rem. 2.1, Prop. 2.1 (`d_π² = 0` for odd `π` with `[π, π] = 0`), Rem. 2.3 (even-degree non-nilpotency), Def. 1 (`IsCoboundaryOp`, `GeneralizedPoissonCohomology`, rank-nullity Betti formula) |
 | `AlternatingBetti.lean` | Sec. 2 | Thm. 2.1 (alternating block-sum Betti invariance for all `p : ℤ` under finite support), Rem. 2.4 (`p = 1` Euler characteristic invariance), degree-3 witness |
 | `TypeOneLieAlgebra.lean` | Sec. 2.1 | Ex. 2.1: 4D Type `[1]` Lie algebra (`[y₂, y₄] = y₁`, `[y₃, y₄] = y₂`), `(1/2)[π, π]_S`, Poisson locus `c₅ = c₆ = 0`, `π ∧ π`, `d_π` basis actions, and `2×2` submatrix rank regimes |

@@ -20,7 +20,7 @@ Lean 4 (`v4.36.0`) formalization of Volker Turau, *"Counting Problems in Trees, 
 
 ## Module Structure
 
-All declarations live in `namespace Papers.arxiv_2312_13769` and are exported via `Papers/arxiv_2312_13769.lean`:
+All declarations live in `namespace Papers.arxiv_2312_13769` under `Papers/arxiv_2312_13769/`:
 
 | Module | Contents |
 | :--- | :--- |

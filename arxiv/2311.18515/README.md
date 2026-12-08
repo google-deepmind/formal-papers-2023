@@ -128,4 +128,4 @@ standard axioms:
 | Section 3 (`main.tex`, lines 96–175) | `Papers/arxiv_2311_18515/FormalQSums.lean` | `tsum_natPartCountIn_eq_tprod`, `tsum_natPartCountInLe_eq_tprod_geomSum`, `FormalQSum`, `qPow`, `formalQSumAddSubgroup`, `formalQSumSubring`, `multipliable_of_finite_coeff_ne`, `partGenFun_eq_tprod`, `partGenFunLe_eq_tprod_geomSum`, `partGenFunLe_eq_tprod_div` |
 | Section 4 (`main.tex`, lines 176–255) | `Papers/arxiv_2311_18515/IdealPartitions.lean` | `padicOrderIdeal`, `idealPartitionSet`, `idealPartitionRayEquiv`, `tprod_sdiff_ideal_eq_tprod_idealPartitionSet`, `partCountSub_sdiff_ideal_eq_idealPartitionSet`, `euler_glaisher_totallyReal`, `QSqrt2` Examples 1–3 |
 | Section 5 (`main.tex`, lines 257–326) | `Papers/arxiv_2311_18515/ChainPartitions.lean` | `TotallyNonnegInt`, `chainPartitions`, `chainPartitionsLe`, `weightedChainSolutions`, `chainPartitionWeightedSolEquiv`, `chainPartCountLe_eq_ncard_weightedChainSolutions`, `tsum_chainPartCount_eq_tprod`, `QSqrt3` Example 4 & Remark |
-| Umbrella | `Papers/arxiv_2311_18515.lean` | Re-exports all four modules above |
+| Umbrella | `Papers/arxiv_2311_18515/` | Re-exports all four modules above |

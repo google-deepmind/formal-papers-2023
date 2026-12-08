@@ -25,7 +25,7 @@ This directory contains a Lean 4 formalization of *The degrees of the orientatio
 
 ## Scope & Main Results
 
-All declarations live inside `namespace Papers.arxiv_2308_16841` and are re-exported by `Papers.arxiv_2308_16841` (`Papers/arxiv-2308.16841.lean`):
+All declarations live inside `namespace Papers.arxiv_2308_16841` and are re-exported by `Papers.arxiv_2308_16841` (`Papers/arxiv_2308_16841/`):
 
 - **Faithful transitive degrees & imprimitivity** (`CoreFreeImprimitivity.lean`):
   - Characterization of `faithfulTransitiveDegrees G` via injective transitive homomorphisms `G →* Equiv.Perm (Fin n)` (`mem_faithfulTransitiveDegrees_iff_perm`) and finite-index core-free subgroups `H.normalCore = ⊥` (`mem_faithfulTransitiveDegrees_iff_normalCore`).

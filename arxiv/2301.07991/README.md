@@ -28,7 +28,7 @@ Lean 4 formalization of A. Cordero, E. G. Villalba, J. R. Torregrosa, and P. Tri
 
 ## Module Map
 
-All declarations live in `namespace Papers.arxiv_2301_07991` and are re-exported by [`Papers/arxiv_2301_07991.lean`](Papers/arxiv_2301_07991/):
+All declarations live in `namespace Papers.arxiv_2301_07991` under [`Papers/arxiv_2301_07991/`](Papers/arxiv_2301_07991/):
 
 - [`Papers/arxiv_2301_07991/ConvergenceOrder.lean`](Papers/arxiv_2301_07991/ConvergenceOrder.lean): Q-order and R-order convergence predicates (`HasQOrderAtLeast`, `HasROrderAtLeast`), asymptotic validity of the Approximated Computational Order of Convergence (`approxCompOrderConv`), general Ortega–Rheinboldt delayed-monomial recurrence upper and lower bounds, and characteristic R-order constants (`swdOrder`, `swkOrder`, `swdCorrOrder`, `swkCorrOrder`, `swdMemOneOrder`, `swkMemOneOrder`).
 - [`Papers/arxiv_2301_07991/GenocchiDividedDiff.lean`](Papers/arxiv_2301_07991/GenocchiDividedDiff.lean): Integral-averaged Genocchi first-order divided difference operator (`genocchiDivDiff`), symmetric Kurchatov divided difference (`kurchatovDivDiff`), coordinatewise divided difference matrix (`coordDivDiffMatrix`), second-order Fréchet Taylor expansions, and operator invertibility estimates.

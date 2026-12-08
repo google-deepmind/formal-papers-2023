@@ -6,7 +6,7 @@ This directory contains a complete Lean 4 formalization of Z. Araghi Rostami, M.
 P. Niroomand, *Subgroup Theorems for the $\tilde{B_0}$-invariant of groups* (`arXiv:2303.05765`),
 proved entirely under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero
 external axiomatized theorems and zero `sorry`s. All declarations live inside
-`namespace Papers.arxiv_2303_05765` and are exported via `Papers/arxiv-2303.05765.lean`.
+`namespace Papers.arxiv_2303_05765` under `Papers/arxiv_2303_05765/`.
 
 ## Formalization Notes
 
@@ -97,7 +97,7 @@ all results are formalized without weakening hypotheses or conclusions under sta
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv-2303.05765.lean` | Top-level export module importing all seven submodules. |
+| `Papers/arxiv_2303_05765/` | Top-level export module importing all seven submodules. |
 | `Papers/arxiv-2303.05765/Preliminaries.lean` | Commutators, left-normed and outer commutator words (`IsOuterCommWord`, `IsOuterCommWordIn`, `IsOuterCommWordSet`), polynilpotent and center-by-center words (`centerByCenterWord`), word-value sets (`wordValueSet`), marginal subgroups (`marginalSubgroup`), Schur–Baer varieties (`IsSchurBaerVariety`), and Schur's and finite-set Baer's theorems. |
 | `Papers/arxiv-2303.05765/BurnsideLeviGroup.lean` | Concrete class-3 exponent-3 Burnside–Levi quotient `WitnessCoverGroup` of order $3^{17}$ and its central order-$3$ subgroup `witnessKernel`, proving single 3-fold commutator avoidance (`pcomm_triple_mem_witnessKernel_eq_one`) via the Sylvester–Plücker identity. |
 | `Papers/arxiv-2303.05765/CenterByCenterTransfer.lean` | Marginal commutator calculus for center-by-center varieties $\mathcal{V} = \{[w, x_1, x_2]\}$, power and coprime-order subgroups (`subgroupPow`, `subgroupCoprimeOrder`), Turner–Smith's identity (`commutator_map_verbalSubgroup_subgroupPow_eq`), and the transfer-based finite-index subgroup lemma (Lemma 2.3). |

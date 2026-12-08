@@ -44,7 +44,7 @@ duplicating upstream definitions:
 
 | Module | Paper sections | Contents |
 | :--- | :--- | :--- |
-| `Papers/arxiv_2307_01318.lean` | Barrel | Root entry module re-exporting all 8 submodules |
+| `Papers/arxiv_2307_01318/` | Barrel | Root entry module re-exporting all 8 submodules |
 | `Papers/arxiv_2307_01318/Prelims.lean` | §1–§2 | Open neighborhoods, minimal separators, full components, clique-separator splitting, contractors & contractions |
 | `Papers/arxiv_2307_01318/Triangulations.lean` | §2, §5 | Minimal triangulations, PMCs, Bouchitté–Todinca cliquishness, junction trees, minimalization & admissible separators |
 | `Papers/arxiv_2307_01318/BTDynamicProgramming.lean` | §2 | Blocks, caps, PMC-restricted tree-decompositions, `tw_{Π(G)}(G) = tw(G)`, component separation, BT Recurrence (1) |

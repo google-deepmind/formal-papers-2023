@@ -19,7 +19,7 @@
 
 ## Module Architecture
 
-Root barrel module: [`Papers/arxiv_2301_05678.lean`](Papers/arxiv_2301_05678/), exporting 13 modules in `namespace Papers.arxiv_2301_05678`:
+Root barrel module: [`Papers/arxiv_2301_05678/`](Papers/arxiv_2301_05678/), exporting 13 modules in `namespace Papers.arxiv_2301_05678`:
 
 | Module | Paper Section | Key Declarations |
 | :--- | :--- | :--- |

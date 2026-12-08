@@ -39,7 +39,7 @@ The radial vielbein ODE in Section 7 (which cites Picard–Lindelöf) is integra
 | [`VielbeinMetricODE.lean`](Papers/arxiv_2309_09391/VielbeinMetricODE.lean) | §7 (`\eqref{egc}`) | `contDiffOn_dysonSeries_unit`, `rayMetricSqrt`, `rayOrthog`, `rayVielbeinMat`, `vielbeinFromMetric`, `hasDerivAt_toEuclideanCLM_rayVielbeinMat`, `eqOn_toEuclideanCLM_rayVielbeinMat_of_hasDerivWithinAt`, `contDiffOn_vielbeinFromMetric` |
 | [`VielbeinMetric.lean`](Papers/arxiv_2309_09391/VielbeinMetric.lean) | §7 (`\label{cl3}`, Theorem 3) | `IsNormalCoordMetric`, `normalCoordMetric_zero_eq_one`, `isNormalCoordMetric_metricFromVielbein`, `vielbein_ray_ode_of_isRadialVielbeinThree`, `isRadialVielbeinOne_vielbeinFromMetric`, `vielbeinFromMetric_metricFromVielbein`, `vielbeinMetricEquiv` |
 | [`MetricCurvatureBijection.lean`](Papers/arxiv_2309_09391/MetricCurvatureBijection.lean) | §8 (`\label{conc}`, Main Theorem, Fig. 2) | `curvMetricEquivOn`, `curvSpinConnGermEquiv`, `spinConnVielbeinGermEquiv`, `vielbeinMetricGermEquiv`, `curvMetricGermEquiv`, `flatMetric`, `curvedMetric`, `curvedMetric_curv_ne_zero`, `ymWitnessConn`, `ymFieldStrength_ymWitnessConn_ne_zero` |
-| [`../arxiv-2309.09391.lean`](Papers/arxiv_2309_09391/) | Root export | Re-exports all modules of `Papers.arxiv_2309_09391` |
+| [`Papers/arxiv_2309_09391/`](Papers/arxiv_2309_09391/) | Root export | Re-exports all modules of `Papers.arxiv_2309_09391` |
 
 ## Formalization Notes
 

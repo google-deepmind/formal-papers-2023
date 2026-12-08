@@ -30,7 +30,7 @@ All formalized definitions, theorems, and counterexamples are proved under **sta
 
 | Source Section / Item | Lean Module | Key Declarations |
 | :--- | :--- | :--- |
-| Package root | [`../arxiv_2309_07479.lean`](Papers/arxiv_2309_07479/) | Public re-export of all twelve paper leaf modules |
+| Package root | [`Papers/arxiv_2309_07479/`](Papers/arxiv_2309_07479/) | Public re-export of all twelve paper leaf modules |
 | Sections 1, 3, 3.1, 3.2, 4 (`w`, `Ω`) | [`AccessStructures.lean`](Papers/arxiv_2309_07479/AccessStructures.lean) | `IsKHomogeneous`, `toUniformHypergraph`, `ofUniformHypergraph`, `induce`, `IsVectorSpaceAccessStructure`, `wCount`, `omegaSet` |
 | Section 3.3 (Definition 3.2) | [`ReducedAccessStructures.lean`](Papers/arxiv_2309_07479/ReducedAccessStructures.lean) | `EquivParticipant`, `participantSetoid`, `reducedAccessStructure`, `IsReducedAccessStructure`, `isVectorSpaceAccessStructure_reduced_iff`, `omegaSet_reducedAccessStructure_subset`, `mem_omegaSet_reducedAccessStructure_of_mem` |
 | Sections 2.1, 3.2, 3.3 (Theorem 3.1) | [`SecretSharing.lean`](Papers/arxiv_2309_07479/SecretSharing.lean) | `SecretSharingScheme`, `infoRate`, `optimalInfoRate`, `IsIdeal`, `IsVectorSpaceAccessStructure.isIdeal`, `threshold_isVectorSpaceAccessStructure`, `threshold_isIdeal`, `optimalInfoRate_le_reducedAccessStructure`, `IsIdeal.reducedAccessStructure` |

@@ -54,7 +54,7 @@ All theorems are proved under standard Lean axioms (`propext`, `Classical.choice
 
 ## Module Map
 
-- [Papers/arxiv_2311_05738.lean](Papers/arxiv_2311_05738/): Root umbrella importing all formalization modules.
+- [Papers/arxiv_2311_05738/](Papers/arxiv_2311_05738/): Root umbrella importing all formalization modules.
 - [Papers/arxiv_2311_05738/SIRModel.lean](Papers/arxiv_2311_05738/SIRModel.lean): Controlled SIR dynamics, probability-simplex invariance (Lemma 2.1), global Carathéodory and classical well-posedness, reproduction containment, objective identities, and quadratic-cost super-unit counterexample.
 - [Papers/arxiv_2311_05738/BarrierCost.lean](Papers/arxiv_2311_05738/BarrierCost.lean): Barrier cost predicates (`IsBarrierCost`, `IsNonnegMarginalBarrierCost`), sign-consistency refutation at $u = 0$, inverse marginal cost operator `invMarginalCost`, penalized convex minimization, concrete costs $c_1, c_2, c_3, c_4$, weighted $L^2$ calibration, and midrange dominance inequalities.
 - [Papers/arxiv_2311_05738/OptimalControl.lean](Papers/arxiv_2311_05738/OptimalControl.lean): Cumulative-incidence optimality predicates, backward costate system, switching-signal cancellation identity, and localized tent-variation sensitivity.

@@ -40,7 +40,7 @@ formally verified.
 
 ## Module Structure
 
-- **`Papers/arxiv_2305_06658.lean`**: Root umbrella module re-exporting all ten submodules below.
+- **`Papers/arxiv_2305_06658/`**: Root umbrella module re-exporting all ten submodules below.
 - **`Papers/arxiv_2305_06658/Defs.lean`** (Sections 3, 4, 5):
   - Directed pipeline network carrier `GasNetwork`, admissibility predicates
     `GasNetwork.HasIncomingAtWithdrawals` and `GasNetwork.IsAdmissibleCompressor`, and incidence

@@ -47,7 +47,7 @@ None.
 
 ## Module Structure
 
-- `Papers/arxiv_2309_11634.lean` — Thin umbrella re-exporting all modules in `Papers.arxiv_2309_11634`.
+- `Papers/arxiv_2309_11634/` — Thin umbrella re-exporting all modules in `Papers.arxiv_2309_11634`.
 - `Papers/arxiv_2309_11634/Defs.lean` — Type-level definitions of `ShoeDivision`, `SockBundle`, `SockDivision`, `MulEqRepeatedAdd`, `CountableChoiceForSize`, `IsStronglyDivisible`, `IsWeaklyDivisible`, and open questions.
 - `Papers/arxiv_2309_11634/CardinalDivision.lean` — Type-level proofs of Theorem 1, `n = 1` sock division, Theorem 2 grid reduction, Theorem 3, linearly ordered base trivialization, and divisibility implications.
 - `Papers/arxiv_2309_11634/ZFFormulas.lean` — Syntactic bounded formulas and basic `KP`/`ZF` axioms in `Language.setTheory`.

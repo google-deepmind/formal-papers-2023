@@ -48,7 +48,7 @@ Two minor source discrepancies in Section 3.3 (Proposition 2 / Remark 1 domain s
 
 | Module | Source Coverage | Key Declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2306_03456.lean` | Public entry point | Re-exports all four paper modules |
+| `Papers/arxiv_2306_03456/` | Public entry point | Re-exports all four paper modules |
 | `Papers/arxiv_2306_03456/Defs.lean` | Sections 1–3 definitions, Lemma 1 and Eq. (2.2) | `fullEvolutionOp`, `evolutionOp`, `AdmissibleRegime`, `nonnegQuadrant`, `mapsTo_fullEvolutionOp_nonnegQuadrant`, `IsCooperativeOn`, `jacobianMat`, `IsHyperbolicFixedPt`, `eqPt`, `invariantBox`, `omegaOne`–`omegaFour`, `IsLyapunovFunc`, `lyapunovFunc` |
 | `Papers/arxiv_2306_03456/Preliminaries.lean` | Section 2: Proposition 1, Theorem 1 | `hasFDerivAt_evolutionOp`, `fixedPoints_evolutionOp_of_le_critBeta`, `fixedPoints_evolutionOp_of_gt_critBeta`, `prop1_origin_attracting`, `prop1_eqPt_attracting`, `prop1_origin_repelling`, `prop1_origin_saddle`, `eventually_snd_le_div`, `theorem1_part1`, `eventually_mem_invariantBox`, `theorem1_part2` |
 | `Papers/arxiv_2306_03456/InvariantLyapunov.lean` | Section 3.1 Lemma 2, Section 3.3 Proposition 2, Remark 1 | `mapsTo_evolutionOp_omegaOne`, `mapsTo_evolutionOp_omegaTwo`, `lemma2_invariant_sets`, `prop2_lyapunov_crit`, `prop2_lyapunov_omegaOne`, `prop2_lyapunov_omegaTwo`, `erratum1_not_global_lyapunov_on_invariantBox` |

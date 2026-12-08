@@ -28,7 +28,7 @@ stated under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 Every compiled lemma, proof decomposition, comparison observation, and separation claim in the
 source preprint (`main.tex`) is formalized unconditionally in
 `namespace Papers.arxiv_2301_12123` in `Papers/arxiv_2301_12123/BorelCantelli.lean` and
-re-exported by `Papers/arxiv_2301_12123.lean`, building on general multi-step window-difference
+re-exported by `Papers/arxiv_2301_12123/`, building on general multi-step window-difference
 events (`Set.forwardWindow`, `Set.backwardWindow`, `Set.lastOccur`) and measure-space theorems in
 `PaperLib.Probability.BorelCantelli.WindowDiff` and
 `PaperLib.Probability.BorelCantelli.AdjacentDiff`.

@@ -137,7 +137,7 @@ experiment in quantum mechanics"* (`arXiv:2303.10061v1`, compiled source
 - **Disclaimer of Warranties**: The original paper and this adaptation are provided on an "as-is"
   basis without warranties or representations of any kind (see Section 4(b) of CC0 1.0 at
   <https://creativecommons.org/publicdomain/zero/1.0/legalcode>).
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv-2303.10061.lean`
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2303_10061/`
   and `Papers/arxiv_2303.10061/*.lean`) and its accompanying documentation (`README.md`,
   `## Formalization Notes`) are an AI-generated formalization adapted from the source preprint, translating and
   formalizing the mathematical statements and proofs into Lean 4. No endorsement by or affiliation

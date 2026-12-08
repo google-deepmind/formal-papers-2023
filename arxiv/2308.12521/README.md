@@ -101,7 +101,7 @@ results begin in Section 2.
 
 ## Module Map
 
-- **`Papers/arxiv_2308_12521.lean`**: top-level umbrella module exporting all ten submodules.
+- **`Papers/arxiv_2308_12521/`**: top-level umbrella module exporting all ten submodules.
 - **`Papers/arxiv_2308_12521/IndentedContour.lean`** (Section 2 Fig. 1, Lemmas 2.1 & 3.1):
   indented rectangular contour `indentedRectBoundary`, ambient domain `indentedDomain`,
   piecewise-$C^1$ regularity, null-homology and winding numbers, residue theorem, contour

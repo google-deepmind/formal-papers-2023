@@ -6,7 +6,7 @@
 invariant Hamiltonians with Scarf II potential"*, `arXiv:2309.06044v2` (`quant-ph`, 2023;
 *Phys. Scr.* **98** (2023) 125229).
 **Source**: `scarf2_arxiv_23v2.tex` (with Figure 5 `table1.pdf`)
-**Umbrella module**: `Papers.arxiv_2309_06044` (`Papers/arxiv_2309_06044.lean`)
+**Umbrella module**: `Papers.arxiv_2309_06044` (`Papers/arxiv_2309_06044/`)
 
 ## Formalization Notes
 
@@ -259,7 +259,7 @@ disproof theorem and sharp amended theorem formalized under standard Lean axioms
 
 | Module | Lines | Scope |
 |:--- | ---: |:--- |
-| `Papers/arxiv_2309_06044.lean` | 85 | Public re-export umbrella for all 16 modules |
+| `Papers/arxiv_2309_06044/` | 85 | Public re-export umbrella for all 16 modules |
 | `Papers/arxiv_2309_06044/Operators.lean` | 560 | `SmoothFun`, differential endomorphisms, general-scale ($\gamma$) Scarf II operators & factorizations |
 | `Papers/arxiv_2309_06044/ShiftOperators.lean` | 575 | Standard ($\gamma = 2$) potential/Hamiltonian, real ($A^\pm$) & complex ($C^\pm$) shifts, Note 1, factorizations & intertwining |
 | `Papers/arxiv_2309_06044/AdjointsAndLattice.lean` | 684 | $L^2(\mathbb{R})$ / $H^1(\mathbb{R})$ formal adjoints, complex bilinear transpose, lattice $\mathcal{PT}$-symmetry, Note 8 |

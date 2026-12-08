@@ -112,14 +112,14 @@ All discrepancies noted below are repairable typographical slips in the LaTeX ex
 - **Source URI**: https://arxiv.org/abs/2306.09074 (`arXiv:2306.09074v2`); published in *Intelligent Computer Mathematics (CICM 2023)*, LNCS vol. 14101, pp. 69–83, DOI: https://doi.org/10.1007/978-3-031-42753-4_5
 - **License**: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ (full legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The original work is licensed under CC BY 4.0 without warranties or representations of any kind as described in Section 5 of the CC BY 4.0 legal code (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Adaptation / Modification Notice**: This directory and `Papers/arxiv-2306.09074.lean` constitute an AI-generated adaptation (Lean 4 formalization and accompanying documentation) derived from the `arXiv:2306.09074v2` preprint. Mathematical definitions, figures, propositions, and proofs have been translated into Lean 4 and bridged to `Mathlib`.
+- **Adaptation / Modification Notice**: This directory and `Papers/arxiv_2306_09074/` constitute an AI-generated adaptation (Lean 4 formalization and accompanying documentation) derived from the `arXiv:2306.09074v2` preprint. Mathematical definitions, figures, propositions, and proofs have been translated into Lean 4 and bridged to `Mathlib`.
 - **Non-endorsement**: Nothing in this adaptation implies that the original authors or licensors endorse this formalization or any use made of the work.
 
 ---
 
 ## Module Map
 
-- `Papers/arxiv-2306.09074.lean`: Umbrella module exporting the entire formalization.
+- `Papers/arxiv_2306_09074/`: Umbrella module exporting the entire formalization.
 - `Papers/arxiv-2306.09074/FreeLogicCategory.lean`:
   - Section 2.1, Definition 1 (`def:equalities`, `paper.tex:133-141`): Existing Identity (`exEq`, `≃`), Kleene Equality (`klEq`, `≅`), Directed Equality (`dirEq`, `≥`), equivalence relation properties, and characterizations (`klEq_iff_dirEq_and_dirEq`, `exEq_iff_klEq_and_exists`).
   - Section 2.2 (`paper.tex:149-151`): One-sorted category axioms (`FreeCategory`), existing identities (`FreeCategory.IdEx`, `FreeCategory.Id`), morphism typing (`FreeCategory.IsHom`), isomorphisms (`FreeCategory.IsIsoMor`), and bidirectional `Mathlib` bridges (`FreeMor`, `FreeObj`) together with `SetFreeCategory`, `CatFreeCategory`, and `PosetFreeCategory` (`paper.tex:205`).

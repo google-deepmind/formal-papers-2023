@@ -52,7 +52,7 @@ For completeness, the following routine mathematical conventions are made explic
 - **Copyright**: Copyright © 2025 Martin Liu, David Walmsley, James Xue (retained by the original authors under CC BY 4.0)
 - **License**: Creative Commons Attribution 4.0 International (CC BY 4.0), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of warranties**: Adapted materials are provided as-is without warranties of any kind (see Section 5 of CC BY 4.0).
-- **Adaptation notice**: These Lean 4 modules ([`Papers/arxiv-2312.02899.lean`](Papers/arxiv_2312_02899/) and `Papers/arxiv-2312.02899/*.lean`) together with [`README.md`](README.md) are an AI-generated formalization adapted from the source preprint.
+- **Adaptation notice**: These Lean 4 modules ([`Papers/arxiv_2312_02899/`](Papers/arxiv_2312_02899/) and `Papers/arxiv-2312.02899/*.lean`) together with [`README.md`](README.md) are an AI-generated formalization adapted from the source preprint.
 - **Non-endorsement notice**: No endorsement by the original authors or licensor is implied.
 
 ## Scope & Formalization Summary
@@ -73,7 +73,7 @@ Scope boundaries and notes:
 | Section 2 (`main.tex:319–336`, `465–524`): block-constructed & dyadic-recursive weights | [`WeightConstructions.lean`](Papers/arxiv_2312_02899/WeightConstructions.lean) | `blockCumLen`, `blockList`, `blockWeight`, `iInf_blockProd_blockWeight_eq_half`, `dyadicWeight`, `aSeq`, `dyadicWeight_sufficient_SH`, `blockProd_dyadicWeight_shift_sq`, `not_pos_iInf_blockProd_dyadicWeight` |
 | Section 2 (`main.tex:224–337`) & Section 1(viii): shifts, Eqs. (2)–(3), Thm. 2.4, Lem. 2.5, Thm. 2.6, Thm. 2.7 | [`UltraHypercyclicity.lean`](Papers/arxiv_2312_02899/UltraHypercyclicity.lean) | `shift_forward_formula_c0`, `shift_forward_formula_lp`, `weight_product_formula`, `topologicallyMixing_necessary_c0`, `topologicallyMixing_necessary_lp`, `hypermixing_tfae_c0`, `hypermixing_tfae_lp`, `basisVector_tendsto_iff_forall_c0`, `basisVector_tendsto_iff_forall_lp`, `ultraHypercyclicFor_tfae_c0`, `ultraHypercyclicFor_tfae_lp`, `ultraHypercyclic_not_mixing_example`, `exists_ultraHypercyclic_not_mixing_complex` |
 | Section 2 (`main.tex:341–526`) & Section 1(ix): Thm. 2.8, Prop. 2.9, Prop. 2.10, Prop. 2.11, Thm. 2.12 | [`StrongHypercyclicity.lean`](Papers/arxiv_2312_02899/StrongHypercyclicity.lean) | `stronglyHypercyclic_iff_c0`, `stronglyHypercyclic_iff_lp`, `ansari_necessary_c0`, `ansari_necessary_lp`, `stronglyHypercyclic_pos_limsup_iInf_c0`, `stronglyHypercyclic_iInf_not_summable_lp`, `stronglyHypercyclic_sufficient_c0`, `stronglyHypercyclic_sufficient_lp`, `not_exists_literal_diamond_example`, `dyadicWeight_stronglyHypercyclic_not_ultraHypercyclic_not_mixing`, `stronglyHypercyclic_not_ultraHypercyclic_not_mixing_example`, `exists_stronglyHypercyclic_not_ultraHypercyclic_complex` |
-| Umbrella re-export | [`../arxiv-2312.02899.lean`](Papers/arxiv_2312_02899/) | Re-exports all four modules above |
+| Umbrella re-export | [`Papers/arxiv_2312_02899/`](Papers/arxiv_2312_02899/) | Re-exports all four modules above |
 
 ## Verification
 

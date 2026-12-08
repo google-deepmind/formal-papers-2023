@@ -158,7 +158,7 @@ The notes below record literal-statement discrepancies identified during formal 
 
 | Module | Summary |
 |:--- |:--- |
-| [`Papers/arxiv-2302.05042.lean`](Papers/arxiv_2302_05042/) | Public umbrella re-exporting all 17 paper modules |
+| [`Papers/arxiv_2302_05042/`](Papers/arxiv_2302_05042/) | Public umbrella re-exporting all 17 paper modules |
 | [`Defs.lean`](Papers/arxiv_2302_05042/Defs.lean) | Lattice energy, potentials, `W`, fundamental domains `fdS`/`fdG`, groups `groupS`/`groupG`, `R_a`–`R_d`, smoothness |
 | [`ThetaQuotients.lean`](Papers/arxiv_2302_05042/ThetaQuotients.lean) | Section 2 derivative quotient, Poisson-moment, and envelope bounds (`lemma23_*`–`lemma27_*`, `lemmaT1`–`lemmaT2`) |
 | [`HorizontalExpansions.lean`](Papers/arxiv_2302_05042/HorizontalExpansions.lean) | Exponential/sine-series expansions and $\alpha \in (1, 1.1]$ horizontal decrease (`lemma32`–`lemma311_repaired`, `prop32b`) |

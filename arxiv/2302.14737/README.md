@@ -35,4 +35,4 @@ This directory formalizes every theorem, proposition, lemma, claim, definition, 
 | `Preparations.lean` | Section 1 (Notation) & Section 3 | `ContainsZeroSumSubset`, `HasSetCoverLe`, `setCoverNumber`, `thm_multicolor_sum_free` (Theorem 3.1), `exists_nonconstant_zeroSum_of_four_pow_le`, `claim_set_A_prime` (Claim 3.3), `prop_repetitions_solutions` (Proposition 3.2), `lem_rainbow_sets` (Lemma 3.4) |
 | `TechnicalTheorem.lean` | Section 2.1 & Section 4 | `zeroSumTargetSubsets`, `IsBadSum`, `IsBadSubset`, `containsZeroSumSubset_of_good_subset`, `lem_technical_three_halves` (Lemma 4.1), `thm_borenstein_croot` (Theorem 4.2), `exists_good_subset_of_bad_card_bound`, `thm_technical` (Theorem 2.1) |
 | `MainResults.lean` | Section 1 & Section 2.1 | `thm_main` (Theorem 1.2), `thm_main_finset`, `thm_egz_integer_m` (Theorem 1.1), `thm_lattice_egz_integer_m` (Theorem 1.1), intended-domain non-vacuity witnesses (`unitSquareZMod3`, `twoByFourZMod5`, `exists_intended_domain_witness_thm_technical`) |
-| `../arxiv_2302_14737.lean` | Umbrella | Re-exports all four paper modules |
+| `Papers/arxiv_2302_14737/` | Umbrella | Re-exports all four paper modules |

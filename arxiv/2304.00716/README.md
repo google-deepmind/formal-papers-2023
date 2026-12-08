@@ -77,7 +77,7 @@ Source locations refer to `2023-11-29-non-bipartite_triangle-free.tex` (`arXiv:2
 * `Papers/arxiv_2304_00716/Case1Pendant.lean`: Section 4 Subcase 1.1(b) (`case1_subcase1_pendant`).
 * `Papers/arxiv_2304_00716/Case1Analysis.lean`: Section 4 Case 1 (`case1_classification`).
 * `Papers/arxiv_2304_00716/MainTheorem.lean`: `conj_bollobas_nikiforov`, `isSpectralExtremal_unique_structure`, `thm_main`, `thm_main_of_degree_pos`, extremality of $Y_m, T_m, L_m$, and non-degenerate witnesses at $m \in \{258, 260, 262\}$.
-* `Papers/arxiv_2304_00716.lean`: top-level re-export umbrella.
+* `Papers/arxiv_2304_00716/`: top-level re-export umbrella.
 
 ## Source & Attribution
 

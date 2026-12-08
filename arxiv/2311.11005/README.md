@@ -6,7 +6,7 @@ Lean 4 formalization of Xueliang Li and Yuan Si, *Rainbow and Gallai--Rado numbe
 
 ## Scope
 
-- All definitions, constructions, algorithms, cited preliminaries, theorems, corollaries, examples, observations, and remarks from `main.tex` are formalized inside `namespace Papers.arxiv_2311_11005` (`Papers/arxiv_2311_11005.lean`).
+- All definitions, constructions, algorithms, cited preliminaries, theorems, corollaries, examples, observations, and remarks from `main.tex` are formalized inside `namespace Papers.arxiv_2311_11005` (`Papers/arxiv_2311_11005/`).
 - Every theorem is proved strictly under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), reusing canonical `Mathlib` graph/copy APIs (`SimpleGraph.TopEdgeLabeling`, `SimpleGraph.Copy`) and `PaperLib` combinatorics modules (`PaperLib.Combinatorics.Ramsey.PartitionRegular` for Rado's theorem and `PaperLib.Combinatorics.Additive.SumFree` for Schur's theorem).
 - Four source statement discrepancies (three boundary cases `(a, b) = (1, 0)` / `f(1) = 1` / `y = x` where an exact `k`-coloring requires `N ≥ k`, and the repeated-variable vs. distinct-ordered-variable issue in Section 4's multivariate linear theorem) are documented in `## Formalization Notes`, refuted by public `sorry`-free counterexample theorems under standard Lean axioms, and paired with sharp amended theorems (plus the recovered distinct-variable antitone theorem).
 
@@ -80,7 +80,7 @@ All compiled references below cite `main.tex` (`arXiv:2311.11005v2`, `2024-05-24
 
 | Module | Contents |
 |:--- |:--- |
-| [`Papers/arxiv_2311_11005.lean`](Papers/arxiv_2311_11005/) | Root export importing all seven paper modules |
+| [`Papers/arxiv_2311_11005/`](Papers/arxiv_2311_11005/) | Root export importing all seven paper modules |
 | [`Defs.lean`](Papers/arxiv_2311_11005/Defs.lean) | Positive intervals `IccOne n` (`[n]`), exact coloring refinements, `HasMonoSol`, `HasRainbowSol`, `HasMonoSolInf`, `HasRainbowSolInf`, and canonical equations |
 | [`RadoDefs.lean`](Papers/arxiv_2311_11005/RadoDefs.lean) | Section 1 regularity, `schur_theorem`, `rado_theorem`, Rado, graph rainbow, Gallai--Ramsey, equation rainbow, and Gallai--Rado numbers & observations |
 | [`LambdaClasses.lean`](Papers/arxiv_2311_11005/LambdaClasses.lean) | Strict-monotonicity bounds on `ℕ+`, $\lambda$-classes `lambdaClassInf` / `lambdaClassFin`, linear recurrence over `ℚ`, and the colored structure theorem |

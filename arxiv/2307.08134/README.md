@@ -58,7 +58,7 @@ The notes below record mathematical statement discrepancies identified while for
 
 ## Module Map
 
-- `Papers/arxiv_2307_08134.lean` — Root export module importing all six submodules.
+- `Papers/arxiv_2307_08134/` — Root export module importing all six submodules.
 - `Papers/arxiv_2307_08134/Defs.lean` — Additivity predicates (`IsEmbedding`, `IsAdditiveUnder`, `IsStrongEmbedding`, `IsStronglyAdditiveUnder`, `IsStronglyAdditiveUnderLiteral`, `IsSmoothEmbedding`, `IsSmoothlyAdditiveUnder`, `IsStrictlyAdditiveUnder`, `IsAlmostStrictlyAdditiveUnder`), `IsElementaryAbelianAddGroup`, `IsCyclicDesign`, projective geometry designs `pgBlocks`, and `IsSubspaceDesign`.
 - `Papers/arxiv_2307_08134/SymmetricAdditivity.lean` — Section 2: Lemma 2.1, Theorem 2.2, Fano `(7, 3, 1)` joint witness and literal counterexample, and `(4, 3, 2)` sharpness counterexample.
 - `Papers/arxiv_2307_08134/CyclicDesigns.lean` — Section 3: cyclic symmetric BIBD difference-set representation, Theorem 3.1, Singer's cyclic theorem and Corollary 3.2, and Paley Corollaries 3.4 & 3.5 with `Paley(3)` counterexample.

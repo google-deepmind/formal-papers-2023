@@ -20,7 +20,7 @@ All formalizations are proved unconditionally under standard Lean axioms (`prope
 
 ## Module Structure
 
-- [Papers/arxiv_2307_06054.lean](Papers/arxiv_2307_06054/) — root export importing all paper modules.
+- [Papers/arxiv_2307_06054/](Papers/arxiv_2307_06054/) — root export importing all paper modules.
 - [Defs.lean](Papers/arxiv_2307_06054/Defs.lean) — symmetrized planar convex hull (`symConvexHull`), balanced $2$-colourings (`IsBalancedColoring`), induced degrees and degree classes (`inducedDegree`, `degreeClass`, `internalDegreeSum`), general bound region (`transitBoundRegion`), discrete tori (`torusGraph`, `torusSeq`), regularity (`isRegularOfDegree_torusGraph`, `isRegularOfDegree_torusGraph_two`), and independent exact $r$-covers (`IsIndepExactCover`).
 - [RandomWalk.lean](Papers/arxiv_2307_06054/RandomWalk.lean) — genuine `PMF` simple random walks (`randomWalkPMF`), $t$-step stay probabilities (`stayProb`, `stayProbPair`), $1$-step symmetry (`stayProb_one_eq_of_isBalancedColoring`), the $2$-step degree-square identity (`stayProb_two_eq_sum_sq`, `stayProb_two_eq_sum_degreeClass`), asymptotic transit sets (`asymptoticStepTransitSet`, `asymptoticTransitSet`), and cycle benchmarks.
 - [GeneralBound.lean](Papers/arxiv_2307_06054/GeneralBound.lean) — general bound $P_2(R, B) \in D_d$ (`stayProbPair_mem_transitBoundRegion`, `asymptoticTransitSet_subset_transitBoundRegion`), connectedness rigidity (`stayProbPair_ne_extreme_of_connected`), $2$-regular cycle constructions and joining (`asymptoticTransitSet_cycleSeq`, `asymptoticTransitSet_torusSeq_one`), and the exact region for disjoint copies of $C_4$ (`asymptoticTransitSet_disjointCopies_cycleGraph_four`).

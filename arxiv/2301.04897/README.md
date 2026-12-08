@@ -158,7 +158,7 @@ Section 4 (`main.tex:699`) specifies $\tau = 8\pi G / c^4$ with natural units $c
 
 ## Module Map
 
-- [`Papers/arxiv_2301_04897.lean`](Papers/arxiv_2301_04897/) — Root entry point re-exporting all six submodules.
+- [`Papers/arxiv_2301_04897/`](Papers/arxiv_2301_04897/) — Root entry point re-exporting all six submodules.
 - [`Spacetime.lean`](Papers/arxiv_2301_04897/Spacetime.lean) — Regular spherical coordinate domain `pgmOpen` (`PgmManifold`), monopole parameter `pgmAlpha`, metric `pgmMetric α hα`, orthonormal frame, Lorentzian signature & time orientation, Christoffel symbols `pgmChristoffel`, Levi-Civita connection, `(1, 3)`/`(0, 4)` Riemann curvature, Ricci tensor/operator, and scalar curvature (`Eqs. (1.1), (3.1)–(3.3), (5.1)`).
 - [`EinsteinAndTensors.lean`](Papers/arxiv_2301_04897/EinsteinAndTensors.lean) — Orthogonal metric splitting `pgmBilin0 + pgmBilin1`, covariant derivatives (`∇Ric, ∇Rm, ∇C, ∇W, ∇K, ∇P`), Chaki pseudosymmetry and weak symmetry of `Rm`, Chaki pseudo-Ricci symmetry and recurrent `1`-forms of `Ric`, and component displays `V¹..V⁵`.
 - [`PseudosymmetricAlgebra.lean`](Papers/arxiv_2301_04897/PseudosymmetricAlgebra.lean) — Algebraic `endoDeriv04` / `endoDeriv02` master engine for `(C, W, K, P)` on `Rm, Ric, C, W, K, P`, semisymmetry (`R · R = 0`), Remark (iv) refutation (`R · R = f • Q(S, R)`), `H¹..H⁶` / `Z¹..Z⁸` coordinate displays, and Propositions 3.3–3.5 with `-I_R` refutations.

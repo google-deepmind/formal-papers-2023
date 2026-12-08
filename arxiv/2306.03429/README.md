@@ -92,7 +92,7 @@ These intermediate proof-step expressions do not alter the critical thresholds $
 
 ## Mathematical Scope & Architecture
 
-The formalization covers Sections 1–5 of `arXiv:2306.03429v1` across 12 leaf modules exported by `Papers/arxiv_2306_03429.lean`:
+The formalization covers Sections 1–5 of `arXiv:2306.03429v1` across 12 leaf modules exported by `Papers/arxiv_2306_03429/`:
 
 | Module | Mathematical contents | Key declarations |
 |:--- |:--- |:--- |

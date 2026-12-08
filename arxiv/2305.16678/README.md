@@ -39,7 +39,7 @@ counterexamples and sharp repaired theorems are verified:
 
 ## Module Map
 
-Root export module: [`Papers/arxiv_2305_16678.lean`](Papers/arxiv_2305_16678/)
+Package modules: [`Papers/arxiv_2305_16678/`](Papers/arxiv_2305_16678/)
 
 | Module | Sections / Source Items | Key Declarations |
 | :--- | :--- | :--- |

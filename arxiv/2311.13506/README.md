@@ -130,7 +130,7 @@ The formalization reuses shared carriers from `Mathlib`, `TauCeti` (`Deriv.Secon
 
 | Module | Source correspondence | Key declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2311_13506.lean` | Umbrella export | Public re-export of all 15 sub-modules |
+| `Papers/arxiv_2311_13506/` | Umbrella export | Public re-export of all 15 sub-modules |
 | `Defs.lean` | Section 2 (`L319–761`) | `couplingGraph`, `IsConnectedNetwork`, `valencyMatrix`, `IsRegular`, `coalesceMatrix`, `IsFFCN`, `admissibleSystem`, `IsDiffusive`, `jacobianAtOrigin_eq`, `IsEquilibriumBranch`, `IsBifurcationBranch`, `eigenvector_coalescence_of_zero_left`, `invariant_fullSynchronySubspace_iff` |
 | `Spectrum.lean` | Section 3.1 (`L751–895`) | `charpoly_coalesceMatrix_outLaplacian`, `charpoly_isRoot_coalesceMatrix_outLaplacian_iff`, `isSemisimpleEigenvalue_zero_outLaplacian_of_nonneg`, `exists_connected_signed_not_semisimple_zero`, `finrank_ker_coalesceMatrix_outLaplacian`, `exists_joinVec_mem_maxGenEigenspace_coalesceMatrix_outLaplacian_iff`, `coalesceKernelBasis`, `isSemisimpleEigenvalue_coalesceMatrix_iff_of_mem_range` |
 | `SpectrumChain.lean` | Section 3.1 (Proposition 3.7, `L1485–1515`) | `coalesceChain`, `X_pow_mul_charpoly_coalesceChain`, `exists_chainVecHead_mem_maxGenEigenspace_iff`, `exists_chainVecFrom_mem_maxGenEigenspace_iff`, `chainVecLast_mem_maxGenEigenspace_iff`, `not_prop_eig_geral_without_first_coord_zero` |

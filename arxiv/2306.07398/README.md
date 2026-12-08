@@ -80,7 +80,7 @@ During the Lean 4 formalization of `arXiv:2306.07398v1`, six statement discrepan
 
 ## Scope & Foundations
 
-All paper-specific definitions and theorems reside in `namespace Papers.arxiv_2306_07398` and are exported by `Papers/arxiv_2306_07398.lean` on canonical `Mathlib` Euclidean and inner-product carriers (`EuclideanSpace ℝ (Fin n)`, `EuclideanSpace ℝ (Fin m)`, `gradient`, `fderiv`, `ContDiffOn`, `LocallyLipschitzOn`, `Filter.Tendsto`, `Filter.limsup`, `Matrix`). Every theorem compiles under **standard Lean axioms** only.
+All paper-specific definitions and theorems reside in `namespace Papers.arxiv_2306_07398` under `Papers/arxiv_2306_07398/` on canonical `Mathlib` Euclidean and inner-product carriers (`EuclideanSpace ℝ (Fin n)`, `EuclideanSpace ℝ (Fin m)`, `gradient`, `fderiv`, `ContDiffOn`, `LocallyLipschitzOn`, `Filter.Tendsto`, `Filter.limsup`, `Matrix`). Every theorem compiles under **standard Lean axioms** only.
 
 Illustrative plots (Figure 1 and the Section 5 figures) are captured analytically through the exact piecewise controller formulas, approaching curves, full neighborhood-filter limits and `EReal` upper limits in `Examples.lean`, the linearized matrix/directional criteria in `Boundedness.lean`, and the Section 5 example revisit and $c_1 > 0, c_2 = 0$ indeterminate-regime witness pair in `ExamplesRevisit.lean`. Six statement nuances in `arXiv:2306.07398v1`—together with compiling Euclidean counterexamples under all standing assumptions and their sharp amended formulations—are documented in `## Formalization Notes`.
 

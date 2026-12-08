@@ -117,7 +117,7 @@ Several compiled statements in Sections 1–3 contain typographical or analytica
 | Section 3 free-boundary existence (Theorems 3.3–3.5, lines 904–922) | [`FreeBoundary.lean`](Papers/arxiv_2311_03165/FreeBoundary.lean) | `StefanJoule.xiHatRep`, `StefanJoule.freeBoundaryZ`, `StefanJoule.upperBoundZ1Rep`, `StefanJoule.lowerBoundZ2Rep`, `StefanJoule.exists_xi_freeBoundaryZ`, `StefanJoule.exists_integralSystemSolution`, `StefanJoule.exists_stefanPDESolution` |
 | Intended-domain physical witness ($k = 1$, non-constant $C^\infty$ coefficients) | [`PhysicalWitness.lean`](Papers/arxiv_2311_03165/PhysicalWitness.lean) | `StefanJoule.exists_stefanPDESolution_physicalWitness` |
 | Formalization notes counterexamples | [`Errata.lean`](Papers/arxiv_2311_03165/Errata.lean), [`SolidErrata.lean`](Papers/arxiv_2311_03165/SolidErrata.lean), [`FreeBoundaryErrata.lean`](Papers/arxiv_2311_03165/FreeBoundaryErrata.lean) | `StefanJoule.eq8_time_vs_space_deriv_counterexample`, `StefanJoule.eq33_eq40_power_parameter_counterexample`, `StefanJoule.eqQ_eq39_ode_coupling_counterexample`, `StefanJoule.tildePhi1_eq62_counterexample`, `StefanJoule.eq53_forces_zero`, `StefanJoule.epsilon2_th2_counterexample`, `StefanJoule.upperBoundZ1Printed_counterexample`, `StefanJoule.cotaZ2Printed_counterexample`, `StefanJoule.nonstrict_Z2_counterexample` |
-| Root umbrella module | [`Papers/arxiv-2311.03165.lean`](Papers/arxiv_2311_03165/) | Re-exports all 13 modules |
+| Root umbrella module | [`Papers/arxiv_2311_03165/`](Papers/arxiv_2311_03165/) | Re-exports all 13 modules |
 
 ## Building and Auditing
 

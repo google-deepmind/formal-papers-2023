@@ -81,4 +81,4 @@ proof of Theorem 2.1 that do not affect any lemma or theorem conclusion.
 | `Papers/arxiv_2310_02666/CuboidMaximization.lean` | Vertex, edge, face, and interior critical-point maximization establishing `vartheta_le_320` and `sSup_vartheta_cuboid` (`= 320`) on `[0, 2] × [0, 1] × [0, 1]` |
 | `Papers/arxiv_2310_02666/UnivalenceAndExtremal.lean` | Ozaki–Kaplan global univalence (`IsOzakiCloseToConvex.isCloseToConvex`, `IsOzakiCloseToConvex.isSchlicht`) and sharpness witness `extremalOzakiFun` ($f_0(z) = z / \sqrt{1 - z^2}$, `norm_thirdHankelDet_inv_extremalOzakiFun`) |
 | `Papers/arxiv_2310_02666/MainTheorem.lean` | Theorem 2.1 (`norm_thirdHankelDet_inv_le_one_sixteenth`, `norm_thirdHankelDet_localInvZero_le_one_sixteenth`) and exact supremum (`sSup_norm_thirdHankelDet_inv`) |
-| `Papers/arxiv_2310_02666.lean` | Top-level umbrella module exporting the formalization |
+| `Papers/arxiv_2310_02666/` | Top-level umbrella module exporting the formalization |

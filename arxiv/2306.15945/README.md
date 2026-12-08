@@ -158,7 +158,7 @@ the paper, and formalized in their exact amended forms.
 | `Papers/arxiv_2306_15945/InterleavedCazac.lean` | Section III-A LPP interleaving, Theorem 1 (QPP-interleaved Zadoff–Chu CAZAC theorem), Theorem 2 (inverse-QPP/LPP spectral proof), Corollary 1, Example 1 ($N = 32$ CPP witnesses), and `Table I` regime theorems ($N = 3, 5$). |
 | `Papers/arxiv_2306_15945/UniquenessModulation.lean` | Section III-B Example 2 ($N = 8$ square coincidence), `\label{eq:eqcond}` (`ZMod.IsBasicManipulatedZC`), Example 3 ($N = 8$ second-difference uniqueness proof), `ZMod.PrimePowerQPPUniquenessConjecture`, $N = 9$ collapse, and Section III-C GCL modulation `ZMod.qppModulationSeq`, repaired `\label{eq:wmod}` and `\label{eq:wperiodt}`, and Example 4 minimal periods. |
 | `Papers/arxiv_2306_15945/OrthogonalSets.lean` | Section IV repaired cross-correlation factorization `\label{eq:pccf}`, zero-lag orthogonality equivalence, Example 5 ($N = 2^{n_0}$ orthogonal pairs for $n_0 \ge 3$ and $n_0 = 2$ counterexample), and Example 6 ($N = 32$ four-QPP orthonormal set and explicit $16$-periodic modulation vectors `\label{eq:w0}`–`\label{eq:w3}`). |
-| `Papers/arxiv_2306_15945.lean` | Top-level re-export module for `arxiv-2306.15945`. |
+| `Papers/arxiv_2306_15945/` | Top-level re-export module for `arxiv-2306.15945`. |
 
 ## Source-to-Lean Correspondence
 

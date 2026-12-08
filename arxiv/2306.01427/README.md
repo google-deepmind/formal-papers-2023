@@ -85,7 +85,7 @@ In `main.tex:446`, the displayed expression for $d\lambda_2/dt$ omits the cytoki
 
 ## Module Architecture
 
-All declarations live inside `namespace Papers.arxiv_2306_01427` and are re-exported by [`Papers/arxiv_2306_01427.lean`](Papers/arxiv_2306_01427/):
+All declarations live inside `namespace Papers.arxiv_2306_01427` under [`Papers/arxiv_2306_01427/`](Papers/arxiv_2306_01427/):
 
 * [`Model.lean`](Papers/arxiv_2306_01427/Model.lean) — Nine-compartment controlled ODE system (Section 2, Eqs. (1)–(9)), box-constrained MDT control set $U$ (`controlBox`), quadratic/cubic objective functional $\mathcal{J}_{\min}$ (Section 3, Eq. (2)), Carathéodory trajectory predicates, Table 1 validation parameters (`table1Params`), and Section 5.2 clinical parameters (`clinicalParams`, `clinicalWeights`).
 * [`WellPosedness.lean`](Papers/arxiv_2306_01427/WellPosedness.lean) — Global Carathéodory well-posedness, positivity preservation, and uniform *a priori* bounds under bounded bacterial replication $D_{23}\max^2 + D_{33}\max \le \alpha$, plus MDT drug monotonicity on $S, I, B$ and disease-free invariance (Section 5.2).

@@ -38,7 +38,7 @@ This directory formalizes the mathematical framework, definitions, lemmas, theor
 
 ## Module Map
 
-- `Papers/arxiv_2306_01645.lean`: Root export module.
+- `Papers/arxiv_2306_01645/`: Root export module.
 - `Papers/arxiv_2306_01645/Efficiency.lean`: Pairwise and global efficiency, layer unions, marginal gain, Appendix Theorem 1, Appendix Lemma 1, and Small-World Propensity bounds.
 - `Papers/arxiv_2306_01645/TwoLayer.lean`: Two-layer PND atoms, global decomposition, shortest-path mode classification, dominant-character equivalences, and direct-edge non-synergy.
 - `Papers/arxiv_2306_01645/RedundancyLattice.lean`: Bounded distributive redundancy lattice `RedundancyLattice ι`, order embedding into `Order.Antichain`, meet and lower-cover structure, and combinatorial inclusion-exclusion / maximum-minimums identities.

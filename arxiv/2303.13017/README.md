@@ -12,7 +12,7 @@ Lean 4 formalization of `arXiv:2303.13017v1`, *Directed graphs of integers with 
 - **Copyright**: Copyright © 2023 Phakhinkon Napp Phunphayap, Passawan Noppakaew, and Prapanpong Pongsriiam (retained under the source license).
 - **License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — https://creativecommons.org/licenses/by/4.0/ (full legal code: https://creativecommons.org/licenses/by/4.0/legalcode).
 - **Disclaimer of Warranties**: The source work and this adaptation are provided "as-is" and without warranties of any kind, as set forth in Section 5 of `CC BY 4.0`.
-- **Modification / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2303_13017/` (and `Papers/arxiv_2303_13017.lean`) together with `README.md` constitute an AI-generated formalization adapted from the source preprint `arXiv:2303.13017v1`, translating its mathematical definitions, theorems, examples, and proofs into machine-checked Lean 4.
+- **Modification / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2303_13017/` (and `Papers/arxiv_2303_13017/`) together with `README.md` constitute an AI-generated formalization adapted from the source preprint `arXiv:2303.13017v1`, translating its mathematical definitions, theorems, examples, and proofs into machine-checked Lean 4.
 - **Non-Endorsement Notice**: Nothing in this formalization constitutes or implies endorsement by the original authors or licensors.
 
 ## Mathematical Scope
@@ -38,7 +38,7 @@ Every formalizable definition, theorem, example, and proved remark in Sections 1
 | Section 1 (`g`-arcs, $\mathrm{Out}(g, n)$), Section 2 ($s_b$ definition & examples), Section 3 Question 5 ($\mathrm{In}(g, n)$) | `Papers/arxiv_2303_13017/Defs.lean` | `Papers.arxiv_2303_13017.arcDigraph`, `Papers.arxiv_2303_13017.arcOutSet`, `Papers.arxiv_2303_13017.arcInSet`, `Papers.arxiv_2303_13017.digitSum`, `Papers.arxiv_2303_13017.digitSum_ten_123`, `Papers.arxiv_2303_13017.digitSum_five_123` |
 | Section 2, Theorems 1–3, Examples 4–5, and Section 3 Questions 1, 3, 4, 10 | `Papers/arxiv_2303_13017/DigitSumArcs.lean` | `Papers.arxiv_2303_13017.arcOutSet_digitSum_subset_modEq_zero`, `Papers.arxiv_2303_13017.arcOutSet_digitSum_compl_finite_iff`, `Papers.arxiv_2303_13017.multiples_subset_arcOutSet_digitSum`, `Papers.arxiv_2303_13017.arcOutSet_digitSum_infinite`, `Papers.arxiv_2303_13017.arcOutSet_digitSum_eq_univ_iff`, `Papers.arxiv_2303_13017.notMem_arcOutSet_digitSum_ten_thirtyThree`, `Papers.arxiv_2303_13017.arcOutSet_digitSum_ten_three_eq`, `Papers.arxiv_2303_13017.happyFunction` |
 | Section 2, Theorems 6–9 ($\tau = \sigma_0$, $\omega$, $\Omega$) | `Papers/arxiv_2303_13017/DivisorOmegaArcs.lean` | `Papers.arxiv_2303_13017.arcOutSet_sigma_zero_subset`, `Papers.arxiv_2303_13017.arcOutSet_sigma_zero_eq_univ_iff`, `Papers.arxiv_2303_13017.arcOutSet_sigma_zero_compl_finite_iff`, `Papers.arxiv_2303_13017.arcOutSet_sigma_zero_infinite`, `Papers.arxiv_2303_13017.arcOutSet_sigma_zero_eq_setOf_ge_iff`, `Papers.arxiv_2303_13017.arcOutSet_cardDistinctFactors_eq`, `Papers.arxiv_2303_13017.arcOutSet_cardDistinctFactors_eq_univ_iff`, `Papers.arxiv_2303_13017.arcOutSet_cardFactors_eq`, `Papers.arxiv_2303_13017.arcOutSet_cardFactors_eq_univ_iff` |
-| Umbrella export | `Papers/arxiv_2303_13017.lean` | Re-exports `Defs`, `DigitSumArcs`, and `DivisorOmegaArcs` |
+| Umbrella export | `Papers/arxiv_2303_13017/` | Re-exports `Defs`, `DigitSumArcs`, and `DivisorOmegaArcs` |
 
 ## Formalization Notes
 

@@ -71,7 +71,7 @@ This formalization covers all compiled mathematical definitions, series expansio
 
 | Module | Source sections | Main declarations |
 |:--- |:--- |:--- |
-| [`Papers/arxiv_2301_07100.lean`](Papers/arxiv_2301_07100/) | Sections 2–6 | Top-level export of all formalization modules |
+| [`Papers/arxiv_2301_07100/`](Papers/arxiv_2301_07100/) | Sections 2–6 | Top-level export of all formalization modules |
 | [`Distribution.lean`](Papers/arxiv_2301_07100/Distribution.lean) | Sections 2–4 (Eqs. (1)–(45)) | `frGenCountProb`, `frGenDistProb`, `frGenCountPMF`, `frGenCountMeasure`, `pgf_frGenCountMeasure`, `mgf_neg_natCast_frGenCountMeasure`, `integral_natCast_frGenCountMeasure`, `variance_natCast_frGenCountMeasure` |
 | [`Interarrival.lean`](Papers/arxiv_2301_07100/Interarrival.lean) | Section 5 (Eqs. (46)–(55)) | `frGenInterarrivalTail`, `frGenInterarrivalPDF`, `frGenInterarrivalMeasure`, `integral_Ioi_frGenInterarrivalPDF_eq_one`, `integral_id_stretchedExpMeasure`, `variance_stretchedExpMeasure`, `variance_stretchedExpMeasure_eq_realBeta` |
 | [`BellStirling.lean`](Papers/arxiv_2301_07100/BellStirling.lean) | Subsections 6.2–6.3 (Eqs. (65)–(90)) | `frGenStirlingSecond`, `frGenBellPoly`, `frGenBellNumber`, `hasSum_frGenBellPoly_eval`, `frGenBellEGF`, `frGenBellNumberEGF`, `frGenStirlingGenFun`, `iteratedDeriv_bivariate_frGenBellEGF_zero` |

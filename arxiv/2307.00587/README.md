@@ -22,7 +22,7 @@ Lean 4 formalization of Tamar Friedmann, Phil Hanlon, and Michelle L. Wachs, *A 
 
 ## Module Map
 
-- `Papers/arxiv_2307_00587.lean`: root re-export module for the formalization.
+- `Papers/arxiv_2307_00587/`: root re-export module for the formalization.
 - `Papers/arxiv_2307_00587/TwoColumnSpace.lean`: two-column diagrams $2^m 1^{n-m}$, basis $v_S$ of $V_{n,m} = M^{2^m 1^{n-m}}$, and maximal Garnir elements $g_S$.
 - `Papers/arxiv_2307_00587/PermInversions.lean`: inversion-parity and permutation-sign identities for subset shifts.
 - `Papers/arxiv_2307_00587/TwoColumnGarnirCoeff.lean`: explicit expansion of $g_S$ in the $v_T$ basis (Lemma 2.2).

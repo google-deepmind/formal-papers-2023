@@ -28,7 +28,7 @@ None.
   https://creativecommons.org/licenses/by/4.0/legalcode
 - **Disclaimer of Warranties**: Provided as-is without warranties (see Section 5 of the CC BY 4.0
   legalcode).
-- **Modifications**: These Lean 4 modules (`Papers/arxiv_2307_07236.lean`,
+- **Modifications**: These Lean 4 modules (`Papers/arxiv_2307_07236/`,
   `Papers/arxiv_2307_07236/*.lean`, `PaperLib/GroupTheory/BinaryAction*`) and documentation
   (`README.md`) are an AI-generated formalization adapted from the source paper.
 - **Non-Endorsement**: No endorsement by the original authors, journal, or arXiv is implied.

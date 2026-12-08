@@ -16,7 +16,7 @@ Lean 4 formalization of the mathematical theory, algorithms, and analysis in *Op
 
 ## Scope
 
-- **Theoretical coverage (Sections 1–4)**: Every declaration across `Papers/arxiv-2303.04251.lean` and all 13 modules in `Papers/arxiv-2303.04251/` is verified with zero `sorry`s, formalizing all compiled mathematical definitions, claims, examples, lemmas, propositions, theorems, corollaries, and algebraic/analytic components of Algorithms 1–2 (`alg:PGMRES`, `alg:FBSMR`) over `RCLike` scalar fields (`ℝ` and `ℂ`), built on canonical `EuclideanSpace 𝕜 (Fin n)`, `Matrix` L2 operator norms (`Matrix.Norms.L2Operator`), `Matrix.l2CondNumber`, `Matrix.linearResidual`, `LinearMap.singularValues`, `Matrix.unitaryGroup`, `Matrix.givensMatrix`, `Module.End.krylovSubspace`, `Matrix.gmresIterate`, and `dirichletLaplacian2DMatrix`.
+- **Theoretical coverage (Sections 1–4)**: Every declaration across `Papers/arxiv_2303_04251/` and all 13 modules in `Papers/arxiv-2303.04251/` is verified with zero `sorry`s, formalizing all compiled mathematical definitions, claims, examples, lemmas, propositions, theorems, corollaries, and algebraic/analytic components of Algorithms 1–2 (`alg:PGMRES`, `alg:FBSMR`) over `RCLike` scalar fields (`ℝ` and `ℂ`), built on canonical `EuclideanSpace 𝕜 (Fin n)`, `Matrix` L2 operator norms (`Matrix.Norms.L2Operator`), `Matrix.l2CondNumber`, `Matrix.linearResidual`, `LinearMap.singularValues`, `Matrix.unitaryGroup`, `Matrix.givensMatrix`, `Module.End.krylovSubspace`, `Matrix.gmresIterate`, and `dirichletLaplacian2DMatrix`.
 - **Empirical exclusions (Section 5)**: Section 5 (`sec:numerical-experiments`, Tables 1–2, Figures 1–3) reports numerical MATLAB and single-precision MUMPS experiments and convergence plots on `randsvd` and UF Sparse Matrix Collection systems; those experimental benchmarks are outside the scope of the Lean formalization.
 - **Repaired statement discrepancies**: Six compiled-source discrepancies are repaired with explicit side conditions or corrected formulas and accompanied by verified counterexamples on genuine carriers in [Formalization Notes](#formalization-notes) and `Papers/arxiv-2303.04251/ErrataCounterexamples.lean`.
 
@@ -24,7 +24,7 @@ Lean 4 formalization of the mathematical theory, algorithms, and analysis in *Op
 
 | Module | Source Coverage | Summary |
 | :--- | :--- | :--- |
-| `Papers/arxiv-2303.04251.lean` | Umbrella export | Publicly re-exports all 13 modules inside `namespace Papers.arxiv_2303_04251`. |
+| `Papers/arxiv_2303_04251/` | Umbrella export | Publicly re-exports all 13 modules inside `namespace Papers.arxiv_2303_04251`. |
 | `Defs.lean` | Defs 1–8, Algs 1–2 | Core definitions, `@[simp]` evaluation APIs, and `*_iff` / `*_def` lemmas. |
 | `WellPosednessAndICN.lean` | Defs 1–3, L547–565 | Hadamard equivalence, Lipschitz/Fréchet IWC criteria, and closed-form linear ICNs. |
 | `DirichletFdmCorrelation.lean` | `exa:fdm`, `claim:The-rounding-errors` | 2D Dirichlet Laplacian scaling, $O(h^{-2})$ condition growth, and strong correlation. |

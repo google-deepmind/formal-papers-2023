@@ -50,6 +50,6 @@ The Section 3.2 open conjecture (`t ↦ -log E[|e^{t₁}ξ₁ + ⋯ + e^{tₙ}ξ
 | §2.2 (Theorem 3, Corollary 5) | Multiplicative log-convexity, Hölder duality on $A_q$, Rademacher log-convexity ($p \ge 1$), integral superposition, independent symmetric & nonnegative sums | [`RademacherLogConvex.lean`](Papers/arxiv_2312_13922/RademacherLogConvex.lean) |
 | §3.3 (Corollary 7) | Gaussian embedding and vector-valued Rademacher log-convexity on arbitrary real inner product spaces (e.g., $\ell^2(\mathbb{N})$) | [`HilbertExtension.lean`](Papers/arxiv_2312_13922/HilbertExtension.lean) |
 | §3.2, §3.4 (Lemma 8, Corollary 9) | Stretched cross-polytope projection formula ($P_t$), inverse-moment conjecture, finite maximum representation on $T_n$ and $\mathbb{R}_+^n$ | [`RademacherRepresentation.lean`](Papers/arxiv_2312_13922/RademacherRepresentation.lean) |
-| Umbrella export | Re-exports all four paper modules | [`../arxiv-2312.13922.lean`](Papers/arxiv_2312_13922/) |
+| Umbrella export | Re-exports all four paper modules | [`Papers/arxiv_2312_13922/`](Papers/arxiv_2312_13922/) |
 
 The underlying theory of central hyperplane section maximality and Busemann's Intersection Body Theorem is formalized in `PaperLib.Geometry.Convex.Busemann.CentralSection`, `PaperLib.Geometry.Convex.Busemann.IntersectionBody`, and `PaperLib.Geometry.Convex.Busemann.IntersectionWitnesses`.

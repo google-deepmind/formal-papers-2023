@@ -55,7 +55,7 @@ This document records mathematical statement discrepancies identified while form
 - **Disclaimer of Warranties**: The source work and this adapted formalization are provided without
   warranties of any kind, as set forth in Section 5 of the CC BY 4.0 license
   (<https://creativecommons.org/licenses/by/4.0/legalcode>).
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2303_08180.lean`,
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2303_08180/`,
   `Papers/arxiv_2303_08180/*.lean`, and `README.md`) is an AI-generated adaptation
   translating and formalizing the mathematical definitions, lemmas, theorems, and proofs of the
   source preprint into Lean 4.

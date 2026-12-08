@@ -5,7 +5,7 @@
 - **Paper**: S. R. Mane, *Factorial Moments of the Geometric Distribution of Order $k$*
   ([arXiv:2312.15886](https://arxiv.org/abs/2312.15886), initial date `2023-12-26`; compiled
   source includes `Addendum 12/30/2023`)
-- **Root module**: [`Papers/arxiv_2312_15886.lean`](Papers/arxiv_2312_15886/) (`Papers.arxiv_2312_15886`)
+- **Package modules**: [`Papers/arxiv_2312_15886/`](Papers/arxiv_2312_15886/) (`Papers.arxiv_2312_15886`)
 - **Axioms**: standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with zero
   `sorry`s and no custom axioms.
 
@@ -91,7 +91,7 @@ Distribution of Order $k$"*, S. R. Mane, `arXiv:2312.15886`, source dated 2023-1
 - **Copyright**: Copyright © 2023 S. R. Mane (retained by the original author(s) / copyright holder(s) under CC BY 4.0).
 - **Source Paper License**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original preprint is provided under CC BY 4.0 subject to its disclaimer of warranties and limitation of liability (Section 5 of [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2312_15886.lean` and `Papers/arxiv_2312_15886/**/*.lean`) and accompanying `README.md` is a modified, adapted work generated autonomously by AI from the source preprint: informal definitions, lemmas, propositions, and proofs were translated into Lean 4 declarations with machine-checked proofs (and formalization discrepancies and notes recorded in `## Formalization Notes`). Original paper source files are not redistributed here. Nothing in this formalization implies endorsement by, or affiliation with, the original author or copyright holders.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2312_15886/` and `Papers/arxiv_2312_15886/**/*.lean`) and accompanying `README.md` is a modified, adapted work generated autonomously by AI from the source preprint: informal definitions, lemmas, propositions, and proofs were translated into Lean 4 declarations with machine-checked proofs (and formalization discrepancies and notes recorded in `## Formalization Notes`). Original paper source files are not redistributed here. Nothing in this formalization implies endorsement by, or affiliation with, the original author or copyright holders.
 
 ## Overview
 

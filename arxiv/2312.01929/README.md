@@ -22,7 +22,7 @@ Lean 4 formalization of the mathematical framework, governing PDE and adjoint sy
 
 ## Module Map
 
-All declarations live inside `namespace Papers.arxiv_2312_01929` and are exported via [`Papers/arxiv_2312_01929.lean`](Papers/arxiv_2312_01929/).
+All declarations live inside `namespace Papers.arxiv_2312_01929` under [`Papers/arxiv_2312_01929/`](Papers/arxiv_2312_01929/).
 
 | Module | Source sections & labels | Mathematical contents |
 | :--- | :--- | :--- |

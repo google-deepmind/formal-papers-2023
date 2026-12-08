@@ -16,7 +16,7 @@ Lean 4 formalization of *"Finite-dimensional nilpotent Lie superalgebras of clas
 
 ## Scope & Module Layout
 
-Every compiled definition, lemma, proposition, theorem, and corollary of `main.tex` is formalized in `namespace Papers.arxiv_2303_15088`, exported by `Papers/arxiv-2303.15088.lean`, building on general Lie superalgebra foundations added to `PaperLib/Algebra/LieSuperalgebra/`.
+Every compiled definition, lemma, proposition, theorem, and corollary of `main.tex` is formalized in `namespace Papers.arxiv_2303_15088`, exported by `Papers/arxiv_2303_15088/`, building on general Lie superalgebra foundations added to `PaperLib/Algebra/LieSuperalgebra/`.
 
 ### Shared Foundations (`PaperLib/Algebra/LieSuperalgebra/`)
 

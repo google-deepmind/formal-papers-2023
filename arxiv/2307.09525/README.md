@@ -50,7 +50,7 @@ compiled document boundary.
 
 ## Module Guide
 
-All declarations live in `namespace Papers.arxiv_2307_09525` and are re-exported by [`Papers/arxiv_2307_09525.lean`](Papers/arxiv_2307_09525/).
+All declarations live in `namespace Papers.arxiv_2307_09525` under [`Papers/arxiv_2307_09525/`](Papers/arxiv_2307_09525/).
 
 - [`Basic.lean`](Papers/arxiv_2307_09525/Basic.lean): Dyadic cubes on `EuclideanSpace ℝ (Fin d)` (bridged to `TauCeti.dyadicCube`), $L^2$-normalized vaguelets `vaguelet`, conditions `(I)`–`(IV)` (`HasConditionI`–`HasConditionIV`), norm comparison lemmas, radial integrability, and Haar scaling/translation identities.
 - [`HolderModulus.lean`](Papers/arxiv_2307_09525/HolderModulus.lean): Exponent scaling for polynomially weighted Hölder moduli of bounded functions (`holderModulus_rpow`, Lemma 1), uniform Hölder extraction (`holderModulus_uniform_of_polyGrowth`), conversion of polynomial Hölder modulus growth into rapid decay (`holderModulus_decay_of_polyGrowth`, Theorem 2), and equivalence of conditions `(I)`–`(IV)` up to multiplicative constants (`conditionI_tfae`).

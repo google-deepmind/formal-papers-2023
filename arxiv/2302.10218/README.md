@@ -12,7 +12,7 @@ Lean 4 formalization of María del Pilar Romero de la Rosa, *"On lacunary statis
 - **Source:** https://arxiv.org/abs/2302.10218 (`arXiv:2302.10218v1`, 2023-02-17)
 - **Source Paper License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`) — https://creativecommons.org/licenses/by/4.0/ (legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties:** The original preprint is licensed without warranties of any kind, as set forth in Section 5 of Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice:** The Lean 4 modules under `Papers/arxiv_2302_10218/` (exported via `Papers/arxiv_2302_10218.lean`) together with `Papers/arxiv_2302_10218/README.md` constitute an AI-generated formalization adapted from `arXiv:2302.10218v1`, translating the informal mathematical definitions, propositions, theorems, corollaries, and proofs into machine-checked Lean 4 code. No endorsement by, or affiliation with, the original author is implied.
+- **Modifications / Adaptation Notice:** The Lean 4 modules under `Papers/arxiv_2302_10218/` (exported via `Papers/arxiv_2302_10218/`) together with `Papers/arxiv_2302_10218/README.md` constitute an AI-generated formalization adapted from `arXiv:2302.10218v1`, translating the informal mathematical definitions, propositions, theorems, corollaries, and proofs into machine-checked Lean 4 code. No endorsement by, or affiliation with, the original author is implied.
 
 ## Formalization Notes
 
@@ -26,7 +26,7 @@ For the converse theorems that construct separating sequences inside the ambient
 
 ## Mathematical Overview & Module Mapping
 
-Reusable foundations live in `PaperLib/Analysis/Summability/` (`ModulusFunction.lean`, `LacunaryCesaro.lean`, and `ModulusCesaro.lean` in `namespace SequenceSpace`) and `PaperLib/Analysis/SpecialFunctions/LambertW.lean`. Paper-specific modules live under `Papers/arxiv_2302_10218/` (in `namespace Papers.arxiv_2302_10218`) and are re-exported by `Papers/arxiv_2302_10218.lean`:
+Reusable foundations live in `PaperLib/Analysis/Summability/` (`ModulusFunction.lean`, `LacunaryCesaro.lean`, and `ModulusCesaro.lean` in `namespace SequenceSpace`) and `PaperLib/Analysis/SpecialFunctions/LambertW.lean`. Paper-specific modules live under `Papers/arxiv_2302_10218/` (in `namespace Papers.arxiv_2302_10218`) under `Papers/arxiv_2302_10218/`:
 
 | Paper Section | Module | Formalized Content |
 | :--- | :--- | :--- |

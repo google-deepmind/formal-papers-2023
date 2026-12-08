@@ -166,7 +166,7 @@ conjecture hypotheses.
 | `Papers/arxiv_2312_11273/Feasibility.lean` | Rewritten floor lower bound (Lemma 3.1), six-subcase SES feasibility proof (Theorem 3.2, Eqs. (7)–(24)), `Bin(1, p)` zero-draw moment gap and counterexamples (Theorem 3.3, Eqs. (25)–(26)), and exact `α < 1 ∧ α * (1 - α) ≤ β ∧ β ≤ α` characterization | Section 3.3 (Lemma 3.1, Theorems 3.2–3.3, and the proof of Theorem 3.2) |
 | `Papers/arxiv_2312_11273/Inventory.lean` | `netInventory`, `endingInventory`, `endingBackorders`, `satisfiedDemand`, `periodCost`, `inventoryPosition`, `baseStockOrder`, `inStockRate`, `inStockProb`, `fillRate`, `newsvendorCriticalFractile`, `leadTimeDemand`, `gravesInflationFactor`, `stationaryBaseStock`, `gravesBaseStock`, `empiricalBaseStock` | Sections 4, 4.1, 4.2 (inventory transition, service-level, and base-stock equations; Tables 1–2) |
 | `Papers/arxiv_2312_11273/DGP.lean` | `sesHistoryMean`, `sesHistoryVar`, `adanSESTrajKernel`, `adanSESMeasure`, `isSESConsistent_adanSESMeasure_of_bounds`, `forall_exists_sesConsistent_iff`, unconditional moments and positive autocorrelation of `adanSESMeasure`, Monte Carlo empirical lead-time demand CDF unbiasedness and variance, `sesDispersion` regime switching, `spareParts_benchmark_dgp` | Sections 3.2–3.4, 4.1–4.2 (Figures 1–2, Table 2) |
-| `Papers/arxiv_2312_11273.lean` | Top-level umbrella exporting `SES`, `Feasibility`, `DGP`, and `Inventory` | Entire paper |
+| `Papers/arxiv_2312_11273/` | Top-level umbrella exporting `SES`, `Feasibility`, `DGP`, and `Inventory` | Entire paper |
 
 See `## Formalization Notes` for boundary refinements and algebraic corrections noted
 during formalization.

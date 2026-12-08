@@ -28,7 +28,7 @@ in the preprint are documented with compiling counterexamples and sharp repairs 
 
 ## Module Map
 
-- [`Papers/arxiv_2306_00734.lean`](Papers/arxiv_2306_00734/): Root module exporting all six
+- [`Papers/arxiv_2306_00734/`](Papers/arxiv_2306_00734/): Root module exporting all six
   formalization components under `namespace Papers.arxiv_2306_00734`.
 - [`Parthood.lean`](Papers/arxiv_2306_00734/Parthood.lean) (Section 2):
   - `ParthoodDist`: parthood distributions `f : Finset ι → Bool` (`f ∅ = false`, `f univ = true`,

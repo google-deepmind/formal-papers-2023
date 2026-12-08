@@ -69,7 +69,7 @@ The notes below record mathematical statement and formula discrepancies identifi
 
 | Module | Source Section (`bare_jrnl.tex`) | Main Formalized Content |
 |:--- |:--- |:--- |
-| [`Papers/arxiv-2312.11888.lean`](Papers/arxiv_2312_11888/) | Umbrella | Re-exports all 14 modules in `namespace Papers.arxiv_2312_11888` |
+| [`Papers/arxiv_2312_11888/`](Papers/arxiv_2312_11888/) | Umbrella | Re-exports all 14 modules in `namespace Papers.arxiv_2312_11888` |
 | [`Measurements.lean`](Papers/arxiv_2312_11888/Measurements.lean) | Section II.B–C | Local $\mathrm{SO}(3)$ frames, angle constraints, Lemma 1, Theorem 1 |
 | [`Displacement.lean`](Papers/arxiv_2312_11888/Displacement.lean) | Section II.D & Appendix B | 5-node 3-D and 4-node coplanar displacement constraints (Assumption 1, Definition 7), existence & local-frame equivalence |
 | [`DirectSimilarity.lean`](Papers/arxiv_2312_11888/DirectSimilarity.lean) | Section II.E | Direct similarity in $\mathbb{R}^3$, invariance of angle/displacement constraints, quadrilateral similarity |

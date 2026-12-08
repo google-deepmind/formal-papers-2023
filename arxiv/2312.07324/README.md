@@ -72,7 +72,7 @@ Every compiled definition, assumption, lemma, proposition, theorem, and corollar
 
 | Module | Contents |
 |---|---|
-| `Papers/arxiv_2312_07324.lean` | Top-level re-export of all paper modules |
+| `Papers/arxiv_2312_07324/` | Top-level re-export of all paper modules |
 | `Papers/arxiv_2312_07324/Defs.lean` | Polyhedral support `polyhedralSupport`, `polyBoundary`, `IsFullDimPolytope` (Assump. 2), empirical measure `empiricalNoiseMeasure`, squared type-2 Wasserstein ball `wassersteinBall`, `quadRisk`, `maxEigenvalue`, and block LMI / Schur-complement equivalences |
 | `Papers/arxiv_2312_07324/SLS.lean` | FIR system-level synthesis responses (`FIRSystemResponse`), Laurent/coefficient/matrix achievability equivalence (Proposition 9), and closed-loop transfer-block identity (`closedLoop_uv_transfer_eq`) |
 | `Papers/arxiv_2312_07324/SLSController.lean` | State-space controller realization `(A_K, B_K, C_K)` (Proposition 8), external-controller handover at $t \ge 2T$ (Assumption 3), and stationary Cesàro expected cost convergence (`stationary_cesaro_cost_tendsto`) |

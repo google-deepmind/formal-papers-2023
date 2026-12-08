@@ -113,4 +113,4 @@ All definitions, lemmas, propositions, theorems, corollaries, and bijective cons
 - `Machine123And321Swap.lean`: Section 4 Lemmas 4.4–4.5, Corollary 4.6 ($\mathrm{swap}$-invariance for $n \ge 5$), and $n = 4$ sharpness witness $3241$.
 - `Machine123And321Enum.lean`: Section 4 Proposition 4.7 ($\mathrm{inc}_{n+1}$ characterization), doubling recursion, Theorem 1.2, and Section 5 Conjecture 5.1 analysis.
 - `MainTheorem.lean`: End-to-end synthesis of Theorem 1.1 (recurrence, Dyck-path count, `PowerSeries.posSqrt` closed form, and Table 2 values) and Theorem 1.2.
-- `Papers/arxiv-2308.09344.lean`: Top-level umbrella re-exporting all modules of `Papers.arxiv_2308_09344`.
+- `Papers/arxiv_2308_09344/`: Top-level umbrella re-exporting all modules of `Papers.arxiv_2308_09344`.

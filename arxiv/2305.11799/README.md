@@ -25,7 +25,7 @@ Sobolev spaces `TauCeti.W1p volume Ω 2`, and variational Neumann eigenvalues
 
 ## Scope & Rigorization Notes
 
-- **Standard Lean axioms only**: Every declaration across `Papers/arxiv_2305_11799.lean` and all
+- **Standard Lean axioms only**: Every declaration across `Papers/arxiv_2305_11799/` and all
   17 leaf modules depends only on `propext`, `Classical.choice`, and `Quot.sound`.
 - **Section 5 boundary perturbation**: In Section 5 (`main.tex:944-1003`), the preprint sketches a
   formal Hadamard-type derivative calculation without proving analytic differentiability of the split
@@ -48,7 +48,7 @@ Sobolev spaces `TauCeti.W1p volume Ω 2`, and variational Neumann eigenvalues
 
 ## Module Overview
 
-- [`Papers/arxiv_2305_11799.lean`](Papers/arxiv_2305_11799/): Root umbrella re-exporting all 17 leaf
+- [`Papers/arxiv_2305_11799/`](Papers/arxiv_2305_11799/): Root umbrella re-exporting all 17 leaf
   modules.
 - [`Defs.lean`](Papers/arxiv_2305_11799/Defs.lean): Planar quantities `mu1`, `mu2`, `mu3`, `planarArea`, `planarPerimeter`,
   `squareOpen`, `unitSquareOpen`, `Conjecture1` (Conjecture 1.1, Laugesen–Siudeja conjecture),

@@ -153,7 +153,7 @@ standard Lean axioms.
 ## Scope
 
 All declarations live inside `namespace Papers.arxiv_2302_11780` (exported via
-`Papers/arxiv_2302_11780.lean`) and are proved under **standard Lean axioms** (`propext`,
+`Papers/arxiv_2302_11780/`) and are proved under **standard Lean axioms** (`propext`,
 `Classical.choice`, `Quot.sound`) with zero external megatheorems and zero open-conjecture
 hypotheses.
 

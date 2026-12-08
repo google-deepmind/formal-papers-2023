@@ -6,7 +6,7 @@
   ([arXiv:2303.14754](https://arxiv.org/abs/2303.14754), staged source dated 2023-03-26,
   `arXiv:2303.14754v1`)
 - **Source**: `main.tex`
-- **Root umbrella**: [`Papers/arxiv_2303_14754.lean`](Papers/arxiv_2303_14754/)
+- **Package modules**: [`Papers/arxiv_2303_14754/`](Papers/arxiv_2303_14754/)
   (`Papers.arxiv_2303_14754`)
 - **Scope & Formalization Notes**: All declarations live strictly inside
   `namespace Papers.arxiv_2303_14754` with zero `sorry`s and standard Lean axioms (`propext`,
@@ -31,7 +31,7 @@
 - **Disclaimer of Warranties**: The original preprint is provided under CC BY 4.0 subject to its
   disclaimer of warranties and limitation of liability (Section 5 of
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2303_14754.lean` and
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2303_14754/` and
   `Papers/arxiv_2303_14754/*.lean`) and this `README.md` are a modified, adapted work generated
   autonomously by AI from the source preprint: informal definitions, examples, propositions, and
   theorems were translated into Lean 4 declarations with machine-checked proofs (and formalization
@@ -91,7 +91,7 @@ DepSigmaExamples (trivial, BishSetFamily.sigma, types, bishSet, const, Ex. 5.5, 
 | [`DepCategory.lean`](Papers/arxiv_2303_14754/DepCategory.lean) | 674 | Section 4 `DepCategory` (Definition 4.1), `dHomTransport`, `TotalDep`, `IsLocallySmallDep`, `IsSmallDep`, `IsLargeDep`, `trivial`/`types`/`bishSet`/`bishSetPlain`/`const`, Theorem 4.6 (`DependentObj`, `toDepCategory`), Example 4.7 (`constDependentObjEquiv`), and `DepCategory.presheaf` / `CatOfElements` ($\mathrm{dHom}(\mathcal{C})$) |
 | [`DepSigma.lean`](Papers/arxiv_2303_14754/DepSigma.lean) | 540 | Section 5 `DepSigmaCategory` (Definition 5.1), Theorem 5.4 (`pr₂Canonical`, `toDepSigmaCategory`), global-element naturality of `pr₂` (`pr₂_comp_globalElement`), and Proposition 5.6 (`fiberLift`, fiber-lift and transport equations) |
 | [`DepSigmaExamples.lean`](Papers/arxiv_2303_14754/DepSigmaExamples.lean) | 479 | Section 3/5 `Type u` & `Topology.BishopSet` `(fam, Σ)`- and `(dep, Σ)`-structures (`BishSetFamily.sigma`, `FamSigmaCategory.types`, `FamSigmaCategory.bishSet`, `DepSigmaCategory.types`, `DepSigmaCategory.bishSet`), `trivial` & `const`, Example 5.5 (`constCanonicalPr₂_eq`), and named witnesses |
-| [`../arxiv_2303_14754.lean`](Papers/arxiv_2303_14754/) | 74 | Pure-import umbrella re-exporting all 6 submodules |
+| [`Papers/arxiv_2303_14754/`](Papers/arxiv_2303_14754/) | 74 | Pure-import umbrella re-exporting all 6 submodules |
 
 All Lean declarations in the table below reside inside `namespace Papers.arxiv_2303_14754`.
 

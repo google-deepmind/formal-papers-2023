@@ -29,7 +29,7 @@ All compiled mathematical definitions, intermediate observations and lemmas, pro
 
 ### Entry Point
 
-- [`../arxiv_2312_01223.lean`](Papers/arxiv_2312_01223/): Umbrella module re-exporting all 17 leaf modules under `Papers.arxiv_2312_01223`.
+- [`Papers/arxiv_2312_01223/`](Papers/arxiv_2312_01223/): Umbrella module re-exporting all 17 leaf modules under `Papers.arxiv_2312_01223`.
 
 ### Sequence and Hypergraph Path Saturation (Sections 1.1, 1.4, 2, 3)
 

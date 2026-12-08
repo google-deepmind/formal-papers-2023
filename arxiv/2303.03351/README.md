@@ -51,7 +51,7 @@ The notes below record minor mathematical discrepancies identified in `manuscrip
 
 ## Formalization Scope & Architecture
 
-All declarations in `Papers/arxiv_2303_03351/` are isolated inside `namespace Papers.arxiv_2303_03351`, exported via `Papers/arxiv_2303_03351.lean`, and proved entirely under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`s and zero external axioms:
+All declarations in `Papers/arxiv_2303_03351/` are isolated inside `namespace Papers.arxiv_2303_03351`, exported via `Papers/arxiv_2303_03351/`, and proved entirely under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorry`s and zero external axioms:
 
 1. **`Papers.arxiv_2303_03351.OptimalControlHJB`** (Section 2, `manuscript.tex:111-242`):
    - Continuous-time infinite-horizon discounted optimal control (`ctsOCPObjective`, `ctsOCPValueFun`, `IsFeedbackLawAt`), Dynamic Programming Principle (`ctsOCPValueFun_dpp`), classical $C^1$ HJB equation (`ctsOCPValueFun_hjb`, `ctsOCPValueFun_hjb_of_isCompact`), viscosity subsolution and supersolution characterizations (`ctsOCPValueFun_isViscositySubsol`, `ctsOCPValueFun_isViscositySupersol`), and smooth feedback verification (`feedbackLaw_optimal_of_smooth_hjb`).

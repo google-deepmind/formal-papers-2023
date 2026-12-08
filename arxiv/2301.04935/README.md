@@ -42,7 +42,7 @@ All declarations live in `namespace Papers.arxiv_2301_04935` and are built on ca
 
 | Module | Paper correspondence | Key declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2301_04935.lean` | Umbrella export | Re-exports all 11 submodules below |
+| `Papers/arxiv_2301_04935/` | Umbrella export | Re-exports all 11 submodules below |
 | `Defs.lean` | Sections 1–4 (`prob:composite`, `eqn:model-sps-prox`, `eqn:prox-sps-update-general`, `assum:lower-bound`, `asum:phi`, `eqn:glob-bounded-grads`) | `HasLowerBound`, `IsPhiAssum`, `IsBoundedSubgradOn`, `fModel`, `psiModel`, `proxSPSNext`, `proxSPSIter`, `proxSPSL2Step`, `shiftedComposite`, Moreau calculus on `TauCeti.erealCompositeObj` / `TauCeti.compositeObj` |
 | `Appendix.lean` | Appendix B (`lem:env-gradient-mapping`, `lem:bound-series`) | `norm_grad_moreauEnv_vs_proxGradMapping` (on `TauCeti.gradMapping`), `sum_inv_succ_le_one_add_log`, `two_mul_sqrt_add_one_sub_two_le_sum_inv_sqrt` |
 | `Model.lean` | Section 4.3 & Appendix B (`lem:sps-model-properties`, `prop:one-sided-model-reg`, `lem:smooth-basic-ineq`, `prop:one-sided-model-reg-appendix`) | `strongConvexOn_toReal_psiModel`, `fModel_self`, `fModel_le_add_weak_convex`, `toReal_psiModel_le_add_weak_convex`, `proxSPSNext_basic_ineq`, `psiModel_proxSPSNext_ge`, `integrable_fModel_of_isWeaklyConvex`, `integral_fModel_le_add_weak_convex`, `fModel_self_sub_fModel_le`, `one_sided_model_reg_properties` |

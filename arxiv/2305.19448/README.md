@@ -33,7 +33,7 @@ lake exe axioms --module Papers.arxiv_2305_19448
 - [`PaperLib/Optimization/NonlinearProgramming/ParametricKKT/Sensitivity.lean`](https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Optimization/NonlinearProgramming/ParametricKKT/Sensitivity.lean): Smoothness and local Lipschitz KKT sensitivity theorem via the Implicit Function Theorem (`exists_kkt_sensitivity_of_licq_ssosc_sc`).
 
 ### Paper Modules (`Papers/arxiv_2305_19448`)
-- [`Papers/arxiv_2305_19448.lean`](Papers/arxiv_2305_19448/): Root umbrella exporting all sixteen paper modules.
+- [`Papers/arxiv_2305_19448/`](Papers/arxiv_2305_19448/): Root umbrella exporting all sixteen paper modules.
 - [`ScenarioTree.lean`](Papers/arxiv_2305_19448/ScenarioTree.lean) (§1–§3): Uncertain discrete-time plant rollout, standard nominal MPC, scenario trees, non-anticipativity constraints, and multi-stage MPC.
 - [`VariableTransformation.lean`](Papers/arxiv_2305_19448/VariableTransformation.lean) (§4.1, §4.3): Optimal equilibrium pairs (`HasSteadyStateSolutions`), shifted dynamics/costs/sets, adaptive-horizon problem family (`adaptiveValue`, `adaptiveFeedback`), nominal equivalent (`nominalEquivalent`), `Fin 2` witness, and leaf-varying equilibrium mismatch counterexample.
 - [`TerminalRadius.lean`](Papers/arxiv_2305_19448/TerminalRadius.lean) (§4.2.1): Closed-loop linearization split, Assumption 2 (`HasStabilizingLQRTerminalLaw`), Lemma 1 Taylor residual bounds, infinite-horizon LQR/DARE, Assumption 3 (`HasSphericalTerminalRegions`), and Lemma 2 terminal radius (`terminalRadius`).

@@ -29,7 +29,7 @@ All sound definitions, lemmas, theorems, corollaries, and Table 1 invariants in 
 
 | Module | Paper Coverage |
 | --- | --- |
-| `Papers/arxiv_2305_07115.lean` | Public umbrella exporting all modules |
+| `Papers/arxiv_2305_07115/` | Public umbrella exporting all modules |
 | `Papers/arxiv_2305_07115/SubdivisionBasics.lean` | Section 1; Section 2, Lemma 2.1 |
 | `Papers/arxiv_2305_07115/SubdivisionEven.lean` | Section 2, Theorems 2.2 & 2.3 (`n = 2m`) |
 | `Papers/arxiv_2305_07115/SubdivisionOdd.lean` | Section 2, Theorems 2.4 & 2.5 (`n = 2m + 1`) |

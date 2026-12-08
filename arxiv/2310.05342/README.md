@@ -52,7 +52,7 @@ Every compiled mathematical definition, lemma, theorem, corollary, and physical 
 
 ## Module Map
 
-Root import: `Papers.arxiv_2310_05342` (`Papers/arxiv_2310_05342.lean`), exporting:
+Root import: `Papers.arxiv_2310_05342` (`Papers/arxiv_2310_05342/`), exporting:
 
 | Module | Contents |
 |:--- |:--- |

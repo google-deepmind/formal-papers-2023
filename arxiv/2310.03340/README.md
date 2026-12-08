@@ -123,7 +123,7 @@ All statements are formulated on canonical shared carriers:
 ## Module Architecture & Source Correspondence
 
 All paper declarations reside in `namespace Papers.arxiv_2310_03340` and are re-exported by
-`Papers/arxiv-2310.03340.lean`:
+`Papers/arxiv_2310_03340/`:
 
 | Module | Paper Scope (`arXiv:2310.03340v1`) | Principal Lean Declarations |
 |:--- |:--- |:--- |

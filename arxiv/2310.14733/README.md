@@ -57,7 +57,7 @@ For each finite subset $\Lambda \subseteq \widehat{G}$ of equivalence classes of
 | Sections 3 & 3.1 (*Self-adjoint operators & actions*) | `Papers/arxiv_2310_14733/SelfAdjointOp.lean`, `Papers/arxiv_2310_14733/TranslationAction.lean` | `BoundedSelfAdjoint`, `vectorState`, `compressHom`, `leftConj`, `rightConj`, `tauCompression`, `leftOpLipENorm`, `rightOpLipENorm`, `biOpLipENorm`, `norm_tauCompression_mulSelfAdjoint_sub_scalarOrderUnitHom_le` |
 | Section 2.2 (Example 5), Section 3 & Section 3.1 | `Papers/arxiv_2310_14733/SpectralTruncation.lean` | `instQuantumMetricSpaceLipschitzAlgebra`, `lipschitzStateSpaceIsometryEquiv`, `ofReal_lipSeminorm_eq_leftOpLipENorm`, `TruncatedAlgebra`, `isLipNorm_truncatedLipSeminorm`, `truncCompressionQuantumMetricHom` (Proposition 9 `\label{lipnorm}`) |
 | Section 4 & Section 3.1 (Remark 10) | `Papers/arxiv_2310_14733/Convergence.lean` | `IsLiftable`, `liftedState`, `liftedState_mono` (Remark 13), `reverseQuantumMetricHom`, `ghDist_truncatedStateSpace_le_integral_dist` (Proposition 14 `\label{estimation}`), `dense_liftableStateSet`, `exists_isLiftable_integral_dist_le` (Proposition 15 `\label{density}`), `tendsto_truncatedStateSpace_toGHSpace` (Theorem 16 `\label{thm}`), `representativeSubmodule_real_le_lipschitzSubalgebra`, `u2Group_convergence_nonvacuity` |
-| Paper umbrella | `Papers/arxiv_2310_14733.lean` | Re-exports all modules of `Papers.arxiv_2310_14733` |
+| Paper umbrella | `Papers/arxiv_2310_14733/` | Re-exports all modules of `Papers.arxiv_2310_14733` |
 
 ## Source Notes
 

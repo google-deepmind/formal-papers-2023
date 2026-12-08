@@ -167,7 +167,7 @@ strictly under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.so
 
 | File | Paper Scope | Key Declarations |
 |:--- |:--- |:--- |
-| [Papers/arxiv_2312_07014.lean](Papers/arxiv_2312_07014/) | Public root module | Re-exports all eight formalization leaves |
+| [Papers/arxiv_2312_07014/](Papers/arxiv_2312_07014/) | Public root module | Re-exports all eight formalization leaves |
 | [FiniteEnsemble.lean](Papers/arxiv_2312_07014/FiniteEnsemble.lean) | Sec. 2, Eqs. `(1)`--`(7)` | `swarmalatorXVel`, `swarmalatorThetaVel`, `IsSwarmalatorSolution`, `lipschitzWith_swarmalatorField`, `orderParamPlus`/`Minus`, `pinOrderX`/`Theta`, `swarmalatorXVel_eq_polar`, `not_forall_pinOrderX_strict_bounds` |
 | [CollectiveStates.lean](Papers/arxiv_2312_07014/CollectiveStates.lean) | Secs. 2--4 collective states & symmetries | `isSwarmalatorSolution_timeRescale`, `finite_antiPhaseWave_witness`, `finite_inPhaseWave_witness`, `finite_mixed_state_witness`, `finite_unpinned_async_witness`, `isSwarmalatorSolution_neg_theta`, `reflection_symmetry_breaking_witness`, `meanVelocity`, `not_stationary_of_abs_lt` |
 | [ContinuumModel.lean](Papers/arxiv_2312_07014/ContinuumModel.lean) | Sec. 3.1, Eqs. `(8)`--`(10)` | `contOrderMeanPlus`/`Minus`, `contOrderParamPlus`/`Minus`, `contXVel`, `contThetaVel`, `contXVel_eq_complex`, `contThetaVel_eq_complex`, `contXVel_eq_polar`, `contThetaVel_eq_polar`, dominated-differentiation lemmas |

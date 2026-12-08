@@ -18,7 +18,7 @@ Every formalizable mathematical definition, protocol construction, correctness s
 
 ## Architecture & Module Map
 
-All declarations live in `namespace Papers.arxiv_2312_16322` and are re-exported from `Papers/arxiv_2312_16322.lean`:
+All declarations live in `namespace Papers.arxiv_2312_16322` under `Papers/arxiv_2312_16322/`:
 
 1. **`Papers/arxiv_2312_16322/Multivariate.lean`**:
    - Definition 1 (`main.tex:118-120`): the Multivariate Quadratic (`MQ`) problem (`MQSystem`, `MQSystem.IsSolution`), bridged to `Cslib.MultivariateQuadraticMap.ofMatrices`.

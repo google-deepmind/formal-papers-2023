@@ -16,7 +16,7 @@ Lean 4 formalization of Davide Basile, *Non-reducible Modal Transition Systems* 
 
 ## Overview & Upstream Reuse
 
-Every compiled definition, general property, figure example, and counterexample in `arXiv:2310.08412` is formalized under `namespace Papers.arxiv_2310_08412` and exported via `Papers/arxiv_2310_08412.lean`:
+Every compiled definition, general property, figure example, and counterexample in `arXiv:2310.08412` is formalized under `namespace Papers.arxiv_2310_08412` and exported via `Papers/arxiv_2310_08412/`:
 
 - **Upstream `Cslib` carriers reused directly**:
   - `Cslib.LTS` (`Cslib.Foundations.Semantics.LTS.Basic`) models the underlying combined, necessary, and optional transition systems (`MTS.toLTS`, `MTS.mustLTS`, `MTS.optLTS`) as well as pointed LTS implementations (`PointedLTS`).
@@ -34,7 +34,7 @@ Every compiled definition, general property, figure example, and counterexample 
 | `Papers/arxiv_2310_08412/CoherenceExamples.lean` | Figures 1, 2, and 4: incompleteness of `⪯ₘ`, strict inclusion `NMTS ⊂ MTS`, exact characterization `J ∈ Impl_n(S) ↔ J ~ I ∨ J ~ I'` for Figure 2's `S`, and incompleteness of `⪯ₙ` on non-NMTS MTSs |
 | `Papers/arxiv_2310_08412/ConsistencyExamples.lean` | Figures 3 and 5: NMTS alone is insufficient for completeness of `⪯ₘ`; Definition 4 alone is insufficient without Definition 3 |
 | `Papers/arxiv_2310_08412/NonTransitivityAndCoinToss.lean` | Figures 6, 7, and 8: separation of `⪯ₘ` and `⪯ₙ`, non-transitivity and unsoundness of `⪯ₙ`, coin toss game non-reducible non-determinism, strict inclusion `CMTS ⊂ NMTS`, and joint non-vacuity witness |
-| `Papers/arxiv_2310_08412.lean` | Root umbrella re-exporting all submodules |
+| `Papers/arxiv_2310_08412/` | Root umbrella re-exporting all submodules |
 
 ## Correspondence with `arXiv:2310.08412`
 

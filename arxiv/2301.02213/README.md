@@ -29,7 +29,7 @@ All definitions, lemmas, propositions, theorems, and corollaries in `arXiv:2301.
 
 ## Module Structure
 
-- `Papers/arxiv-2301.02213.lean`: Root aggregator exporting all modules in the formalization.
+- `Papers/arxiv_2301_02213/`: Root aggregator exporting all modules in the formalization.
 - `Papers/arxiv-2301.02213/Defs.lean`: Bounded cyclic involutive unital $d\ell$-magmas, weakening relation algebras $\mathbf{wk}(X, \le)$, representations, and first-order signature `wkRALang` (`main.tex:110-161`).
 - `Papers/arxiv-2301.02213/RepresentationGame.lean`, `GameCompleteness.lean`, `GameUltraproduct.lean`: Networks, representation games $\Gamma_n(\mathcal{A})$ and $\Gamma_\omega(\mathcal{A})$, countable completeness, ultraproduct lift, and Proposition 1 (`prop:repgame`, `isSubdirectWeakeningRep_iff_existsWinsRepGame_omega`).
 - `Papers/arxiv-2301.02213/GameFormulas.lean`: Term networks, game sentences $\sigma_n$, Proposition 2 (`prop:fmlasgame`, `realize_repSentence_iff`), and Corollary 1 (`cor:fmlasgame`, `isSubdirectWeakeningRep_iff_forall_repSentenceComputable`).

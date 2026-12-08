@@ -90,7 +90,7 @@ Submodular Minimization via DC Programming"*, `arXiv:2305.11046v2` (ICML 2023, P
 
 ## Module Structure
 
-All paper-specific declarations reside in `namespace Papers.arxiv_2305_11046` and are exported via `Papers/arxiv_2305_11046.lean`:
+All paper-specific declarations reside in `namespace Papers.arxiv_2305_11046` under `Papers/arxiv_2305_11046/`:
 
 - **`Papers/arxiv_2305_11046/Defs.lean`** — Section 2 (`preliminaries.tex`):
   - Discrete `ε`-local minima (`IsEpsLocalMin`) and `ε`-strong local minima (`IsEpsStrongLocalMin`) on `Finset E → ℝ`.

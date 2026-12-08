@@ -28,7 +28,7 @@ Target source: Santiago Laplagne, *"Sum of squares decomposition of positive pol
 - **Copyright Notice**: Copyright © 2023–2024 Santiago Laplagne (retained under the source license; no explicit verbatim copyright notice appears in the compiled preprint source).
 - **License**: Creative Commons Attribution 4.0 International (CC BY 4.0) — deed: https://creativecommons.org/licenses/by/4.0/, legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 - **Disclaimer of Warranties**: The source work and this adaptation are provided as-is without warranties of any kind (see Section 5 of CC BY 4.0).
-- **Modification / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2312_16801.lean`, `Papers/arxiv_2312_16801/*.lean`) and documentation (`README.md`) are an AI-generated adaptation and formal verification derived from the compiled LaTeX preprint `arXiv:2312.16801v1`.
+- **Modification / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2312_16801/`, `Papers/arxiv_2312_16801/*.lean`) and documentation (`README.md`) are an AI-generated adaptation and formal verification derived from the compiled LaTeX preprint `arXiv:2312.16801v1`.
 - **Non-Endorsement Notice**: No endorsement by the original author or publisher of this formalization or adaptation is implied.
 
 ## Verification Scope

@@ -20,7 +20,7 @@ lemmas, theorems, and corollaries of *On relaxations of the max $k$-cut problem 
 - **Disclaimer of Warranties**: The original work is provided on an "as-is" basis, without
   warranties or conditions of any kind, as set forth in Section 5 of CC BY 4.0
   (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2308_01361.lean` and
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2308_01361/` and
   `Papers/arxiv_2308_01361/*.lean`) and companion markdown files (`README.md`)
   constitute an AI-generated formalization adapted from the source preprint by translating its
   mathematical definitions, statements, and proofs into Lean 4. No endorsement by, or affiliation
@@ -32,7 +32,7 @@ lemmas, theorems, and corollaries of *On relaxations of the max $k$-cut problem 
   Sections 1–3 of `arXiv:2308.01361v1` is formalized on canonical `Mathlib` carriers
   (`SimpleGraph V`, `Sym2 V`, `Finset V`, `Matrix V V ℝ`, and `Matrix.PosSemidef`) inside
   `namespace Papers.«arxiv_2308_01361».SimpleGraph.MaxKCut`, exported via
-  [`Papers/arxiv_2308_01361.lean`](Papers/arxiv_2308_01361/).
+  [`Papers/arxiv_2308_01361/`](Papers/arxiv_2308_01361/).
   Section 4 (*Computational Experiments*, lines 937–1043) reports empirical solver benchmarks using
   Gurobi 10.0.0 and MOSEK 10.0.27 on 97 test instances and contains no formal mathematical
   statements.

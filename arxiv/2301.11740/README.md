@@ -36,7 +36,7 @@ Lean 4 formalization of Samuele Maschio, *Implicative models of intuitionistic s
 
 ### Paper Modules (`Papers/arxiv-2301.11740`)
 
-- [`Papers/arxiv-2301.11740.lean`](Papers/arxiv_2301_11740/) — root umbrella module re-exporting all 12 paper modules below.
+- [`Papers/arxiv_2301_11740/`](Papers/arxiv_2301_11740/) — root umbrella module re-exporting all 12 paper modules below.
 - [`IZF.lean`](Papers/arxiv_2301_11740/IZF.lean) — $\mathcal{L}_\in$ formula shorthands and axioms/schemata of $\mathbf{IZF}$ and $\mathbf{ZF}$ (`IZFAxiom`, `izfTheory`, `dneSentence`).
 - [`Hierarchy.lean`](Papers/arxiv_2301_11740/Hierarchy.lean) — cumulative hierarchy `wStage`, `u`-small universe `WSet A κ` ($\mathbf{W}$), domains/values (`dom`, `val`, `mkW`), and simultaneous rank-recursive truth values `memVal`, `subsetVal`, and `eqVal`.
 - [`Semantics.lean`](Papers/arxiv_2301_11740/Semantics.lean) — positive formulas `IntFormula`, interpretation `IntFormula.eval`, validity `ValidInW`/`SentenceValidInW`, Heyting/realizability characterizations (`validInW_ofFrame_iff`, `validInW_ofCombinatoryAlgebra_iff`), **Lemma 4.1**, **Lemma 4.2**, and the Section 4.1 counterexample (`not_unswappedSigmaTerm_le_eqVal_symm`).

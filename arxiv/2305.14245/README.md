@@ -29,7 +29,7 @@ See [Formalization Notes](#formalization-notes) for three repairable statement d
 
 ## Module Overview
 
-- **[`Papers/arxiv_2305_14245.lean`](Papers/arxiv_2305_14245/)**: Top-level module re-exporting all submodules for `arXiv:2305.14245v2`.
+- **[`Papers/arxiv_2305_14245/`](Papers/arxiv_2305_14245/)**: Top-level module re-exporting all submodules for `arXiv:2305.14245v2`.
 - **[`Papers/arxiv_2305_14245/Defs.lean`](Papers/arxiv_2305_14245/Defs.lean)**: Core definitions of resetting rates, stationary density, quenched and ensemble moment generating functions, moments, variance, standard deviation, and asymptotic rate formulas.
 - **[`Papers/arxiv_2305_14245/StationaryAndMGF.lean`](Papers/arxiv_2305_14245/StationaryAndMGF.lean)**: Stationary Fokker–Planck equations, normalization, boundary currents, jump balance, Appendix B linear system, $C^1$ spatial MGF $\phi_+(s \mid x_0)$, and spatial MFPT $\tau_+^{(1)}(x_0)$.
 - **[`Papers/arxiv_2305_14245/BackwardEquation.lean`](Papers/arxiv_2305_14245/BackwardEquation.lean)**: Mirror symmetry, negative-region spatial MGF $\phi_-(s \mid x_0)$, Chapman–Kolmogorov backward-equation derivation (Appendix A), time-homogeneous reduction, survival probability and FPT density backward equations, FTC normalization, and Laplace ODE derivation.

@@ -38,7 +38,7 @@ Reusable paper-independent simple graph theory is formalized under `PaperLib/Com
 
 ## Paper Module & Theorem Map (`Papers/arxiv_2303_03762/`)
 
-Root entry module: [`Papers/arxiv_2303_03762.lean`](Papers/arxiv_2303_03762/) (`Papers.arxiv_2303_03762`).
+Root entry module: [`Papers/arxiv_2303_03762/`](Papers/arxiv_2303_03762/) (`Papers.arxiv_2303_03762`).
 
 | Module | Source correspondence | Key declarations (`Papers.arxiv_2303_03762.*`) |
 |:--- |:--- |:--- |

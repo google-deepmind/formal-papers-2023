@@ -27,7 +27,7 @@ The empirical compression experiments in Section 4 (evaluating LLaMA-7B on `text
 
 ## Module Map
 
-- `Papers/arxiv-2306.04050.lean`: top-level umbrella importing all paper modules.
+- `Papers/arxiv_2306_04050/`: top-level umbrella importing all paper modules.
 - `Papers/arxiv-2306.04050/Tokenizer.lean`: sequential variable-length tokenizers, hitting times, restricted injectivity, cylinder equivalence, prefix-free dictionary construction, and `boolThreeTokenizer`.
 - `Papers/arxiv-2306.04050/RankCoding.lean`: descending probability ranking permutation, rank-tail bounds, entropy invariance, sequential rank encoder/decoder, and lossless reconstruction.
 - `Papers/arxiv-2306.04050/EntropyBounds.lean`: full-measure convergence events, $H(\mathbf{S}) = H(\mathbf{X}) / \mathbb{E}[B]$, and asymptotic cross-entropy upper bounds for causal and finite-memory predictors.

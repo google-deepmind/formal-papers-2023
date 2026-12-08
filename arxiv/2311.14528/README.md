@@ -32,7 +32,7 @@ None.
 
 ## Module Map
 
-- `Papers/arxiv-2311.14528.lean`: Root export module importing all submodules below.
+- `Papers/arxiv_2311_14528/`: Root export module importing all submodules below.
 - `Papers/arxiv-2311.14528/Defs.lean`: Rescaled kernel, nonlocal convolution, standing/regular hypotheses, weak solution predicate, characteristics, truncated variation, and Lemma 3.1.
 - `Papers/arxiv-2311.14528/KernelBounds.lean`: Kernel `L¹`/`L^∞` bounds, measurable representative, and expanding-pullback estimates.
 - `Papers/arxiv-2311.14528/SmoothTruncKernel.lean`: Smooth truncation helpers and kernel integration-by-parts identities.

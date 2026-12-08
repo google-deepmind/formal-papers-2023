@@ -58,7 +58,7 @@ This section records a minor hypothesis discrepancy identified during the Lean 4
   - Multiplicative `(m, n)`-derivation condition `IsMulMNDerivation` and `IsMulMNDerivation.map_zero` ($D(0) = 0$).
   - Lemmas 4.2–4.7 (`lem4_2_left`, `lem4_2_right`, `lem4_2`, `lem4_3`, `lem4_4`, `lem4_5`, `lem4_6_left`, `lem4_6_right`, `lem4_6`, `lem4_7`).
   - Theorem 4.1 (`der3`, `der3_of_pos`) and non-unital non-vacuity witness `der3_nonvacuous_evenThreeInt` on $\mathrm{Tri}(2\mathbb{Z}, \mathbb{Z}, 3\mathbb{Z})$.
-- **`Papers/arxiv_2301_08093.lean`** — Top-level umbrella module re-exporting all four sections.
+- **`Papers/arxiv_2301_08093/`** — Top-level umbrella module re-exporting all four sections.
 
 ## Scope
 

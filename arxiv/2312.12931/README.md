@@ -50,7 +50,7 @@ complexified spherical harmonics* (`arXiv:2312.12931v2`, 2023), compiled from
 
 ## Module Map
 
-- `Papers/arxiv_2312_12931.lean`: Umbrella export importing all 25 formalization modules.
+- `Papers/arxiv_2312_12931/`: Umbrella export importing all 25 formalization modules.
 - **Geometry & Function Spaces on $\Omega$**
   - `OmegaGeometry.lean`: Domain $\Omega$, affine/inverted charts, and involutions $\mathcal{S}, \mathcal{F}$.
   - `OmegaExhaustion.lean`: Diagonals $\mathrm{L}_{\widehat{\mathbb{C}}}, \mathrm{L}_{\mathbb{D}}$ and four-type compact exhaustion of $\Omega$.

@@ -109,7 +109,7 @@ declarations live inside `namespace Papers.arxiv_2310_09591`.
 
 ## Module Architecture
 
-Exported via `Papers/arxiv-2310.09591.lean`:
+Exported via `Papers/arxiv_2310_09591/`:
 
 1. `Papers/arxiv-2310.09591/LaurentFactorization.lean` — Reciprocal UFD prime-factorization
    splitting in `LaurentPolynomial K` (`K[T; T⁻¹]`), $2 \times 2$ twisted Laurent matrices

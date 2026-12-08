@@ -33,7 +33,7 @@ All results in `Papers.arxiv_2309_03123` (along with the supporting reusable the
 
 ## Module Structure
 
-- [`Papers/arxiv_2309_03123.lean`](Papers/arxiv_2309_03123/) — root export umbrella importing all five modules.
+- [`Papers/arxiv_2309_03123/`](Papers/arxiv_2309_03123/) — root export umbrella importing all five modules.
 - [`CoversAndNerves.lean`](Papers/arxiv_2309_03123/CoversAndNerves.lean) — Nerve Lemma (`nerve_lemma`, with paracompact Hausdorff counterexample `FinitePseudocircle`), covers and nerves $N_P$, $N_{\mathscr{P}}$, $N_A$, the induced simplicial map $f^s : N_{\mathscr{P}} \to N_A$, and $|N_A| \simeq_t S^{n-2}$.
 - [`SubspaceArrangement.lean`](Papers/arxiv_2309_03123/SubspaceArrangement.lean) — Zero-sum utility space $W$, ambient profile utility space $V = W^N$, open cones $K_{ij}^\sigma$, open manifold $M$, simplicial equality $N_M = N_{\mathscr{P}}$, and subspace arrangement complement $M = V \setminus \bigcup_{\lambda \in \Lambda} R^\lambda$.
 - [`ArrangementCohomology.lean`](Papers/arxiv_2309_03123/ArrangementCohomology.lean) — Edge-coloring subgraphs $\Gamma_k$, cyclomatic-number dimension identity and bound for non-constant colorings, homotopy equivalence $V \setminus R' \simeq_h (S^{n-2})^N$, codimension avoidance homology isomorphism, and integral cohomology groups $H^k(|N_M|; \mathbb{Z})$ ($0 < k \le n - 2$).

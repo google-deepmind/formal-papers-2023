@@ -16,7 +16,7 @@ Ognyan Kounchev.
   https://creativecommons.org/licenses/by/4.0/legalcode
 - **Disclaimer of Warranties**: The original preprint is licensed without warranties of any kind, as
   set forth in Section 5 of CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2301_13159.lean` and
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2301_13159/` and
   `Papers/arxiv_2301_13159/*.lean`) and companion documentation (`README.md`)
   constitute an AI-generated formalization adapted from `arXiv:2301.13159v1`, translating and
   formalizing its mathematical definitions, propositions, theorems, and proofs in Lean 4 (including
@@ -46,7 +46,7 @@ Ognyan Kounchev.
 | Section 3 (Eq. (9), Proposition 3) & Section 4 (Fig. 5) | `Papers/arxiv_2301_13159/EigenvalueOrdering.lean` | Golub–Van Loan Weyl bounds on ascending eigenvalues, Proposition 3 monotonicity of $\lambda_j^{(k)}$ on $0 \le k \le \lfloor T / 2 \rfloor$ for $\omega \ge 0$ and antitone symmetry on the second half-period, exact $d$-regular shift formula, and Proof 4 of Proposition 3 proof-display counterexamples plus universal refutation. |
 | Section 4.1 (Eq. (12)) | `Papers/arxiv_2301_13159/EigenvectorApproximation.lean` | Least-squares projection error $\min_{\{\alpha_t\}} \lVert v - \sum_{t=1}^T \alpha_t V^t \rVert$ onto $\ker \mathcal{L}^0$, exact vanishing on regular graphs, positive uncoupled spectral gap coercivity, and quantitative upper and lower eigenvector approximation bounds. |
 | Section 4.1 | `Papers/arxiv_2301_13159/PerturbationBounds.lean` | Explicit $O(\omega)$ operator-norm perturbation bounds for constant block Jacobi and general time-varying ordinal couplings, $\varepsilon$-$\omega$ and $\omega \to 0^+$ convergence, and non-regular connected intended-domain witness on `SimpleGraph.pathGraph 3`. |
-| Paper umbrella | `Papers/arxiv_2301_13159.lean` | Public umbrella module re-exporting all seven modules with end-to-end documentation and source correspondence. |
+| Paper umbrella | `Papers/arxiv_2301_13159/` | Public umbrella module re-exporting all seven modules with end-to-end documentation and source correspondence. |
 
 ## Formalization Notes
 

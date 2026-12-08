@@ -54,7 +54,7 @@ The following five discrepancies appear in the intermediate derivation equations
 
 ## Module Map
 
-- **`Papers/arxiv_2303_04321.lean`**: Root module re-exporting all eight submodules.
+- **`Papers/arxiv_2303_04321/`**: Root module re-exporting all eight submodules.
 - **`Papers/arxiv_2303_04321/ReceiverModel.lean`** (Section II & Section III, eqs. `(1)–(8)`, `(12)–(13)`):
   - `rawCDSignal`, `rawEDSignal`, `normCDSignal`, `normEDSignal`, `normCDSignal_eq`, `normEDSignal_eq`: RF power-splitting baseband equations, phase alignment, and linear scaling.
   - `combinedCDSignal`, `combinedEDSignal`, `hasLaw_sum_mul_gaussianReal`, `hasLaw_phaseShift_complexGaussian1D`, `hasLaw_sum_mul_complexGaussian1D`, `hasLaw_cdBranchNoise_eq`, `hasLaw_edBranchNoise_eq`: Linearly combined CD and ED branch signals and exact Gaussian law equivalence for independent branch conversion and rectifier noises.

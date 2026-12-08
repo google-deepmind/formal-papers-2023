@@ -20,7 +20,7 @@ Lean 4 formalization of Zhou Mai, *Dual of the Hopf Algebra Consisting of the Ad
 ## Scope & Verification Summary
 
 - **Axiom profile**: Every declaration across all 28 modules in `Papers/arxiv_2309_05009/` and the
-  export barrel [`Papers/arxiv_2309_05009.lean`](Papers/arxiv_2309_05009/) is proved with zero
+  export barrel [`Papers/arxiv_2309_05009/`](Papers/arxiv_2309_05009/) is proved with zero
   `sorry`s strictly under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`),
   with **zero megatheorems**, **zero conjecture axioms**, and **zero preprint axioms**.
 - **Full paper coverage (Sections 2–4)**: Every compiled definition, construction, lemma,
@@ -45,7 +45,7 @@ Lean 4 formalization of Zhou Mai, *Dual of the Hopf Algebra Consisting of the Ad
 
 ## Module Map
 
-Root barrel: [`Papers/arxiv_2309_05009.lean`](Papers/arxiv_2309_05009/) (exports all 28 modules below).
+Root barrel: [`Papers/arxiv_2309_05009/`](Papers/arxiv_2309_05009/) (exports all 28 modules below).
 
 ### Section 2.1 — Adjacency Matrices, Orbits, Submatrices, and Connectivity
 | Module | Contents & Key Declarations |

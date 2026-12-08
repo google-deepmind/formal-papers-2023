@@ -123,7 +123,7 @@ Theorem 1.1 (Rynne 1998) and Remark 1.4 summarize prior results from the literat
 | §2.3 (Theorem 2.6) | [`ComplexApprox.lean`](Papers/arxiv_2309_13338/ComplexApprox.lean) | `complexUnitSquare`, `complexSquareMeasure`, `gaussianRatSet`, `complexLiminfApproxSet`, `eventuallyComplexLiminfApproxSet`, `dimH_complexLiminfApproxSet_eq`, `dimH_eventuallyComplexLiminfApproxSet_eq` |
 | §2.4 (Theorem 2.7) | [`MissingDigitsApprox.lean`](Papers/arxiv_2309_13338/MissingDigitsApprox.lean) | `missingDigitIFS`, `satisfiesOSC_missingDigitIFS`, `missingDigitSet`, `missingDigitMeasure`, `missingDigitRatSet`, `dimH_missingDigitLiminfApproxSet_eq`, `dimH_image_missingDigitLiminfApproxSet_eq` |
 | Counterexamples for formalization notes | [`Errata.lean`](Papers/arxiv_2309_13338/Errata.lean) | `erratum_*` counterexamples (see `## Formalization Notes`) |
-| Root re-export umbrella | [`../arxiv_2309_13338.lean`](Papers/arxiv_2309_13338/) | Re-exports all 10 submodules above |
+| Root re-export umbrella | [`Papers/arxiv_2309_13338/`](Papers/arxiv_2309_13338/) | Re-exports all 10 submodules above |
 
 ## Reused Carriers and Upstream Foundations
 

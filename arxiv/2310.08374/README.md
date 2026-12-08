@@ -23,7 +23,7 @@ All theorems are proved under **standard Lean axioms** (`propext`, `Classical.ch
 
 ## Module Map (`Papers/arxiv_2310_08374/`)
 
-Public umbrella: `Papers/arxiv_2310_08374.lean` (namespace `Papers.arxiv_2310_08374`).
+Public umbrella: `Papers/arxiv_2310_08374/` (namespace `Papers.arxiv_2310_08374`).
 
 | Module | Paper Section | Contents |
 |---|---|---|

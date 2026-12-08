@@ -5,7 +5,7 @@
 - **Authors:** Vedran Krčadinac, Mario Osvin Pavčević, and Kristijan Tabak
 - **Title:** *Three-dimensional Hadamard matrices of Paley type*
 - **Source:** `arXiv:2305.12415v2` (dated September 12, 2023; arXiv metadata updated September 30, 2025); published in *Finite Fields and Their Applications* **92** (2023), 102306, DOI `10.1016/j.ffa.2023.102306` (`main.tex`)
-- **Entrypoint:** `Papers.arxiv_2305_12415` (`Papers/arxiv_2305_12415.lean`)
+- **Entrypoint:** `Papers.arxiv_2305_12415` (`Papers/arxiv_2305_12415/`)
 
 ## Formalization Notes
 

@@ -62,7 +62,7 @@ Restricting $\alpha$ in Theorem 4.1 from $\alpha : X \to (0, 1]$ to $\alpha : X 
 
 ## Overview
 
-This directory and umbrella module `Papers/arxiv_2303_16713.lean` contain a complete, `sorry`-free Lean 4 formalization of `arXiv:2303.16713v1` on canonical metric measure space and variable-exponent Hölder carriers, with all paper declarations scoped inside `namespace Papers.arxiv_2303_16713`:
+This directory and umbrella module `Papers/arxiv_2303_16713/` contain a complete, `sorry`-free Lean 4 formalization of `arXiv:2303.16713v1` on canonical metric measure space and variable-exponent Hölder carriers, with all paper declarations scoped inside `namespace Papers.arxiv_2303_16713`:
 
 - **Shared `PaperLib` Foundations:**
   - `PaperLib/Analysis/Holder/VariableExponent.lean` (`TauCeti.VariableHolderSpace`, `TauCeti.MemVarHolder`, `TauCeti.varHolderSeminorm`, constant-exponent linear isometry `TauCeti.VariableHolderSpace.constLIE` with `TauCeti.HolderSpace`, scale inclusion `ofExponentLeCLM`, multiplicative seminorm interpolation `varHolderSeminorm_le_interpolate`, and uniform-gap sequential convergence `tendsto_ofExponentLeCLM`).

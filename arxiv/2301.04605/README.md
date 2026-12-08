@@ -25,7 +25,7 @@ and sufficient condition $2r \le d$ as detailed in [Formalization Notes](#formal
 ## Module Structure
 
 ### Root Umbrella
-* [Papers/arxiv_2301_04605.lean](Papers/arxiv_2301_04605/) — Re-exports all paper modules under
+* [Papers/arxiv_2301_04605/](Papers/arxiv_2301_04605/) — Re-exports all paper modules under
   `Papers.arxiv_2301_04605`.
 
 ### Reusable Library Extensions (`PaperLib/`)

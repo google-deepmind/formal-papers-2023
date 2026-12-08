@@ -100,7 +100,7 @@ This note records mathematical discrepancies found in the compiled LaTeX source 
 
 | Module | Contents |
 |---|---|
-| `Papers/arxiv_2311_05874.lean` | Top-level umbrella importing all modules below |
+| `Papers/arxiv_2311_05874/` | Top-level umbrella importing all modules below |
 | `Papers/arxiv_2311_05874/ModelAndRisk.lean` | Database pair model, null/alternative/mixture measures, risks, Definition 1 (weak/strong admissibility), TV and second-moment lower bounds |
 | `Papers/arxiv_2311_05874/PoissonSecondMoment.lean` | Spectral sums (`eigPowSum`, `spectralRatioSum`), Poisson cycle-product expectation, Lemma 4 |
 | `Papers/arxiv_2311_05874/KernelSpectrum.lean` | Hilbert–Schmidt likelihood kernel operator, self-adjoint spectral decomposition, Lemma 2, orthogonal-complement resolvent traces |

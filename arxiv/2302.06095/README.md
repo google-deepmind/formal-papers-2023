@@ -25,7 +25,7 @@ This repository entry formalizes all mathematical calculations, tensor identitie
 
 ## Module Map
 
-Root import module: `Papers/arxiv-2302.06095.lean` (`Papers.arxiv_2302_06095`).
+Package modules: `Papers/arxiv_2302_06095/` (`Papers.arxiv_2302_06095`).
 
 | Module (`Papers/arxiv-2302.06095/...`) | Paper Section / Appendix | Contents |
 | :--- | :--- | :--- |

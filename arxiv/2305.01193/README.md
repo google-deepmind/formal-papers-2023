@@ -18,7 +18,7 @@
 
 ## Module Summary
 
-- **Root umbrella**: `Papers/arxiv_2305_01193.lean` (`Papers.arxiv_2305_01193`)
+- **Package modules**: `Papers/arxiv_2305_01193/` (`Papers.arxiv_2305_01193`)
 - **`PaperLib` prerequisites authored/extended**:
   - `PaperLib.Combinatorics.Hypergraph.Linear`
   - `PaperLib.Combinatorics.ExtremalGraphTheory.InducedMatching`
@@ -105,6 +105,6 @@ axioms satisfying all remaining hypotheses, and (4) sharp repaired theorem(s).
 | `Papers/arxiv_2305_01193/FirstProof.lean` | 934 |
 | `Papers/arxiv_2305_01193/SecondProof.lean` | 901 |
 | `Papers/arxiv_2305_01193/Recalls.lean` | 233 |
-| `Papers/arxiv_2305_01193.lean` | 120 |
+| `Papers/arxiv_2305_01193/` | 120 |
 | **Total (`Papers/arxiv_2305_01193*`)** | **4,432** |
 | **Total including `PaperLib` modules** | **7,165** |

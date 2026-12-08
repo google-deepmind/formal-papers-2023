@@ -61,7 +61,7 @@ The notes below record five mathematical statement and boundary-condition discre
 - **Source**: https://arxiv.org/abs/2312.00011 (`arXiv:2312.00011v2`); published in *American Journal of Computational Mathematics*, 2023, Vol. 13, No. 4, pp. 476–504, DOI https://doi.org/10.4236/ajcm.2023.134026
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), https://creativecommons.org/licenses/by/4.0/ (full legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The original work is licensed without warranties of any kind, as set forth in Section 5 of the Creative Commons Attribution 4.0 International Public License (https://creativecommons.org/licenses/by/4.0/legalcode).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv-2312.00011.lean` and `Papers/arxiv-2312.00011/*.lean`) and accompanying documentation (`README.md`) are an AI-generated Lean 4 formalization adapted from `arXiv:2312.00011v2`, translating and formalizing its mathematical definitions, theorem statements, and proofs in Lean 4. No endorsement by or affiliation with the original author or copyright holder is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2312_00011/` and `Papers/arxiv-2312.00011/*.lean`) and accompanying documentation (`README.md`) are an AI-generated Lean 4 formalization adapted from `arXiv:2312.00011v2`, translating and formalizing its mathematical definitions, theorem statements, and proofs in Lean 4. No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Scope
 
@@ -86,7 +86,7 @@ The formalization states its definitions and theorems directly on shared upstrea
 
 ## Module Structure
 
-- [`Papers/arxiv-2312.00011.lean`](Papers/arxiv_2312_00011/) — Umbrella module re-exporting all nine leaf modules.
+- [`Papers/arxiv_2312_00011/`](Papers/arxiv_2312_00011/) — Umbrella module re-exporting all nine leaf modules.
 - [`EulerArctan.lean`](Papers/arxiv_2312_00011/EulerArctan.lean) — Double-factorial identities, Wallis–Gautschi bounds, Euler's arctangent series and parametric majorants (Lemma 1, Eqs. `(19)`–`(22)`), integer-indexed remainder bounds via `Int.doubleFactorial`, and the arcsine–arctangent series (Eq. `(42)`).
 - [`BivariateNormalBase.lean`](Papers/arxiv_2312_00011/BivariateNormalBase.lean) — Bivariate standard normal law, CDF $\Phi_\varrho^2(x, y)$, PDF $\varphi_\varrho^2(x, y)$, upper tail $L(x, y, \varrho)$, correlation–slope bijection $r = \varrho / \sqrt{1 - \varrho^2}$, auxiliary correlation/slope parameters, extended Owen's $T$, conditioning, symmetry, and mixed partial derivatives (Section 1 Eqs. `(1)`–`(6)`, Section 2 Eqs. `(12)`–`(17)`).
 - [`BivariateNormal.lean`](Papers/arxiv_2312_00011/BivariateNormal.lean) — Owen's $T$ representation of $\Phi_\varrho^2(h, 0)$, Sheppard's quadrant probability, reciprocal-slope and dual-correlation equations, Plackett's PDE and correlation-integral representations, and two-term reductions of $\Phi_\varrho^2(x, y)$ (Section 1 Eq. `(4)`, Section 2 Eqs. `(10)`–`(17)`).

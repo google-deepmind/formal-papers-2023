@@ -34,7 +34,7 @@ The main theoretical results of `main.tex` (`arXiv:2303.10072v1`), namely Theore
 
 | File | Source Correspondence | Key Declarations |
 | :--- | :--- | :--- |
-| [`../arxiv_2303_10072.lean`](Papers/arxiv_2303_10072/) | Root entry point | Re-exports all submodules |
+| [`Papers/arxiv_2303_10072/`](Papers/arxiv_2303_10072/) | Root entry point | Re-exports all submodules |
 | [`Defs.lean`](Papers/arxiv_2303_10072/Defs.lean) | Sections 2–3, Eqs. (2.1)–(3.3), Definitions 2.1, 2.4, and 3.1 | `meshSet`, `meshPoint`, `fwdDiff`, `fwdDiff2`, `fwdDiff3`, `discreteExp`, `IsNCycle`, `cycleProd`, `cycleSum`, `maxCycleSum`, `hyersUlamConst0`, `discreteHillOp`, `IsFirstOrderHomHUSConst`, `IsFirstOrderNonhomHUSConst`, `IsDiscreteHillHomHUSConst`, `IsDiscreteHillNonhomHUSConst` |
 | [`FirstOrderHom.lean`](Papers/arxiv_2303_10072/FirstOrderHom.lean) | Section 2, Theorem 2.3 | `discreteExp_period`, `abs_discreteExp_prefix`, `hyersUlamConst0_pos`, `firstOrderHom_hus_const`, `firstOrderHom_hus`, `firstOrderHom_hus_min_const`, `firstOrderHom_not_hus_of_abs_cycleProd_eq_one`, `firstOrderHom_hus_nonvacuous` |
 | [`FirstOrder.lean`](Papers/arxiv_2303_10072/FirstOrder.lean) | Section 2, Theorems 2.3 and 2.5 | `firstOrderNonhom_hus_const`, `firstOrderNonhom_hus`, `firstOrderNonhom_hus_min_const`, `firstOrderNonhom_not_hus_of_abs_cycleProd_eq_one`, `firstOrderNonhom_hus_nonvacuous` |

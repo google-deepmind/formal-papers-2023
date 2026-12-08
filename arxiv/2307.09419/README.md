@@ -72,7 +72,7 @@ All definitions, lemmas, propositions, convergence theorems, analytical benchmar
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv-2307.09419.lean` | Umbrella module exporting the formalization |
+| `Papers/arxiv_2307_09419/` | Umbrella module exporting the formalization |
 | `Papers/arxiv-2307.09419/Defs.lean` | Eqs. (1)–(4), mesh partitions and families, Chebyshev–Lobatto nodes, discrete third-kind Chebyshev orthogonality, and exact degree-$< \nu$ polynomial reproduction |
 | `Papers/arxiv-2307.09419/LogIntegrals.lean` | Eqs. (6)–(16), polynomial antiderivative of $W_r$, closed forms for $Q_r(\eta)$ and $I_0, \dots, I_3$, and the five-term recurrence for $I_r(\eta)$ |
 | `Papers/arxiv-2307.09419/LobattoMoments.lean` | Lemma 3.1 (Eqs. (27)–(28)), nonuniform weakly singular logarithmic discrete Grönwall inequality, and Lemma 3.2 (Eq. (29)) universal and scoped weighted Chebyshev–Lobatto moments |

@@ -45,7 +45,7 @@ formally shown not to hold as stated via counterexample and proved in amended fo
 
 ## Module Map
 
-* `Papers/arxiv-2312.03261.lean`: Umbrella re-exporting all 12 submodules.
+* `Papers/arxiv_2312_03261/`: Umbrella re-exporting all 12 submodules.
 * `Papers/arxiv-2312.03261/ContourAndGamma.lean`: Stirling vertical-strip estimates for $\Gamma$,
   Phragmén–Lindelöf decay of `completedRiemannZeta`, and Mellin–Barnes contour shift lemmas.
 * `Papers/arxiv-2312.03261/IncompleteGamma/Basic.lean`: Complex and logarithmic-sheet upper

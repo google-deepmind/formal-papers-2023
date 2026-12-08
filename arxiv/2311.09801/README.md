@@ -186,7 +186,7 @@ formally verified disproofs (proved solely under standard Lean axioms) and adjus
 ## Module Structure
 
 All declarations live strictly in `namespace Papers.arxiv_2311_09801` and are re-exported by
-`Papers/arxiv_2311_09801.lean`:
+`Papers/arxiv_2311_09801/`:
 
 | Module | Paper Section | Contents |
 |:--- |:--- |:--- |

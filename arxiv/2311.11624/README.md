@@ -16,7 +16,7 @@ Formalization in Lean 4 (`v4.36.0`, `module` system) of Vladislav Zemlyanoy, *Fi
 
 ## Module Map
 
-Root import: [Papers/arxiv_2311_11624.lean](Papers/arxiv_2311_11624/) (`Papers.arxiv_2311_11624`).
+Root import: [Papers/arxiv_2311_11624/](Papers/arxiv_2311_11624/) (`Papers.arxiv_2311_11624`).
 
 ### Paper Formalization Modules (`Papers/arxiv_2311_11624/`)
 

@@ -32,7 +32,7 @@ standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
 ## Module Structure
 
-- [`Papers/arxiv_2304_03395.lean`](Papers/arxiv_2304_03395/): top-level umbrella module
+- [`Papers/arxiv_2304_03395/`](Papers/arxiv_2304_03395/): top-level umbrella module
   re-exporting all three paper modules.
 - [`Papers/arxiv_2304_03395/IntroAndBetaTwoNat.lean`](Papers/arxiv_2304_03395/IntroAndBetaTwoNat.lean):
   - *Section 1 (`main.tex`, lines 62–131)*: rational-function product and quotient forms of

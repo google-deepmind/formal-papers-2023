@@ -38,7 +38,7 @@ postulates.
     interiors, injectivity, diagonal intersection `[0, 𝟏]`, `1 / n!` volume, and linear-equiv
     pushforward theorem.
 - **Paper modules (`Papers.arxiv_2304_10186`)**:
-  - [`Papers/arxiv_2304_10186.lean`](Papers/arxiv_2304_10186/): root export module.
+  - [`Papers/arxiv_2304_10186/`](Papers/arxiv_2304_10186/): root export module.
   - [`Defs.lean`](Papers/arxiv_2304_10186/Defs.lean): permutation and circular-shift matrices, unit-cube faces, root and
     checkerboard lattices $A_n, A_n^*, D_m$, projections $\Xi$ and $P_n$, fundamental simplex and
     roof, recursive hyper-rhombus predicate `IsHyperRhombus`, `rhombCell`, and subgroups

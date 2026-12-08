@@ -184,7 +184,7 @@ inside `namespace Papers.arxiv_2303_17494`.
 This directory formalizes the mathematical definitions, lemmas, theorems, identities, and
 algorithmic properties of Etienne Granet, *"Wavelet representation of hardcore bosons"*
 (`arXiv:2303.17494v2`, `main.tex`), inside
-`namespace Papers.arxiv_2303_17494`, exported via `Papers/arxiv_2303_17494.lean`.
+`namespace Papers.arxiv_2303_17494`, exported via `Papers/arxiv_2303_17494/`.
 
 - **Axioms**: Every theorem in `Papers/arxiv_2303_17494/` and in the two supporting `PaperLib/`
   leaf modules (`PaperLib/Analysis/Fourier/TwistedLattice.lean` and

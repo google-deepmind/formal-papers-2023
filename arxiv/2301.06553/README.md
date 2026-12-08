@@ -46,7 +46,7 @@ This formalization covers all definitions, constructions, propositions, corollar
 | Section 3, Proposition 2: Distinguishability of independent sets | `Realization.lean` | `subsetSimplexProj_perturbPoint_nonneg_of_mem`, `subsetSimplexProj_perturbPoint_pos_of_notMem_of_two_le`, `subsetSimplexProj_perturbPoint_pos_of_notMem_of_subset`, `subsetSimplexProj_perturbPoint_pos_of_notMem_of_not_subset`, `subsetSimplexProj_stateSpace_subset_simplexSet`, `isJPD_of_mem_indepSystem` |
 | Section 3, Corollary & Abstract / Section 1 Main Theorems | `Realization.lean` | `isJPD_iff_mem_indepSystem`, `exists_convexStateSpace_realizing_indepSystem`, `exists_convexSpace_realizing_indepSystem`, `exists_convexStateSpace_realizing_fintype_indepSystem` |
 | Section 1: Concrete 3-state separation examples | `Realization.lean` | `pairwiseIndepThree`, `setIsJPD_pair_pairwiseIndepThree`, `not_setIsJPD_univ_pairwiseIndepThree`, `edgeForbidIndepThree`, `setIsJPD_pair_edgeForbidIndepThree`, `not_setIsJPD_pair_edgeForbidIndepThree` |
-| Umbrella Re-export | `Papers/arxiv_2301_06553.lean` | Re-exports `SimplexProjection`, `Distinguishability`, `Construction`, `Realization` |
+| Umbrella Re-export | `Papers/arxiv_2301_06553/` | Re-exports `SimplexProjection`, `Distinguishability`, `Construction`, `Realization` |
 
 ## Verification
 

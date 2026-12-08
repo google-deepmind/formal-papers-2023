@@ -31,7 +31,7 @@ None.
 
 | Module | Contents | Source (`main.tex`, `arXiv:2305.11893v1`) |
 | :--- | :--- | :--- |
-| `Papers/arxiv_2305_11893.lean` | Root umbrella re-exporting all modules | Overview (`\eqref{eq1}`–`\eqref{eq32}`) |
+| `Papers/arxiv_2305_11893/` | Root umbrella re-exporting all modules | Overview (`\eqref{eq1}`–`\eqref{eq32}`) |
 | `Papers/arxiv_2305_11893/Defs.lean` | Core PDE & BC operators, classical solution/BC predicates, domains, ansätze | `\eqref{eq1}`–`\eqref{eq2}`, `\eqref{eq32}` |
 | `Papers/arxiv_2305_11893/QGPVTransport.lean` | 3D Laplacian QGPV transport equivalence, traveling-wave openness, shift invariance | `\eqref{eq1}`, `\eqref{eq32}` |
 | `Papers/arxiv_2305_11893/PlanarHelmholtz.lean` | Petrowsky real-analyticity & $C^\infty$ upgrade, superposition, explicit modes | Intro, `\eqref{eq4}`, `\eqref{eq8}`, `\eqref{eq21}` |

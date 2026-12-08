@@ -19,7 +19,7 @@ See `## Formalization Notes` for three unnumbered intermediate proof-display typ
 
 ## Module Map
 
-- `Papers/arxiv_2308_06425.lean` — Top-level umbrella importing all modules below.
+- `Papers/arxiv_2308_06425/` — Top-level umbrella importing all modules below.
 - `Papers/arxiv_2308_06425/SchurOverpartition.lean` — Definition of $S(n)$ and proof of $\sum_{n \ge 0} S(n)\, q^n = f_2 f_3 / (f_1 f_6^2)$.
 - `Papers/arxiv_2308_06425/EtaPreliminaries.lean` — Section 2 lemmas (Lemmas 1–5) and dissection/Frobenius helpers.
 - `Papers/arxiv_2308_06425/Dissections.lean` — Section 3 $2$-, $4$-, and $8$-dissections (Theorems 6–8).

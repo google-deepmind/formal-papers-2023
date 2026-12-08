@@ -21,7 +21,7 @@ Every definition, lemma, construction, intermediate polynomial system, theorem, 
 ## Module Map
 
 - [`Papers/arxiv_2304_00491/Prerequisites/Algebra/NonAssociative/StructConst2.lean`](Papers/arxiv_2304_00491/Prerequisites/Algebra/NonAssociative/StructConst2.lean): paper-independent coordinate theory for two-dimensional nonassociative algebras, $\mathrm{GL}_2(\mathbb{F})$ isomorphism criteria (`StructConst2Alg.exists_iso_of_finrank_eq_two`, `StructConst2Alg.nonempty_iso_iff_exists_gl2`), and polynomial characterizations of endo-commutativity (`StructConst2Alg.isEndoCommutative_iff_poly`), curled algebras (`StructConst2Alg.isCurled_iff_of_exists_ne_zero_one`, `StructConst2Alg.isCurled_iff_zmod2`), and zeropotency (`StructConst2Alg.isZeropotent_iff`).
-- [`Papers/arxiv_2304_00491.lean`](Papers/arxiv_2304_00491/): root umbrella exporting all formalization modules.
+- [`Papers/arxiv_2304_00491/`](Papers/arxiv_2304_00491/): root umbrella exporting all formalization modules.
 - [`Papers/arxiv_2304_00491/Defs.lean`](Papers/arxiv_2304_00491/Defs.lean): $2 \times 4$ normal-form structure constant matrices (`matA1`–`matA13`, `matA1_2`–`matA12_2`, `matA1_3`–`matA13_3`), catalogs `CatalogChar0`, `CatalogChar2`, `CatalogChar3`, explicit $\mathrm{GL}_2(\mathbb{F})$ isomorphism witnesses, and parameter equivalence relations `EquivChar0`, `EquivChar2`, `EquivChar3`.
 - [`Papers/arxiv_2304_00491/GeneralClassificationChar0.lean`](Papers/arxiv_2304_00491/GeneralClassificationChar0.lean): Theorem 1 (`\label{Char0}`, $\mathrm{Char}(\mathbb{F}) \neq 2, 3$).
 - [`Papers/arxiv_2304_00491/GeneralClassificationChar2.lean`](Papers/arxiv_2304_00491/GeneralClassificationChar2.lean): Theorem 2 (`\label{Char2}`, $\mathrm{Char}(\mathbb{F}) = 2$).

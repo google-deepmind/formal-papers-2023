@@ -18,7 +18,7 @@ Minor source discrepancies and their compiling counterexamples are documented in
 
 ## Module Structure
 
-- [`Papers/arxiv_2312_10197.lean`](Papers/arxiv_2312_10197/): Top-level export module importing all
+- [`Papers/arxiv_2312_10197/`](Papers/arxiv_2312_10197/): Top-level export module importing all
   formalized components.
 - [`Defs.lean`](Papers/arxiv_2312_10197/Defs.lean): Euclidean LTI operators, equilibrium subspace $E = \ker A$, orthogonal
   projections $P_E$ and $P_E^\perp$, finite-second-moment measures $\mathcal{P}_2(\mathbb{R}^d)$,

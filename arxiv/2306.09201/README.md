@@ -263,7 +263,7 @@ June 15, 2023).
 
 ## Module Overview & Source Mapping
 
-The umbrella module `Papers/arxiv_2306_09201.lean` exports all declarations in
+The umbrella module `Papers/arxiv_2306_09201/` exports all declarations in
 `namespace Papers.arxiv_2306_09201` across nine leaf modules:
 
 | Module | Source sections | Key formalized results |

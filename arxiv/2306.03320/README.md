@@ -48,7 +48,7 @@ All results and counterexamples listed below are formalized and verified under s
 
 ## Module Overview
 
-All declarations live in `namespace Papers.arxiv_2306_03320` and are re-exported by `Papers/arxiv_2306_03320.lean`:
+All declarations live in `namespace Papers.arxiv_2306_03320` under `Papers/arxiv_2306_03320/`:
 
 - `Papers/arxiv_2306_03320/TorusCalculus.lean` — Smooth calculus, directional and second Fréchet derivatives, and Fourier series/time-averaging on `Torus2Pi m := Fin m → AddCircle (2 * π)`.
 - `Papers/arxiv_2306_03320/ConjugacyScheme.lean` — Uncoupled oscillator embeddings, Lemma 2.1 (`basiclemma`), nonlinear conjugacy operator $\mathfrak{C}$, diffeomorphism pullback equivariance (`conjugacyOp_pullback`), and linearized operator $\mathfrak{c}$ with tangent-flow kernel (`linearizedConjugacyOp_tangent_kernel`).

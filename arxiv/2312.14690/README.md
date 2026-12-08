@@ -46,7 +46,7 @@ Lean 4 formalization of Youcheng Niu, Jinming Xu, Ying Sun, Yan Huang, and Li Ch
 ## Module Structure
 
 All declarations live inside `namespace Papers.arxiv_2312_14690` and are re-exported by
-[`Papers/arxiv_2312_14690.lean`](Papers/arxiv_2312_14690/).
+[`Papers/arxiv_2312_14690/`](Papers/arxiv_2312_14690/).
 
 | Module | Contents |
 | --- | --- |

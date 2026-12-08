@@ -29,7 +29,7 @@ size $\Theta(f(n))$ inside any sufficiently large cell with probability
 $1 - \exp(-\Omega(f(n)^{(3 - \tau) / 2}))$.
 
 All declarations live inside `namespace Papers.arxiv_2306_09506` and are exported via
-`Papers/arxiv_2306_09506.lean`.
+`Papers/arxiv_2306_09506/`.
 
 ## Module Structure
 

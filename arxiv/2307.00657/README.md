@@ -34,7 +34,7 @@ equation analysis, asymptotic lemma, and main theorem in `main.tex`
 
 ## Module Map
 
-- `Papers/arxiv_2307_00657.lean` — Umbrella module exporting all submodules below.
+- `Papers/arxiv_2307_00657/` — Umbrella module exporting all submodules below.
 - `Papers/arxiv_2307_00657/Algorithm.lean` — Rainbow matching predicates, finite Markov-chain
   models for GREEDY and MODIFIED GREEDY (`greedyMeasure`, `modGreedyMeasure`, `coupledMeasure`),
   deterministic invariants (`greedy_before_stop`, `modGreedy_before_stop`, termination, and

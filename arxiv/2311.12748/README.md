@@ -18,7 +18,7 @@ This directory contains a complete Lean 4 formalization of every definition, lem
 
 ## Module Map
 
-- `Papers/arxiv_2311_12748.lean`: Top-level export module re-exporting all formalization submodules.
+- `Papers/arxiv_2311_12748/`: Top-level export module re-exporting all formalization submodules.
 - `Papers/arxiv_2311_12748/Defs.lean`: Metric measure space standing doubling inequalities (`measure_ball_two_pow_mul_le`, `measure_ball_ge_rpow_of_le`), scale bound (`scaleBound`), lower and upper Assouad codimensions (`lowerAssouadCodim`, `upperAssouadCodim`), lower and upper Aikawa conditions (`SatisfiesLowerAikawa`, `SatisfiesUpperAikawa`), uniform porosity equivalence (`isUniformlyPorous_iff_forall_ball` for canonical `Metric.IsUniformlyPorous` from `PaperLib.Topology.MetricSpace.UniformPorosity`), fractional Gagliardo energy (`fracEnergy`), and closure invariance (`satisfiesUpperAikawa_closure`).
 - `Papers/arxiv_2311_12748/LowerAikawa.lean`: Characterization of the lower Assouad codimension via the lower Aikawa condition (`lowerAssouadCodim_eq_sSup_satisfiesLowerAikawa`, Theorem 2.3) and concrete verification on $(\mathbb{R}, \mathrm{volume}, \{0\})$ (`lowerAssouadCodim_real_singleton`, `lowerAssouadCodim_eq_sSup_real_singleton`).
 - `Papers/arxiv_2311_12748/SelfAikawaForward.lean`: Measure-density Aikawa Condition (B) on Lebesgue measurable sets (`SelfAikawaConditionB`, using `NullMeasurableSet K volume`) and the forward implication (A) $\implies$ (B) of Theorem 2.4 (`self_aikawa_forward`).

@@ -79,7 +79,7 @@ The formalization covers all definitions, constructions, worked illustrations, c
 
 ## Module Layout
 
-- `Papers/arxiv_2306_04210.lean`: top-level public re-export of all modules.
+- `Papers/arxiv_2306_04210/`: top-level public re-export of all modules.
 - `Papers/arxiv_2306_04210/Automata.lean`: `εBuchi`, ultimately periodic words, `ReadsWord`,
   `ω`-regularity of finite-state `εBuchi`, McNaughton's theorem (`eq_of_ultimatelyPeriodic_iff`),
   and Step 5 widgets (`widgetOfFinAcc`).

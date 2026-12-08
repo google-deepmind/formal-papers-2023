@@ -16,7 +16,7 @@ Complete formalization in Lean 4 of Alain Lasjaunias and Jean-Paul Tran, *A note
 
 ## Module Structure
 
-- [`Papers/arxiv_2312_02245.lean`](Papers/arxiv_2312_02245/): Public umbrella re-exporting all formalization modules.
+- [`Papers/arxiv_2312_02245/`](Papers/arxiv_2312_02245/): Public umbrella re-exporting all formalization modules.
 - [`Papers/arxiv_2312_02245/Defs.lean`](Papers/arxiv_2312_02245/Defs.lean): Definitions and basic properties of the Maclaurin coefficients $u_n = \frac{2^{-2n}}{2n+1}\binom{2n}{n}$, the squared arcsine function $f(x) = (\arcsin(x))^2$, the Cauchy-product coefficients $v_n$, and the rational product factors $w_i = \frac{4i^2}{(2i+2)(2i+1)}$.
 - [`Papers/arxiv_2312_02245/SeriesExpansion.lean`](Papers/arxiv_2312_02245/SeriesExpansion.lean): Maclaurin expansions `(1)` and `(2)` for $\arcsin(x)$ and $f(x)$ on $(-1, 1)$ via term-by-term integration of $(1 - x^2)^{-1/2}$ and Cauchy multiplication, together with $f(1/2) = \pi^2 / 36$.
 - [`Papers/arxiv_2312_02245/DifferentialEquation.lean`](Papers/arxiv_2312_02245/DifferentialEquation.lean): First and second derivatives `(3)` of $f(x)$ and the second-order linear differential equation `(4)` $(1 - x^2) f''(x) = 2 + x f'(x)$ on $(-1, 1)$.

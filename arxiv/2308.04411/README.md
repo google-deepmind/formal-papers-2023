@@ -4,7 +4,7 @@
 
 - **Authors**: Dinesh Khurana and T. Y. Lam
 - **Source**: `arXiv:2308.04411v1` (published in *Journal of Algebra and Its Applications*, DOI `10.1142/s021949882550104x`; staged LaTeX source `main.tex`, single arXiv version)
-- **Umbrella module**: `Papers.arxiv_2308_04411` (`Papers/arxiv-2308.04411.lean`)
+- **Umbrella module**: `Papers.arxiv_2308_04411` (`Papers/arxiv_2308_04411/`)
 
 ## Source & Attribution
 
@@ -26,7 +26,7 @@ This is a complete formalization of Sections 1–3 of the paper under standard L
 |:--- |:--- |
 | `Papers/arxiv-2308.04411/TernaryDeterminant.lean` | Sections 1–2: eq. (1.1), both retrievals of Sylvester's Determinant Identity, Super Jacobson's Lemma over arbitrary rings, Theorem 2.1, eqs. (2.2)–(2.8), matrix equivalence and $\mathrm{SL}$-equivalence of suspended matrices, invertible-case equivalence, and the non-equivalence example over $\mathbb{Z}[X]$. |
 | `Papers/arxiv-2308.04411/BinarySpecializations.lean` | Section 3: Example 3.1 ($I - AXB \in \mathrm{GL}_2(S)$ vs. $I - BXA \notin \mathrm{GL}_2(S)$), Theorem 3.2 (equal determinants, traces, and for $n \le 2$ characteristic polynomials of $M_1, M_2, M_3, M_4$), and Example 3.3 (parametric $2 \times 2$ verification family). |
-| `Papers/arxiv-2308.04411.lean` | Umbrella module re-exporting both modules. |
+| `Papers/arxiv_2308_04411/` | Umbrella module re-exporting both modules. |
 
 ## Source-to-Lean Correspondence
 

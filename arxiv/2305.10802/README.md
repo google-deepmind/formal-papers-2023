@@ -23,7 +23,7 @@ Scope notes:
 
 ## Module Map
 
-- [`Papers/arxiv_2305_10802.lean`](Papers/arxiv_2305_10802/) — Umbrella module re-exporting all submodules below.
+- [`Papers/arxiv_2305_10802/`](Papers/arxiv_2305_10802/) — Umbrella module re-exporting all submodules below.
 - [`Model.lean`](Papers/arxiv_2305_10802/Model.lean) — Section 2 constituent thermal/caloric equations of state, interaction production terms (`\eqref{eq:production_interaction}`–`\eqref{eq:main_field}`), positive-definite phenomenological stability matrix (`\eqref{eq:stability_matrix}`), global mixture quantities and algebraic identities, and non-equilibrium average temperature $\mathcal{T}$.
 - [`Equilibrium.lean`](Papers/arxiv_2305_10802/Equilibrium.lean) — Section 2.2 equilibrium mixture averages $m(c)$ and $\gamma(c)$ (`\eqref{equ:avgTemp2}`), bounds, pressure/energy sum consistency, sharp equilibrium characterization `equilibrium_vanishing_iff`, and counterexample `interchange_zero_not_implies_dynPress_zero`.
 - [`FieldEquations.lean`](Papers/arxiv_2305_10802/FieldEquations.lean) — Sections 2.1–2.2 pointwise PDE equivalence between the constituent RET$_6$ system `\eqref{finale1}` and the repaired global RET$_6$ system `\eqref{finale}`, reduction to the equilibrium Euler subsystem `\eqref{subsystem:finale}`, and counterexample `literal_finale_eq7_not_equivalent`.

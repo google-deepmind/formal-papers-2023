@@ -4,7 +4,7 @@
 
 - **Paper**: Jiangtao Li, *Rational deformations of the set of multiple zeta-star values* ([arXiv:2309.10259v1](https://arxiv.org/abs/2309.10259v1))
 - **Source**: `main.tex` (arXiv:2309.10259v1)
-- **Root umbrella**: `Papers/arxiv_2309_10259.lean` (`Papers.arxiv_2309_10259`)
+- **Package modules**: `Papers/arxiv_2309_10259/` (`Papers.arxiv_2309_10259`)
 - **`PaperLib` foundations reused**:
   - `PaperLib.NumberTheory.MultipleZeta.Basic` (multiple zeta-star values $\zeta^\star$)
   - `PaperLib.Analysis.Calculus.QuantitativeSard.SharpExamples` (self-similar Cantor sets)
@@ -123,5 +123,5 @@ documented below.
 | `Papers/arxiv_2309_10259/OrderStructure.lean` | 901 |
 | `Papers/arxiv_2309_10259/JumpFunction.lean` | 1,497 |
 | `Papers/arxiv_2309_10259/FunctionDecomposition.lean` | 1,256 |
-| `Papers/arxiv_2309_10259.lean` | 116 |
+| `Papers/arxiv_2309_10259/` | 116 |
 | **Total** | **10,664** |

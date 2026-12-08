@@ -42,7 +42,7 @@ Two minor mathematical discrepancies appear in the compiled LaTeX source (`main.
 
 ## Module Map
 
-All declarations live in `namespace Papers.arxiv_2311_10064` and are exported through [`Papers/arxiv_2311_10064.lean`](Papers/arxiv_2311_10064/):
+All declarations live in `namespace Papers.arxiv_2311_10064` under [`Papers/arxiv_2311_10064/`](Papers/arxiv_2311_10064/):
 
 - [`Defs.lean`](Papers/arxiv_2311_10064/Defs.lean): Basic dyadic lines `basicDyadicLine` (`D(x, 2^i)`), dyadic lines `dyadicLine` (`D(x, t)`), deviations `dyadicDeviation` (`E(x, t)`), left-right reflection symmetry `dyadicDeviation_reflect_left`, binary vector cyclic shifts `cyclicShiftVec`, linear forms `dyadicLinearFormMax` and `dyadicLinearFormVar`, the circulant matrix `dyadicCirculantMat`, repeating binary points `repeatingBinaryPoint`, centered sawtooth map `sawtoothCentered`, doubling map `doublingMap`, characteristic-function product `charFunProduct`, transfer operators `transferOpZero` and `twistedTransferOp`, and the uniform `2^p × 2^p` image space (`uniformImagePMF`, `uniformImageMeasure`, `dyadicDeviationRV`, `normalizedDeviationRV`).
 - [`MaxDeviation.lean`](Papers/arxiv_2311_10064/MaxDeviation.lean): Worst-case upper bound `abs_dyadicDeviation_le` (`|E(x, t)| ≤ p / 6`) and sharpness for even `p` `exists_dyadicDeviation_eq_div_six_of_even` via discrete Fourier diagonalization of the circulant matrix (Proposition 1).

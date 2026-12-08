@@ -47,7 +47,7 @@ This file records statement discrepancies observed when formalizing S. R. Mane,
 - **Source:** [https://arxiv.org/abs/2311.15184](https://arxiv.org/abs/2311.15184) (`arXiv:2311.15184v1`, dated `2023-11-25`; compiled LaTeX source in `main.tex`)
 - **Source Paper License:** Creative Commons Attribution 4.0 International (CC BY 4.0), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legalcode: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties:** The source work and this adaptation are provided without warranties of any kind (see Section 5 of CC BY 4.0 at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice:** The Lean 4 modules (`Papers/arxiv_2311_15184.lean` and `Papers/arxiv_2311_15184/*.lean`) along with `README.md` are an AI-generated formalization adapted from the source preprint, translating its definitions, combinatorial identities, polynomial characterizations, and generating-function derivations into Lean 4.
+- **Modifications / Adaptation Notice:** The Lean 4 modules (`Papers/arxiv_2311_15184/` and `Papers/arxiv_2311_15184/*.lean`) along with `README.md` are an AI-generated formalization adapted from the source preprint, translating its definitions, combinatorial identities, polynomial characterizations, and generating-function derivations into Lean 4.
 - **Non-Endorsement Notice:** No endorsement by or affiliation with the original author or copyright holder is implied.
 
 ## Mathematical Scope

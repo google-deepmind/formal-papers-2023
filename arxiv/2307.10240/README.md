@@ -113,4 +113,4 @@ The notes below record minor sign, subscript, exponent, and summation-domain dis
 | `Papers/arxiv_2307_10240/BeamGalerkin.lean` | Sec. V.B.3, App. D (Prismatic Beam) | Hinged-clamped prismatic beam PDE, Galerkin projection equivalence, analytical eigenmode existence |
 | `Papers/arxiv_2307_10240/CoupledMathieu.lean` | Sec. V.B.1 (Mathieu equation) | Scalar and coupled 2-DOF nonlinear Mathieu systems, modal eigenpairs, closed-form cubic/parametric SSM benchmark instantiation |
 | `Papers/arxiv_2307_10240/MechanicalSystems.lean` | Secs. V.B.2, VI.B.1–VI.B.2, App. A.1 (self-excited oscillator and force expansion) | Self-excited 2-DOF parametric oscillator, 4-harmonic Taylor–Fourier expansion, Rayleigh damping, end-to-end joint SSM + FRC witness |
-| `Papers/arxiv_2307_10240.lean` | All sections | Root export module |
+| `Papers/arxiv_2307_10240/` | All sections | Root export module |

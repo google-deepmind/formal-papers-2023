@@ -52,7 +52,7 @@ Lean 4 (`v4.36.0`) formalization of **Eshan Chattopadhyay, Jesse Goodman, and Mo
 
 | Module | Contents |
 |---|---|
-| `Papers/arxiv_2309_11019.lean` | Public re-export umbrella for `Papers.arxiv_2309_11019` |
+| `Papers/arxiv_2309_11019/` | Public re-export umbrella for `Papers.arxiv_2309_11019` |
 | `Papers/arxiv_2309_11019/Defs.lean` | Source classes, Sidon sets, Claim 1, Section 3 facts/lemmas, Claims 4.4 & 4.11, polynomial counting |
 | `Papers/arxiv_2309_11019/InputReduction.lean` | Lemma 4.2 (affine white-box PRG), Claim 4.3 (entropy smoothing), Lemma 4.5 (affine white-box PEG), Theorem 4.1 |
 | `Papers/arxiv_2309_11019/ExistentialExtractors.lean` | Proposition 3.9, Lemma 4.6, Lemma 4.8 (`t`-wise independent extractor), Corollary 4.9 |

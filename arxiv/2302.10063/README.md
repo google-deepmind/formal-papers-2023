@@ -36,7 +36,7 @@ Lean 4 (`v4.36.0`, `module` system) formalization of:
 | §4.3 Multi-supported flexural beams (ODE & transfer) | `L727–772` | [`FlexuralBeam.lean`](Papers/arxiv_2302_10063/FlexuralBeam.lean) | 4th-order beam ODE, complex-to-real stiffness identities, Grönwall BVP transfer derivation, Floquet–Bloch dispersion & band-gap criterion |
 | §4.3 Multi-supported flexural beams (low-frequency gaps) | `L774–879` | [`FlexuralBeamGaps.lean`](Papers/arxiv_2302_10063/FlexuralBeamGaps.lean) | Taylor bounds, `O(\omega^2)` small-`\omega` asymptotic, checkerboard parity (`\Sigma_\pm`), repaired base-`3/2` `\mathcal{S}_0` theorem & Figure 4 witness (Note 6) |
 | §5 Periodic approximants | `L882–915` | [`PeriodicApproximants.lean`](Papers/arxiv_2302_10063/PeriodicApproximants.lean) | 32-phase 6-cell global sample (`T_G`) & `T_c = 1/T_{G22}`, persistence across all `T_n^{\mathcal{N}}` (`n \ge N, \mathcal{N} \ge 1`), commensurate rod periodicity, Figures 7–8 witness (`T_c < 10^{-5}`) |
-| Umbrella export | `L1–940` | [`../arxiv_2302_10063.lean`](Papers/arxiv_2302_10063/) | Exports all eight submodules cleanly under `Papers.arxiv_2302_10063` |
+| Umbrella export | `L1–940` | [`Papers/arxiv_2302_10063/`](Papers/arxiv_2302_10063/) | Exports all eight submodules cleanly under `Papers.arxiv_2302_10063` |
 
 Reusable linear-algebraic infrastructure on rescaled Chebyshev polynomials, `SL(2, R)` power expansions, Kolář–Ali two-matrix identities, checkerboard semigroups, and generalised Fibonacci words is exported by `PaperLib.LinearAlgebra.UnimodularTrace`.
 

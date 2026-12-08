@@ -34,11 +34,11 @@ This section documents two minor statement slips in Michiya Mori's *On the Scott
 - **Copyright**: Copyright © 2023 Michiya Mori (retained by the original author(s) / copyright holder(s) under CC BY 4.0).
 - **Source Paper License**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original preprint is provided under CC BY 4.0 subject to its disclaimer of warranties and limitation of liability (Section 5 of [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv-2308.03339.lean` and `Papers/arxiv-2308.03339/**/*.lean`) and accompanying `README.md` is a modified, adapted work generated autonomously by AI from the source preprint: informal definitions, lemmas, and theorems were translated into Lean 4 declarations with machine-checked proofs (and any formalization discrepancies recorded in `## Formalization Notes`). Nothing in this formalization implies endorsement by, or affiliation with, the original authors or copyright holders.
+- **Modifications / Adaptation Notice**: The Lean 4 modules (`Papers/arxiv_2308_03339/` and `Papers/arxiv-2308.03339/**/*.lean`) and accompanying `README.md` is a modified, adapted work generated autonomously by AI from the source preprint: informal definitions, lemmas, and theorems were translated into Lean 4 declarations with machine-checked proofs (and any formalization discrepancies recorded in `## Formalization Notes`). Nothing in this formalization implies endorsement by, or affiliation with, the original authors or copyright holders.
 
 ## Modules and Exported Declarations
 
-- `Papers/arxiv_2308_03339.lean` (`Papers.arxiv_2308_03339`): umbrella module re-exporting both submodules below.
+- `Papers/arxiv_2308_03339/` (`Papers.arxiv_2308_03339`): umbrella module re-exporting both submodules below.
 - `Papers/arxiv_2308_03339/BallRigidity.lean` (inside `namespace Papers.arxiv_2308_03339`):
   - `AffineMap.eq_of_eqOn_open`: open-set uniqueness for real-affine maps between normed/real vector spaces.
   - `NormedSpace.eqOn_closedBall_double_of_eqOn_closedBall`: doubling rigidity on centered closed balls (Lemma 1 with repaired codomain `X`, generalized without completeness).

@@ -33,7 +33,7 @@ All references below are to the compiled LaTeX source `main.tex` (lines 1–605 
 - **Source**: [arXiv:2302.13433v1](https://arxiv.org/abs/2302.13433) (`https://arxiv.org/abs/2302.13433`, staged 2023-02-26 source `main.tex` and `SOURCE_LICENSE.txt`); arXiv math.MG (2023)
 - **Source Paper License**: Creative Commons Attribution 4.0 International (CC BY 4.0) ([https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/), legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (Section 5 of CC BY 4.0; see [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv-2302.13433.lean`, `Papers/arxiv-2302.13433/*.lean`) and companion `README.md` is an AI-generated mathematical formalization adapted from the source preprint, including the hypothesis refinements and counterexamples documented in `## Formalization Notes`. No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: These Lean 4 modules (`Papers/arxiv_2302_13433/`, `Papers/arxiv-2302.13433/*.lean`) and companion `README.md` is an AI-generated mathematical formalization adapted from the source preprint, including the hypothesis refinements and counterexamples documented in `## Formalization Notes`. No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope & Source Repairs
 
@@ -46,7 +46,7 @@ All references below are to the compiled LaTeX source `main.tex` (lines 1–605 
 
 ## Module Structure
 
-- Umbrella module: [`Papers/arxiv-2302.13433.lean`](Papers/arxiv_2302_13433/) (`Papers.arxiv_2302_13433`)
+- Package modules: [`Papers/arxiv_2302_13433/`](Papers/arxiv_2302_13433/) (`Papers.arxiv_2302_13433`)
 - Upstream `PaperLib` foundations:
   - [`PaperLib/Topology/SubsetMetric/Defs.lean`](https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Topology/SubsetMetric/Defs.lean): `Metric.IsSubsetWeight`, `Metric.supDistWeight`, `Metric.injSubsetDist`, `Metric.subsetDist`, and weight optimality/symmetry lemmas.
   - [`PaperLib/Topology/SubsetMetric/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Topology/SubsetMetric/Basic.lean): intersection-fixing optimal embeddings, symmetric-difference reduction, insertion/subset monotonicity, triangle inequality, lower bounds, and point-separation characterizations.

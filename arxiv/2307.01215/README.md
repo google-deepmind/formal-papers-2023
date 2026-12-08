@@ -48,7 +48,7 @@ All definitions, propositions, theorems, and corollaries in `APPROXIMATE.tex` ar
 
 ## Module Map
 
-- `Papers/arxiv_2307_01215.lean` — Root module re-exporting all formalization leaves.
+- `Papers/arxiv_2307_01215/` — Root module re-exporting all formalization leaves.
 - `Papers/arxiv_2307_01215/ApproximateSupport.lean` — Section 1 definitions (`IsEpsSupportedL2`, `IsEpsSupportedFin`), unitary DFT Plancherel and entrywise bounds, continuous and finite Donoho–Stark approximate support inequalities (`donohoStark_approximateSupport`, `finite_donohoStark_approximateSupport`), and $\varepsilon + \delta > 1$ counterexamples.
 - `Papers/arxiv_2307_01215/POrthonormalBasis.lean` — Section 2 `p`-orthonormal bases (`POrthonormalBasis`), analysis/synthesis isometries (`thetaFₗᵢ`, `thetaTauₗᵢ`), `ε`-approximate support in $\ell^p([n])$ (`IsEpsSupportedLp`), coordinate projections (`coordProj`), and canonical basis instantiation (`canonicalPOrthonormalBasis`).
 - `Papers/arxiv_2307_01215/FunctionalUncertainty.lean` — Section 2 coherence functional (`maxPairingAbs`), operator-norm bounds (`operatorV_norm_le`, `le_operatorV_norm`, `operatorW_norm_le`, `le_operatorW_norm`), Theorem 2.4 (`functional_donohoStark_approximateSupport`), Corollaries 2.5–2.7 (`functional_donohoStark_hilbert`, `functional_donohoStark_le_one`, `functional_donohoStark_exactSupport`), derivation of Theorem 1.3 (`finite_donohoStark_from_functional`), and an intended-domain witness on $\ell^3([2])$ (`nonHilbert_p3_nonvacuity_witness`).

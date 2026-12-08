@@ -48,7 +48,7 @@ All declarations live in `namespace Papers.arxiv_2303_09353`.
 
 ## Module Structure
 
-- `Papers/arxiv_2303_09353.lean`: Top-level umbrella re-exporting all seven submodules.
+- `Papers/arxiv_2303_09353/`: Top-level umbrella re-exporting all seven submodules.
 - `Papers/arxiv_2303_09353/Gates.lean`: Multi-controlled `NOT`, `X`/`CNOT`/`CCNOT`/`Z`/`CZ` gates, self-inverse reverse-circuit cancellation, compute–phase–uncompute kickback, and `CCNOT`-cascade decomposition (`mcnotCascade`).
 - `Papers/arxiv_2303_09353/SatCircuit.lean`: Exact 3-SAT CNF grammar (`l ≃ v | ¬v | 0`), `Cslib.Logic.PL.CNF` bridge, and Theorems 1 and 2.
 - `Papers/arxiv_2303_09353/BVBasic.lean`: Wire-slicing combinators, fixed-width unsigned `BitVec w` AST (`BVExpr`, `BVAtom`), and copy/constant/bitwise/ripple-carry modulo-adder circuits.

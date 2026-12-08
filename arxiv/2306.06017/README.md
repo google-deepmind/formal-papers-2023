@@ -65,7 +65,7 @@ During the Lean 4 formalization under standard Lean axioms, three statement disc
 
 ## Scope & Foundations
 
-This directory contains a Lean 4 formalization of every definition, algorithm, lemma, proposition, and theorem in T. Elise Dettling and Darren B. Parker, *The Lights Out Game on Directed Graphs* (`arXiv:2306.06017v1`), inside `namespace Papers.arxiv_2306_06017` (exported via `Papers/arxiv_2306_06017.lean`).
+This directory contains a Lean 4 formalization of every definition, algorithm, lemma, proposition, and theorem in T. Elise Dettling and Darren B. Parker, *The Lights Out Game on Directed Graphs* (`arXiv:2306.06017v1`), inside `namespace Papers.arxiv_2306_06017` (exported via `Papers/arxiv_2306_06017/`).
 
 - **Axiomatic foundation**: All declarations are proved unconditionally under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with no external `megatheorem` axioms and no unproved conjecture or preprint hypotheses.
 - **Canonical carriers**: Directed graphs, tournaments, acyclicity, strongly connected components, matrices, modular arithmetic, and Fibonacci numbers are represented directly on `Digraph V` (`Mathlib.Combinatorics.Digraph.Basic` and `PaperLib.Combinatorics.Digraph.*`), `Matrix` (`Mathlib`), `ZMod k` (`Mathlib`), and `Nat.fib` (`Mathlib.Data.Nat.Fib.Basic`).

@@ -62,7 +62,7 @@ standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) with no extra
 | `Papers/arxiv_2307_12690/WellPosedness.lean` | m-dissipativity via Neumann series, dense domain, `doublePorousSemigroup` (Theorem 1), Theorem 2 semigroup regularity, Theorem 3 existence, uniqueness, and component $C([0,\infty); H^1/H^2) \cap C^1 \cap C^2$ regularity (`wellPosedness_weak*`, `wellPosedness_strong*`), and `energy_hasDerivWithinAt_eq` |
 | `Papers/arxiv_2307_12690/ExponentialStability.lean` | Antiderivative `antiderivL`, multipliers `F1`, `F2`, `F3` (Lemmas 2–4, Eqs. (2.27)–(2.29)), Lyapunov functional `lyapunov`, and Theorem 4 (Eqs. (2.24)–(2.25)) |
 | `Papers/arxiv_2307_12690/LackOfDecay.lean` | Complexified Gearhart–Prüss–Huang (Theorem 5) eigenmode resolvent blow-up (Eqs. (3.30)–(3.31)), sharp & $\beta \neq 0$ Theorem 6, full iff characterization, and Remark 3 / Theorem 6 counterexamples |
-| `Papers/arxiv_2307_12690.lean` | Root module re-exporting all formalization submodules |
+| `Papers/arxiv_2307_12690/` | Root module re-exporting all formalization submodules |
 
 ## Key Paper Results to Lean Declarations
 

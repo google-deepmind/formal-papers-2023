@@ -107,7 +107,7 @@ See `## Formalization Notes` for details.
 
 | File | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2307_14365.lean` | Root umbrella module re-exporting all submodules |
+| `Papers/arxiv_2307_14365/` | Root umbrella module re-exporting all submodules |
 | `Papers/arxiv_2307_14365/Coefficients.lean` | `IsBoundedTurningOfOrder`, inverse Taylor and logarithmic coefficients (`eq-1.4`, `eq-1.6`), Hankel determinant $H_{2,1}(F_{f^{-1}}/2)$ (`eq-1.10`), rotational invariance |
 | `Papers/arxiv_2307_14365/Preliminaries.lean` | Libera–Złotkiewicz coefficient parameterization and 1st/2nd/3rd-order Carathéodory extremal uniqueness (Lemma 2.1, `lem-2.1`) |
 | `Papers/arxiv_2307_14365/ChoKimSugawa.lean` | Cho–Kim–Sugawa quadratic maximum lemma on the closed unit disk (Lemma 2.2, `lem-2.2`) |

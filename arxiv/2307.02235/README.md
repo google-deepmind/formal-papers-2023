@@ -6,7 +6,7 @@ Formalization in Lean 4 (`v4.36.0`) of Muzaffar M. Rahmatullaev and Obid Sh. Kar
 
 ## Scope & Main Results
 
-All definitions, intermediate lemmas, propositions, theorems, remarks, and conjectures from Sections 2–5 of `arXiv:2307.02235v1` are formalized without `sorry` under standard Lean axioms across seven modules re-exported by `Papers/arxiv_2307_02235.lean`:
+All definitions, intermediate lemmas, propositions, theorems, remarks, and conjectures from Sections 2–5 of `arXiv:2307.02235v1` are formalized without `sorry` under standard Lean axioms across seven modules re-exported by `Papers/arxiv_2307_02235/`:
 
 - **Section 2 — Cayley Tree Geometry (`Papers/arxiv_2307_02235/CayleyTree.lean`)**:
   - Rooted $k$-ary semi-infinite Cayley tree `SemiInfiniteCayleyVertex k` (`BinaryTreeVertex` at $k = 2$), root `cayleyRoot`, depth `vertexDepth`, spheres `sphere` ($W_n$), balls `ball` ($V_n$), direct successors `directSuccessors` ($S(x)$), nearest neighbors `IsNearestNeighbor`, canonical graph `cayleyGraph` proved to be a tree (`isTree_cayleyGraph`) with exact vertex degrees (`degree_cayleyGraph_root`, `degree_cayleyGraph_cons`), and tree distance `treeDist` matching `(cayleyGraph k).dist` (`dist_cayleyGraph_eq_treeDist`).

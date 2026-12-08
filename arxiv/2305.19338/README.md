@@ -62,7 +62,7 @@ $$-\left(\frac{1-\phi}{1-x}\right)^2\left(\frac{x}{2}\left(x-(4-x)\log\left(\fra
 
 | Module | Contents | Source Section(s) |
 |:--- |:--- |:--- |
-| [`Papers/arxiv_2305_19338.lean`](Papers/arxiv_2305_19338/) | Public re-export umbrella | — |
+| [`Papers/arxiv_2305_19338/`](Papers/arxiv_2305_19338/) | Public re-export umbrella | — |
 | [`Algebra.lean`](Papers/arxiv_2305_19338/Algebra.lean) | Quotient ring $R_{k,m}$, projection $\Theta$, distinctness | Sec. 1 (L236–240) |
 | [`EnlargedFamily.lean`](Papers/arxiv_2305_19338/EnlargedFamily.lean) | Coordinate alphabet, $\boldsymbol{\mathcal{F}}_{\underline{k},\underline{m}}$, $f_i(\underline{k},\underline{m})$ | Sec. 1 (L198–245, 295) |
 | [`Functionals.lean`](Papers/arxiv_2305_19338/Functionals.lean) | $h_{k,m}$, $g_{k,m}$, $F_{k,m}$, compact convex slice $\mathcal{M}_\phi$ | Sec. 1 & 3 |

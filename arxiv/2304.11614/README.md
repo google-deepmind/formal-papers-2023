@@ -20,7 +20,7 @@ See `## Formalization Notes` below.
 
 ## Module Map
 
-- [Papers/arxiv_2304_11614.lean](Papers/arxiv_2304_11614/): Top-level export module re-exporting all nine paper submodules.
+- [Papers/arxiv_2304_11614/](Papers/arxiv_2304_11614/): Top-level export module re-exporting all nine paper submodules.
 - [Defs.lean](Papers/arxiv_2304_11614/Defs.lean): `Real.artanh` logarithmic identities and the exponential Taylor remainder `expTail`.
 - [HarmonicZetaTwoTail.lean](Papers/arxiv_2304_11614/HarmonicZetaTwoTail.lean): Section 2.1 logarithmic integrals (`Lemma 1`, `Lemma 2`) and the $\zeta(2)$-tail harmonic series $S_1$.
 - [LogMomentSeries.lean](Papers/arxiv_2304_11614/LogMomentSeries.lean): Beta–Gamma logarithmic moment evaluations, power-series expansions, and $\int_0^1 \frac{\log^2(1 - x)\mathrm{Li}_2(x)}{x}\,dx$.

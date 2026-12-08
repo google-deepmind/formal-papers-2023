@@ -206,7 +206,7 @@ with the corresponding amended statement.
 - **Copyright**: Copyright © 2023 Pavlina K. Jordanova, Mladen Savov, Assen Tchorbadjieff, and Milan Stehlík (retained under the Creative Commons Attribution 4.0 International license).
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — https://creativecommons.org/licenses/by/4.0/ (full legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of Warranties**: The source work is provided "as-is", without warranties or conditions of any kind, as set forth in Section 5 of CC BY 4.0.
-- **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2303_10226/`, the umbrella `Papers/arxiv_2303_10226.lean`, and the accompanying `README.md` files constitute an AI-generated formalization adapted from `arXiv:2303.10226v1`.
+- **Modifications / Adaptation Notice**: The Lean 4 modules under `Papers/arxiv_2303_10226/`, the umbrella `Papers/arxiv_2303_10226/`, and the accompanying `README.md` files constitute an AI-generated formalization adapted from `arXiv:2303.10226v1`.
 - **Non-Endorsement Notice**: Nothing in this formalization implies any endorsement by the original authors or licensors.
 
 ## Mathematical Scope

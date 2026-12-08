@@ -143,7 +143,7 @@ and downstream results of the paper remain valid and are formalized in full.
 ## Scope
 
 All declarations live in `namespace Papers.arxiv_2302_04399`, exported through the umbrella
-module `Papers/arxiv-2302.04399.lean`. Every definition, lemma, proposition, observation,
+module `Papers/arxiv_2302_04399/`. Every definition, lemma, proposition, observation,
 remark, theorem, and corollary in Sections 2–5 and Appendix A of `arXiv:2302.04399v2` is
 formalized and proved directly under standard Lean axioms (`propext`, `Classical.choice`,
 `Quot.sound`).
@@ -170,7 +170,7 @@ contains mathematical theorems or proofs.
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv-2302.04399.lean` | Top-level umbrella importing all modules below |
+| `Papers/arxiv_2302_04399/` | Top-level umbrella importing all modules below |
 | `Papers/arxiv-2302.04399/Defs.lean` | Section 2: normalized/sorted load vectors, `gap`, probability vectors (`oneChoiceVec`, `twoChoiceVec`, `onePlusBetaVec`, `quantileVec`, `mixedQuantileHalfVec`), Conditions `C₁`/`C₂`/`C₃`, Lemma 2.1 (`one_plus_beta_c123`), Observation 2.2 (`satisfiesC1/2/3_mixedQuantileHalfVec`), `Finite-MGF` weights, Lemma 2.3 (`bounded_weight_moment`), random tie-breaking |
 | `Papers/arxiv-2302.04399/Tools.lean` | Appendix A.1–A.2: Lemma A.1 (`lem_geometric_arithmetic`, `lem_geometric_arithmetic_fin`, `lem_geometric_arithmetic_of_comap_le`, `lem_geometric_arithmetic_nonMarkov_counterexample`, `geometric_arithmetic_condExp`, `geometric_arithmetic`, `geometric_arithmetic_integral`), Lemma A.2 (`quasilem2`), Lemma A.3 (`lem_binomial`), Lemma A.4 (`chernoff_upper_mean_div_three`, `chernoff_upper_mean_rational`, `chernoff_div_three_counterexample_of_one_lt_delta`) |
 | `Papers/arxiv-2302.04399/KutinBoundedDifferences.lean` | Appendix A.2: Definition A.5 (`IsStronglyDifferenceBounded`) and Theorem A.6 (`kutin_3_3`, `measureReal_ge_add_le_of_isStronglyDifferenceBounded`) |

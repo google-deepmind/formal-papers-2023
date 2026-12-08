@@ -47,7 +47,7 @@ zero `sorry`s, and zero imported external megatheorems.
 
 ## Module Map
 
-- [Papers/arxiv_2310_02708.lean](Papers/arxiv_2310_02708/) — Umbrella export module importing all
+- [Papers/arxiv_2310_02708/](Papers/arxiv_2310_02708/) — Umbrella export module importing all
   seven sub-modules.
 - [Defs.lean](Papers/arxiv_2310_02708/Defs.lean) — Port/group index equivalences (`portEquiv`, `groupEquiv`), multiport
   `reflectionCoeff`, `bdRisImpedance`, `IsSymmPureImag`, `IsGroupBDRISImpedance`, `generalChannel`,

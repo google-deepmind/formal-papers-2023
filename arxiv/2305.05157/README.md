@@ -34,7 +34,7 @@ The formalization builds directly on `Mathlib`, `TauCeti`, and `PaperLib` carrie
 
 | Module | Contents | Source Location (`conference_101719.tex`) |
 | :--- | :--- | :--- |
-| [`Papers/arxiv-2305.05157.lean`](Papers/arxiv_2305_05157/) | Public umbrella exporting all modules | Full paper |
+| [`Papers/arxiv_2305_05157/`](Papers/arxiv_2305_05157/) | Public umbrella exporting all modules | Full paper |
 | [`GeneralizedCovering.lean`](Papers/arxiv_2305_05157/GeneralizedCovering.lean) | Generalized covering radius $R_t(C)$, $R_t(C) = R_1(C_t)$, monotonicity, subadditivity, $R_1 = 1$ corollary | Sec. 2.1 (Defs. 1–2, Thms. 1–2) |
 | [`ChainedCode.lean`](Papers/arxiv_2305_05157/ChainedCode.lean) | Chain condition, chained generator matrix, coordinate-permutation existence | Sec. 2.2 (Defs. 4–5, Rem. 1) |
 | [`ChainedBound.lean`](Papers/arxiv_2305_05157/ChainedBound.lean) | Puncture–shorten additivity and Janwa–Lal bound | Sec. 2.2 (Lem. 1, Thm. 3) |

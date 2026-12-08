@@ -4,7 +4,7 @@
 
 - **Author**: Aliasghar Sarizadeh
 - **Source**: `arXiv:2303.12349v1` (*Collectanea Mathematica*, DOI `10.1007/s13348-023-00422-8`, compiled source `Attractor_for_minimal_IFSs.tex`)
-- **Umbrella module**: `Papers.arxiv_2303_12349` (`Papers/arxiv_2303_12349.lean`)
+- **Umbrella module**: `Papers.arxiv_2303_12349` (`Papers/arxiv_2303_12349/`)
 
 ## Source & Attribution
 

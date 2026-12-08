@@ -65,6 +65,6 @@ Every definition, remark, lemma, proposition, theorem, and corollary of `arXiv:2
 
 | Module | Paper Coverage | Key Declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2312_08929.lean` | Root export | Re-exports `Basic` and `Convolution` |
+| `Papers/arxiv_2312_08929/` | Root export | Re-exports `Basic` and `Convolution` |
 | `Papers/arxiv_2312_08929/Basic.lean` | Section 1 (Defs. 1.1–1.4) & Section 2 (Defs. 2.1–2.3, Remark, Thm. 2.1, Props. 2.1–2.4) | `IsLAdditive`, `IsAdditiveTransform`, `additiveTransform`, `IsCompletelyAdditiveTransform`, `additiveTransform_eq_mul_sum`, `arithmeticPartialDeriv`, `additiveTransform_ge_of_isMultiplicative`, `additiveTransform_le_of_isAdditive`, `additivePartner`, `eq_iff_additiveTransform_eq_of_isMultiplicative`, `eqOn_divisors_iff_additiveTransform_eqOn_divisors` |
 | `Papers/arxiv_2312_08929/Convolution.lean` | Section 2 (Dirichlet convolution, Prop. 2.5, Cor. 2.1, Lem. 2.2, Prop. 2.6, Remark, Prop. 2.7, Main Theorem, Cor. 2.2) | `mul_apply_prime_pow_eq_sum_range`, `mul_additiveTransform_mul_of_coprime`, `mul_additiveTransform_eq_sum_erase`, `mul_additiveTransform_eq_mul_sum`, `moebius_mul_additiveTransform_prime_pow`, `moebius_mul_additiveTransform`, `moebius_mul_additiveTransform_of_isSquare`, `moebius_mul_additiveTransform_of_squarefree`, `moebius_mul_additiveTransform_of_isCompletelyAdditive`, `additiveTransform_id_pmul_of_isAdditive`, `moebius_mul_id_pmul_of_isAdditive`, `moebius_mul_id_pmul_of_isCompletelyAdditive` |

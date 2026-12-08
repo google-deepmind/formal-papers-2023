@@ -16,7 +16,7 @@ Lean 4 (`v4.36.0`) formalization of Guangxu Yang and Jiapeng Zhang, *Lifting The
 
 ## Module Structure
 
-All declarations live in `namespace Papers.arxiv_2309_13517` and are re-exported by `Papers/arxiv_2309_13517.lean`. Upstream `Mathlib`, `Cslib` (`Cslib.Probability.PMF`, `Cslib.RandomizedCost`), and `CslibFrontier` (`CslibFrontier.Computability.Communication.{Protocol,Rectangle,Randomized,Information}`, `CslibFrontier.Probability.{Entropy,MutualInformation,Conditioning,Hellinger,Divergence,Product,Minimax}`) carriers are reused directly.
+All declarations live in `namespace Papers.arxiv_2309_13517` under `Papers/arxiv_2309_13517/`. Upstream `Mathlib`, `Cslib` (`Cslib.Probability.PMF`, `Cslib.RandomizedCost`), and `CslibFrontier` (`CslibFrontier.Computability.Communication.{Protocol,Rectangle,Randomized,Information}`, `CslibFrontier.Probability.{Entropy,MutualInformation,Conditioning,Hellinger,Divergence,Product,Minimax}`) carriers are reused directly.
 
 | Module | Contents |
 | :--- | :--- |

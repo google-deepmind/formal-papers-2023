@@ -25,7 +25,7 @@ conjecture axioms.
 ## Module Overview
 
 All declarations live in `namespace Papers.arxiv_2308_11758` and are re-exported by the umbrella
-module `Papers/arxiv_2308_11758.lean`. The quantum circuit semantics build directly on upstream
+module `Papers/arxiv_2308_11758/`. The quantum circuit semantics build directly on upstream
 `Cslib.Quantum` declarations from `CslibFrontier.Computability.Circuit.Quantum.{Basic,Code,Classical,Controlled,PhaseGates}`
 (`Qubits`, `ket`, `Gate`, `PlacedGate`, `Circuit`, `GateCode`, `IsClassical`, `classicalRun`,
 `measure`, `measureProb`) together with standard `Mathlib` analysis, asymptotics, and combinatorics
@@ -33,7 +33,7 @@ libraries.
 
 | Module | Contents |
 | :--- | :--- |
-| `Papers/arxiv_2308_11758.lean` | Public umbrella re-exporting all six submodules |
+| `Papers/arxiv_2308_11758/` | Public umbrella re-exporting all six submodules |
 | `Papers/arxiv_2308_11758/Combinatorics.lean` | `FPM`, `FFM`, `SFSC`, sentinel padding & circular reduction, power-based decomposition, `λ^i` matching vectors, Lemma 1, Algorithm FSM & Observation 2, alphabet compression & Observation 3 bit-width witness, Examples 1–3 & Fig. 2 |
 | `Papers/arxiv_2308_11758/LayeredCircuit.lean` | Layered parallel reversible circuit model over `Cslib.Quantum`, intrinsic ASAP DAG depth, `Z = H X H`, `SWAP`, Fredkin (`CSWAP`), zero-ancilla `O(log k)` `FANOUT`, clean-ancilla `O(log k)` multi-controlled `NOT` (`MCX`) |
 | `Papers/arxiv_2308_11758/ShiftOperators.lean` | Constant-depth register reversal (`REV`, `≑`), constant-depth circular shift (`ROT_k`), and logarithmic-depth controlled circular shift (`CTRL-ROT_k`) |

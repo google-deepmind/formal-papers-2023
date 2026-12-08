@@ -28,7 +28,7 @@ Section 4 and Appendix B/D remain outside formalization scope.
 
 ## Module Map
 
-- [Papers/arxiv_2310_19809.lean](Papers/arxiv_2310_19809/) — Root export module importing all eight
+- [Papers/arxiv_2310_19809/](Papers/arxiv_2310_19809/) — Root export module importing all eight
   formalization leaves.
 - [Defs.lean](Papers/arxiv_2310_19809/Defs.lean) — Shallow and deep neural operator carriers (`ShallowNeuralOp`,
   `DeepNeuralOp`, `DeepNeuralOpVar`) on `TauCeti.Wkp volume Ω 2 s`, constant Sobolev embeddings,

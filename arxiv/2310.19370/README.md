@@ -9,7 +9,7 @@ Weijun Liu, and Peng-Li Zhang** (`arXiv:2310.19370v2`, 2023).
 
 All definitions, propositions, lemmas, theorems, corollaries, and concrete examples in Sections 1–4
 of `arXiv:2310.19370v2` are formalized in `Papers/arxiv-2310.19370/` (`namespace
-Papers.arxiv_2310_19370`) and exported via `Papers/arxiv-2310.19370.lean`, verified under
+Papers.arxiv_2310_19370`) and exported via `Papers/arxiv_2310_19370/`, verified under
 **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with zero external
 megatheorems and zero open-conjecture hypotheses.
 

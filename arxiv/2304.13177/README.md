@@ -78,7 +78,7 @@ This formalization covers all analytical derivations, algebraic/operator constru
 
 | Module | Source Sections | Key Declarations |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2304_13177.lean` | Entry module | Re-exports all paper modules |
+| `Papers/arxiv_2304_13177/` | Entry module | Re-exports all paper modules |
 | `Papers/arxiv_2304_13177/GompertzTransformation.lean` | §1, §2.1, §4 profiles | `gompertzGrowthLaw`, `survivalProbability`, `gompertzLogTransform`, `gompertzInvTransform`, `gompertz_transformed_pde_exact`, `hasDerivAt_auxiliary_third_order_pde`, `neumann_bc_transfer`, `survivalProbability_singular_mortality` |
 | `Papers/arxiv_2304_13177/FourierKlibanovBasis.lean` | §2.2 | `fkGenL2_linearIndependent`, `fkBasisL2`, `fkBasisFun`, `fkPoly_natDegree`, `deriv_fkBasisFun_not_identically_zero`, `stiffnessMatrix`, `det_stiffnessMatrix`, `isUnit_stiffnessMatrix`, `galerkin_projection_transport_system` |
 | `Papers/arxiv_2304_13177/CharacteristicScheme.lean` | §2.3, §3 setup | `characteristic_difference_identity`, `IsCharacteristicSchemeSolution`, `characteristic_unroll_ge`, `characteristic_unroll_lt`, `characteristic_explicit_ge`, `characteristic_explicit_lt`, `norm_schemeNonlinOp_le`, `norm_schemeNonlinOp_sub_le` |

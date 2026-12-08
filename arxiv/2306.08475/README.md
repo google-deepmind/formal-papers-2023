@@ -40,7 +40,7 @@ This formalization models the continuous-time status-update channel with normali
 
 ## Module Structure
 
-- **`Papers/arxiv_2306_08475.lean`**: Top-level module re-exporting all formalization components.
+- **`Papers/arxiv_2306_08475/`**: Top-level module re-exporting all formalization components.
 - **`Papers/arxiv_2306_08475/Defs.lean`**:
   - Instantaneous Age of Information $\delta(t) = t - \sigma(t)$ (`instantaneousAoI`).
   - Stationary average AoI at Bob (`legitimateAoI`) and Eve (`eavesdropperAoI`), competing utilities (`legitimateUtility`, `eavesdropperUtility`), and the Bergson social welfare objective $f(\beta, a, \rho) = \Delta_{\mathrm{E}}(\beta, \rho) / [\Delta_{\mathrm{B}}(\rho)]^{a+1}$ (`bergsonObjective`).

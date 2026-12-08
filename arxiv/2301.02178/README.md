@@ -5,7 +5,7 @@
 - **Authors**: Henning Fernau and Kshitij Gajjar
 - **Title**: *Sum Labelling Graphs of Maximum Degree Two*
 - **Source version**: `arXiv:2301.02178` (published in *Discrete Mathematics*, February 2024, DOI: `10.1016/j.disc.2024.113893`)
-- **Umbrella module**: `Papers.arxiv_2301_02178` (`Papers/arxiv_2301_02178.lean`)
+- **Umbrella module**: `Papers.arxiv_2301_02178` (`Papers/arxiv_2301_02178/`)
 
 ## Source & Attribution
 

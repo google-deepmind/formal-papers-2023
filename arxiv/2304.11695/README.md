@@ -72,7 +72,7 @@ This formalization covers all definitions, preliminary lemmas, main theorem, and
 
 | File | Primary declarations | Source correspondence |
 |:--- |:--- |:--- |
-| `Papers/arxiv_2304_11695.lean` | Umbrella re-export | Full paper `arXiv:2304.11695v2` |
+| `Papers/arxiv_2304_11695/` | Umbrella re-export | Full paper `arXiv:2304.11695v2` |
 | `Papers/arxiv_2304_11695/Caratheodory.lean` | `norm_taylorCoeffZero_le_two_of_isNormalizedCaratheodory`, `norm_taylorCoeffZero_two_sub_half_sq_le`, `exists_coeff_two_three_of_isNormalizedCaratheodory_of_im_zero`, `exists_reduced_isNormalizedCaratheodory` | Section 1, eqs. (1.2), (1.6), Lemmas 1.1–1.2 |
 | `Papers/arxiv_2304_11695/BiUnivalent.lean` | `taylorHankelDet_two_two`, `rotateConj`, `isMFoldBiUnivalent_rotateConj`, `norm_hankelDet_mFold_rotateConj` | Section 1, eqs. (1.3)–(1.5), (1.7) |
 | `Papers/arxiv_2304_11695/RuscheweyhSubclass.lean` | `mFoldRuscheweyhOp`, `ruscheweyhCombOp`, `IsRuscheweyhMFoldBiUnivalent`, `exists_isRuscheweyhMFoldBiUnivalent_ne_id`, `hankelDet_mFold_eq_of_caratheodory_pair` | Section 1 (L236), Section 2, Definition 2.1, eqs. (2.1)–(2.2), (2.7)–(2.21) |

@@ -145,7 +145,7 @@ machine-checked counterexample or disproof on `SimpleGraph`, and the sharp amend
 ## Module & Declaration Map
 
 All declarations live in `namespace Papers.arxiv_2301_07467` and are re-exported by
-`Papers/arxiv-2301.07467.lean`:
+`Papers/arxiv_2301_07467/`:
 
 | Module | Paper Section(s) & Labels | Key Lean Declarations |
 |:--- |:--- |:--- |

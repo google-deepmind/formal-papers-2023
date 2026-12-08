@@ -174,7 +174,7 @@ and proves joint feasibility and strict metric positivity across NAFD, HD, and F
   convergence, quadratic-growth finite-`λ` gap criteria, SCA descent/convergence, and Fritz-John
   stationarity under tangent surrogates.
 
-### Paper Formalization (`Papers/arxiv_2304_07161.lean` & `Papers/arxiv_2304_07161/`)
+### Paper Formalization (`Papers/arxiv_2304_07161/` & `Papers/arxiv_2304_07161/`)
 
 | Module | Sections & Main Formalized Results |
 | :--- | :--- |

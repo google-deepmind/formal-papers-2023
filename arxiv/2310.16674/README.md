@@ -242,4 +242,4 @@ quadratic transformation, literature conversion, and concrete example in `arXiv:
   `X * \widehat{L}_m^{(\mathrm{III},m-1)}(X^2; -3/2)`, positive-codimension witness at `m = 1, n = 2`,
   and the algebraic obstruction proving that `\widehat{H}_5^{(\mathrm{III},2)}(X)` admits no
   factorization `c * X * \widehat{L}_2^{(\mathrm{III},m')}(X^2; α)` for any `c, α : ℂ` and `m' : ℕ`.
-- Umbrella export: `Papers/arxiv_2310_16674.lean` (`Papers.arxiv_2310_16674`).
+- Umbrella export: `Papers/arxiv_2310_16674/` (`Papers.arxiv_2310_16674`).

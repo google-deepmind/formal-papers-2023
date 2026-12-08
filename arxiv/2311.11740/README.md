@@ -20,7 +20,7 @@ This formalization verifies the complete mathematical and algorithmic framework 
 
 ## Module Structure
 
-- `Papers/arxiv_2311_11740.lean`: Root module exporting all submodules.
+- `Papers/arxiv_2311_11740/`: Root module exporting all submodules.
 - `Papers/arxiv_2311_11740/CubicalComplex.lean`: 2D and 3D cubical complexes, Equations (2.1)–(2.3), 8-C / 4-C / dual 4-C connectivity, and global geometric descriptors (`area2D`, `perimeter2D`, `volume3D`, `surfaceArea3D`, `perimeter3D`).
 - `Papers/arxiv_2311_11740/Bitmap2D.lean`: 16 binary $2 \times 2$ vertex neighborhoods, $D_4$ symmetry action (`DihedralGroup 4`), bijection onto the 6 Table 1 classes, verification of all Table 1 columns, global vertex-sum decompositions, and primal/dual 4-C equivalence.
 - `Papers/arxiv_2311_11740/Algorithms2D.lean`: Algorithms 1 and 2 (`alg:2D_contributions_serial`, `alg:2D_contributions_parallel`), tie-tolerant birth/death histogram telescoping, exact 2D descriptor curve recovery, parallel and low-memory equivalence, 8-bit 2D storage (`10280` bytes), and the `ELSIF` discrepancy witness.

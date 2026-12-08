@@ -37,7 +37,7 @@ Formalization in Lean 4 (`v4.36.0`, `module` system) of:
   [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)
 - **Disclaimer of warranties**: The source work and this adaptation are provided without warranties
   of any kind (see Section 5 of CC BY 4.0).
-- **Modifications / adaptation notice**: The Lean 4 formalization (`Papers/arxiv_2303_00545.lean`,
+- **Modifications / adaptation notice**: The Lean 4 formalization (`Papers/arxiv_2303_00545/`,
   `Papers/arxiv_2303_00545/*.lean`, and `README.md`) is an AI-generated adaptation
   derived from the source preprint.
 - **Non-endorsement notice**: No endorsement of this adaptation by the original authors or
@@ -49,7 +49,7 @@ All paper-level declarations reside strictly inside `namespace Papers.arxiv_2303
 
 | Module | Scope |
 |:--- |:--- |
-| `Papers/arxiv_2303_00545.lean` | Re-export umbrella for the formalization. |
+| `Papers/arxiv_2303_00545/` | Re-export umbrella for the formalization. |
 | `Papers/arxiv_2303_00545/EuclideanGeometry.lean` | General Euclidean triangle area `triangleArea`, Theorem 1 (Schinzel, Pelczynski's proof), Lemma 5 ($\ge 1/2$ on $\mathbb{Z}^2, \mathbb{Z}^3$), Lemma 6 (one-vertex area perturbation), Lemma 7 (three-vertex area perturbation), Lemma 8 (trigonometric bounds), and Lemma 10 (sinc-difference bound). |
 | `Papers/arxiv_2303_00545/AffineLattice.lean` | Definition 2 (`affineLattice`), Lemma 9 (exact chord-length and area-squared formulas on congruent unit-speed helices), Lemma 11 (`affineLatticeMinDist`), and Lemma 12 (`affineLatticeCrossMinArea`). |
 | `Papers/arxiv_2303_00545/HelixLatticeBounds.lean` | Closed-range `Metric.infDist` equivalence, Theorem 13 (lattice points on a helix), Corollary 4 ($\mathbb{Z}^3$ specialization), and amended Theorem 3 (lattice points close to a helix) over both general affine lattices and $\mathbb{Z}^3$. |

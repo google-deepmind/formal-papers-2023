@@ -14,7 +14,7 @@
 
 ## Overview & Verification Scope
 
-This formalization covers every compiled mathematical definition, remark, assumption, algorithm recursion, lemma, proposition, theorem, corollary, and analytical example in `main.tex` (`arXiv:2306.04174v2`, staged on 2023-06-07). All declarations live in `namespace Papers.arxiv_2306_04174` and are re-exported by `Papers/arxiv_2306_04174.lean`.
+This formalization covers every compiled mathematical definition, remark, assumption, algorithm recursion, lemma, proposition, theorem, corollary, and analytical example in `main.tex` (`arXiv:2306.04174v2`, staged on 2023-06-07). All declarations live in `namespace Papers.arxiv_2306_04174` under `Papers/arxiv_2306_04174/`.
 
 Empirical neural-network training experiments and simulation plots in Sections 4.2.2, 4.3.1, 5.1, 5.2, and Appendix C are outside theorem scope, while the underlying analytical decision models (Normal–Normal conjugate posterior and MMSE shrinkage formula, noisy measurement posterior limit, Economic Dispatch loss convexity and Lipschitz continuity, and Newsvendor loss convexity and conditional expectation identity) are formalized in `DecisionModels.lean`.
 
@@ -22,7 +22,7 @@ Empirical neural-network training experiments and simulation plots in Sections 4
 
 | Module | Contents |
 | --- | --- |
-| `Papers/arxiv_2306_04174.lean` | Public umbrella re-exporting all paper modules. |
+| `Papers/arxiv_2306_04174/` | Public umbrella re-exporting all paper modules. |
 | `Papers/arxiv_2306_04174/Defs.lean` | Bayesian, ERM, and DRO objectives; Assumption 4.2 smoothness predicates (`IsBoundedLoss`, `IsSmoothLoss`, `IsSmoothDecisionMap`); chain-rule gradients and $L$-smoothness bounds; explicit SGD recursions for Algorithms 1–3. |
 | `Papers/arxiv_2306_04174/Approximation.lean` | Proposition 3.1 (supremum and $L^q$ universal approximation of $m = p \circ f$); Corollary 3.2 (expected-loss universal approximation on bounded measurable domains without compactness or uniform loss boundedness, on closures of bounded domains, on compact domains, and on unbounded measurable domains with bounded losses); noncompact uniform-step counterexample (`cor_universal_approx_loss_noncompact_uniform_step_counterexample`); intended-domain witnesses. |
 | `Papers/arxiv_2306_04174/BayesianTraining.lean` | Section 2 interchangeability equivalence between static and posterior problems; Remarks 2.1 and 4.1 (generalized datasets, pointwise-to-measurable conditional-expectation upgrade, unbiasedness, $O(1/\sqrt{K})$ convergence rate, non-Dirac witness); Theorem 4.3 (Algorithm 1 unbiased gradients, $O(1/\sqrt{K})$ convergence rate, Markov inequality, convergence in probability); decomposability equivalence; Proposition 4.4 (finite observation spaces). |

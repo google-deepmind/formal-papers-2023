@@ -28,7 +28,7 @@ To make all analytic and algebraic statements completely rigorous in Lean 4, sev
 
 ## Scope
 
-- Every compiled definition, equation, theorem, corollary, and remark in `main.tex` (`arXiv:2308.09486v1`) is formalized in `namespace Papers.arxiv_2308_09486` and exported from [`Papers/arxiv_2308_09486.lean`](Papers/arxiv_2308_09486/).
+- Every compiled definition, equation, theorem, corollary, and remark in `main.tex` (`arXiv:2308.09486v1`) is formalized in `namespace Papers.arxiv_2308_09486` and exported from [`Papers/arxiv_2308_09486/`](Papers/arxiv_2308_09486/).
 - All proofs use only standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with no `sorry` and no custom axioms or megatheorems.
 - Canonical upstream carriers are reused for the classical Stirling numbers (`Nat.stirlingFirst`, `Nat.stirlingSecond`, `Nat.signedStirlingFirst`), $r$-Stirling numbers (`Nat.rStirlingFirst`, `Nat.rStirlingSecond`), degenerate falling factorials and degenerate Stirling numbers of the first kind (`degenerateDescFactorial`, `degenerateStirlingFirst`), Stirling exponential generating functions (`Complex.hasSum_stirlingSecond_div_factorial`), and Frullani's integral (`Frullani.integral_Ioi_eq`, `ProbabilityTheory.frullani_integrableOn`).
 

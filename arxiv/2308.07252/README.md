@@ -138,7 +138,7 @@ without asserting or refuting `HasLocalRep 289`.
 
 | Module | Source Section(s) | Key Formalized Results |
 |:--- |:--- |:--- |
-| [Papers/arxiv_2308_07252.lean](Papers/arxiv_2308_07252/) | Sections 1–5 | Top-level re-export |
+| [Papers/arxiv_2308_07252/](Papers/arxiv_2308_07252/) | Sections 1–5 | Top-level re-export |
 | [Basic.lean](Papers/arxiv_2308_07252/Basic.lean) | Sec. 1, Sec. 1.1 | `ternaryDistinctPowSet`, `ternaryQuotientSet`, `feasibleInterval`, Theorem 1.2, examples `7`, `22`, `31`, `37`, `841` |
 | [TransducerDigraph.lean](Papers/arxiv_2308_07252/TransducerDigraph.lean) | Sec. 1.2, Sec. 5.1 | `transducerDigraph`, `bitsToPoly`, `IsValidTransducerTrace`, walk–representation equivalence |
 | [TransducerDecomposition.lean](Papers/arxiv_2308_07252/TransducerDecomposition.lean) | Sec. 1.2, Sec. 5.1 | `IsIndecomposableRep`, `IsDecomposableRep`, trace splitting, `22` examples, non-rep certs `529, 592, 601, 616` |

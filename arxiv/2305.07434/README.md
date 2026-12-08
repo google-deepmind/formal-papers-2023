@@ -38,7 +38,7 @@ Several compiled equations in `arXiv:2305.07434v1` contain typographical exponen
 
 ### Paper Formalization (`Papers.arxiv_2305_07434`)
 
-All paper declarations reside strictly inside `namespace Papers.arxiv_2305_07434` and are re-exported by [`Papers/arxiv-2305.07434.lean`](Papers/arxiv_2305_07434/):
+All paper declarations reside strictly inside `namespace Papers.arxiv_2305_07434` under [`Papers/arxiv_2305_07434/`](Papers/arxiv_2305_07434/):
 
 - [`Defs.lean`](Papers/arxiv_2305_07434/Defs.lean): shared core definitions (`kappa`, `naiveIntegrand`, `pairInvSqrt`, `oddIndices`, `evenIndices`, `isTypeOneEven`, `isTypeTwoEven`, `branchCutSegments`, `branchCutIntegrand`, `chiSquaredDiffMeasure`, `chiSquaredDiffPDFReal`).
 - [`QuadraticFormAndSpherical.lean`](Papers/arxiv_2305_07434/QuadraticFormAndSpherical.lean): Equation `(1)` Gaussian block representations, Equation `(4)` rescale-and-shift identity, Equations `(5)–(6)` Fisher–Bingham spherical links, and the Equation `(5)` `S^{p-1}` counterexample.

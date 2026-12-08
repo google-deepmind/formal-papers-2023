@@ -60,7 +60,7 @@ The notes below record mathematical discrepancies observed while formalizing Vik
 
 | Module | Paper Section | Key Declarations |
 |:--- |:--- |:--- |
-| [Papers/arxiv_2311_02604.lean](Papers/arxiv_2311_02604/) | Umbrella | Imports all 7 modules below |
+| [Papers/arxiv_2311_02604/](Papers/arxiv_2311_02604/) | Umbrella | Imports all 7 modules below |
 | [Defs.lean](Papers/arxiv_2311_02604/Defs.lean) | Section 2 | `smoothFunctionBracket`, `IsNonUnitalSuperCommutative`, `IsTransposedPoissonSuperalgebra`, `EvenPart`, `isTransposedPoissonBracket_evenPartBracket`, `IsEvenSuperderivation`, `derivationSuperbracket`, `lieSuperalgebraOfEvenDerivation`, `isTransposedPoissonSuperalgebra_of_evenDerivation`, `LieSuperEquiv`, `TransposedPoissonSuperEquiv` |
 | [Classification11.lean](Papers/arxiv_2311_02604/Classification11.lean) | Section 3 | `SuperVec11`, `Params11`, `Model11`, `mul_structure_of_dim_11`, `bracket_structure_of_dim_11`, `classification_11`, `lie11_pairwise_not_equiv`, `caseI_pairwise_not_equiv`, `caseIII_not_equiv_of_ne`, `canonical11_cross_case_not_equiv`, `caseII_displayed_counterexample`, `caseII_unique_zero_mul`, `zero_mul_witnesses` |
 | [GradedDifferential.lean](Papers/arxiv_2311_02604/GradedDifferential.lean) | Section 4 (Part 1) | `gradedAntiCommutator`, `isGradedDerivation_gradedAntiCommutator`, `lieSuperalgebraOfGradedAntiCommutator`, `isTransposedPoissonSuperalgebra_of_isCommDGAlgebra`, `TotalSmoothForm`, `totalExtDeriv`, `totalInterior`, `totalLieDeriv`, `totalLieDeriv_eq_cartan`, `isTransposedPoissonSuperalgebra_totalSmoothForm`, `derivationSuperbracket_totalLieDeriv_ofFunction` |

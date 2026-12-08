@@ -20,7 +20,7 @@ All definitions, intermediate propositions, lemmas, remarks, and main theorems o
 
 ## Module Map
 
-- [`Papers/arxiv_2310_16657.lean`](Papers/arxiv_2310_16657/) — Root umbrella module re-exporting all formalization submodules.
+- [`Papers/arxiv_2310_16657/`](Papers/arxiv_2310_16657/) — Root umbrella module re-exporting all formalization submodules.
 - [`Papers/arxiv_2310_16657/Defs.lean`](Papers/arxiv_2310_16657/Defs.lean) — Simple symmetric random walk typeclasses (`IsSimpleSymmRandomWalkAt`, `IsSimpleSymmRandomWalk`), site and edge local times (`siteLocalTime`, `upcrossingCount`, `downcrossingCount`, `edgeLocalTime`), rarely visited sites and edges (`rarelyVisitedEdges`, `rarelyVisitedEdgeCount`, `posRarelyVisitedEdgeCount`, `negRarelyVisitedEdgeCount`), `k`-element subset counts (`rarelyVisitedEdgeSubsets`, `posRarelyVisitedEdgeSubsets`, `negRarelyVisitedEdgeSubsets`), and excursion/barrier events (`eventC1`, `eventC2Between`, `eventC2`, `eventD1`, `eventD2`).
 - [`Papers/arxiv_2310_16657/PathLaw.lean`](Papers/arxiv_2310_16657/PathLaw.lean) — Prefix congruence, coordinate-walk factorization, sign-reflection and shift invariances, measurability, integrability, and law transfer to `TauCeti.Probability.markovChainLaw`.
 - [`Papers/arxiv_2310_16657/Expectation.lean`](Papers/arxiv_2310_16657/Expectation.lean) — Exact expectation at horizon `1`, one-step difference identity, parity-split double-factorial recurrence, monotonicity of `n ↦ 𝔼[α(n)]`, and convergence `lim_{n → ∞} 𝔼[α(n)] = 2` (Section 1, Theorem 1.1; Section 2).

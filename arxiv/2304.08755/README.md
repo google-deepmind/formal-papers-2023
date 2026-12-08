@@ -5,7 +5,7 @@
 Lean 4 formalization of `arXiv:2304.08755v1` (*Sharp bounds for a class of integral operators in
 weighted-type spaces on Heisenberg group*, Xiang Li, Zhanpeng Gu, Dunyan Yan, and Zhongci Hang,
 2023), organized under `namespace Papers.arxiv_2304_08755` and exported via
-[Papers/arxiv_2304_08755.lean](Papers/arxiv_2304_08755/).
+[Papers/arxiv_2304_08755/](Papers/arxiv_2304_08755/).
 
 All definitions and theorems are proved under standard Lean axioms (`propext`, `Classical.choice`,
 `Quot.sound`), with zero external megatheorems and zero open-conjecture assumptions. Three
@@ -48,7 +48,7 @@ repaired in [Formalization Notes](#formalization-notes).
 
 | File | Source sections & labels | Key declarations |
 | :--- | :--- | :--- |
-| [arxiv_2304_08755.lean](Papers/arxiv_2304_08755/) | Top-level public export | Imports and exports all 12 submodules |
+| [Papers/arxiv_2304_08755/](Papers/arxiv_2304_08755/) | Top-level public export | Imports and exports all 12 submodules |
 | [WeightedSpace.lean](Papers/arxiv_2304_08755/WeightedSpace.lean) | §1 setup (`lines 70–127`, Def. 1), §2 Eqs. (8)–(9) | `homDim`, `unitBallVolFormula`, `unitKoranyiBallVol_real_eq`, `integral_comp_koranyiNorm`, `HeisenbergWeightedInfty` (`toLpEquiv`), `extremalPowerFun` |
 | [SteinWeissKernel.lean](Papers/arxiv_2304_08755/SteinWeissKernel.lean) | §1 Thm. 1 setup & $n = 1$ counterexample | `steinWeissOp`, `steinWeissConst`, `IsSteinWeissKernel`, `steinWeissConst_finite`, `so1CounterexampleKernel`, `not_steinWeiss_bound_one`, `steinWeissRadialKernel_nonvacuous_n2` |
 | [SteinWeissBeckner.lean](Papers/arxiv_2304_08755/SteinWeissBeckner.lean) | §1 Thm. 1 for $2 \le n$ | `steinWeiss_beckner_bound`, `steinWeiss_beckner_norm_bound`, `steinWeiss_beckner_sharp` |

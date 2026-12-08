@@ -26,7 +26,7 @@ None.
 
 ## Module Map
 
-- [`Papers/arxiv_2310_19847.lean`](Papers/arxiv_2310_19847/): Root export module importing all paper modules.
+- [`Papers/arxiv_2310_19847/`](Papers/arxiv_2310_19847/): Root export module importing all paper modules.
 - [`Papers/arxiv_2310_19847/Defs.lean`](Papers/arxiv_2310_19847/Defs.lean): Definitions of the improper integral `J(m, n)` (`tanhPowDivPowIntegral`), complex integrand `T_{m,n}(z)` (`tanhIntegrand`) and its removable-singularity extension (`tanhIntegrandExt`), imaginary poles `z_k = (k - 1/2)πi` (`imaginaryPole`), upper semicircular contour integral (`upperSemicircleIntegral`), quadruplicate sum (`resQuadruplicateSum`), closed-form zeta linear combination (`zetaLinearCombination`), and integrability on `(0, ∞)`.
 - [`Papers/arxiv_2310_19847/Contour.lean`](Papers/arxiv_2310_19847/Contour.lean): Characterization of the poles of `T_{m,n}(z)`, holomorphicity of `tanhIntegrandExt` away from `{z_k | k ∈ ℤ}`, small semicircular contour limit along `C(ε)` as `ε → 0⁺`, uniform lower bound `1 - e⁻¹ ≤ ‖1 + e^{2z}‖` and large semicircular contour limit along `C(πM)` as `M → ∞`, and the half-disc contour residue limit (Lemma 1).
 - [`Papers/arxiv_2310_19847/Residue.lean`](Papers/arxiv_2310_19847/Residue.lean): Maclaurin coefficient extraction around `z_k = (k - 1/2)πi` via `U(y) = cosh(y)^m` and `V(y) = (sinh(y)/y)^{-m}`, negative binomial truncation and absorption identities, the explicit quadruplicate-sum residue formula, `O(1/(k - 1/2)^2)` decay bound, and summability over `k ≥ 1`.

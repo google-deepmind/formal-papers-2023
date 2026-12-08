@@ -70,7 +70,7 @@ Two statement discrepancies in `arXiv:2308.00901v1` (the parameter convergence t
 
 | Module | Contents |
 |:--- |:--- |
-| [`Papers/arxiv_2308_00901.lean`](Papers/arxiv_2308_00901/) | Top-level umbrella re-exporting all modules of the formalization. |
+| [`Papers/arxiv_2308_00901/`](Papers/arxiv_2308_00901/) | Top-level umbrella re-exporting all modules of the formalization. |
 | [`Papers/arxiv_2308_00901/Defs.lean`](Papers/arxiv_2308_00901/Defs.lean) | Degenerate kernels, degenerate exponential and logarithm (`degLogOneAdd`, Eqs. 1–3), degenerate polylogarithm (`degPolylog`, Eqs. 6–7), sequences $H_{n,\lambda}$, $H_{n,\lambda}(\alpha)$, $\overline{H}_{n,\lambda}(\alpha)$, $\overline{H}_n(\alpha)$, $H_{n,\lambda}^{(r)}(\alpha)$, and $H_{n,\lambda}^{(r)}$, classical $\lambda \to 0$ limits, Section 1 recalls (Eqs. 4–9), and **Theorem 1** (binomial inversion). |
 | [`Papers/arxiv_2308_00901/CombinatorialIdentities.lean`](Papers/arxiv_2308_00901/CombinatorialIdentities.lean) | Binomial-inversion identities for $H_{n,-\lambda}$ and $H_n$ (Eqs. 14, 15, 15-1), **Theorem 2** (Eq. 18), order-step recurrences for $\overline{H}_{n,\lambda}(\alpha)$, **Theorem 7** (Eqs. 35–36), **Theorem 5** (Eqs. 27–28), and closed-form hyperharmonic identities (line 126 & Eq. 39). |
 | [`Papers/arxiv_2308_00901/ZetaIntegral.lean`](Papers/arxiv_2308_00901/ZetaIntegral.lean) | Degenerate Riemann zeta functions `degRiemannZeta` and `degRiemannZetaReal` (Eq. 12), convergence on $\mathrm{Re}(s) + \lambda > 1$, $\lambda \to 0$ limit to `riemannZeta`, generating series for $H_{n,\lambda}$ (Eqs. 13, 16, 20), unit-interval integral for $\zeta_\lambda(2)$ (Eq. 30), **Theorem 3** for $\lambda < 1$, and divergence counterexamples for $\lambda \ge 1$ / $\lambda \le -1$. |

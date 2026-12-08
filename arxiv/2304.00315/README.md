@@ -11,7 +11,7 @@ Lean 4 formalization of:
 
 ## Overview & Module Structure
 
-The root entry point [`Papers/arxiv-2304.00315.lean`](Papers/arxiv_2304_00315/) re-exports 15 modules in `namespace Papers.arxiv_2304_00315`:
+The root entry point [`Papers/arxiv_2304_00315/`](Papers/arxiv_2304_00315/) re-exports 15 modules in `namespace Papers.arxiv_2304_00315`:
 
 | Module | Role |
 | :--- | :--- |

@@ -63,7 +63,7 @@ Under these conditions:
 
 ## Module Map
 
-- [Papers/arxiv_2309_14034.lean](Papers/arxiv_2309_14034/): Root module re-exporting all paper declarations.
+- [Papers/arxiv_2309_14034/](Papers/arxiv_2309_14034/): Root module re-exporting all paper declarations.
 - [Papers/arxiv_2309_14034/MDPDefs.lean](Papers/arxiv_2309_14034/MDPDefs.lean): Finite bipartite-graph MDPs (`MDP`), deterministic stationary policies (`Policy`), induced Markov transition matrices, weak unichain policies (`MDP.IsWeakUnichain`), and absorbing-block characterization.
 - [Papers/arxiv_2309_14034/MDPValue.lean](Papers/arxiv_2309_14034/MDPValue.lean): Expected total reward (`MDP.expectedTotalReward`), Bellman policy-value system (`MDP.policyValue`, `MDP.SatisfiesBellman`), reduced costs (`MDP.reducedCost`), and single-switch monotonicity (`MDP.applySwitch`).
 - [Papers/arxiv_2309_14034/PolicyIteration.lean](Papers/arxiv_2309_14034/PolicyIteration.lean): Single-switch PolicyIteration (`MDP.IsPIStep`, `MDP.IsPIRun`), Theorem 4 (`MDP.policyIteration_visits_weakUnichain_and_optimal`), and Bland, Dantzig, Largest Increase, and Combined pivot rules (`MDP.IsBlandStep`, `MDP.IsDantzigStep`, `MDP.IsLargestIncreaseStep`, `MDP.IsCombinedStep`).

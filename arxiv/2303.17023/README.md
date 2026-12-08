@@ -69,7 +69,7 @@ Non-theorem Maple package usage instructions, empirical Monte Carlo simulation r
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2303_17023.lean` | Umbrella module exporting all components of the formalization. |
+| `Papers/arxiv_2303_17023/` | Umbrella module exporting all components of the formalization. |
 | `Papers/arxiv_2303_17023/Basic.lean` | Cell occupants, occupancy and sorting probabilities, sharp occupant bounds, first-row rectangular support, Young–Frobenius formulas, and preface examples. |
 | `Papers/arxiv_2303_17023/SymbolicOccupant.lean` | Corner decomposition, Gessel–Zeilberger ratio formulas, $(2, 2, 1)$ occupancy and minimal sorting probability, and symbolic rational functions `OcCs` / `OcGFs1`. |
 | `Papers/arxiv_2303_17023/SortingSymbolic.lean` | Poset monotonicity, first-row sorting probability expansions, `PrS([n,n,n], 3, [2,2])`, and `MinPr([10, 4, 3]) = 1/273` with unique champion pair. |

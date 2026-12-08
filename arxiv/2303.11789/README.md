@@ -19,7 +19,7 @@ Qianyuan Long, *Decentralized Online Learning for Random Inverse Problems Over G
 ## Module Map
 
 All declarations live in `namespace Papers.arxiv_2303_11789` and are exported by
-[`Papers/arxiv_2303_11789.lean`](Papers/arxiv_2303_11789/):
+[`Papers/arxiv_2303_11789/`](Papers/arxiv_2303_11789/):
 
 - [`Defs.lean`](Papers/arxiv_2303_11789/Defs.lean): strong operator topology (`strongOpTopology`, `strongOpBorel`),
   random elements (`IsRandomElement`, `IsNormRandomElement`, `IsSOTRandomElement`), distributions,

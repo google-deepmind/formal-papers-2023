@@ -97,7 +97,7 @@ The formalization covers every mathematical definition, construction, intermedia
 
 | Module | Role |
 |:--- |:--- |
-| [`Papers/arxiv-2306.02223.lean`](Papers/arxiv_2306_02223/) | Root umbrella module exporting all submodules |
+| [`Papers/arxiv_2306_02223/`](Papers/arxiv_2306_02223/) | Root umbrella module exporting all submodules |
 | [`Papers/arxiv-2306.02223/Recourse.lean`](Papers/arxiv_2306_02223/Recourse.lean) | Two-stage recourse LP, projections, Propositions 1–2 |
 | [`Papers/arxiv-2306.02223/Selectors.lean`](Papers/arxiv_2306_02223/Selectors.lean) | Measurable primal/dual optimal LP selectors and $L^2$ bounds |
 | [`Papers/arxiv-2306.02223/Transshipment.lean`](Papers/arxiv_2306_02223/Transshipment.lean) | Transshipment LP, synthetic demand, NYC taxi specialization |

@@ -29,7 +29,7 @@ from `generating_transitionless_petris` without any circular reliance on tensor 
 
 | Module | Contents |
 | --- | --- |
-| `Papers/arxiv_2303_01643.lean` | Umbrella module re-exporting all submodules below. |
+| `Papers/arxiv_2303_01643/` | Umbrella module re-exporting all submodules below. |
 | `Papers/arxiv_2303_01643/PetriNet.lean` | Finite Petri nets, input/output arc counts, species participation, disjoint unions, and isomorphisms (§1). |
 | `Papers/arxiv_2303_01643/AtomicPetri.lean` | Atomic Petri nets, `P_{m,n}`, body types `β`, canonical `P_β`, bijection with atomic isomorphism classes, and transition counters (§2.3). |
 | `Papers/arxiv_2303_01643/OpenPetriRep.lean` | Open Petri net representatives, pushout composition, disjoint-union tensor product, monic legs, and representative isomorphisms (§2.1). |

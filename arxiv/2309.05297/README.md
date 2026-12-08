@@ -132,7 +132,7 @@ mathematical statements and are handled directly in the formalization:
 
 ## Scope
 
-All results in `Papers/arxiv_2309_05297.lean` and its submodules are proved **under standard Lean
+All results in `Papers/arxiv_2309_05297/` and its submodules are proved **under standard Lean
 axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero extra axioms, zero megatheorems,
 and zero unproved or conjectural hypotheses.
 
@@ -169,7 +169,7 @@ The formalization covers the entire mathematical content of the paper (Sections 
 
 | Paper section | Lean module | Main contents |
 | --- | --- | --- |
-| Umbrella export | `Papers/arxiv_2309_05297.lean` | Public re-export of all paper modules |
+| Umbrella export | `Papers/arxiv_2309_05297/` | Public re-export of all paper modules |
 | Sections 1–3 | `Papers/arxiv_2309_05297/Ingredients.lean` | `ahkoQuestionAt`, `das_le_five_vertices`, `exampleGraph7`, `exampleCaterpillar11`, Section 3 ingredients |
 | Section 4 (graphs) | `Papers/arxiv_2309_05297/Section4/Graphs.lean` | `paperGraph : Fin 112 → SimpleGraph (Fin 6)` and connectivity proofs |
 | Section 4 (classification, $n \le 5$) | `Papers/arxiv_2309_05297/Section4/ClassificationFin5.lean` | Exhaustive isomorphism classes on `Fin 3`, `Fin 4`, `Fin 5` |

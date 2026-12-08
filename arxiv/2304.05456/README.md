@@ -35,7 +35,7 @@ zero external axioms.
 
 ## Module Structure
 
-- [`Papers/arxiv_2304_05456.lean`](Papers/arxiv_2304_05456/) — Umbrella entry point importing all six
+- [`Papers/arxiv_2304_05456/`](Papers/arxiv_2304_05456/) — Umbrella entry point importing all six
   submodules.
 - [`Defs.lean`](Papers/arxiv_2304_05456/Defs.lean) — Edge expansion (`edgeExpansion`), isoperimetric profiles (`isoProfile`
   in `WithTop ℝ`, `isoProfileReal` in `ℝ`), disjoint-union cut formula, `deleteColor`,

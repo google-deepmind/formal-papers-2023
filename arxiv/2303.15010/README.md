@@ -4,7 +4,7 @@
 
 * **Authors**: Leonardo Carofiglio, Luigi De Filpo, Alessandro Gambini
 * **Source**: *Indian Journal of Pure and Applied Mathematics* (2023), `arXiv:2303.15010v1` (`10.1007/s13226-023-00387-1`)
-* **Umbrella module**: `Papers/arxiv-2303.15010.lean` (`Papers.arxiv_2303_15010`)
+* **Package modules**: `Papers/arxiv_2303_15010/` (`Papers.arxiv_2303_15010`)
 
 ## Source & Attribution
 

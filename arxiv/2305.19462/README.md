@@ -72,7 +72,7 @@ Because both $(2\pi)^{-1/2} > 0$ and $\exp(-(P_1 + \cos^2(\theta)P_2)/N_0) > 0$,
 
 | Module | Source Sections | Key Formalized Contents |
 |:--- |:--- |:--- |
-| [`Papers/arxiv_2305_19462.lean`](Papers/arxiv_2305_19462/) | All | Root module exporting all declarations in `Papers.arxiv_2305_19462`. |
+| [`Papers/arxiv_2305_19462/`](Papers/arxiv_2305_19462/) | All | Root module exporting all declarations in `Papers.arxiv_2305_19462`. |
 | [`SystemModel.lean`](Papers/arxiv_2305_19462/SystemModel.lean) | Sec. II, Sec. III-A (Eqs. 1–3) | Gaussian $Q$-function (`qFunction`), BSC sensor channels (`condSymbolProb`), constellations $\mathcal{C}_1, \mathcal{C}_2(\theta), \mathcal{C}(\theta)$, bivariate Gaussian noise $\mathcal{CN}(0, N_0)$ (`complexGaussianNoise`), ML decoder (`mlDecode`), and hyperbolic-tangent region characterization (`mem_decisionRegion1_iff_tanh`). |
 | [`ErrorProbability.lean`](Papers/arxiv_2305_19462/ErrorProbability.lean) | Sec. II, Sec. III-B (Eqs. 2, 4–5) | Constellation sets (`combinedConstellation`), error probability (`decisionErrorProb`, `mlErrorProb`), decision boundary (`decisionBoundary`), symmetry $P_e(\theta) = \Pr(R \in \mathcal{D}_0(\theta) \mid X = 1)$ (`mlErrorProb_eq_cond_true`), ML optimality (`mlErrorProb_le_decisionErrorProb`), and lower bound $\epsilon_1 \le P_e(\theta)$ (`eps1_le_mlErrorProb`). |
 | [`PlanarBound.lean`](Papers/arxiv_2305_19462/PlanarBound.lean) | Sec. III-B, Sec. III-C (Eqs. 6–10) | Half-plane regions (`planarDecisionRegion0`, `planarDecisionRegion1`), planar upper bound $P_e(\theta) \le P_e^{\mathrm{ub}}(\theta)$ (`mlErrorProb_le_planarErrorBound`), power-correlation-factor (`pcf`), and existence of planar ML regions at $\theta = \arccos(\min(\mathrm{pcf}, 1))$ (`exists_planar_decisionRegion`). |

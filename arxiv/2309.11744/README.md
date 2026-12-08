@@ -77,7 +77,7 @@ All counterexamples, sharp repairs, and downstream proofs below are verified in 
 
 ## Module Index
 
-- Umbrella module: [`Papers/arxiv_2309_11744.lean`](Papers/arxiv_2309_11744/)
+- Package modules: [`Papers/arxiv_2309_11744/`](Papers/arxiv_2309_11744/)
 - [`AdmissibleActions.lean`](Papers/arxiv_2309_11744/AdmissibleActions.lean) — marginal projections, empirical selection, closed graphs, and Hausdorff continuity of $U(\mu)$ and $U_N(\mu)$
 - [`Model.lean`](Papers/arxiv_2309_11744/Model.lean) — stage costs, agent/vector/empirical/mean-field transition kernels, `MinorizationAssumption`, `LipschitzRegularity`
 - [`ModelRegularity.lean`](Papers/arxiv_2309_11744/ModelRegularity.lean) — uniform bounds, Feller continuity, and coupled one-step Lipschitz estimates

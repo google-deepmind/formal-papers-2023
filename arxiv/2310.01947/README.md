@@ -59,7 +59,7 @@ For source discrepancies identified during formalization (together with compilin
 
 ## Module Map
 
-- [`Papers/arxiv-2310.01947.lean`](Papers/arxiv_2310_01947/): top-level umbrella module re-exporting all 12 sub-modules.
+- [`Papers/arxiv_2310_01947/`](Papers/arxiv_2310_01947/): top-level umbrella module re-exporting all 12 sub-modules.
 - [`Defs.lean`](Papers/arxiv_2310_01947/Defs.lean): $\psi_\tau$, $\mathcal{W}_d(\psi)$, $\mathcal{W}_d(Q, \psi)$, $D_d(\psi, \phi)$, $\mathrm{Bad}_d(\psi)$, $\mathrm{Exact}_d(\psi)$, Jarník–Besicovitch Hausdorff dimension upper bounds, Remark 2 ($\tau < 1/d$ collapse), and planar benchmark witnesses.
 - [`SimplexLemma.lean`](Papers/arxiv_2310_01947/SimplexLemma.lean): Kristensen–Thorn–Velani Simplex Lemma (Lemma 1) in strict (`Q ≥ 1`) and non-strict (`Q ≥ 2`) forms, affine-hyperplane consequence, and `Q = 1` counterexample on `orthantSimplex d 1`.
 - [`MassDistribution.lean`](Papers/arxiv_2310_01947/MassDistribution.lean): Falconer's measure extension on a weighted Cantor tree (Proposition 1.7) and Mass Distribution Principle (Proposition 4.2), plus a binary Cantor tree witness on `ℝ`.

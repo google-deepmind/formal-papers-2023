@@ -12,7 +12,7 @@ Lean 4 formalization of the mathematical framework, linear programming duality t
 - **Copyright**: Copyright © 2023 the author(s), retained under the terms of the Creative Commons Attribution 4.0 International license.
 - **Source Paper License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) (legal code: [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
 - **Disclaimer of Warranties**: The source work and this adaptation are provided without warranties of any kind, as set forth in Section 5 of the CC BY 4.0 license ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2306_05581.lean`, `Papers/arxiv_2306_05581/*.lean`, and `README.md`) is an AI-generated adaptation translated and formalized from `main_TRB.tex` (`arXiv:2306.05581v2`). No endorsement by or affiliation with the original authors or copyright holders is implied.
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2306_05581/`, `Papers/arxiv_2306_05581/*.lean`, and `README.md`) is an AI-generated adaptation translated and formalized from `main_TRB.tex` (`arXiv:2306.05581v2`). No endorsement by or affiliation with the original authors or copyright holders is implied.
 
 ## Scope & Foundations
 

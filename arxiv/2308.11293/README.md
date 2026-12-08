@@ -34,7 +34,7 @@ All formalizations are proved unconditionally under standard Lean axioms (`prope
 
 ## Module Map
 
-- `Papers/arxiv_2308_11293.lean`: Top-level umbrella module exporting `Model`, `CrossCovariation`, and `YuleWalker`.
+- `Papers/arxiv_2308_11293/`: Top-level umbrella module exporting `Model`, `CrossCovariation`, and `YuleWalker`.
 - `Papers/arxiv_2308_11293/Model.lean`: Periodic autoregressive model definitions, period-$1$ reduction, causal moving-average solution, uniqueness, period-block stability, diagonal specialization, and Model 1 concrete witness.
 - `Papers/arxiv_2308_11293/CrossCovariation.lean`: Finite-sum spectral covariation identity, general causal `PAR(1)` cross-covariation series (Lemma 1), diagonal closed-form cross-covariation formulas (Lemma 2), and periodicity invariance.
 - `Papers/arxiv_2308_11293/YuleWalker.lean`: Empirical covariation estimators, population modified Yule-Walker matrix equation, periodic subsample estimators, Y-W-CV / Y-W-T estimators, transpose linear-system solver equivalence, and non-degenerate Yule-Walker witness.

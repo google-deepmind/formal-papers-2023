@@ -31,7 +31,7 @@ All definitions, propositions, examples, and theorems in `Papers/arxiv_2305_0237
 
 ## Module Map
 
-- [`Papers/arxiv_2305_02372.lean`](Papers/arxiv_2305_02372/): Top-level umbrella importing all paper modules.
+- [`Papers/arxiv_2305_02372/`](Papers/arxiv_2305_02372/): Top-level umbrella importing all paper modules.
 - [`Papers/arxiv_2305_02372/Defs.lean`](Papers/arxiv_2305_02372/Defs.lean): Centroidal Voronoi properties (`prop_voronoi_cvt`), dyadic prefix-permutation probability mass functions (`IsDyadicPrefixPermPMF`, `dyadicPermPMF`), Conjecture 1.5 (`DyadicPrefixPermConjecture`), and ordered cutpoint bridge lemmas.
 - [`Papers/arxiv_2305_02372/DyadicTailClassification.lean`](Papers/arxiv_2305_02372/DyadicTailClassification.lean): General dyadic-tail optimal `n`-means classification (`tail_dyadic_optimal_classification`, `isOptimalNMeans_dyadicTailCandidates`).
 - [`Papers/arxiv_2305_02372/FirstDistribution.lean`](Papers/arxiv_2305_02372/FirstDistribution.lean): Verification of Conjecture 1.5 (`prop_distOne_prefix_fixed`, `prop_distOne_prefix_subset`, `remark_distOne_verifies_conjecture`) for `(p₁, p₂) = (1/4, 1/2)`.

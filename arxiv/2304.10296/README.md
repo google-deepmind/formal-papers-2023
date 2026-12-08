@@ -31,7 +31,7 @@ This Lean 4 formalization covers every definition, lemma, proposition, theorem, 
 
 ### Paper Formalization Modules (`Papers/arxiv_2304_10296/`)
 
-- `Papers/arxiv_2304_10296.lean` — Root entry point re-exporting all formalization modules.
+- `Papers/arxiv_2304_10296/` — Root entry point re-exporting all formalization modules.
 - `Papers/arxiv_2304_10296/ExteriorCDGA.lean` — Graded-commutative exterior algebra CDGA builder on `Fin n → K`.
 - `Papers/arxiv_2304_10296/IwasawaModel.lean` — Real and complex Iwasawa manifold models, Lemma 2.1, and Corollary 2.2.
 - `Papers/arxiv_2304_10296/IwasawaHigherMassey.lean` — Higher-degree non-trivial triple Massey products on the real Iwasawa model (Remark 2.3).

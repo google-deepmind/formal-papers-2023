@@ -86,7 +86,7 @@ Laurent base-$p$ digit expansions (`Padic.digit`, `Padic.HasPurelyPeriodicDigits
 
 | Paper section (`main.tex`) | Lean module | Main formalized results |
 |:--- |:--- |:--- |
-| Root export | `Papers/arxiv_2310_14869.lean` | Public re-export of `Algorithm`, `Periodicity`, and `Examples` |
+| Root export | `Papers/arxiv_2310_14869/` | Public re-export of `Algorithm`, `Periodicity`, and `Examples` |
 | Section 1 (`lines 97–117`) & Section 2 (`lines 118–242`) | `Papers/arxiv_2310_14869/Algorithm.lean` | Theorem 1.1 (`rat_iff_periodic_or_ultimately_periodic`), Definition 2.1 (`ratRemainder`, `ratDigit`, `IsRatAlgorithmSeq`), Lemma 2.2 (`hasSum_ratDigit_mul_pow`, `digit_div_eq_ratDigit`, `eq_ratDigit_and_isRatAlgorithmSeq_of_hasSum`), Lemma 2.3 (`eq_mul_sum_ratDigit_add_ratRemainder_mul_pow`, `div_eq_sum_ratDigit_add_div_mul_pow`), Remark 2.4 (`hasSum_ratDigit_mul_zpow_div_pow_mul`, `digit_div_pow_mul_eq_ratDigit`, `ratRemainder_succ_eq_scaled`) |
 | Section 3 (`lines 246–519`) | `Papers/arxiv_2310_14869/Periodicity.lean` | Pigeonhole periodicity from bounded remainders (`ratRemainder_eventually_periodic_of_abs_le`, `hasEventuallyPeriodicDigits_div_of_abs_le`), Main Theorem 3.1 (`main_theorem`, `main_theorem_case2_2`), Corollary 3.3 (`corollary_two`, `corollary_two_case2_2`), and `hasEventuallyPeriodicDigits_div_pow_mul` |
 | Section 1 examples (`lines 107–113`) & Section 3 tables (`lines 398–595`) | `Papers/arxiv_2310_14869/Examples.lean` | Introductory examples (`example_neg_half_padic3`, `example_eleven_fifths_padic3`, `example_213_sevenths_padic5`), Tables 1–10 (`example_table1`–`example_table10`), and formalization notes witnesses |

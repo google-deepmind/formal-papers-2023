@@ -37,7 +37,7 @@ Two discrepancies in the compiled source `main.tex` (`arXiv:2307.16822`) are doc
 
 ## Module Structure
 
-- Umbrella module: [`Papers/arxiv_2307_16822.lean`](Papers/arxiv_2307_16822/) (`Papers.arxiv_2307_16822`, all declarations in `namespace Papers.arxiv_2307_16822`).
+- Package modules: [`Papers/arxiv_2307_16822/`](Papers/arxiv_2307_16822/) (`Papers.arxiv_2307_16822`, all declarations in `namespace Papers.arxiv_2307_16822`).
 
 | Module | Source section (`main.tex`) | Key Lean declarations |
 |:--- |:--- |:--- |

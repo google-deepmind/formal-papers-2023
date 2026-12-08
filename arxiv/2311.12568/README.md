@@ -67,7 +67,7 @@ The items below record statement discrepancies noted while formalizing the compi
 
 ## Scope
 
-All formalized results are proved **under standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with zero additional axioms, inside `namespace Papers.arxiv_2311_12568` and exported by [Papers/arxiv_2311_12568.lean](Papers/arxiv_2311_12568/).
+All formalized results are proved **under standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`) with zero additional axioms, inside `namespace Papers.arxiv_2311_12568` and exported by [Papers/arxiv_2311_12568/](Papers/arxiv_2311_12568/).
 
 - **Formalized mathematical content**:
   - **Section 2 (Notations and Definitions)**: $L^1(-\pi, \pi)$ Fourier coefficients, Toeplitz matrices $T_n(f)$ (Definition 1), explicit eigenvalue ($0^n$) and singular-value ($1^{n-1}, 0$) spectra of $T_n(e^{\mathrm{i}\theta})$, $\beta$-matrices $B_n(\beta) = T_n(e^{\mathrm{i}\theta}) + (v - e_1)e^T$ in both complex and real forms (Definition 2, Equations (2.1)–(2.2)), strong and weak eigenvalue and singular-value clustering predicates (Definition 3), and Weyl eigenvalue and singular-value distribution predicates.
@@ -88,7 +88,7 @@ All formalized results are proved **under standard Lean axioms** (`propext`, `Cl
 
 | Module | Role |
 |:--- |:--- |
-| [../arxiv_2311_12568.lean](Papers/arxiv_2311_12568/) | Umbrella module re-exporting all eight submodules |
+| [Papers/arxiv_2311_12568/](Papers/arxiv_2311_12568/) | Umbrella module re-exporting all eight submodules |
 | [Defs.lean](Papers/arxiv_2311_12568/Defs.lean) | Fourier coefficients, $T_n(f)$, $B_n(\beta)$, strong/weak clustering, Weyl distribution predicates |
 | [Equidistribution.lean](Papers/arxiv_2311_12568/Equidistribution.lean) | Unconditional Szegő–Jentzsch–Bilu / Erdős–Turán polynomial root equidistribution on $S^1$ |
 | [Charpoly.lean](Papers/arxiv_2311_12568/Charpoly.lean) | Auxiliary determinant, $p_n(t) = q_n(t) - r_n(t)$, invertibility, growth bounds, $\tilde{p}_n(t)$ |

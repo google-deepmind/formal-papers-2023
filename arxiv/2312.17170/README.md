@@ -25,7 +25,7 @@ and zero `sorry`s.
 
 ## Module Map
 
-- **`Papers/arxiv_2312_17170.lean`**: top-level umbrella importing all three submodules.
+- **`Papers/arxiv_2312_17170/`**: top-level umbrella importing all three submodules.
 - **`Papers/arxiv_2312_17170/DirectSumCriteria.lean`**:
   - `IntersectionCondition` and `OrthogonalityCondition`,
     together with co-annihilator non-vanishing (`OrthogonalityCondition.inf_annihilator_ne_bot`,

@@ -32,7 +32,7 @@ While the source paper assumes a finite field $\mathbb{F}_q$ throughout, the for
 
 ## Module Structure & Section Mapping
 
-General $q$-matroid theory is housed in `PaperLib.Combinatorics.QMatroid.*` (namespace `QMatroid`) and paper-specific theorems, classifications, and concrete examples in `Papers/arxiv_2302_02260/*.lean` (namespace `Papers.arxiv_2302_02260`), all re-exported by `Papers/arxiv_2302_02260.lean`.
+General $q$-matroid theory is housed in `PaperLib.Combinatorics.QMatroid.*` (namespace `QMatroid`) and paper-specific theorems, classifications, and concrete examples in `Papers/arxiv_2302_02260/*.lean` (namespace `Papers.arxiv_2302_02260`), all re-exported by `Papers/arxiv_2302_02260/`.
 
 | Paper Section | Source Labels | Lean Module(s) | Key Declarations |
 |:--- |:--- |:--- |:--- |

@@ -22,7 +22,7 @@ This directory formalizes the mathematical definitions, constructions, main theo
 
 | Module | Contents |
 | :--- | :--- |
-| [`Papers/arxiv_2308_10394.lean`](Papers/arxiv_2308_10394/) | Root module re-exporting all seven submodules |
+| [`Papers/arxiv_2308_10394/`](Papers/arxiv_2308_10394/) | Root module re-exporting all seven submodules |
 | [`Fence.lean`](Papers/arxiv_2308_10394/Fence.lean) | Rigid $2n$-element fence poset `Fence n`, order/cover properties, `Aut(Fence n) = {1}` |
 | [`BlockPartition.lean`](Papers/arxiv_2308_10394/BlockPartition.lean) | `InvariantBlockSystem`, `BlockPartition`, `OrbitPartition`, `restrictedSet` ($G\|_B$), `blockInducedGroup` ($G \circlearrowleft B$), `partitionInducedGroup` ($G \circlearrowleft \mathcal{B}$), `partitionKernel` ($N$), transitivity lemmas |
 | [`PosetConstruction.lean`](Papers/arxiv_2308_10394/PosetConstruction.lean) | Representing poset `RepElem G p` ($U_{G \looparrowright \mathcal{B}}$), `RepElem.GenRel` equivalence, layers/antichains/chains, $U_{S_3}$ Figure 1 cardinality (`33`), subgroup maps |

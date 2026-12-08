@@ -16,7 +16,7 @@ Lean 4 formalization of Alan Edelman and John Urschel, *Some New Results on the 
 
 ## Module Map
 
-- [`Papers/arxiv_2303_04892.lean`](Papers/arxiv_2303_04892/): root umbrella module exporting all twenty submodules below.
+- [`Papers/arxiv_2303_04892/`](Papers/arxiv_2303_04892/): root umbrella module exporting all twenty submodules below.
 - [`Papers/arxiv_2303_04892/Stability.lean`](Papers/arxiv_2303_04892/Stability.lean): backward Schur-lift stability for threshold complete pivoting (`cp_eps_stable`, Lemma 2.1; `cor_cp_stab`, Corollary 2.2) and the computable rational rounding algorithm (`algEpsStable`, `algEpsStable_mem_completePivotedSet`, `algEpsStable_lastPivot`, Algorithm 1).
 - [`Papers/arxiv_2303_04892/CompletePivotingCert.lean`](Papers/arxiv_2303_04892/CompletePivotingCert.lean): reusable kernel-verified integer LU complete-pivoting certificate checker (`lu_mem_completePivotedSet`, `checkCPHeader`, `checkCPCert`, `growthFactorSup_cp_gt_of_header_and_suffix`), unconditional $11 \times 11$ certificate (`cp_lowerbound_11` establishing $11.0495 < g[\mathbf{CP}_{11}(\mathbb{R})]$, `eleven_lt_growthFactorSup_completePivotedSet_eleven`), and unconditional refutation of Cryer's conjecture (`not_cryerCompletePivotingConjecture`, Conjecture 1.1).
 - [`Papers/arxiv_2303_04892/SmallDimCertsA.lean`](Papers/arxiv_2303_04892/SmallDimCertsA.lean) & [`Papers/arxiv_2303_04892/SmallDimCertsB.lean`](Papers/arxiv_2303_04892/SmallDimCertsB.lean): unconditional kernel-verified integer LU certificates for dimensions $n \in \{12, 13, 14, 15, 16, 17\}$ and $n \in \{18, 20, 23, 26\}$ establishing $1.0045\,n < g[\mathbf{CP}_n(\mathbb{R})]$ for $n = 11, \dots, 15$ and the $k = 16, C = 1.07$ base $1.07\,m \le g[\mathbf{CP}_m(\mathbb{R})]$ for all $16 \le m < 32$.

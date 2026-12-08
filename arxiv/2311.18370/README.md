@@ -24,7 +24,7 @@ Eight mathematical discrepancies in the source preprint are documented in [Forma
 
 ## Module Map
 
-Root module: [`Papers/arxiv_2311_18370.lean`](Papers/arxiv_2311_18370/)
+Package modules: [`Papers/arxiv_2311_18370/`](Papers/arxiv_2311_18370/)
 
 | Module | Contents | Main Declarations |
 | --- | --- | --- |

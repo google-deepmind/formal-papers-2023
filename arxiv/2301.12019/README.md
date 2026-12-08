@@ -15,7 +15,7 @@ Lean 4 formalization of the mathematical theory, algorithms, and geophysical mod
 
 | Source Section / Files | Lean Module | Main Contents |
 |:--- |:--- |:--- |
-| Root re-export | [`Papers/arxiv_2301_12019.lean`](Papers/arxiv_2301_12019/) | Public re-export of all modules in `Papers.arxiv_2301_12019` |
+| Root re-export | [`Papers/arxiv_2301_12019/`](Papers/arxiv_2301_12019/) | Public re-export of all modules in `Papers.arxiv_2301_12019` |
 | Section 2 (`20_problem.tex`) | [`ProblemSetting.lean`](Papers/arxiv_2301_12019/ProblemSetting.lean) | Weighted norms, Gaussian prior/likelihood densities, forward map, sensor noise covariance, posterior formulas, Bayes' theorem |
 | Sections 3.1–3.2 (`623_eigenvalues.tex`, `625_parameterreduction.tex`) | [`Observability.lean`](Papers/arxiv_2301_12019/Observability.lean) | Observability coefficients `β_G(θ)` and `β_{L|W}(θ)`, uniform E-OED eigenvalue bounds, parameter-restriction monotonicity |
 | Section 3.3 (`624_surrogate.tex`) | [`SurrogateBounds.lean`](Papers/arxiv_2301_12019/SurrogateBounds.lean) | Surrogate observability coefficients `β̃_G(θ)` and `β̃_{L|W}(θ)`, perturbation bounds, argument-substitution sensitivity (Props. 1–3) |

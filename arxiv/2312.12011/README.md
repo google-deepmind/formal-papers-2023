@@ -28,7 +28,7 @@ congruences (as noted in Section 8 Remark 8.2).
 
 ## Modules
 
-- `Papers/arxiv_2312_12011.lean` — Top-level umbrella re-exporting all paper modules.
+- `Papers/arxiv_2312_12011/` — Top-level umbrella re-exporting all paper modules.
 - `Papers/arxiv_2312_12011/Preliminaries.lean` — Section 1 definitions
   (`oddOverpartitionTripleCount`, `oddOverpartitionTripleSeries`), concrete examples
   (`exampleMultiOverpartitionThreeFifteen`), generating-function identities (Equation (1)),

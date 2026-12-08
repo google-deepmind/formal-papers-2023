@@ -186,4 +186,4 @@ statements are proved; see `## Formalization Notes` for details.
 - `Papers/arxiv_2303_07092/AntiTrees.lean` — Closing Remark of Section 6: spherically symmetric
   anti-trees, incoming/outgoing degree formulas, at-most-one-point Cauchy boundary, boundary
   distance series, and concrete realizations including the classical anti-tree $|S_n| = n + 1$.
-- `Papers/arxiv_2303_07092.lean` — Umbrella module exporting all modules of the formalization.
+- `Papers/arxiv_2303_07092/` — Umbrella module exporting all modules of the formalization.

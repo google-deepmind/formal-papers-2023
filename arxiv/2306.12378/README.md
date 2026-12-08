@@ -43,7 +43,7 @@ convolutions operator and their applications"*, `arXiv:2306.12378v3` (compiled L
 | [`NormedRingTitchmarsh.lean`](Papers/arxiv_2306_12378/NormedRingTitchmarsh.lean) | Subsection 4.1: `L1HartleyFourier` (`NonUnitalNonAssocRing`), associativity counterexample & mixed/even repairs, `L1Hartley` (`NonUnitalNormedCommRing`), `stripOne` analytic extensions, and Titchmarsh theorems (Theorem 4.2) |
 | [`IntegralEquations.lean`](Papers/arxiv_2306_12378/IntegralEquations.lean) | Lemma 2.1 (Wiener–Lévy for Fourier & Hartley), Fredholm (Theorem 4.3), `greenOp` calculus, Barbashin (Theorem 4.4), and Cauchy-type IVP (Theorem 4.5 & continuous-data extension) |
 | [`Examples.lean`](Papers/arxiv_2306_12378/Examples.lean) | Remarks 2–5 solution bounds, counterexample to Remark 4, Section 5 Examples 5.1–5.3, non-$C^2$ disproof for `stdExpKernel`, and $C^2$ Gaussian witness `smoothGaussian` |
-| [`../arxiv_2306_12378.lean`](Papers/arxiv_2306_12378/) | Public umbrella importing all six paper modules |
+| [`Papers/arxiv_2306_12378/`](Papers/arxiv_2306_12378/) | Public umbrella importing all six paper modules |
 
 ## Source-to-Lean Correspondence
 

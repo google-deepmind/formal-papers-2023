@@ -20,7 +20,7 @@ Empirical data tables, historical CBS/HDNG time-series plots, Anderson–Darling
 
 ## Module Map
 
-All declarations are placed inside `namespace Papers.arxiv_2311_06041` and re-exported by [`Papers/arxiv-2311.06041.lean`](Papers/arxiv_2311_06041/):
+All declarations are placed inside `namespace Papers.arxiv_2311_06041` and re-exported by [`Papers/arxiv_2311_06041/`](Papers/arxiv_2311_06041/):
 
 | Module | Contents |
 | :--- | :--- |

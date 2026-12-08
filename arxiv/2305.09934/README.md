@@ -4,7 +4,7 @@
 
 - **Authors**: Yingzhe Xu, Cheng Lu, Zhibin Deng, and Ya-Feng Liu
 - **Source**: `arXiv:2305.09934v1` (*Journal of Global Optimization*, DOI: `10.1007/s10898-023-01290-z`)
-- **Umbrella module**: `Papers.arxiv_2305_09934` (`Papers/arxiv_2305_09934.lean`)
+- **Umbrella module**: `Papers.arxiv_2305_09934` (`Papers/arxiv_2305_09934/`)
 
 ## Source & Attribution
 

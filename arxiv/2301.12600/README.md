@@ -86,7 +86,7 @@ recorded below together with their compiling counterexamples and exact formalize
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv-2301.12600.lean` | Top-level umbrella re-exporting all modules of the formalization. |
+| `Papers/arxiv_2301_12600/` | Top-level umbrella re-exporting all modules of the formalization. |
 | `Papers/arxiv-2301.12600/Defs.lean` | Uniform seed measure `unitUniform`, `LearningAlg`, `bagDataset`, `looDataset`, `replaceOneDataset`, `genericBagging` (Algorithm 1), `derandBagging` (Algorithm 2), and stability definitions (Definitions 1, 3, 4, 11, loss stability, expectation stability, random hypothesis stability, and replace-one hypothesis stability). |
 | `Papers/arxiv-2301.12600/Resampling.lean` | Permutation-invariant resampling (`IsSymmetricResampling`, Assumption 5), parameters `inclusionProb` ($p$) and `negInclusionCov` ($q$, bridged to `ProbabilityTheory.covariance`, Definition 6), nondegeneracy (`IsNondegenerateResampling`, Assumption 7), conditional resampling `condResampling` ($\mathcal{Q}_{n-1}$, Equation (6)), leave-one-out expectation identity, signed indicator variance identity, and $q \le p(1 - p)/(n - 1)$. |
 | `Papers/arxiv-2301.12600/BoundedStability.lean` | Worst-case $(p, \delta)$-stability (Theorem 14(i)), bounded-output average-case stability of derandomized bagging (Theorem 8 and Footnote 5), finite-$B$ Hoeffding/McDiarmid concentration and stability of generic bagging (Theorem 9), and $\ell_k$-norm interpolation for all $k > 0$ (Theorem 18). |

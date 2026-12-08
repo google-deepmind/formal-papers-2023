@@ -91,7 +91,7 @@ full:
 
 ## Module Map
 
-- [`Papers/arxiv-2307.06788.lean`](Papers/arxiv_2307_06788/): umbrella module exporting all paper
+- [`Papers/arxiv_2307_06788/`](Papers/arxiv_2307_06788/): umbrella module exporting all paper
   modules.
 - [`Defs.lean`](Papers/arxiv_2307_06788/Defs.lean): standing definitions of $P_n$, $P_n^{(k)}$, $S_n$, empirical root
   measures $\mu_n$ and $\nu_n^{(k)}$ on $\mathbb{C}$ and $\widehat{\mathbb{C}} = \mathrm{OnePoint}\;\mathbb{C}$,

@@ -40,7 +40,7 @@ All items below refer to compiled text in `Leg_r,0__Ver6.tex` (`arXiv:2309.05425
 
 ## Module Map
 
-All declarations live strictly in `namespace Papers.arxiv_2309_05425` and are re-exported by `Papers/arxiv_2309_05425.lean`.
+All declarations live strictly in `namespace Papers.arxiv_2309_05425` under `Papers/arxiv_2309_05425/`.
 
 | Module | Mathematical Content & Source Correspondence |
 |:--- |:--- |

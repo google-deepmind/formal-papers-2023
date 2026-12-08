@@ -93,7 +93,7 @@ under all standing hypotheses and repaired to a sound statement proved in full; 
 
 ## Module Map
 
-- [Papers/arxiv-2305.16257.lean](Papers/arxiv_2305_16257/): Top-level umbrella exporting all 10 modules.
+- [Papers/arxiv_2305_16257/](Papers/arxiv_2305_16257/): Top-level umbrella exporting all 10 modules.
 - [Defs.lean](Papers/arxiv_2305_16257/Defs.lean): Weighted graphs (`EdgeWeightedGraph`), unnormalized/normalized Laplacians bridged to `PaperLib`, basic and regularized graph kernels (Tables 1–2), simplex-projected randomized prediction, surrogate loss/subgradient, and admissibility (`def:admissibility`).
 - [KernelPresentations.lean](Papers/arxiv_2305_16257/KernelPresentations.lean): Sherman–Morrison rank-one update, basic kernel presentations for all 6 instances in Table 1 (`thm:basic-kernel-representation`), truncated geometric series, Table 2 error-residual decompositions, and spectral/trace bounds for Kernels 3 and 4 (Lemma B.1).
 - [FIFOPushNorm.lean](Papers/arxiv_2305_16257/FIFOPushNorm.lean): Type-$\bm{L}$ `FIFOPush` with epoch dummy sentinel (`algo:fifo-push`, `algo:dummy-fifo-push-1`), linear invariant Lemma A.1 (`X_L = X_ε + X_L R_ε`), ACL sublinear complexity, volume sandwich, and local linear convergence Theorem 4.2 (`thm:local-convergence`) + unweighted specialization.

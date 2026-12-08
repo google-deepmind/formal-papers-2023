@@ -30,7 +30,7 @@ omitted because the truncated algebra fails `IsCommJordan`.
   (legal code:
   [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode);
   provided as-is without warranties—see Section 5 of the CC BY 4.0 legal code)
-- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2302_04044.lean`,
+- **Modifications / Adaptation Notice**: This Lean 4 formalization (`Papers/arxiv_2302_04044/`,
   `Papers/arxiv_2302_04044/*.lean`, `README.md`, and `formalization.yaml`) is an AI-generated
   adaptation translating the mathematical definitions, claims, and tables of the source paper into
   Lean 4 using `Mathlib` and supporting `PaperLib` modules; verified statement discrepancies and
@@ -146,7 +146,7 @@ omitted because the truncated algebra fails `IsCommJordan`.
 
 ## Module Overview
 
-- [`Papers/arxiv_2302_04044.lean`](Papers/arxiv_2302_04044/) — root module re-exporting all modules.
+- [`Papers/arxiv_2302_04044/`](Papers/arxiv_2302_04044/) — root module re-exporting all modules.
 - [`Papers/arxiv_2302_04044/Defs.lean`](Papers/arxiv_2302_04044/Defs.lean) — shared carriers and `PaperLib` recalls.
 - [`Papers/arxiv_2302_04044/FibonacciChain.lean`](Papers/arxiv_2302_04044/FibonacciChain.lean) — Section 2: substitution chain,
   Dirichlet ring, model sets, parametrization, Tables 1–2, and quasiaddition.

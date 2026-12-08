@@ -16,7 +16,7 @@ This package formalizes all compiled mathematical results of George Kenison, Kla
 
 ## Main Results
 
-All declarations live in `namespace Papers.arxiv_2303_09204` and are exported by `Papers/arxiv_2303_09204.lean`. Decidability statements (`IsDecidableOn`) are formalized via genuine partial-recursive functions (`Partrec`) on `Primcodable` encodings of hypergeometric inputs.
+All declarations live in `namespace Papers.arxiv_2303_09204` under `Papers/arxiv_2303_09204/`. Decidability statements (`IsDecidableOn`) are formalized via genuine partial-recursive functions (`Partrec`) on `Primcodable` encodings of hypergeometric inputs.
 
 | Source Item (`main.tex`) | Lean Declaration (`Papers.arxiv_2303_09204.*`) | Module | Notes |
 | :--- | :--- | :--- | :--- |

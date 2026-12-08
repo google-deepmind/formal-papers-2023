@@ -62,7 +62,7 @@ Five minor statement discrepancies in the preprint are documented with compiling
 
 ## Module Map
 
-- [`Papers/arxiv_2305_00838.lean`](Papers/arxiv_2305_00838/): Root umbrella module re-exporting all submodules below.
+- [`Papers/arxiv_2305_00838/`](Papers/arxiv_2305_00838/): Root umbrella module re-exporting all submodules below.
 - [`Papers/arxiv_2305_00838/Defs.lean`](Papers/arxiv_2305_00838/Defs.lean): Cross-holding matrices, external ownership shares, equity and market-error trajectories, bang-bang failure penalties, orthant reflection matrices, positive-orthant dynamics, safe cones, and block-partition submatrices (Section 2 and Section 3 preliminaries).
 - [`Papers/arxiv_2305_00838/Analysis.lean`](Papers/arxiv_2305_00838/Analysis.lean): Offset nonnegativity (Lemma 1), structure-matrix nonnegativity (Lemma 2), positive invariance of orthants and safe cones (Theorem 1), unique equilibrium and asymptotic Schur stability (Theorem 2), and hyperbox healthy-component invariance (Theorem 3) (Section 3).
 - [`Papers/arxiv_2305_00838/LargeScale.lean`](Papers/arxiv_2305_00838/LargeScale.lean): Homogeneous large-scale network couplings, safety link thresholds, binomial failed-neighbor distributions, cascade exceedance counts, cascade size estimates, and Section 5 numerical benchmark verification (Subsection 3.1 and Section 5).

@@ -70,7 +70,7 @@ The following discrepancies were identified when formalizing `arxiv_ver1.tex` (`
 
 | Module | Mathematical scope & paper correspondence |
 |:--- |:--- |
-| `Papers/arxiv_2312_11379.lean` | Umbrella re-export of all 15 modules |
+| `Papers/arxiv_2312_11379/` | Umbrella re-export of all 15 modules |
 | [`Defs.lean`](Papers/arxiv_2312_11379/Defs.lean) | `ORTree`, `ORTree.Iso`, `posetWidth`, `ORTreePoset`, `width`, `leaves`, `IsLFORTree`, `IsIVertex`, `IsFVertex`, `IsLFORITree` (§2) |
 | [`SubtreeRecursion.lean`](Papers/arxiv_2312_11379/SubtreeRecursion.lean) | `rootedSubtrees`, `subtreeCount`, `sectorTree`, `trunc`, `truncSectorIso`, product recursion, natural power bounds |
 | [`MockInverse.lean`](Papers/arxiv_2312_11379/MockInverse.lean) | `seqMockInverse`, `mockInverse`, well-behaved/threshold classes, `\label{clm:abgamma}` counterexample & repair, log-ratio step for `\label{lmm:uniform}` |

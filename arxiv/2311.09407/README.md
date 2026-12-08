@@ -91,7 +91,7 @@ General paper-independent foundations for finite-dimensional singular Lagrangian
 
 ## Paper Module Map (`namespace Papers.arxiv_2311_09407`)
 
-All paper-specific definitions, theorems, and statement-discrepancy analyses reside inside `namespace Papers.arxiv_2311_09407` and are re-exported by `Papers/arxiv_2311_09407.lean`:
+All paper-specific definitions, theorems, and statement-discrepancy analyses reside inside `namespace Papers.arxiv_2311_09407` under `Papers/arxiv_2311_09407/`:
 
 | Module | Source Coverage (`Main.tex`) | Mathematical Highlights |
 |:--- |:--- |:--- |

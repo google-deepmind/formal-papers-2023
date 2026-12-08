@@ -26,7 +26,7 @@ This formalization establishes all compiled definitions, properties, lemmas, and
 
 ## Module Structure
 
-- `Papers/arxiv_2312_16460.lean`: Root re-export module for `Papers.arxiv_2312_16460`.
+- `Papers/arxiv_2312_16460/`: Root re-export module for `Papers.arxiv_2312_16460`.
 - `Papers/arxiv_2312_16460/Defs.lean`: Core definitions (`IsRookCode`, `IsRookCodeInt`, `rookLoad`, `rookRecoveryThreshold`, `encodeMatrixPoly`, `IsArithProg`), matrix-polynomial decodability equivalence, baseline Polynomial and Base-3 Rook Codes, and exact small-$n$ values ($n = 0, 1, 2$).
 - `Papers/arxiv_2312_16460/LowerBound.lean`: Additive combinatorics prerequisites (`ruzsa_triangle_inequality`, `pluennecke_ruzsa_inequality`, `card_sum_sub_le`), Triangle Removal Lemma (`triangle_removal_lemma`, `triangle_removal_asymptotic`), modular hash properties (`modHash_linear_combination`, `exists_good_subset_quad_bound`), and the super-linear lower bounds (`sumset_superlinear`, `rookRecoveryThreshold_superlinear`).
 - `Papers/arxiv_2312_16460/UpperBound.lean`: Quantitative Behrend inversion (`behrend_threeAPFree_exists`), explicit Behrend Rook Code (`behrendRookP`, `isRookCode_behrendRook`), and upper bounds (`rookRecoveryThreshold_upper_bound`, `rookRecoveryThreshold_subpolynomial`, `tendsto_log_rookRecoveryThreshold_div_log`).

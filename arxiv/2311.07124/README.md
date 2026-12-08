@@ -97,4 +97,4 @@ All formalizable definitions, propositions, lemmas, theorems, corollaries, and n
 | Subsection 3.1 (Lemma 3.1–Corollary 3.11), Appendix item 4 | `Papers/arxiv_2311_07124/ZeroDeterminantDesign.lean` |
 | Subsection 3.2 (Example 3.5, Remark 3.6) | `Papers/arxiv_2311_07124/NumericalExamples.lean` |
 | Subsections 4.1–4.2 (Definition 4.1, Table 1, Figures 1–2, Remark 4.4) | `Papers/arxiv_2311_07124/NetworkedRepeatedGame.lean` |
-| Top-level aggregation | `Papers/arxiv_2311_07124.lean` |
+| Top-level aggregation | `Papers/arxiv_2311_07124/` |

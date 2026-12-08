@@ -32,7 +32,7 @@ between levels of the Hamming cube.
 ## Section-to-Module Mapping
 
 All declarations reside in `namespace Papers.arxiv_2303_16619` and are re-exported by
-`Papers/arxiv_2303_16619.lean`:
+`Papers/arxiv_2303_16619/`:
 
 | Paper Section | Module | Formalized Content & Key Declarations |
 |:--- |:--- |:--- |
@@ -52,5 +52,5 @@ All declarations reside in `namespace Papers.arxiv_2303_16619` and are re-export
 - **Copyright**: Copyright © 2023 Nati Linial, Elyassaf Loyfer. Retained under CC BY 4.0.
 - **License**: Creative Commons Attribution 4.0 International ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [legalcode](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The original work and this adaptation are provided "as-is" without warranty of any kind, express or implied, pursuant to Section 5 of CC BY 4.0.
-- **Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2303_16619/`, `Papers/arxiv_2303_16619.lean`, and `Papers/arxiv_2303_16619/README.md` are an AI-generated mathematical formalization adapted from the source preprint `arXiv:2303.16619v1`.
+- **Adaptation Notice**: The Lean 4 modules in `Papers/arxiv_2303_16619/`, `Papers/arxiv_2303_16619/`, and `Papers/arxiv_2303_16619/README.md` are an AI-generated mathematical formalization adapted from the source preprint `arXiv:2303.16619v1`.
 - **Non-Endorsement Notice**: Neither the original authors nor any licensor endorse this adaptation or any use made of the work.

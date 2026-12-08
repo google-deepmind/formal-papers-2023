@@ -35,7 +35,7 @@ Refinements"* (`arXiv:2306.16502v1`).
 
 ## Module Map
 
-Entry point: `Papers/arxiv_2306_16502.lean` re-exports all 14 leaf modules:
+Entry point: `Papers/arxiv_2306_16502/` re-exports all 14 leaf modules:
 
 | Module | Summary |
 | --- | --- |

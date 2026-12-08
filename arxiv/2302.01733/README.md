@@ -16,7 +16,7 @@ Lean 4 (`v4.36.0`) formalization of Quang Cao, Hong Yen Tran, Son Hoang Dau, Xun
 
 ## Scope & Module Structure
 
-All declarations live inside `namespace Papers.arxiv_2302_01733` and are exported via `Papers/arxiv_2302_01733.lean`.
+All declarations live inside `namespace Papers.arxiv_2302_01733` under `Papers/arxiv_2302_01733/`.
 
 | Module | Contents |
 | :--- | :--- |

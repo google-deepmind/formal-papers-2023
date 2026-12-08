@@ -16,7 +16,7 @@ Complete Lean 4 (`v4.36.0`) formalization of *Top-Down Lower Bounds for Depth-Fo
 
 ## Module Structure
 
-All declarations live inside `namespace Papers.arxiv_2304_02555` and are exported via `Papers/arxiv_2304_02555.lean`:
+All declarations live inside `namespace Papers.arxiv_2304_02555` under `Papers/arxiv_2304_02555/`:
 
 - **`Papers/arxiv_2304_02555/Defs.lean`**: Hamming spheres `hammingSphere`, translated set families `translateFamily`, bit and block certificates (`IsBitCertificate`, `HasBitCertificate`, `IsBlockCertificate`, `HasBlockCertificate`), coordinate shattering `BitStringShatters`, spread and satisfying set families (`IsSpread`, `IsSatisfyingCount`, `IsSatisfying`, `IsRobustSunflower`), and circuit fan-in predicates (`Pi4FanInAtMost`, `Sigma3BoundedBottom`).
 - **`Papers/arxiv_2304_02555/Entropy.lean`**: Entropy deficiency reduction (`lem:deficiency-reduction`), high-probability conditional entropy (`lem:conditional-entropy`), unconditional proof of bit unpredictability (`lem:bit-unpred`), local limits (`clm:local`), and the Section 2.1 depth-3 parity lower bound.

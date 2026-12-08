@@ -18,7 +18,7 @@ Every compiled definition, lemma, fact, theorem, and corollary of `main.tex` is 
 
 ## Module Structure
 
-All declarations live inside `namespace Papers.arxiv_2305_00689` and are exported via `Papers/arxiv_2305_00689.lean`:
+All declarations live inside `namespace Papers.arxiv_2305_00689` under `Papers/arxiv_2305_00689/`:
 
 - **`Papers/arxiv_2305_00689/Defs.lean`**: Classical and CSS code locality (`classicalLocality`, `cssLocality`), co-complexes (`coComplex`), independent checks (`HasIndependentChecks`), classical LTC soundness (`IsClassicalLTC`), the distance-balancing chain complex (`dbHX`, `dbHZ`, `dbPartial3`, `distanceBalanced`), chain identities ($\partial_1 \partial_2 = 0$, $\partial_2 \partial_3 = 0$), exact weight and locality bounds, and Fact 3.1 (`fact_convex_comb`, `fact_convex_comb_two`, `fact_counterexample_signed_weights`).
 - **`Papers/arxiv_2305_00689/QuantumLTC.lean`**: Genuine Hilbert-space formulation of quantum LTCs on `InformationTheory.Coding.QubitHilbert Q` (`checkProjector`, `cssHamiltonian`, `cssCodespace`, tensor-product $t$-fattening `fattening`, distance observable `distanceObservable`, and `IsQuantumLTC`), exact syndrome-eigenspace decomposition (`isQuantumLTC_iff_syndrome`), co-complex soundness invariance (`isQuantumLTC_coComplex_iff`), and Lemma 2.1 (`componentSoundness_forward`, `componentSoundness_forward_sharp`, `componentSoundness_converse_repaired`, `componentSoundness_converse_equal`).

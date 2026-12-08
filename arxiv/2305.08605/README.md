@@ -73,7 +73,7 @@ This document records mathematical discrepancies found during formalization of K
 - **Source**: [`https://arxiv.org/abs/2305.08605`](https://arxiv.org/abs/2305.08605) (`arXiv:2305.08605v1`, `math.LO`, 2023-05-15)
 - **Source Paper License**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode))
 - **Disclaimer of Warranties**: The source work is provided without warranties of any kind (see Section 5 of CC BY 4.0, [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv-2305.08605/`, `Papers/arxiv-2305.08605.lean`, and the accompanying documentation (`README.md`) are an AI-generated Lean 4 formalization adapted from the source preprint. No endorsement by or affiliation with the original author is implied.
+- **Modifications / Adaptation Notice**: The Lean 4 modules in `Papers/arxiv-2305.08605/`, `Papers/arxiv_2305_08605/`, and the accompanying documentation (`README.md`) are an AI-generated Lean 4 formalization adapted from the source preprint. No endorsement by or affiliation with the original author is implied.
 
 ## Scope & Coverage
 

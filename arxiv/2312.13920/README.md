@@ -132,7 +132,7 @@ all standing assumptions of the paper, and the corresponding sharp amended state
 
 ## Scope
 
-- **Namespace**: Every declaration resides inside `namespace Papers.arxiv_2312_13920` and is exported through `Papers/arxiv_2312_13920.lean`.
+- **Namespace**: Every declaration resides inside `namespace Papers.arxiv_2312_13920` and is exported through `Papers/arxiv_2312_13920/`.
 - **Axioms**: Proved entirely under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), including full proofs of Kakutani's dichotomy for infinite product probability measures (Section 6.5), Shepp's convolution theorem and Dudley's finite-variance criterion (Section 6.4), the Bayart–Ruzsa / Charpentier–Grosse-Erdmann–Menet correlation-syndeticity lemma (Section 2), and the Plancherel/Sobolev autocorrelation asymptotics (Section 5.4). Zero external megatheorems or conditional conjecture hypotheses are used.
 - **Canonical Carriers**: Weighted backward shifts `weightedShiftCLM` act on Mathlib's `lp (fun _ : ℕ ↦ 𝕜) p` ($1 \le p < \infty$, `RCLike 𝕜`), product measures use `MeasureTheory.Measure.infinitePi`, Hellinger integrals use `InformationTheory.hellingerAffinity`, Sobolev regularity uses `TauCeti.W1p` and `TauCeti.HasWeakLineDerivOn`, upper natural density uses `Dynamics.upperNaturalDensity`, and the Banach-space basis generalization uses `UnconditionalSchauderBasis` and `SchauderBasis.IsBoundedlyComplete`.
 - **Open Questions (Section 7)**: Section 7 consists of open problems posed by the authors together with the deduction that a positive answer to Question 2 (`q2`) implies a positive answer to Question 3 (`q3`); that deduction is formalized as a standalone implication theorem `question_q2_imp_question_q3` without introducing conjecture axioms.

@@ -50,7 +50,7 @@ examples in `main.tex` are formalized under standard Lean axioms:
 
 | Module | Contents |
 | :--- | :--- |
-| [`../arxiv_2308_10887.lean`](Papers/arxiv_2308_10887/) | Root export importing all 18 paper modules |
+| [`Papers/arxiv_2308_10887/`](Papers/arxiv_2308_10887/) | Root export importing all 18 paper modules |
 | [`CubeBMO.lean`](Papers/arxiv_2308_10887/CubeBMO.lean) | Axis-parallel cubes, `cubeAvg`, `cubeOsc`, `MemCubeBMO`, `TauCeti.MemBMO` equivalence, nested drift, local $L^2$ John–Nirenberg |
 | [`NormedBMO.lean`](Papers/arxiv_2308_10887/NormedBMO.lean) | `cubeBMONormAt`, `cubeBMONorm`, reference-cube equivalence, Banach space `NormedBMO d`, `NormedBMO.liftCLM` |
 | [`LMOSpace.lean`](Papers/arxiv_2308_10887/LMOSpace.lean) | Minimal enclosing cube $\widetilde{Q}$, `cubeLogDist` $L(Q)$, `lmoSeminorm`, `MemLMO`, average bound (13), dyadic summability (16), dyadic subcubes |

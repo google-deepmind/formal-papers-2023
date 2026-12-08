@@ -30,7 +30,7 @@ and strongly continuous contraction semigroup (`TauCeti.StronglyContinuousSemigr
 
 | Module | Contents |
 |:--- |:--- |
-| `Papers/arxiv_2302_08114.lean` | Root umbrella module re-exporting all 17 paper modules |
+| `Papers/arxiv_2302_08114/` | Root umbrella module re-exporting all 17 paper modules |
 | `Papers/arxiv_2302_08114/Defs.lean` | Hypotheses `(A.1)`–`(A.2)`, `(V.1)`–`(V.2)`, `(B.1)`–`(B.2)`, `p*(β)`, energy norms, and non-degenerate witnesses |
 | `Papers/arxiv_2302_08114/WeightedL2.lean` | Weighted space `L²_{V⁻¹}(ℝ)` (`MemWeightedL2`), `‖(V + a)⁻¹/² ·‖_{L²}`, and integrability bounds |
 | `Papers/arxiv_2302_08114/Examples.lean` | Verification of `(V.1)`–`(V.2)` for Example 1 (`V(x) = 2 V₀ / L^β - (V₀ / L^{2β}) |x|^β` on `|x| ≤ L`, `V₀ |x|^{-β}` outside) and Example 2 (`V(x) = V₀ e^{-ν x²}`) |

@@ -82,7 +82,7 @@ under these clarified conventions.
 
 ## Module Structure
 
-- `Papers/arxiv_2308_05204.lean`: Top-level umbrella re-exporting all modules below.
+- `Papers/arxiv_2308_05204/`: Top-level umbrella re-exporting all modules below.
 - `Papers/arxiv_2308_05204/CombinatorialDCNDP.lean`: Combinatorial $k$-DCNDP on induced subgraphs
   $G[V \setminus D]$, 1-hop and 2-hop pair characterizations, the edge-squared set $E^2$, common
   neighbor sets, and binary deletion-vector extraction (Section 2).

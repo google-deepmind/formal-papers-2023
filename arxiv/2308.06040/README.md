@@ -62,7 +62,7 @@ This repository formalizes the definitions, constructions, intermediate lemmas, 
 
 ## Module Structure
 
-All modules are exported through [`Papers/arxiv_2308_06040.lean`](Papers/arxiv_2308_06040/):
+All modules live under [`Papers/arxiv_2308_06040/`](Papers/arxiv_2308_06040/):
 
 - [`Defs.lean`](Papers/arxiv_2308_06040/Defs.lean): Generalized signless Laplacian `genSignlessLapMatrix` ($Q_r(G)$) and `minGenSignlessLapEigenvalue` ($q_{\min}^r(G)$), `IsLaplacianIntegral` (via `Matrix.HasIntegralSpectrum`), `betaProd` ($\beta_m(G) = L(G) \times K_m$), `classS` ($\mathfrak{S}_m$), graph families (`doubleStarPathGraph`, `extendedWindmillGraph`, `diameterFourTree`), `IsRestrictedGraph`, `blockStructureGraph`, and the repaired de Lima family `InDeLimaFamily` (reusing canonical `SimpleGraph.generalizedCompleteGraph` for $W(\eta, \mu)$, `SimpleGraph.squareBookGraph` for $\mathbb{B}_k$, and `SimpleGraph.doubleStar` at $k = 1$).
 - [`Isomorphisms.lean`](Papers/arxiv_2308_06040/Isomorphisms.lean): Tree and connectedness proofs for paper families, line-graph and canonical family isomorphisms ($L(K_{1,r}) \simeq K_r$, $L(P_{n+1}) \simeq P_n$, $T(1,s,t) \simeq \mathrm{doubleStar}\;s\;t$, $L(T(k,s,t))$ equivalence, $L(T(n,\eta;\mu-1,\dots,\mu-1)) \simeq W'(\eta,\mu)$), unique universal cut vertex of $L(T(1,s,t))$, and bipartiteness / cut-vertex characterizations for tree line graphs.

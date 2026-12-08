@@ -47,7 +47,7 @@ Proposition 6.2(2) and the $n = 6m + 4$ midpoint index in Section 5) and their f
 
 ## Module Map
 
-- `Papers/arxiv_2307_06786.lean`: Umbrella export module.
+- `Papers/arxiv_2307_06786/`: Umbrella export module.
 - `Papers/arxiv_2307_06786/Defs.lean`: Core definitions (§§2–4) and worked Examples 2.2, 2.4, 2.6,
   2.14, 3.2, 3.5.
 - `Papers/arxiv_2307_06786/Signature.lean`: Ordered-pair equivalence, chain polynomial $B_n(x)$,

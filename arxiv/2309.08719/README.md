@@ -19,7 +19,7 @@ verified strictly under standard Lean axioms (`propext`, `Classical.choice`, `Qu
 ## Overview & Module Structure
 
 All declarations live inside `namespace Papers.arxiv_2309_08719` and are re-exported from
-`Papers/arxiv_2309_08719.lean`:
+`Papers/arxiv_2309_08719/`:
 
 | Module | Contents |
 | :--- | :--- |

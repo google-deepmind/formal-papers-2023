@@ -25,7 +25,7 @@ Xeon W-3225) are experimental measurements outside the scope of formal proof.
 
 ## Module Structure
 
-- [`Papers/arxiv_2301_00316.lean`](Papers/arxiv_2301_00316/) — Re-export umbrella module.
+- [`Papers/arxiv_2301_00316/`](Papers/arxiv_2301_00316/) — Re-export umbrella module.
 - [`Papers/arxiv_2301_00316/Defs.lean`](Papers/arxiv_2301_00316/Defs.lean) — Core definitions: valid gap sequences
   (`IsValidGapSequence`), `k`-inversions (`IsKInversion`), `k`-sortedness (`IsKSorted`),
   residue subarrays (`kSubarray`), gapped insertion-sort passes (`gapPass`), Shellsort

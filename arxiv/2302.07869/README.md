@@ -9,7 +9,7 @@ Lean 4 formalization of **Aadyot Bhatnagar, Huan Wang, Caiming Xiong, and Yu Bai
 ## Scope
 
 All declarations live in `namespace Papers.arxiv_2302_07869` and are exported through
-`Papers/arxiv_2302_07869.lean`. Every mathematical definition, algorithm, assumption, lemma,
+`Papers/arxiv_2302_07869/`. Every mathematical definition, algorithm, assumption, lemma,
 proposition, theorem, and analytical appendix derivation in `arXiv:2302.07869v1` is formalized and
 proved from first principles under **standard Lean axioms** (`propext`, `Classical.choice`,
 `Quot.sound`), with zero external megatheorems and zero unproved conjecture hypotheses, including
@@ -260,5 +260,5 @@ counterexample and the amended statement proved in `namespace Papers.arxiv_2302_
 - **Source Preprint**: [https://arxiv.org/abs/2302.07869](https://arxiv.org/abs/2302.07869) (`arXiv:2302.07869v1`, submitted 2023-02-15)
 - **License**: Creative Commons Attribution 4.0 International (`CC BY 4.0`) — summary at [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) and full legal code at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode).
 - **Disclaimer of Warranties**: The original work is provided "as-is" without warranties or conditions of any kind, as set forth in Section 5 (Disclaimer of Warranties and Limitation of Liability) of `CC BY 4.0` ([https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode)).
-- **Adaptation / Modification Notice**: This directory and `Papers/arxiv_2302_07869.lean` contain an AI-generated Lean 4 formalization and accompanying mathematical documentation adapted from `arXiv:2302.07869v1`. Definitions, algorithms, theorem statements, and proofs were translated into Lean 4, together with mathematical clarifications and constructive counterexamples documented in `## Formalization Notes`.
+- **Adaptation / Modification Notice**: This directory and `Papers/arxiv_2302_07869/` contain an AI-generated Lean 4 formalization and accompanying mathematical documentation adapted from `arXiv:2302.07869v1`. Definitions, algorithms, theorem statements, and proofs were translated into Lean 4, together with mathematical clarifications and constructive counterexamples documented in `## Formalization Notes`.
 - **Non-Endorsement**: Nothing in this adaptation constitutes or implies permission or endorsement by the original authors or licensors.

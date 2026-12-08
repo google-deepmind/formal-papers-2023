@@ -20,7 +20,7 @@ Non-theorem sections of the source preprint (Section 5 empirical experiments on 
 
 ## Module Map
 
-- [`Papers/arxiv_2308_08290.lean`](Papers/arxiv_2308_08290/): Umbrella re-export module importing all 10 leaves below.
+- [`Papers/arxiv_2308_08290/`](Papers/arxiv_2308_08290/): Umbrella re-export module importing all 10 leaves below.
 - [`SetupAndAlgorithms.lean`](Papers/arxiv_2308_08290/SetupAndAlgorithms.lean):
   - Problem setup (`globalObj`, `localExpectedObj`, `globalGrad`, `IsGlobalLowerBound`; Section 3 finite-sum objective formulation), FedPD consensus augmented Lagrangian (`IsConsensusConfig`, `localAugLagrangian`, `globalAugLagrangian`, `IsFedPDPrimalUpdate`, `fedPDDualUpdate`, `fedPDServerUpdate`; Section 3 consensus reformulation and primal/dual/server update equations).
   - DFedADMM and DFedADMM-SAM algorithmic dynamics (`samPerturb`, `samPerturbUnnorm`, `localPrimalStep`, `localPrimalIter`, `dualUpdate`, `preCommModel`, `gossipUpdate`, `dfedAdmmPair`, `samEvalModel`, `samEvalModelUnnorm`, `dfedAdmmOraclePair`; Section 3 Algorithm 1 and primal/local/communication update equations).

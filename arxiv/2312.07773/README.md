@@ -27,7 +27,7 @@ The paper contains no formal theorem environments: alongside the asymptotic deri
 
 ## Module Map
 
-- [`Papers/arxiv_2312_07773.lean`](Papers/arxiv_2312_07773/): Root umbrella importing all paper modules.
+- [`Papers/arxiv_2312_07773/`](Papers/arxiv_2312_07773/): Root umbrella importing all paper modules.
 - [`Papers/arxiv_2312_07773/Defs.lean`](Papers/arxiv_2312_07773/Defs.lean): Definitions of the linear/nonlinear ODEs, asymptotic series, optimal truncation, partial fractions, and Stokes jump contributions.
 - [`Papers/arxiv_2312_07773/ExactStokes.lean`](Papers/arxiv_2312_07773/ExactStokes.lean): Section 2 exact exponential asymptotic analysis, Stirling limits, and Gaussian Stokes jump.
 - [`Papers/arxiv_2312_07773/RationalStokes.lean`](Papers/arxiv_2312_07773/RationalStokes.lean): Section 1.1 and Section 3 AAA/Loewner bridge and rational-pole Stokes analysis.

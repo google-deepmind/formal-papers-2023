@@ -41,7 +41,7 @@ compiled paper (`main.tex` through `appendixAV2`) are formalized.
 
 ## Module Map
 
-- `Papers/arxiv-2310.07157.lean` — Top-level umbrella export.
+- `Papers/arxiv_2310_07157/` — Top-level umbrella export.
 - `Papers/arxiv-2310.07157/ClampedDemand.lean` — Scalar/aggregate box-clamped demand response
   (`clampedDemand`, `aggClampedDemand`), IVT shadow-price existence (`exists_shadowPrice`,
   `shadowPrice`), variational optimality (`concave_clampedDemand_bound`), and two-threshold

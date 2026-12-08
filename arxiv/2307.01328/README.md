@@ -72,7 +72,7 @@ All committed Lean 4 declarations compile with zero `sorry`s under **standard Le
 
 ## Module Map
 
-- `Papers/arxiv_2307_01328.lean`: top-level module re-exporting all submodules of the formalization.
+- `Papers/arxiv_2307_01328/`: top-level module re-exporting all submodules of the formalization.
 - `Papers/arxiv_2307_01328/Defs.lean`: definitions of local and uniform-localized empirical processes, dyadic grid projections, exponential $\alpha$-mixing, uniform $L^q(P)$ covering numbers, and $\psi_l(\delta)$ complexity terms.
 - `Papers/arxiv_2307_01328/ChainingAndReduction.lean`: multiscale dyadic chaining bounds, Rio-type $\alpha$-mixing covariance inequality, and local-to-uniform reduction lemmas.
 - `Papers/arxiv_2307_01328/TreeBallVC.lean`: VC dimension bound $\le 2$ for closed $r$-balls in high-girth simple graphs.

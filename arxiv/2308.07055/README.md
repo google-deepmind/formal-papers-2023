@@ -40,7 +40,7 @@ This formalization covers all definitions, equations, lemmas, corollaries, remar
 
 ## Section-to-Module Mapping
 
-All declarations live under `namespace Papers.arxiv_2308_07055`, re-exported via [`Papers/arxiv_2308_07055.lean`](Papers/arxiv_2308_07055/):
+All declarations live under `namespace Papers.arxiv_2308_07055`, re-exported via [`Papers/arxiv_2308_07055/`](Papers/arxiv_2308_07055/):
 
 | Paper Section / Result | Paper References (`main.tex`) | Lean Module | Key Declarations |
 |:--- |:--- |:--- |:--- |

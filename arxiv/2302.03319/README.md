@@ -32,7 +32,7 @@ During formalization of Botao Hao, Rahul Jain, Tor Lattimore, Benjamin Van Roy, 
 
 ## Module Map
 
-- `Papers/arxiv-2302.03319.lean`: Top-level module re-exporting all thirteen formalization components.
+- `Papers/arxiv_2302_03319/`: Top-level module re-exporting all thirteen formalization components.
 - `Papers/arxiv-2302.03319/Setting.lean`: Stochastic linear bandit model and Bayesian regret (`setting.tex`), softmax expert policy $\phi_{\beta,\lambda}$ (`eq:softmaxactions`), simplex realization for multi-armed bandits (Remark 1), $\epsilon$-greedy policy (`remark_epsilon_greedy`), Informed Thompson Sampling posterior factorization (`eqn:posterior_update`), and Donsker–Varadhan / Cauchy--Schwarz information-ratio bounds (`eqn:standard_bound`).
 - `Papers/arxiv-2302.03319/ContinuousMutualInfo.lean`: Standard Borel conditional mutual information chain rule, conditional Shannon entropy bound under nonempty $(1-\varepsilon)$-informative sets, and posterior Thompson Sampling subset information-ratio inequality.
 - `Papers/arxiv-2302.03319/PosteriorSubgaussian.lean`: $1$-sub-Gaussianity of $1$-strongly log-concave measures via Prékopa--Leindler, log-concavity of the iTS posterior density, and $\sqrt{2}$-sub-Gaussianity of iTS posterior rewards.

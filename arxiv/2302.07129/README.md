@@ -116,7 +116,7 @@ Proximity* (`arXiv:2302.07129v1`).
 
 ## Module Map
 
-- `Papers/arxiv_2302_07129.lean`: top-level import module re-exporting all formalization leaves.
+- `Papers/arxiv_2302_07129/`: top-level import module re-exporting all formalization leaves.
 - `Papers/arxiv_2302_07129/Defs.lean`: signed adjacency matrices, degrees, Laplacians, Hamiltonians,
   SHEEP embedding, generalized distance Hamiltonian, Kendall's $\tau$, and threshold signed graphs.
 - `Papers/arxiv_2302_07129/Hamiltonian.lean`: Laplacian quadratic forms, positive semidefiniteness

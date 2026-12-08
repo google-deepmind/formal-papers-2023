@@ -51,7 +51,7 @@ The formalization covers all mathematical models and analytical results in Secti
 
 | Paper Section | Module | Summary |
 |:--- |:--- |:--- |
-| Sections 2–8 (umbrella) | [`Papers/arxiv-2312.10331.lean`](Papers/arxiv_2312_10331/) | Public re-export of all nine section modules |
+| Sections 2–8 (umbrella) | [`Papers/arxiv_2312_10331/`](Papers/arxiv_2312_10331/) | Public re-export of all nine section modules |
 | Section 2 | [`Papers/arxiv-2312.10331/GentlemansBet.lean`](Papers/arxiv_2312_10331/GentlemansBet.lean) | Two-person midpoint contract bet and $\frac{1}{4}\kappa(\sigma_B^2 - \sigma_A^2)$ gain |
 | Section 3 | [`Papers/arxiv-2312.10331/BookmakersDilemma.lean`](Papers/arxiv_2312_10331/BookmakersDilemma.lean) | Bid–ask spread optimization and allowance principle $h(u), h^*(u, r)$ |
 | Section 4 | [`Papers/arxiv-2312.10331/BradleyTerry.lean`](Papers/arxiv_2312_10331/BradleyTerry.lean) | Logistic win probability, willingness to bet, and $\sigma^2$ gain rate |
