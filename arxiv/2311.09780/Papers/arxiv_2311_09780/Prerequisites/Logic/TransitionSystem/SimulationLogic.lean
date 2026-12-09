@@ -1,10 +1,14 @@
 module
 
 /- Source paper attribution (adapted work):
-   Adapted (AI-generated Lean 4 formalization) from: Ignacio Fábregas, David de Frutos Escrig, Miguel Palomino, "Logics for Contravariant Simulations", arXiv:2402.00964, https://arxiv.org/abs/2402.00964v1.
-   Original paper copyright (c) 2024 the author(s), licensed under CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/), provided without warranties.
-   Modifications: mathematical statements and proofs formalized in Lean 4; no endorsement
-   by the original authors is implied. See README.md.
+   Adapted (AI-generated Lean 4 formalization; shared prerequisite from arXiv:2402.00964
+   imported by arxiv:2311.09780) from: Ignacio Fábregas, David de Frutos Escrig, Miguel
+   Palomino, "Logics for Contravariant Simulations", arXiv:2402.00964,
+   https://arxiv.org/abs/2402.00964v1.
+   Original paper copyright (c) 2024 the author(s), licensed under CC BY 4.0
+   (https://creativecommons.org/licenses/by/4.0/), provided without warranties.
+   Modifications: mathematical statements and proofs formalized in Lean 4; no endorsement by
+   the original authors is implied. See README.md.
 -/
 
 public import PaperLib.Logic.TransitionSystem.Defs
