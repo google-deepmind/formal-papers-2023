@@ -81,3 +81,7 @@ This directory formalizes *Flashes and Rainbows in Tournaments* (`main.tex`, `ar
 | Section 1 & Section 3 (Corollary 3.5, Theorem 1.3, Section 3 conditional tournament remark) | `Papers.arxiv_2305_13422.TransitiveEquality` | `exists_const_tournamentWalkRamseyNumber_le_max`, `exists_const_transitiveWalkRamseyNumber_le_max`, `exists_const_transitiveWalkRamseyNumber_eq_pow`, `exists_const_tournamentWalkRamseyNumber_eq_pow_of_two_left` |
 | Section 4 ($k = 2$ remark, Theorem 1.10, Theorem 1.11) | `Papers.arxiv_2305_13422.TournamentColorings` | `IsWalkRamseyForcing`, `isWalkRamseyForcing_two_of_not_isTrans`, `reversedSpanTournament`, `isWalkRamseyForcing_reversedSpanTournament`, `exists_tournament_card_transitiveWalkRamseyNumber_sub_one_forcing`, `exists_coloring_avoiding_of_card_le_centralSlice_bound`, `exists_const_forall_tournament_coloring_avoiding`, `card_unshiftedGridSlice_two`, `not_exists_const_card_unshiftedGridSlice_ge` |
 | Section 5 (Problem 5.1, Problem 5.2, Conjecture 5.3) | `Papers.arxiv_2305_13422.TournamentColorings` & `PaperLib.Combinatorics.WalkRamsey.Numbers` | `SublinearTransitiveWalkRamseyProblem`, `sublinearTransitiveWalkRamseyProblem_of_lefmannRodlThomasConjecture`, `walkRamseyForcingFraction`, `Digraph.TournamentPathRamseyConjecture` |
+
+## Related formalizations
+
+- [https://github.com/mathdiscoveries/flashes-and-rainbows-in-tournaments](https://github.com/mathdiscoveries/flashes-and-rainbows-in-tournaments) — Independent Lean 4 formalization referencing arXiv:2305.13422.

@@ -38,6 +38,9 @@ related_formalizations:
     relationship: "builds-on"
   - id: "https://github.com/TauCetiProject/TauCeti"
     relationship: "builds-on"
+  - id: "https://github.com/iiis-lean/SeymourSixFlow"
+    relationship: "independent"
+    note: "Independent Lean 4 formalization referencing arXiv:2307.04768."
 
 automation:
   methods:

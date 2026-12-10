@@ -52,3 +52,7 @@ General, paper-independent foundations built directly on `SimpleGraph.EdgeLabeli
 ## Formalization Notes
 
 Source: Ralph Keusch, *A Solution to the 1-2-3 Conjecture* (`arXiv:2303.02611`, `123ConjectureRevisedVersion.tex`, DOI `10.1016/j.jctb.2024.01.002`).
+
+## Related formalizations
+
+- [https://github.com/yooeonwoo/one-two-three-conjecture-lean](https://github.com/yooeonwoo/one-two-three-conjecture-lean) — Independent Lean 4 formalization referencing arXiv:2303.02611.

@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
 version: "v0.4"
 
 project:
@@ -30,6 +31,9 @@ related_formalizations:
     relationship: "builds-on"
   - id: "https://github.com/TauCetiProject/TauCeti"
     relationship: "builds-on"
+  - id: "https://github.com/zetacaveman/lean-colored-coalgebras"
+    relationship: "independent"
+    note: "Independent Lean 4 formalization referencing arXiv:2301.08462."
 
 automation:
   methods:

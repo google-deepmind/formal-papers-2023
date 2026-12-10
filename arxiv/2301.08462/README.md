@@ -269,3 +269,7 @@ Note: The informal prose remarks on operadic/plethysm generalizations (`Section 
 `main.tex:454`) and differential / `ℕ`-graded variants (`Remarks`, `main.tex:889–891`) discuss
 future directions rather than proved numbered results; the explicit filtration operators
 `\tilde{\Delta}^n` and `\hat{\Delta}^n` of Section 2.1.2 are formalized in `Comonoid.lean`.
+
+## Related formalizations
+
+- [https://github.com/zetacaveman/lean-colored-coalgebras](https://github.com/zetacaveman/lean-colored-coalgebras) — Independent Lean 4 formalization referencing arXiv:2301.08462.

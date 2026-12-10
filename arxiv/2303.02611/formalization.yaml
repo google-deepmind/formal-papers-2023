@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
 version: "v0.4"
 
 project:
@@ -31,6 +32,9 @@ related_formalizations:
     relationship: "builds-on"
   - id: "https://github.com/TauCetiProject/TauCeti"
     relationship: "builds-on"
+  - id: "https://github.com/yooeonwoo/one-two-three-conjecture-lean"
+    relationship: "independent"
+    note: "Independent Lean 4 formalization referencing arXiv:2303.02611."
 
 automation:
   methods:

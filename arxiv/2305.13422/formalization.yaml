@@ -40,6 +40,9 @@ related_formalizations:
     relationship: "builds-on"
   - id: "https://github.com/TauCetiProject/TauCeti"
     relationship: "builds-on"
+  - id: "https://github.com/mathdiscoveries/flashes-and-rainbows-in-tournaments"
+    relationship: "independent"
+    note: "Independent Lean 4 formalization referencing arXiv:2305.13422."
 
 automation:
   methods:

@@ -38,3 +38,7 @@ All results in `short6flow.tex` are formalized without `sorry` and without exter
 | `Papers/arxiv_2307_04768/Contraction.lean` | Contraction connectivity, induced orientation, and flow extension Observations 1 & 2 |
 | `Papers/arxiv_2307_04768/Main.lean` | Theorems 1 & 2, integer 6-flow corollary, non-vacuity and sharpness witnesses |
 | `Papers/arxiv_2307_04768/README.md` | Standalone documentation and source attribution |
+
+## Related formalizations
+
+- [https://github.com/iiis-lean/SeymourSixFlow](https://github.com/iiis-lean/SeymourSixFlow) — Independent Lean 4 formalization referencing arXiv:2307.04768.
