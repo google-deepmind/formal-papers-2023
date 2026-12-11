@@ -77,7 +77,7 @@ Non-vacuity witnesses are in `Papers/arxiv_2301_09457/NonVacuity.lean`. The set 
 
 ## Formalization Notes
 
-1. **Theorem 6.1, forward implication: the case `v = −u` and `k = 1`.** The proof writes the
+1. **Theorem 6.1, `2`-blocking => trifferent implication: the case `v = −u` and `k = 1`.** The proof writes the
    two nonzero codewords as `uᵀG` and `vᵀG` and claims that
    `S = {x : uᵀx = 1, vᵀx = −1}` contains an affine subspace of codimension `2`. If `u` and `v`
    are linearly independent, `S` is itself such a subspace. Otherwise `v = −u`, and `S` is the
@@ -87,7 +87,7 @@ Non-vacuity witnesses are in `Papers/arxiv_2301_09457/NonVacuity.lean`. The set 
    `(uᵀG)_i ≠ 0` separates `0`, `uᵀG` and `−uᵀG`. The formal proof (`exists_col_of_isBlocking`)
    handles the dependent case this way, for every `k`.
 
-2. **Typos in the proof of Theorem 6.1.** In the forward implication, `{uᵀb, vᵀv} = {−1, 1}`
+2. **Typos in the proof of Theorem 6.1.** In the `2`-blocking => trifferent implication, `{uᵀb, vᵀv} = {−1, 1}`
    should read `{uᵀb, vᵀb} = {−1, 1}`, and `x ∈ 𝔽_3^m` should read `x ∈ 𝔽_3^k`.
 
 3. **Lemma 1.2, forward implication.** The proof says it suffices to treat translates `V + u`

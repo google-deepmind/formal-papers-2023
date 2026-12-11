@@ -50,7 +50,7 @@ variable {ι : Type*}
 
 /-- A code `C ⊆ 𝔽_3^ι` is *trifferent*: for all distinct `x, y, z ∈ C` there is a coordinate
 `i` with `x i, y i, z i` pairwise distinct (equivalently `{x i, y i, z i} = 𝔽_3`). -/
-def IsTrifferent (C : Set (ι → ZMod 3)) : Prop :=
+@[expose] def IsTrifferent (C : Set (ι → ZMod 3)) : Prop :=
   ∀ x ∈ C, ∀ y ∈ C, ∀ z ∈ C, x ≠ y → y ≠ z → x ≠ z →
     ∃ i, x i ≠ y i ∧ y i ≠ z i ∧ x i ≠ z i
 
@@ -148,7 +148,8 @@ end Matrix
 
 variable {k n : ℕ}
 
-/-- Forward implication of Theorem 6.1, for the two nonzero codewords `a G` and `b G`. -/
+/-- Backward implication of Theorem 6.1 (`2`-blocking => trifferent), for the two nonzero
+codewords `a G` and `b G`. -/
 theorem exists_col_of_isBlocking {G : Matrix (Fin k) (Fin n) (ZMod 3)} (hG : G.rank = k)
     (hB : IsBlocking (ZMod 3) 2 ({0} ∪ columns G ∪ -columns G)) {a b : Fin k → ZMod 3}
     (ha : a ≠ 0) (hb : b ≠ 0) (hab : a ≠ b) :
@@ -178,29 +179,29 @@ theorem exists_col_of_isBlocking {G : Matrix (Fin k) (Fin n) (ZMod 3)} (hG : G.r
       rw [hxp, hp]
     have hax : a ⬝ᵥ x = 1 := by simpa [M, mulVec] using congrFun hMx 0
     have hbx : b ⬝ᵥ x = -1 := by simpa [M, mulVec] using congrFun hMx 1
-    have key : (1 : ZMod 3) ≠ 0 ∧ (-1 : ZMod 3) ≠ 0 ∧ (1 : ZMod 3) ≠ -1 := by decide
+    obtain ⟨h10, hm10, h1m1⟩ : (1 : ZMod 3) ≠ 0 ∧ (-1 : ZMod 3) ≠ 0 ∧ (1 : ZMod 3) ≠ -1 := by
+      decide
     rcases hx with (hx | hx) | hx
     · rw [Set.mem_singleton_iff] at hx
       rw [hx, dotProduct_zero] at hax
-      exact absurd hax.symm key.1
+      exact absurd hax.symm h10
     · obtain ⟨i, rfl⟩ := mem_columns.mp hx
       refine ⟨i, ?_⟩
       rw [vecMul_apply_col, vecMul_apply_col, hax, hbx]
-      exact key
+      exact ⟨h10, hm10, h1m1⟩
     · obtain ⟨i, hi⟩ := mem_columns.mp (Set.mem_neg.mp hx)
       refine ⟨i, ?_⟩
       rw [vecMul_apply_col, vecMul_apply_col, hi, dotProduct_neg, dotProduct_neg, hax, hbx,
         neg_neg]
-      exact ⟨key.2.1, key.1, key.2.2.symm⟩
+      exact ⟨hm10, h10, h1m1.symm⟩
 
-/-- Backward implication of Theorem 6.1. -/
-theorem isBlocking_of_isTrifferent {G : Matrix (Fin k) (Fin n) (ZMod 3)} (hG : G.rank = k)
-    (hT : IsTrifferent (rowSpace G : Set (Fin n → ZMod 3))) :
-    IsBlocking (ZMod 3) 2 ({0} ∪ columns G ∪ -columns G) := by
-  rw [isBlocking_iff]
-  intro V₀ p hV₀
-  by_cases hp : p ∈ V₀
-  · exact ⟨0, by simp, by simpa using V₀.neg_mem hp⟩
+/-- For a codimension-2 subspace `V₀ ⊆ (Fin k → ZMod 3)` and `p ∉ V₀`, constructs dot-product
+vectors `wa, wb` with `wa ⬝ᵥ p = 1`, `wb ⬝ᵥ p = -1`, and `wa ⬝ᵥ x = 0 → wb ⬝ᵥ x = 0 → x ∈ V₀`. -/
+private theorem exists_dotProduct_sep_of_codim_two {V₀ : Submodule (ZMod 3) (Fin k → ZMod 3)}
+    (hV₀ : finrank (ZMod 3) V₀ + 2 = finrank (ZMod 3) (Fin k → ZMod 3))
+    {p : Fin k → ZMod 3} (hp : p ∉ V₀) :
+    ∃ wa wb : Fin k → ZMod 3, wa ⬝ᵥ p = 1 ∧ wb ⬝ᵥ p = -1 ∧
+      ∀ x, wa ⬝ᵥ x = 0 → wb ⬝ᵥ x = 0 → x ∈ V₀ := by
   have hQ : finrank (ZMod 3) ((Fin k → ZMod 3) ⧸ V₀) = 2 := by
     have := V₀.finrank_quotient_add_finrank
     omega
@@ -236,39 +237,50 @@ theorem isBlocking_of_isTrifferent {G : Matrix (Fin k) (Fin n) (ZMod 3)} (hG : G
     exacts [h1, h2]
   obtain ⟨wa, hwa⟩ := exists_dotProduct_eq α
   obtain ⟨wb, hwb⟩ := exists_dotProduct_eq β
+  refine ⟨wa, wb, by rw [← hwa, hαp], by rw [← hwb, hβp], fun x h1 h2 ↦
+    hker x (by rw [hwa, h1]) (by rw [hwb, h2])⟩
+
+/-- Forward implication of Theorem 6.1 (trifferent => `2`-blocking). -/
+theorem isBlocking_of_isTrifferent {G : Matrix (Fin k) (Fin n) (ZMod 3)} (hG : G.rank = k)
+    (hT : IsTrifferent (rowSpace G : Set (Fin n → ZMod 3))) :
+    IsBlocking (ZMod 3) 2 ({0} ∪ columns G ∪ -columns G) := by
+  rw [isBlocking_iff]
+  intro V₀ p hV₀
+  by_cases hp : p ∈ V₀
+  · exact ⟨0, by simp, by simpa using V₀.neg_mem hp⟩
+  obtain ⟨wa, wb, hwap, hwbp, hker⟩ := exists_dotProduct_sep_of_codim_two hV₀ hp
   have hinj := vecMul_injective_of_rank hG
   have hmem : ∀ w, w ᵥ* G ∈ rowSpace G := fun w ↦ mem_rowSpace.mpr ⟨w, rfl⟩
   have key : ∀ s t : ZMod 3, 0 ≠ s → s ≠ t → 0 ≠ t → (s = 1 ∧ t = -1) ∨ (s = -1 ∧ t = 1) := by
     decide
-  have key' : (1 : ZMod 3) ≠ 0 ∧ (-1 : ZMod 3) ≠ 0 ∧ (1 : ZMod 3) ≠ -1 := by decide
+  obtain ⟨h10, hm10, h1m1⟩ : (1 : ZMod 3) ≠ 0 ∧ (-1 : ZMod 3) ≠ 0 ∧ (1 : ZMod 3) ≠ -1 := by
+    decide
   have hwa0 : (0 : Fin n → ZMod 3) ≠ wa ᵥ* G := by
     intro h
     have h0 : wa = 0 := hinj (by simpa using h.symm)
-    have := hwa p
-    rw [h0, zero_dotProduct, hαp] at this
-    exact key'.1 this
+    rw [h0, zero_dotProduct] at hwap
+    exact h10 hwap.symm
   have hwb0 : (0 : Fin n → ZMod 3) ≠ wb ᵥ* G := by
     intro h
     have h0 : wb = 0 := hinj (by simpa using h.symm)
-    have := hwb p
-    rw [h0, zero_dotProduct, hβp] at this
-    exact key'.2.1 this
+    rw [h0, zero_dotProduct] at hwbp
+    exact hm10 hwbp.symm
   have hab : wa ᵥ* G ≠ wb ᵥ* G := by
     intro h
     have h0 : wa = wb := hinj h
-    have := hwa p
-    rw [h0, ← hwb, hαp, hβp] at this
-    exact key'.2.2 this
+    rw [h0, hwbp] at hwap
+    exact h1m1 hwap.symm
   obtain ⟨i, h1, h2, h3⟩ := hT 0 (zero_mem _) _ (hmem wa) _ (hmem wb) hwa0 hab hwb0
-  rw [Pi.zero_apply, vecMul_apply_col, ← hwa] at h1
-  rw [vecMul_apply_col, vecMul_apply_col, ← hwa, ← hwb] at h2
-  rw [Pi.zero_apply, vecMul_apply_col, ← hwb] at h3
+  rw [Pi.zero_apply, vecMul_apply_col] at h1
+  rw [vecMul_apply_col, vecMul_apply_col] at h2
+  rw [Pi.zero_apply, vecMul_apply_col] at h3
   rcases key _ _ h1 h2 h3 with ⟨hs, ht⟩ | ⟨hs, ht⟩
   · exact ⟨fun j ↦ G j i, by simp [mem_columns],
-      hker _ (by rw [map_sub, hs, hαp, sub_self]) (by rw [map_sub, ht, hβp, sub_self])⟩
+      hker _ (by rw [dotProduct_sub, hs, hwap, sub_self])
+        (by rw [dotProduct_sub, ht, hwbp, sub_self])⟩
   · refine ⟨-fun j ↦ G j i, Or.inr (Set.mem_neg.mpr (by rw [neg_neg]; exact ⟨i, rfl⟩)), ?_⟩
-    exact hker _ (by rw [map_sub, map_neg, hs, hαp, neg_neg, sub_self])
-      (by rw [map_sub, map_neg, ht, hβp, sub_self])
+    exact hker _ (by rw [dotProduct_sub, dotProduct_neg, hs, hwap, neg_neg, sub_self])
+      (by rw [dotProduct_sub, dotProduct_neg, ht, hwbp, sub_self])
 
 /-- **Theorem 6.1** (`thm:triff_to_block`). Let `G ∈ 𝔽_3^{k × n}` have rank `k`, let `B` be its
 set of columns and `C` its row space. Then `C` is a linear trifferent code in `𝔽_3^n` iff
