@@ -1,5 +1,7 @@
 # Formalization of `arXiv:2301.09457v3`: *Blocking sets, minimal codes and trifferent codes*
 
+> This formalization is of v3 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Standalone Lean 4 formalization of the exact, self-contained equivalences in Anurag Bishnoi,
 Jozefien D'haeseleer, Dion Gijswijt and Aditya Potukuchi's *Blocking sets, minimal codes and
 trifferent codes* (`arXiv:2301.09457v3`). It covers three parts of the paper:
@@ -73,7 +75,7 @@ Conventions:
 
 Non-vacuity witnesses are in `Papers/arxiv_2301_09457/NonVacuity.lean`. The set of all points of
 `PG(V)` is a nonempty point set that is strong `t`-blocking for every `t`
-(`lemma_1_2_hyps`). The identity matrix in `𝔽_3^{2 × 2}` has rank `2` (`theorem_6_1_hyps`).
+(`lemma_1_2_hyps`, `lemma_1_2_concrete_hyps`). The `[4, 2, 3]_3` tetracode generator matrix `tetracodeG` in `𝔽_3^{2 × 4}` has rank `2`, `2`-blocking `{0} ∪ B ∪ -B`, and a trifferent, minimal row space (`theorem_6_1_hyps`).
 
 ## Formalization Notes
 
@@ -100,6 +102,3 @@ Non-vacuity witnesses are in `Papers/arxiv_2301_09457/NonVacuity.lean`. The set 
    `𝔽_3` the two are equivalent, and `IsTrifferent` uses the first form. Theorem 6.2 is proved
    for codes indexed by an arbitrary type, and `IsMinimalCode` is defined over any commutative
    ring.
-
-All declarations are `sorry`-free and depend only on the standard Lean axioms (`propext`,
-`Classical.choice`, `Quot.sound`).

@@ -47,6 +47,7 @@ automation:
     - method: "autonomous"
 
 status:
+  scope: "partial (Lemma 1.2, Theorem 6.1, Theorem 6.2; bounds in Theorems 1.1, 1.3–1.7, Corollary 6.3, and cited results out of scope)"
   sorry_count: 0
   sorry_in_definitions: 0
 
