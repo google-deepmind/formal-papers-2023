@@ -1,0 +1,60 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "Papers.arxiv_2310_14983"
+  description: "Lean 4 formalization of \"Causal clustering: design of cluster experiments under network interference\" (arxiv:2310.14983v4): worst-case bias, variance and mean squared error of the Horvitz-Thompson estimator under cluster randomization, the rule of thumb, the trace program and its semidefinite relaxation certificate, coverage and length of the bias-aware confidence interval for conventional levels, the regret criterion, and extensions to heterogeneous ranges and (for finite-support laws) random outcomes."
+  authors:
+    - "Jeffrey Arnold"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Causal clustering: design of cluster experiments under network interference"
+    authors:
+      - "Davide Viviano"
+      - "Lihua Lei"
+      - "Guido Imbens"
+      - "Brian Karrer"
+      - "Okke Schrijvers"
+      - "Liang Shi"
+    id: "arxiv:2310.14983"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC0-1.0"
+    license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    author_endorsement: "not-contacted"
+    year: 2023
+    url: "https://arxiv.org/abs/2310.14983v4"
+    source_category: "arxiv"
+    arxiv: "2310.14983"
+    arxiv_version: "v4"
+    submitted_date: "2023-10-23"
+    updated_date: "2026-06-10"
+
+classification:
+  arxiv:
+    - "econ.EM"
+    - "math.ST"
+    - "stat.ME"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/Jiyuan-Tan/CausalSmith"
+    relationship: "adapts"
+
+automation:
+  methods:
+    - method: "agent"
+      framework: "Claude Code"
+      prompting_notes: "Written with Claude (an AI coding assistant) under Jeffrey Arnold's direction; the statements were checked against the source by separate AI review agents; Jeffrey Arnold is responsible for the submission."
+
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+review:
+  status: "agent-reviewed"
