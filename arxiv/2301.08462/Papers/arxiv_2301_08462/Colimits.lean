@@ -527,12 +527,12 @@ noncomputable instance ReducedColoredCoalgCat.instHasCoproducts (R : Type u) [Co
 /-- `ReducedColoredCoalgCat K` has all small coproducts over any field `K`. -/
 noncomputable instance ReducedColoredCoalgCat.instHasCoproducts_field (K : Type u) [Field K] :
     HasCoproducts.{max u v} (ReducedColoredCoalgCat.{u, v} K) := fun _ ↦
-  Adjunction.hasColimitsOfShape_of_equivalence (simplyColoredEquivReduced_field K).inverse
+  Adjunction.hasColimitsOfShape_of_equivalence (simplyColoredEquivReducedField K).inverse
 
 /-- `ReducedColoredCoalgCat K` has all equalizers over any field `K`. -/
 noncomputable instance ReducedColoredCoalgCat.instHasEqualizers (K : Type u) [Field K] :
     HasEqualizers (ReducedColoredCoalgCat.{u, v} K) :=
-  Adjunction.hasLimitsOfShape_of_equivalence (simplyColoredEquivReduced_field K).inverse
+  Adjunction.hasLimitsOfShape_of_equivalence (simplyColoredEquivReducedField K).inverse
 
 /-! ### 3. Small products in the category of colored modules -/
 
@@ -1264,7 +1264,7 @@ noncomputable instance SimplyColoredCoalgCat.instHasCoequalizers (R : Type u) [C
 /-- `SimplyColoredCoalgCat K` has all coequalizers over any field `K`. -/
 noncomputable instance SimplyColoredCoalgCat.instHasCoequalizers_field (K : Type u) [Field K] :
     HasCoequalizers (SimplyColoredCoalgCat.{u, v} K) :=
-  Adjunction.hasColimitsOfShape_of_equivalence (simplyColoredEquivReduced_field K).functor
+  Adjunction.hasColimitsOfShape_of_equivalence (simplyColoredEquivReducedField K).functor
 
 /-- The category of pointed `K`-coalgebras with a splitting has all coequalizers. -/
 noncomputable instance PointedSplitCoalgCat.instHasCoequalizers (K : Type u) [Field K] :

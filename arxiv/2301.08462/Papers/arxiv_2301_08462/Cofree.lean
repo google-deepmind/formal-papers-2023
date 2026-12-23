@@ -25,21 +25,17 @@ standard Lean axioms.
 
 ## Main declarations
 
-- `iterTensorEquivHorizon`, `iterTensorEquivHorizon_iterMap`,
-  `CoalgebraRetraction.toHorizonRetraction`, `CoalgebraRetraction.ofHorizonRetraction`,
-  `CoalgebraRetraction.isConilpotent_iff_horizon`: bridge between `CoalgebraRetraction` and
-  `Coalgebra.CoalgRetraction`.
 - `ColoredModCat.instLeftComodule`, `ColoredModCat.instRightComodule`,
   `ColoredModCat.instBicomodule`, `cofreeSimplyColoredCarrier`, `cofreeSimplyColoredStruct`,
   `cotensorProjOne_mem_grade_of_mem_piece`, `cofreeSimplyColoredObj`,
-  `cofreeSimplyColored_isPointed`, `cofreeSimplyColored_splitting`,
+  `cofreeSimplyColored_isPointed`, `cofreeSimplyColoredSplitting`,
   `cofreeSimplyColored_splitting_inclZero`, `cofreeSimplyColored_splitting_incl_succ`: cofree
   simply colored coalgebra `C(S, V) = CoT_{k[S]}(V)` (`main.tex` L784–798).
 - `retract_comp_eq_mapDomain_iff_map_piece`, `radfordLift`, `radfordLift_unique`,
   `radford_universal_property`, `radford_universal_property_piece`, `radfordLiftHom`,
   `radford_simplyColoredCoalgCat_universal`: Radford's universal property (`main.tex` L786–796).
 - `cofreeSimplyColoredFunctor`, `forgetSimplyToColoredAdjunction`,
-  `forgetSimplyToColoredAdjunction_field`, `reducedCofreeFunctor`, `reducedCofreeCounit`,
+  `forgetSimplyToColoredAdjunctionField`, `reducedCofreeFunctor`, `reducedCofreeCounit`,
   `reducedCofreeLift`, `reducedCofreeLift_comp_counit`, `reducedCofreeLift_unique`,
   `reducedCofree_universal_property`, `forgetReducedToColoredAdjunction`: reduced cofree colored
   coalgebra functor and right-adjointness to the forgetful functor (`main.tex` L798–806).
@@ -335,7 +331,7 @@ theorem cofreeSimplyColored_isPointed (X : ColoredModCat.{u, v} K) :
   Coalgebra.isPointed_cotensorCoalgebra_finsupp X.Color X.carrier
 
 /-- Canonical coradical splitting on the pointed coalgebra `C(S, V) = CoT_{k[S]}(V)`. -/
-noncomputable def cofreeSimplyColored_splitting (X : ColoredModCat.{u, v} K) :
+noncomputable def cofreeSimplyColoredSplitting (X : ColoredModCat.{u, v} K) :
     CoradicalSplitting K (cofreeSimplyColoredCarrier X) :=
   (cofreeSimplyColoredStruct X).toCoradicalSplitting
 
@@ -343,11 +339,11 @@ noncomputable def cofreeSimplyColored_splitting (X : ColoredModCat.{u, v} K) :
 `k[S]`. -/
 theorem cofreeSimplyColored_splitting_inclZero (X : ColoredModCat.{u, v} K)
     (a : X.Color →₀ K) :
-    ((cofreeSimplyColored_splitting X).δ
+    ((cofreeSimplyColoredSplitting X).δ
         (Coalgebra.cotensorInclZero K (X.Color →₀ K) X.carrier a) :
         cofreeSimplyColoredCarrier X) =
       Coalgebra.cotensorInclZero K (X.Color →₀ K) X.carrier a := by
-  rw [cofreeSimplyColored_splitting, SimplyColoredCoalgebra.toCoradicalSplitting_δ,
+  rw [cofreeSimplyColoredSplitting, SimplyColoredCoalgebra.toCoradicalSplitting_δ,
     SimplyColoredCoalgebra.coe_coradicalRetraction_apply, cofreeSimplyColoredStruct_δ,
     cofreeSimplyColoredStruct_ι, Coalgebra.cotensorRetract_cotensorInclZero]
 
@@ -355,10 +351,10 @@ theorem cofreeSimplyColored_splitting_inclZero (X : ColoredModCat.{u, v} K)
 -/
 theorem cofreeSimplyColored_splitting_incl_succ (X : ColoredModCat.{u, v} K) (n : ℕ)
     (y : Coalgebra.cotensorPower K (X.Color →₀ K) X.carrier (n + 1)) :
-    (cofreeSimplyColored_splitting X).δ
+    (cofreeSimplyColoredSplitting X).δ
         (Coalgebra.cotensorIncl K (X.Color →₀ K) X.carrier (n + 1) y) = 0 := by
   apply Subtype.ext
-  rw [ZeroMemClass.coe_zero, cofreeSimplyColored_splitting,
+  rw [ZeroMemClass.coe_zero, cofreeSimplyColoredSplitting,
     SimplyColoredCoalgebra.toCoradicalSplitting_δ,
     SimplyColoredCoalgebra.coe_coradicalRetraction_apply, cofreeSimplyColoredStruct_δ,
     cofreeSimplyColoredStruct_ι, Coalgebra.cotensorRetract_apply,
@@ -924,9 +920,9 @@ noncomputable def forgetSimplyToColoredAdjunction [ConnectedSpace (PrimeSpectrum
           rw [hG, hF]; rfl }
 
 /-- Field specialization of `forgetSimplyToColoredAdjunction` using
-`(simplyColoredEquivReduced_field K).functor ⋙ forgetReducedToColored K`. -/
-noncomputable def forgetSimplyToColoredAdjunction_field :
-    ((simplyColoredEquivReduced_field.{u, v} K).functor ⋙ forgetReducedToColored.{u, v} K) ⊣
+`(simplyColoredEquivReducedField K).functor ⋙ forgetReducedToColored K`. -/
+noncomputable def forgetSimplyToColoredAdjunctionField :
+    ((simplyColoredEquivReducedField.{u, v} K).functor ⋙ forgetReducedToColored.{u, v} K) ⊣
       cofreeSimplyColoredFunctor.{u, v} K :=
   have _ : ConnectedSpace (PrimeSpectrum K) := connectedSpace_primeSpectrum_of_field K
   (forgetSimplyToColoredAdjunction.{u, v} K).ofNatIsoLeft
@@ -936,12 +932,12 @@ noncomputable def forgetSimplyToColoredAdjunction_field :
 private noncomputable abbrev simplyEquivReducedExplicit [ConnectedSpace (PrimeSpectrum K)] :
     SimplyColoredCoalgCat.{u, v} K ≌ ReducedColoredCoalgCat.{u, v} K :=
   CategoryTheory.Equivalence.mk (simplyToReducedFunctor.{u, v} K) (reducedToSimplyFunctor.{u, v} K)
-    ((simplyColoredEquivReduced_field.{u, v} K).unitIso ≪≫
+    ((simplyColoredEquivReducedField.{u, v} K).unitIso ≪≫
       eqToIso (congrArg₂ (· ⋙ ·) (simplyColoredEquivReduced_field_functor.{u, v} K)
         (simplyColoredEquivReduced_field_inverse.{u, v} K)))
     (eqToIso (congrArg₂ (· ⋙ ·) (simplyColoredEquivReduced_field_inverse.{u, v} K).symm
         (simplyColoredEquivReduced_field_functor.{u, v} K).symm) ≪≫
-      (simplyColoredEquivReduced_field.{u, v} K).counitIso)
+      (simplyColoredEquivReducedField.{u, v} K).counitIso)
 
 /-- The **reduced cofree colored coalgebra** functor
 `ColoredModCat K ⥤ ReducedColoredCoalgCat K`, sending `X = (V, S)` to the coideal
@@ -1207,7 +1203,7 @@ theorem cofreeSimplyColored_isCoaugmentedConilpotent (X : ColoredModCat.{u, v} K
     IsCoaugmentedConilpotent K (cofreeSimplyColoredCarrier X) := by
   let _ := cofreeSimplyColoredCoaugmented X
   rw [isCoaugmentedConilpotent_iff_coradicalSplitting_subsingleton]
-  exact ⟨⟨cofreeSimplyColored_splitting X⟩,
+  exact ⟨⟨cofreeSimplyColoredSplitting X⟩,
     (cofreeSimplyColoredStruct X).colorEquiv.symm.injective.subsingleton⟩
 
 private noncomputable def coaugmentedUnitSimplyColored {C : Type w} [AddCommGroup C] [Module K C]

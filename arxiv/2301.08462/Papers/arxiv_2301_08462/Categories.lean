@@ -32,7 +32,7 @@ under standard Lean axioms.
   L718–L742).
 - `reducedToSimplyFunctor`, `prop7_forward_counterexample_zmod6`,
   `SimplyColoredCoalgebra.toReduced`, `simplyToReducedFunctor`, `simplyColoredEquivReduced`,
-  `simplyColoredEquivReduced_of_isDomain`, `simplyColoredEquivReduced_field` (Prop `\label{7}` and
+  `simplyColoredEquivReducedOfIsDomain`, `simplyColoredEquivReducedField` (Prop `\label{7}` and
   Corollary, L746–L762).
 
 ## Formalization Notes
@@ -1463,15 +1463,15 @@ noncomputable def simplyColoredEquivReduced (R : Type u) [CommRing R]
       exact hcol)
 
 /-- Specialization of `simplyColoredEquivReduced` to any integral domain `R`. -/
-noncomputable def simplyColoredEquivReduced_of_isDomain (R : Type u) [CommRing R] [IsDomain R] :
+noncomputable def simplyColoredEquivReducedOfIsDomain (R : Type u) [CommRing R] [IsDomain R] :
     SimplyColoredCoalgCat.{u, v} R ≌ ReducedColoredCoalgCat.{u, v} R :=
   have _ : ConnectedSpace (PrimeSpectrum R) := connectedSpace_primeSpectrum_of_isDomain R
   simplyColoredEquivReduced R
 
 /-- Specialization of `simplyColoredEquivReduced` to any field `K` (`main.tex` L757–L762). -/
-noncomputable def simplyColoredEquivReduced_field (K : Type u) [Field K] :
+noncomputable def simplyColoredEquivReducedField (K : Type u) [Field K] :
     SimplyColoredCoalgCat.{u, v} K ≌ ReducedColoredCoalgCat.{u, v} K :=
-  simplyColoredEquivReduced_of_isDomain K
+  simplyColoredEquivReducedOfIsDomain K
 
 @[simp] theorem simplyColoredEquivReduced_functor (R : Type u) [CommRing R]
     [ConnectedSpace (PrimeSpectrum R)] :
@@ -1481,7 +1481,7 @@ noncomputable def simplyColoredEquivReduced_field (K : Type u) [Field K] :
     (simplyColoredEquivReduced.{u, v} R).inverse = reducedToSimplyFunctor.{u, v} R := by rfl
 @[simp] theorem simplyColoredEquivReduced_field_functor (K : Type u) [Field K]
     [ConnectedSpace (PrimeSpectrum K)] :
-    (simplyColoredEquivReduced_field.{u, v} K).functor = simplyToReducedFunctor.{u, v} K := by rfl
+    (simplyColoredEquivReducedField.{u, v} K).functor = simplyToReducedFunctor.{u, v} K := by rfl
 @[simp] theorem simplyColoredEquivReduced_field_inverse (K : Type u) [Field K] :
-    (simplyColoredEquivReduced_field.{u, v} K).inverse = reducedToSimplyFunctor.{u, v} K := by rfl
+    (simplyColoredEquivReducedField.{u, v} K).inverse = reducedToSimplyFunctor.{u, v} K := by rfl
 end Papers.arxiv_2301_08462

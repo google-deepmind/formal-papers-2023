@@ -64,8 +64,8 @@ axioms.
   commutative ring `R`; the forward functor `simplyToReducedFunctor` and categorical equivalence
   `simplyColoredEquivReduced` hold over every commutative ring `R` with connected prime spectrum
   (`[ConnectedSpace (PrimeSpectrum R)]`, i.e., nontrivial rings with no nontrivial idempotents),
-  including every integral domain (`simplyColoredEquivReduced_of_isDomain`) and every field
-  (`simplyColoredEquivReduced_field`).
+  including every integral domain (`simplyColoredEquivReducedOfIsDomain`) and every field
+  (`simplyColoredEquivReducedField`).
 
 ### 4. Minor typographical clarifications (`main.tex:599`, `main.tex:769`, `main.tex:787–795`)
 
@@ -162,13 +162,13 @@ standard Lean axioms in:
   `example_pathCoalgebra_isPointed_and_coradicallyGraded`.
 - **Proposition 1.2 (L197–199)**: `prop15_admissible_pathCoalgebra_iso`.
 - **Definition 1.7 (pointed coalgebra with a splitting, L203–212) & Remark 1.8 (L207–209)**:
-  `PointedCoalgebraWithSplitting` (equivalently `CoradicalSplitting` in `PointedEquivalence.lean`),
-  `PointedCoalgebraWithSplitting.equivCoidealCompl`, `exists_pointedCoalgebraWithSplitting`,
+  `CoradicalSplitting` (defined in `PointedEquivalence.lean`),
+  `CoradicalSplitting.equivCoidealCompl`, `exists_pointedCoalgebraWithSplitting`,
   `remark_splitting_not_unique_rat`.
 - **Lemma 1.9 (L216–229)**: `lemma_isCoideal_map`, `lemma_surjective_pointed_and_coradical_map`,
   `lemma_coalgCat_bicomplete`.
-- **Theorem 1.10 (L231–251)**: `theorem_pointed_isColimit_finDimPointed`,
-  `theorem_forgetToCoalgCat_adjunction`, `theorem_pointedCoalgCat_bicomplete`.
+- **Theorem 1.10 (L231–251)**: `theoremPointedIsColimitFinDimPointed`,
+  `theoremForgetToCoalgCatAdjunction`, `theorem_pointedCoalgCat_bicomplete`.
 
 ### Section 2.1: Simply Colored Comonoids (`Comonoid.lean`)
 
@@ -246,11 +246,11 @@ standard Lean axioms in:
   `ReducedColoredCoalgebra.toSimplyColored`.
 - **Proposition 3.2 & Corollary 3.3 (L746–762)** (see `## Formalization Notes` §3):
   `prop7_forward_counterexample_zmod6`, `reducedToSimplyFunctor`, `simplyToReducedFunctor`,
-  `simplyColoredEquivReduced`, `simplyColoredEquivReduced_of_isDomain`,
-  `simplyColoredEquivReduced_field`.
+  `simplyColoredEquivReduced`, `simplyColoredEquivReducedOfIsDomain`,
+  `simplyColoredEquivReducedField`.
 - **Theorem 3.7 (Radford, L786–796), reduced cofree construction (L798–805), and Example (L807–809)**:
   `cofreeSimplyColoredObj`, `radford_universal_property`, `radford_universal_property_piece`,
-  `radford_simplyColoredCoalgCat_universal`, `forgetSimplyToColoredAdjunction_field`,
+  `radford_simplyColoredCoalgCat_universal`, `forgetSimplyToColoredAdjunctionField`,
   `reducedCofree_universal_property`, `forgetReducedToColoredAdjunction`,
   `cofreeSimplyColored_coaugmented_universal`, `cofreeSimplyColored_punit_universal`.
 - **Theorem 3.9 (coproducts & equalizers, L813–818)**:

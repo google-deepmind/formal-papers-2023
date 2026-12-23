@@ -863,7 +863,7 @@ end ReducedColoredCoalgCat
 /-- `SimplyColoredCoalgCat K` has all small products over any field `K`. -/
 noncomputable instance SimplyColoredCoalgCat.instHasProducts (K : Type u) [Field K] :
     HasProducts.{max u v} (SimplyColoredCoalgCat.{u, v} K) := fun _ ↦
-  Adjunction.hasLimitsOfShape_of_equivalence (simplyColoredEquivReduced_field.{u, v} K).functor
+  Adjunction.hasLimitsOfShape_of_equivalence (simplyColoredEquivReducedField.{u, v} K).functor
 
 /-- `SimplyColoredCoalgCat K` is complete (has all small limits) over any field `K`. -/
 noncomputable instance SimplyColoredCoalgCat.instHasLimits (K : Type u) [Field K] :

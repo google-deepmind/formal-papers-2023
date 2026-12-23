@@ -19,7 +19,7 @@ public import PaperLib.Combinatorics.Quiver.Coalgebra.Admissible
 public import PaperLib.Combinatorics.Quiver.Coalgebra.Pointed
 public import Mathlib.CategoryTheory.Filtered.Basic
 public import Mathlib.RingTheory.Coalgebra.Equiv
-public import Papers.arxiv_2301_08462.Retraction
+public import Papers.arxiv_2301_08462.PointedEquivalence
 
 import PaperLib.Algebra.Bialgebra.Quotient
 import PaperLib.Algebra.Coalgebra.Basic
@@ -50,17 +50,16 @@ coalgebras* (`arXiv:2301.08462`), under standard Lean axioms. All results are st
   `example_cocomm_isAlgClosed_isPointed`, `example_graded_isPointed`,
   `example_pathCoalgebra_isPointed_and_coradicallyGraded`,
   `prop15_admissible_pathCoalgebra_iso`.
-- **Pointed coalgebras with a splitting**: `PointedCoalgebraWithSplitting`,
-  `PointedCoalgebraWithSplitting.toRetraction`, `PointedCoalgebraWithSplitting.coideal`,
-  `PointedCoalgebraWithSplitting.ofDirectSumCoideal`,
-  `PointedCoalgebraWithSplitting.equivCoidealCompl`, `exists_pointedCoalgebraWithSplitting`,
-  `remark_splitting_not_unique_rat`.
+- **Pointed coalgebras with a splitting** (on `CoradicalSplitting` from `PointedEquivalence`):
+  `CoradicalSplitting.retract_comp`, `CoradicalSplitting.δ_surjective`,
+  `CoradicalSplitting.ofDirectSumCoideal`, `CoradicalSplitting.equivCoidealCompl`,
+  `exists_pointedCoalgebraWithSplitting`, `remark_splitting_not_unique_rat`.
 - **Surjective homomorphisms, limits/colimits, and coreflectivity**:
   `lemma_isCoideal_map`, `lemma_surjective_pointed_and_coradical_map`,
   `lemma_coalgCat_bicomplete`, `subcoalgebra_isPointed`,
   `pointed_sSup_finiteDimensional_eq_top`, `FinDimPointedSubcoalgebra`,
   `isFiltered_finDimPointedSubcoalgebra`, `finDimPointedDiagram`, `finDimPointedCocone`,
-  `theorem_pointed_isColimit_finDimPointed`, `theorem_forgetToCoalgCat_adjunction`,
+  `theoremPointedIsColimitFinDimPointed`, `theoremForgetToCoalgCatAdjunction`,
   `theorem_pointedCoalgCat_bicomplete`.
 
 ## Source correspondence
@@ -80,13 +79,13 @@ coalgebras* (`arXiv:2301.08462`), under standard Lean axioms. All results are st
     `example_pathCoalgebra_isPointed_and_coradicallyGraded`.
   - Proposition `\label{15}` (L197–199): `prop15_admissible_pathCoalgebra_iso`.
   - Existence of splitting (L201), Definition (L203–205), Remark (L207–209), coideal
-    correspondence (L212): `PointedCoalgebraWithSplitting`, `exists_pointedCoalgebraWithSplitting`,
-    `remark_splitting_not_unique_rat`, `PointedCoalgebraWithSplitting.equivCoidealCompl`.
+    correspondence (L212): `CoradicalSplitting`, `exists_pointedCoalgebraWithSplitting`,
+    `remark_splitting_not_unique_rat`, `CoradicalSplitting.equivCoidealCompl`.
   - Lemma (L216–229): `lemma_isCoideal_map`,
     `lemma_surjective_pointed_and_coradical_map`, `lemma_coalgCat_bicomplete`.
   - Theorem (L231–251): `subcoalgebra_isPointed`, `pointed_sSup_finiteDimensional_eq_top`,
-    `isFiltered_finDimPointedSubcoalgebra`, `theorem_pointed_isColimit_finDimPointed`,
-    `theorem_forgetToCoalgCat_adjunction`, `theorem_pointedCoalgCat_bicomplete`.
+    `isFiltered_finDimPointedSubcoalgebra`, `theoremPointedIsColimitFinDimPointed`,
+    `theoremForgetToCoalgCatAdjunction`, `theorem_pointedCoalgCat_bicomplete`.
 
 ## Formalization Notes
 
@@ -392,104 +391,31 @@ end PointedExamplesAndProp15
 
 section PointedWithSplitting
 
-/-- A pointed coalgebra with a splitting `(C, δ)`: a pointed `K`-coalgebra `C` together with a
-coalgebra retraction `δ : C →ₗc[K] Coalgebra.coradical K C` onto its coradical `C₀`
-(Section 1, Definition of pointed coalgebra with a splitting, L203–205 & L212). -/
-@[ext]
-structure PointedCoalgebraWithSplitting (K : Type u) (C : Type v) [Field K]
-    [AddCommGroup C] [Module K C] [Coalgebra K C] where
-  /-- Pointedness of `C`. -/
-  isPointed : Coalgebra.IsPointed K C
-  /-- The coalgebra splitting (retraction) `δ : C →ₗc[K] C₀`. -/
-  δ : C →ₗc[K] Coalgebra.coradical K C
-  /-- Retraction condition: `δ` restricts to the identity on the coradical `C₀`. -/
-  retract : ∀ x : Coalgebra.coradical K C, δ (x : C) = x
-
-namespace PointedCoalgebraWithSplitting
+namespace CoradicalSplitting
 
 variable {K : Type u} [Field K]
 variable {C : Type v} [AddCommGroup C] [Module K C] [Coalgebra K C]
 
 /-- The retraction equation in `CoalgHom` form: `δ ∘ ι_{C₀} = id_{C₀}`. -/
 @[simp]
-theorem retract_comp (s : PointedCoalgebraWithSplitting K C) :
+theorem retract_comp (s : CoradicalSplitting K C) :
     s.δ.comp (PaperLib.Subcoalgebra.subtypeCoalgHom (Coalgebra.coradical K C)) =
       CoalgHom.id K (Coalgebra.coradical K C) := by
   apply CoalgHom.ext
   intro x
   rw [CoalgHom.comp_apply, PaperLib.Subcoalgebra.subtypeCoalgHom_apply, CoalgHom.id_apply]
-  exact s.retract x
+  exact s.δ_coe x
 
 /-- Every splitting `δ : C →ₗc[K] C₀` is surjective onto the coradical `C₀`. -/
-theorem δ_surjective (s : PointedCoalgebraWithSplitting K C) : Function.Surjective s.δ :=
-  fun x ↦ ⟨(x : C), s.retract x⟩
+theorem δ_surjective (s : CoradicalSplitting K C) : Function.Surjective s.δ :=
+  fun x ↦ ⟨(x : C), s.δ_coe x⟩
 
-/-- Underlying `CoalgebraRetraction K C (Coalgebra.coradical K C)` of a pointed coalgebra with
-a splitting. -/
-noncomputable def toRetraction (s : PointedCoalgebraWithSplitting K C) :
-    CoalgebraRetraction K C (Coalgebra.coradical K C) where
-  ι := PaperLib.Subcoalgebra.subtypeCoalgHom (Coalgebra.coradical K C)
-  δ := s.δ
-  retract := s.retract_comp
-
-/-- Definitional unfolding of `toRetraction`. -/
-theorem toRetraction_def (s : PointedCoalgebraWithSplitting K C) :
-    s.toRetraction =
-      ⟨PaperLib.Subcoalgebra.subtypeCoalgHom (Coalgebra.coradical K C),
-        s.δ, s.retract_comp⟩ := (rfl)
-
-@[simp]
-theorem toRetraction_ι (s : PointedCoalgebraWithSplitting K C) :
-    s.toRetraction.ι = PaperLib.Subcoalgebra.subtypeCoalgHom (Coalgebra.coradical K C) := (rfl)
-
-@[simp]
-theorem toRetraction_δ (s : PointedCoalgebraWithSplitting K C) :
-    s.toRetraction.δ = s.δ := (rfl)
-
-/-- The splitting coideal `I = ker δ` associated to `(C, δ)` (Section 1, L212). -/
-noncomputable def coideal (s : PointedCoalgebraWithSplitting K C) : Submodule K C :=
-  LinearMap.ker (s.δ : C →ₗ[K] Coalgebra.coradical K C)
-
-/-- Definitional unfolding of `coideal`. -/
-theorem coideal_def (s : PointedCoalgebraWithSplitting K C) :
-    s.coideal = LinearMap.ker (s.δ : C →ₗ[K] Coalgebra.coradical K C) := (rfl)
-
-@[simp]
-theorem mem_coideal_iff (s : PointedCoalgebraWithSplitting K C) {c : C} :
-    c ∈ s.coideal ↔ s.δ c = 0 := Iff.rfl
-
-/-- The kernel `I = ker δ` is a coideal of `C`. -/
-theorem isCoideal_coideal (s : PointedCoalgebraWithSplitting K C) : s.coideal.IsCoideal :=
-  PaperLib.CoalgHom.isCoideal_ker s.δ
-
-/-- Direct-sum decomposition `C = C₀ ⊕ ker δ` induced by a splitting `δ` (Section 1, L212). -/
-theorem isCompl_coideal (s : PointedCoalgebraWithSplitting K C) :
-    IsCompl (Coalgebra.coradical K C).toSubmodule s.coideal := by
-  constructor
-  · rw [disjoint_iff]
-    ext x
-    simp only [Submodule.mem_inf, Submodule.mem_bot, TauCeti.Subcoalgebra.mem_toSubmodule,
-      mem_coideal_iff]
-    constructor
-    · rintro ⟨hx0, hxker⟩
-      have hret : s.δ (⟨x, hx0⟩ : Coalgebra.coradical K C) = ⟨x, hx0⟩ :=
-        s.retract ⟨x, hx0⟩
-      rw [hxker] at hret
-      exact congrArg Subtype.val hret.symm
-    · rintro rfl
-      exact ⟨zero_mem _, map_zero s.δ⟩
-  · rw [codisjoint_iff, eq_top_iff]
-    intro c _
-    rw [Submodule.mem_sup]
-    refine ⟨(s.δ c : C), (s.δ c).2, c - (s.δ c : C), ?_, add_sub_cancel _ _⟩
-    rw [mem_coideal_iff, map_sub, s.retract (s.δ c), sub_self]
-
-/-- Construct a `PointedCoalgebraWithSplitting` from a direct-sum coideal complement
+/-- Construct a `CoradicalSplitting` from a direct-sum coideal complement
 `C = C₀ ⊕ I` via the canonical projection `π_{C₀} : C → C₀` (Section 1, L212). -/
 noncomputable def ofDirectSumCoideal (hC : Coalgebra.IsPointed K C)
     (I : Submodule K C) [I.IsCoideal]
     (hI : IsCompl (Coalgebra.coradical K C).toSubmodule I) :
-    PointedCoalgebraWithSplitting K C := by
+    CoradicalSplitting K C := by
   let C₀ := Coalgebra.coradical K C
   let πsub : C →ₗ[K] C₀.toSubmodule := Submodule.projectionOnto C₀.toSubmodule I hI
   let π : C →ₗ[K] C₀ := (PaperLib.Subcoalgebra.toSubmoduleLinearEquiv C₀).toLinearMap ∘ₗ πsub
@@ -549,7 +475,7 @@ noncomputable def ofDirectSumCoideal (hC : Coalgebra.IsPointed K C)
               rw [hπ_fac, TensorProduct.map_comp, LinearMap.comp_apply,
                 Submodule.IsCoideal.map_mkQ_comul_eq_zero hi, map_zero]
             rw [hleft, hright, add_zero] }
-      retract := hπ_left }
+      δ_coe := hπ_left }
 
 /-- Evaluating `(ofDirectSumCoideal hC I hI).δ` at a vector `x ∈ C₀` returns `x`. -/
 @[simp]
@@ -558,7 +484,7 @@ theorem ofDirectSumCoideal_δ_apply_coradical (hC : Coalgebra.IsPointed K C)
     (hI : IsCompl (Coalgebra.coradical K C).toSubmodule I)
     (x : Coalgebra.coradical K C) :
     (ofDirectSumCoideal hC I hI).δ (x : C) = x :=
-  (ofDirectSumCoideal hC I hI).retract x
+  (ofDirectSumCoideal hC I hI).δ_coe x
 
 /-- Evaluating `(ofDirectSumCoideal hC I hI).δ` at a vector `i ∈ I` returns `0`. -/
 @[simp]
@@ -596,29 +522,27 @@ theorem coideal_ofDirectSumCoideal (hC : Coalgebra.IsPointed K C)
 
 /-- Round-trip: rebuilding a splitting from its kernel coideal `s.coideal` recovers `s`. -/
 @[simp]
-theorem ofDirectSumCoideal_coideal (s : PointedCoalgebraWithSplitting K C) :
-    let _ := s.isCoideal_coideal
-    ofDirectSumCoideal s.isPointed s.coideal s.isCompl_coideal = s := by
-  let _ := s.isCoideal_coideal
-  apply PointedCoalgebraWithSplitting.ext
+theorem ofDirectSumCoideal_coideal (s : CoradicalSplitting K C) :
+    ofDirectSumCoideal s.isPointed s.coideal s.isCompl_coradical_coideal = s := by
+  apply CoradicalSplitting.ext
   apply CoalgHom.ext
   intro c
   have hmem : c ∈ (Coalgebra.coradical K C).toSubmodule ⊔ s.coideal := by
-    rw [s.isCompl_coideal.codisjoint.eq_top]; exact Submodule.mem_top
+    rw [s.isCompl_coradical_coideal.codisjoint.eq_top]; exact Submodule.mem_top
   obtain ⟨c₀, hc₀, i, hi, rfl⟩ := Submodule.mem_sup.mp hmem
   let x : Coalgebra.coradical K C := ⟨c₀, hc₀⟩
-  change (ofDirectSumCoideal s.isPointed s.coideal s.isCompl_coideal).δ ((x : C) + i) =
+  change (ofDirectSumCoideal s.isPointed s.coideal s.isCompl_coradical_coideal).δ ((x : C) + i) =
     s.δ ((x : C) + i)
   rw [map_add, map_add, ofDirectSumCoideal_δ_apply_coradical,
-    ofDirectSumCoideal_δ_apply_coideal _ _ _ hi, s.retract x, s.mem_coideal_iff.mp hi]
+    ofDirectSumCoideal_δ_apply_coideal _ _ _ hi, s.δ_coe x, s.mem_coideal_iff.mp hi]
 
 /-- Bijection between splittings `δ : C →ₗc[K] C₀` of a pointed coalgebra `C` and coideal
 complements `I` satisfying `C = C₀ ⊕ I` (Section 1, L212). -/
 noncomputable def equivCoidealCompl (hC : Coalgebra.IsPointed K C) :
-    PointedCoalgebraWithSplitting K C ≃
+    CoradicalSplitting K C ≃
       { I : Submodule K C //
           I.IsCoideal ∧ IsCompl (Coalgebra.coradical K C).toSubmodule I } where
-  toFun s := ⟨s.coideal, s.isCoideal_coideal, s.isCompl_coideal⟩
+  toFun s := ⟨s.coideal, s.isCoideal_coideal, s.isCompl_coradical_coideal⟩
   invFun I :=
     let _ := I.2.1
     ofDirectSumCoideal hC I.1 I.2.2
@@ -633,7 +557,7 @@ noncomputable def equivCoidealCompl (hC : Coalgebra.IsPointed K C) :
 
 @[simp]
 theorem equivCoidealCompl_apply (hC : Coalgebra.IsPointed K C)
-    (s : PointedCoalgebraWithSplitting K C) :
+    (s : CoradicalSplitting K C) :
     (equivCoidealCompl hC s).1 = s.coideal := (rfl)
 
 @[simp]
@@ -643,14 +567,14 @@ theorem equivCoidealCompl_symm_apply (hC : Coalgebra.IsPointed K C)
     let _ := I.2.1
     (equivCoidealCompl hC).symm I = ofDirectSumCoideal hC I.1 I.2.2 := (rfl)
 
-end PointedCoalgebraWithSplitting
+end CoradicalSplitting
 
 /-- Existence of a coradical splitting: every pointed coalgebra over a field `K` admits a
-`PointedCoalgebraWithSplitting` (Section 1, L201). -/
+`CoradicalSplitting` (Section 1, L201). -/
 theorem exists_pointedCoalgebraWithSplitting {K : Type u} [Field K]
     {C : Type v} [AddCommGroup C] [Module K C] [Coalgebra K C]
     (hC : Coalgebra.IsPointed K C) :
-    Nonempty (PointedCoalgebraWithSplitting K C) := by
+    Nonempty (CoradicalSplitting K C) := by
   obtain ⟨δ, hδ⟩ := hC.exists_coradical_retraction
   refine ⟨⟨hC, δ, fun x ↦ ?_⟩⟩
   have hx := DFunLike.congr_fun hδ x
@@ -713,7 +637,7 @@ distinct coradical splittings `s₁.δ ≠ s₂.δ` (with distinct kernel coidea
 s₂.coideal`). -/
 theorem remark_splitting_not_unique_rat :
     ∃ (s₁ s₂ :
-        PointedCoalgebraWithSplitting ℚ (Quiver.PathCoalgebra ℚ (TauCeti.LineQuiver 2))),
+        CoradicalSplitting ℚ (Quiver.PathCoalgebra ℚ (TauCeti.LineQuiver 2))),
       s₁.δ ≠ s₂.δ ∧ s₁.coideal ≠ s₂.coideal := by
   let V := TauCeti.LineQuiver 2
   let C := Quiver.PathCoalgebra ℚ V
@@ -826,8 +750,8 @@ theorem remark_splitting_not_unique_rat :
     rw [hrg]
     change (eCor g : C) = Quiver.PathCoalgebra.vertexIncl ℚ V g
     exact heCor_coe g
-  let s₁ : PointedCoalgebraWithSplitting ℚ C := ⟨hpt, δ₁, hδ₁_ret⟩
-  let s₂ : PointedCoalgebraWithSplitting ℚ C := ⟨hpt, δ₂, hδ₂_ret⟩
+  let s₁ : CoradicalSplitting ℚ C := ⟨hpt, δ₁, hδ₁_ret⟩
+  let s₂ : CoradicalSplitting ℚ C := ⟨hpt, δ₂, hδ₂_ret⟩
   obtain ⟨e⟩ := nonempty_hom_lineZero_lineOne
   have hδ₁_e : (s₁.δ (Quiver.PathCoalgebra.ofArrow ℚ e) : C) = 0 := by
     change (eCor (Quiver.PathCoalgebra.vertexRetraction ℚ V
@@ -857,9 +781,9 @@ theorem remark_splitting_not_unique_rat :
   have hcoideal_ne : s₁.coideal ≠ s₂.coideal := by
     intro hEq
     have hmem₁ : Quiver.PathCoalgebra.ofArrow ℚ e ∈ s₁.coideal := by
-      rw [PointedCoalgebraWithSplitting.mem_coideal_iff]
+      rw [CoradicalSplitting.mem_coideal_iff]
       exact Subtype.ext hδ₁_e
-    rw [hEq, PointedCoalgebraWithSplitting.mem_coideal_iff] at hmem₁
+    rw [hEq, CoradicalSplitting.mem_coideal_iff] at hmem₁
     have hval := congrArg Subtype.val hmem₁
     rw [hδ₂_e] at hval
     exact hne_val hval
@@ -1030,7 +954,7 @@ private theorem coconeHom_le {X : Coalgebra.PointedCoalgCat.{u, v} K}
 
 /-- Theorem (Section 1, L233), part 1 (categorical form): every pointed coalgebra `X` is the
 filtered colimit in `PointedCoalgCat.{u, v} K` of its finite-dimensional pointed subcoalgebras. -/
-noncomputable def theorem_pointed_isColimit_finDimPointed
+noncomputable def theoremPointedIsColimitFinDimPointed
     (X : Coalgebra.PointedCoalgCat.{u, v} K) :
     IsColimit (finDimPointedCocone K X) := by
   have hdir := Coalgebra.directedOn_finiteDimensional_pointedSubcoalgebras X.isPointed
@@ -1121,7 +1045,7 @@ noncomputable def theorem_pointed_isColimit_finDimPointed
 
 /-- Theorem (Section 1, L234), part 2: the full embedding `PointedCoalgCat.{u, v} K ⥤
 CoalgCat.{v, u} K` admits the coreflector `coreflector K` as a right adjoint. -/
-noncomputable def theorem_forgetToCoalgCat_adjunction :
+noncomputable def theoremForgetToCoalgCatAdjunction :
     Coalgebra.PointedCoalgCat.forgetToCoalgCat.{u, v} K ⊣
       Coalgebra.PointedCoalgCat.coreflector.{u, v} K :=
   Coalgebra.PointedCoalgCat.adjunction.{u, v} K
